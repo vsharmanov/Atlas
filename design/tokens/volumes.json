@@ -1,0 +1,346 @@
+{
+  "$description": "Дизайн-токены томов «Атлас» (сгенерировано из энциклопедии-прототип.html)",
+  "volume": {
+    "10": {
+      "title": "БИТЫЙ БИТ",
+      "color": {
+        "bg": {
+          "$type": "color",
+          "$value": "#14110E"
+        },
+        "surface": {
+          "$type": "color",
+          "$value": "#221C16"
+        },
+        "ink": {
+          "$type": "color",
+          "$value": "#E6DFD0"
+        },
+        "accent": {
+          "$type": "color",
+          "$value": "#E8A94D"
+        },
+        "accent2": {
+          "$type": "color",
+          "$value": "#3FB6A8"
+        }
+      },
+      "typography": {
+        "display": {
+          "$type": "fontFamily",
+          "$value": "Georgia,serif"
+        }
+      }
+    },
+    "11": {
+      "title": "КОМПО",
+      "color": {
+        "bg": {
+          "$type": "color",
+          "$value": "#05060A"
+        },
+        "surface": {
+          "$type": "color",
+          "$value": "#0E111C"
+        },
+        "ink": {
+          "$type": "color",
+          "$value": "#E8FBFF"
+        },
+        "accent": {
+          "$type": "color",
+          "$value": "#00F0FF"
+        },
+        "accent2": {
+          "$type": "color",
+          "$value": "#FF2BD6"
+        }
+      },
+      "typography": {
+        "display": {
+          "$type": "fontFamily",
+          "$value": "Consolas,monospace"
+        }
+      }
+    },
+    "01": {
+      "title": "ОБРАТНАЯ СОВМЕСТИМОСТЬ",
+      "color": {
+        "bg": {
+          "$type": "color",
+          "$value": "#EFE6D2"
+        },
+        "surface": {
+          "$type": "color",
+          "$value": "#E3D5BA"
+        },
+        "ink": {
+          "$type": "color",
+          "$value": "#1B2A1F"
+        },
+        "accent": {
+          "$type": "color",
+          "$value": "#15703F"
+        },
+        "accent2": {
+          "$type": "color",
+          "$value": "#FF7A1A"
+        }
+      },
+      "typography": {
+        "display": {
+          "$type": "fontFamily",
+          "$value": "'Courier New',monospace"
+        }
+      }
+    },
+    "02": {
+      "title": "ДИСПЕТЧЕР",
+      "color": {
+        "bg": {
+          "$type": "color",
+          "$value": "#0B1220"
+        },
+        "surface": {
+          "$type": "color",
+          "$value": "#131E32"
+        },
+        "ink": {
+          "$type": "color",
+          "$value": "#E8F1FF"
+        },
+        "accent": {
+          "$type": "color",
+          "$value": "#35E0C8"
+        },
+        "accent2": {
+          "$type": "color",
+          "$value": "#FF6B5E"
+        }
+      },
+      "typography": {
+        "display": {
+          "$type": "fontFamily",
+          "$value": "'Arial Narrow',Arial,sans-serif"
+        }
+      }
+    },
+    "03": {
+      "title": "ПАРАДИГМА",
+      "color": {
+        "bg": {
+          "$type": "color",
+          "$value": "#F6F2E8"
+        },
+        "surface": {
+          "$type": "color",
+          "$value": "#EDE5D4"
+        },
+        "ink": {
+          "$type": "color",
+          "$value": "#14213D"
+        },
+        "accent": {
+          "$type": "color",
+          "$value": "#557D0B"
+        },
+        "accent2": {
+          "$type": "color",
+          "$value": "#E63946"
+        }
+      },
+      "typography": {
+        "display": {
+          "$type": "fontFamily",
+          "$value": "Georgia,serif"
+        }
+      }
+    },
+    "04": {
+      "title": "ТИЗЕР",
+      "color": {
+        "bg": {
+          "$type": "color",
+          "$value": "#1A0B2E"
+        },
+        "surface": {
+          "$type": "color",
+          "$value": "#2A1248"
+        },
+        "ink": {
+          "$type": "color",
+          "$value": "#F5E6C8"
+        },
+        "accent": {
+          "$type": "color",
+          "$value": "#FF3EA5"
+        },
+        "accent2": {
+          "$type": "color",
+          "$value": "#7B5CFF"
+        }
+      },
+      "typography": {
+        "display": {
+          "$type": "fontFamily",
+          "$value": "'Arial Black',Impact,sans-serif"
+        }
+      }
+    },
+    "05": {
+      "title": "ТРИЛЕММА",
+      "color": {
+        "bg": {
+          "$type": "color",
+          "$value": "#F3E9D2"
+        },
+        "surface": {
+          "$type": "color",
+          "$value": "#E7D9BA"
+        },
+        "ink": {
+          "$type": "color",
+          "$value": "#1D2433"
+        },
+        "accent": {
+          "$type": "color",
+          "$value": "#C62D3A"
+        },
+        "accent2": {
+          "$type": "color",
+          "$value": "#1D4ED8"
+        }
+      },
+      "typography": {
+        "display": {
+          "$type": "fontFamily",
+          "$value": "Verdana,sans-serif"
+        }
+      }
+    },
+    "06": {
+      "title": "ПАКЕТ",
+      "color": {
+        "bg": {
+          "$type": "color",
+          "$value": "#07131F"
+        },
+        "surface": {
+          "$type": "color",
+          "$value": "#0D2135"
+        },
+        "ink": {
+          "$type": "color",
+          "$value": "#D9F7FF"
+        },
+        "accent": {
+          "$type": "color",
+          "$value": "#39FF88"
+        },
+        "accent2": {
+          "$type": "color",
+          "$value": "#FFB020"
+        }
+      },
+      "typography": {
+        "display": {
+          "$type": "fontFamily",
+          "$value": "'Segoe UI',Arial,sans-serif"
+        }
+      }
+    },
+    "07": {
+      "title": "ТРАНЗАКЦИЯ",
+      "color": {
+        "bg": {
+          "$type": "color",
+          "$value": "#1B1612"
+        },
+        "surface": {
+          "$type": "color",
+          "$value": "#2A221B"
+        },
+        "ink": {
+          "$type": "color",
+          "$value": "#EADFC8"
+        },
+        "accent": {
+          "$type": "color",
+          "$value": "#C98B4B"
+        },
+        "accent2": {
+          "$type": "color",
+          "$value": "#3FA36B"
+        }
+      },
+      "typography": {
+        "display": {
+          "$type": "fontFamily",
+          "$value": "Georgia,serif"
+        }
+      }
+    },
+    "08": {
+      "title": "ГРАДИЕНТ",
+      "color": {
+        "bg": {
+          "$type": "color",
+          "$value": "#0E1035"
+        },
+        "surface": {
+          "$type": "color",
+          "$value": "#1A1D52"
+        },
+        "ink": {
+          "$type": "color",
+          "$value": "#F4F1EA"
+        },
+        "accent": {
+          "$type": "color",
+          "$value": "#59C3FF"
+        },
+        "accent2": {
+          "$type": "color",
+          "$value": "#FF7A66"
+        }
+      },
+      "typography": {
+        "display": {
+          "$type": "fontFamily",
+          "$value": "'Segoe UI',Arial,sans-serif"
+        }
+      }
+    },
+    "09": {
+      "title": "ЭКСПЛОЙТ",
+      "color": {
+        "bg": {
+          "$type": "color",
+          "$value": "#0A0E12"
+        },
+        "surface": {
+          "$type": "color",
+          "$value": "#141B22"
+        },
+        "ink": {
+          "$type": "color",
+          "$value": "#E6EEF5"
+        },
+        "accent": {
+          "$type": "color",
+          "$value": "#FF4D4D"
+        },
+        "accent2": {
+          "$type": "color",
+          "$value": "#38D6FF"
+        }
+      },
+      "typography": {
+        "display": {
+          "$type": "fontFamily",
+          "$value": "'Arial Narrow',Arial,sans-serif"
+        }
+      }
+    }
+  }
+}

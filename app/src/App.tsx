@@ -1,0 +1,268 @@
+import { Show, createEffect, createSignal, onCleanup, onMount } from 'solid-js';
+import volumesData from './data/volumes.json';
+import type { Volume } from './types';
+import type { Lang } from './i18n';
+import { t } from './i18n';
+import Shelf from './components/Shelf';
+import VolumeView from './components/VolumeView';
+import ChapterView from './components/ChapterView';
+import ArticleReader from './components/ArticleReader';
+import SearchOverlay from './components/SearchOverlay';
+import SettingsModal from './components/SettingsModal';
+
+const volumes = volumesData as unknown as Volume[];
+const STORAGE = {
+  read: 'atlas-read',
+  bookmarks: 'atlas-bookmarks',
+  lang: 'atlas-lang',
+  reduceMotion: 'atlas-reduce-motion'
+};
+
+function loadArray(key: string): string[] {
+  try {
+    const parsed = JSON.parse(localStorage.getItem(key) || '[]');
+    return Array.isArray(parsed) ? parsed.filter((x): x is string => typeof x === 'string') : [];
+  } catch {
+    return [];
+  }
+}
+
+function saveSet(key: string, set: Set<string>) {
+  try { localStorage.setItem(key, JSON.stringify([...set])); } catch { /* ignore storage errors */ }
+}
+
+type View =
+  | { name: 'home' }
+  | { name: 'volume'; vol: number }
+  | { name: 'chapter'; vol: number; chapter: number };
+
+export default function App() {
+  const [view, setView] = createSignal<View>({ name: 'home' });
+  const [reader, setReader] = createSignal<{ vol: number; id: string } | null>(null);
+  const [searchOpen, setSearchOpen] = createSignal(false);
+  const [settingsOpen, setSettingsOpen] = createSignal(false);
+  const [lang, setLang] = createSignal<Lang>(localStorage.getItem(STORAGE.lang) === 'en' ? 'en' : 'ru');
+  const [reduceMotion, setReduceMotion] = createSignal(localStorage.getItem(STORAGE.reduceMotion) === '1');
+  const [readIds, setReadIds] = createSignal<Set<string>>(new Set(loadArray(STORAGE.read)));
+  const [bookmarkIds, setBookmarkIds] = createSignal<Set<string>>(new Set(loadArray(STORAGE.bookmarks)));
+
+  createEffect(() => {
+    document.documentElement.lang = lang();
+    localStorage.setItem(STORAGE.lang, lang());
+  });
+
+  createEffect(() => {
+    const value = reduceMotion();
+    localStorage.setItem(STORAGE.reduceMotion, value ? '1' : '0');
+    document.body.classList.toggle('reduce-motion', value);
+  });
+
+  createEffect(() => {
+    document.body.style.overflow = reader() || searchOpen() || settingsOpen() ? 'hidden' : '';
+  });
+
+  const persistRead = (next: Set<string>) => {
+    setReadIds(new Set(next));
+    saveSet(STORAGE.read, next);
+  };
+  const persistBookmarks = (next: Set<string>) => {
+    setBookmarkIds(new Set(next));
+    saveSet(STORAGE.bookmarks, next);
+  };
+
+  const markRead = (id: string) => {
+    if (readIds().has(id)) return;
+    const next = new Set(readIds());
+    next.add(id);
+    persistRead(next);
+  };
+
+  const toggleBookmark = (id: string) => {
+    const next = new Set(bookmarkIds());
+    if (next.has(id)) next.delete(id); else next.add(id);
+    persistBookmarks(next);
+  };
+
+  const openVolume = (index: number) => {
+    setReader(null);
+    setView({ name: 'volume', vol: index });
+    window.scrollTo(0, 0);
+  };
+
+  const goHome = () => {
+    setReader(null);
+    setView({ name: 'home' });
+    window.scrollTo(0, 0);
+  };
+
+  const openArticle = (volIndex: number, articleId: string) => {
+    const volume = volumes[volIndex];
+    const card = volume?.cards.find((c) => c.id === articleId);
+    if (!card || card.status === 'stub') return;
+    markRead(articleId);
+    setReader({ vol: volIndex, id: articleId });
+  };
+
+  const volumeCtx = () => {
+    const v = view();
+    if (v.name === 'home') return null;
+    return {
+      volume: volumes[v.vol],
+      index: v.vol,
+      chapter: v.name === 'chapter' ? v.chapter : null
+    };
+  };
+
+  const readerCtx = () => {
+    const r = reader();
+    if (!r) return null;
+    const volume = volumes[r.vol];
+    const article = volume?.cards.find((c) => c.id === r.id);
+    return article ? { volume, article } : null;
+  };
+
+  const resetProgress = () => {
+    persistRead(new Set());
+    persistBookmarks(new Set());
+  };
+
+  const exportProgress = () => {
+    const payload = {
+      app: 'atlas',
+      version: 1,
+      exportedAt: new Date().toISOString(),
+      read: [...readIds()],
+      bookmarks: [...bookmarkIds()]
+    };
+    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'atlas-progress.json';
+    a.click();
+    URL.revokeObjectURL(url);
+  };
+
+  const importProgress = async (file: File) => {
+    try {
+      const data = JSON.parse(await file.text());
+      if (Array.isArray(data.read)) persistRead(new Set(data.read.filter((x: unknown): x is string => typeof x === 'string')));
+      if (Array.isArray(data.bookmarks)) persistBookmarks(new Set(data.bookmarks.filter((x: unknown): x is string => typeof x === 'string')));
+    } catch {
+      /* ignore invalid file */
+    }
+  };
+
+  onMount(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        setSearchOpen(true);
+        return;
+      }
+      if (e.key === 'Escape') {
+        if (settingsOpen()) setSettingsOpen(false);
+        else if (searchOpen()) setSearchOpen(false);
+        else if (reader()) setReader(null);
+      }
+    };
+    window.addEventListener('keydown', onKey);
+    onCleanup(() => window.removeEventListener('keydown', onKey));
+  });
+
+  return (
+    <div class="app">
+      <a class="skip-link" href="#main">Перейти к содержанию</a>
+      <header class="topbar">
+        <button type="button" class="brand" onClick={goHome} aria-label="Атлас — на главную">
+          <b>{t(lang(), 'brand')}</b>
+          <span class="brand-sub">· {t(lang(), 'brandSub')}</span>
+        </button>
+        <button type="button" class="topsearch-trigger" onClick={() => setSearchOpen(true)} aria-label={t(lang(), 'search')}>
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <span>{t(lang(), 'searchPlaceholder')}</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <div class="top-actions">
+          <button type="button" class="icon-btn" onClick={() => setLang(lang() === 'ru' ? 'en' : 'ru')} aria-label={t(lang(), 'language')}>
+            {lang().toUpperCase()}
+          </button>
+          <button type="button" class="icon-btn" onClick={() => setSettingsOpen(true)} aria-label={t(lang(), 'settings')}>
+            ⚙
+          </button>
+        </div>
+      </header>
+
+      <main id="main">
+        <Show when={volumeCtx()} keyed fallback={<Shelf volumes={volumes} read={readIds()} lang={lang()} onOpen={openVolume} />}>
+          {(ctx) => (
+            <Show
+              when={ctx.chapter !== null}
+              fallback={
+                <VolumeView
+                  volume={ctx.volume}
+                  lang={lang()}
+                  read={readIds()}
+                  bookmarks={bookmarkIds()}
+                  reduceMotion={reduceMotion()}
+                  onBack={goHome}
+                  onOpenChapter={(chapterIndex) => { setView({ name: 'chapter', vol: ctx.index, chapter: chapterIndex }); window.scrollTo(0, 0); }}
+                  onOpenArticle={(id) => openArticle(ctx.index, id)}
+                />
+              }
+            >
+              <ChapterView
+                volume={ctx.volume}
+                chapterIndex={ctx.chapter as number}
+                lang={lang()}
+                read={readIds()}
+                bookmarks={bookmarkIds()}
+                onBack={() => { setView({ name: 'volume', vol: ctx.index }); window.scrollTo(0, 0); }}
+                onOpenChapter={(chapterIndex) => { setView({ name: 'chapter', vol: ctx.index, chapter: chapterIndex }); window.scrollTo(0, 0); }}
+                onOpenArticle={(id) => openArticle(ctx.index, id)}
+              />
+            </Show>
+          )}
+        </Show>
+      </main>
+
+      <Show when={readerCtx()} keyed>
+        {(ctx) => (
+          <ArticleReader
+            article={ctx.article}
+            volume={ctx.volume}
+            lang={lang()}
+            bookmarked={bookmarkIds().has(ctx.article.id)}
+            onClose={() => setReader(null)}
+            onToggleBookmark={() => toggleBookmark(ctx.article.id)}
+            onOpenArticle={(id) => openArticle(reader()!.vol, id)}
+          />
+        )}
+      </Show>
+
+      <Show when={searchOpen()}>
+        <SearchOverlay
+          volumes={volumes}
+          lang={lang()}
+          onClose={() => setSearchOpen(false)}
+          onOpenArticle={(vi, id) => { setSearchOpen(false); setView({ name: 'volume', vol: vi }); openArticle(vi, id); }}
+        />
+      </Show>
+
+      <Show when={settingsOpen()}>
+        <SettingsModal
+          lang={lang()}
+          setLang={setLang}
+          reduceMotion={reduceMotion()}
+          setReduceMotion={setReduceMotion}
+          readCount={readIds().size}
+          bookmarkCount={bookmarkIds().size}
+          onReset={resetProgress}
+          onExport={exportProgress}
+          onImportFile={importProgress}
+          onClose={() => setSettingsOpen(false)}
+        />
+      </Show>
+    </div>
+  );
+}

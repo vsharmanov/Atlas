@@ -2,6 +2,12 @@
 .gigatool/
 .multitool/
 
+# Сборка и зависимости приложения
+app/node_modules/
+app/dist/
+app/src-tauri/target/
+app/.vite/
+
 # Системный мусор
 Thumbs.db
 desktop.ini
