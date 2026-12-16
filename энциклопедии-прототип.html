@@ -155,7 +155,7 @@ function showHome(){
   document.documentElement.style.setProperty('--display',"'Segoe UI',Arial,sans-serif");
   var total=VOLS.reduce(function(s,v){return s+v.total;},0);
   var filled=VOLS.reduce(function(s,v){return s+v.filled;},0);
-  var html='<section class="hero"><div class="wrap"><h1>Энциклопедия,<br>которую хочется листать.</h1><p>Одиннадцать интерактивных томов об истории технологий и культуры. Заходите в залы, трогайте стенды, читайте статьи — без очков, достижений и таймеров.</p><div class="stats"><div><b>11</b>томов</div><div><b>'+total.toLocaleString('ru-RU')+'</b>статей в каталоге</div><div><b>'+filled+'</b>готовых статей</div><div><b>2</b>языка: ru / en</div></div></div></section>';
+  var html='<section class="hero"><div class="wrap"><h1>Энциклопедия,<br>которую хочется листать.</h1><p>Одиннадцать интерактивных томов об истории технологий и культуры. Заходите в залы, трогайте стенды, читайте статьи — в своём темпе и без лишних отвлечений.</p><div class="stats"><div><b>11</b>томов</div><div><b>'+total.toLocaleString('ru-RU')+'</b>статей в каталоге</div><div><b>'+filled+'</b>готовых статей</div><div><b>2</b>языка: ru / en</div></div></div></section>';
   html+='<div class="wrap"><div class="shelf">';
   VOLS.forEach(function(v,i){
     var st=v.theme;
