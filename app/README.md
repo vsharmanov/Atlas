@@ -1,6 +1,6 @@
 # Атлас · прототип приложения (этап 0)
 
-Рабочий веб-прототип вертикального среза на **SolidJS + TypeScript + Vite**. Нативная оболочка **Tauri 2** заложена в `src-tauri/` и требует установленного окружения для сборки (см. `GATE0-ОТЧЁТ.md`).
+Рабочий веб-прототип вертикального среза на **SolidJS + TypeScript + Vite**. Нативная оболочка **Tauri 2** собирается из `src-tauri/`: сборка и запуск на Windows подтверждены (debug), Linux/Android/iOS требуют целевого окружения (см. `GATE0-ОТЧЁТ.md`).
 
 ## Команды
 
@@ -13,6 +13,9 @@ npm run dev        # локальная разработка: http://localhost:5
 npm run build      # production-сборка в app/dist
 npm run preview    # просмотр собранного прототипа
 npm run check      # data + contrast + typecheck + build
+npm run desktop:dev   # Tauri 2 + Vite dev-сервер
+npm run desktop:build # release-сборка и установщики Tauri 2
+npx tauri build --debug --no-bundle  # быстрая debug-сборка exe без установщика
 ```
 
 ## Что уже есть в прототипе
@@ -38,14 +41,16 @@ app/
                               DemoStand, SearchOverlay, SettingsModal, ArticleCard
     data/volumes.json         сгенерированные данные для приложения
     styles.css                адаптивные стили, темы томов, reduced motion
-  src-tauri/                  каркас Tauri 2 (Cargo + tauri.conf.json + capabilities)
+  src-tauri/                  Tauri 2 (Cargo + tauri.conf.json + capabilities + icons)
+    Cargo.lock                зафиксированные версии Rust-зависимостей
+    icons/                    сгенерированные иконки приложения (PNG/ICO/ICNS, Android/iOS)
   GATE0-ОТЧЁТ.md              отчёт этапа 0 и матрица платформ
 ```
 
 ## Ограничения этапа 0
 
-- Нативная сборка Tauri на Windows/Linux/Android/iOS не подтверждена: в окружении отсутствуют MSVC-линкер/CLI и мобильные SDK (подробно — в `GATE0-ОТЧЁТ.md`).
-- Распределение статей по главам и маршрутам — рабочий каркас; окончательная привязка к `концепция.md` — этап 1.
+- Нативная сборка Tauri 2 подтверждена на Windows в debug-режиме (`atlas.exe` без установщика); Linux/Android/iOS и release-бандлы MSI/NSIS не проверены (подробно — в `GATE0-ОТЧЁТ.md`).
+- Распределение статей по главам и маршрутам — рабочий каркас; для пилотного тома 11 метаданные выносятся в данные (этап 1, P1-08).
 - Артефакты в карточках 110 образцов пока не заполнены: блок показывает требования `СТАНДАРТ-КАРТОЧКИ.md`.
 - Шрифты пока системные; локальные шрифты с кириллицей/латиницей — задача этапа 1.
 - EN-перевод интерфейса — базовый каркас; контент остаётся на русском до перевода.
