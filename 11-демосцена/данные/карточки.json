@@ -1,0 +1,4658 @@
+{
+  "game": "demo",
+  "title": "Компо",
+  "version": 1,
+  "total": 555,
+  "filled": 10,
+  "cards": [
+    {
+      "id": "demo-dutch-breeze",
+      "title": "Dutch Breeze",
+      "category": "Демо и интро",
+      "group": "Amiga и C64",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-data-storm",
+      "title": "Data Storm",
+      "category": "Демо и интро",
+      "group": "Amiga и C64",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-jesus-on-e-s",
+      "title": "Jesus on E's",
+      "category": "Демо и интро",
+      "group": "Amiga и C64",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-state-of-the-art",
+      "title": "State of the Art",
+      "category": "Демо и интро",
+      "group": "Amiga и C64",
+      "priority": "P0",
+      "status": "verified",
+      "what": "Демо для Amiga, построенное как музыкальный клип: векторная анимация и эффекты идут в реальном времени под трекерную музыку.",
+      "who": "29 декабря 1992, The Party 1992 (Дания), норвежская группа Spaceballs. Первое место в Amiga Demo.",
+      "hook": "Всё шоу работает на Amiga с процессором 7,16 МГц и 512 килобайтами памяти — машине, которая слабее современного калькулятора.",
+      "why": "Задаёт амбициозную планку Amiga-эпохи: демо здесь ценится как цельный клип, а не набор трюков, и синхронизация с музыкой становится обязательным стандартом.",
+      "links": [
+        "Spaceballs",
+        "The Party",
+        "Amiga OCS/ECS",
+        "трекерная музыка."
+      ],
+      "sources": [
+        {
+          "text": "pouët.net, production 99",
+          "kind": "primary"
+        },
+        {
+          "text": "Demozoo, production 2",
+          "kind": "secondary"
+        }
+      ],
+      "words": 73
+    },
+    {
+      "id": "demo-9-fingers",
+      "title": "9 Fingers",
+      "category": "Демо и интро",
+      "group": "Amiga и C64",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-wayfarer",
+      "title": "Wayfarer",
+      "category": "Демо и интро",
+      "group": "Amiga и C64",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-desert-dream",
+      "title": "Desert Dream",
+      "category": "Демо и интро",
+      "group": "Amiga и C64",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-odyssey",
+      "title": "Odyssey",
+      "category": "Демо и интро",
+      "group": "Amiga и C64",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-hardwired",
+      "title": "Hardwired",
+      "category": "Демо и интро",
+      "group": "Amiga и C64",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-mental-hangover",
+      "title": "Mental Hangover",
+      "category": "Демо и интро",
+      "group": "Amiga и C64",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-buddha",
+      "title": "Buddha",
+      "category": "Демо и интро",
+      "group": "Amiga и C64",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-sequences",
+      "title": "Sequences",
+      "category": "Демо и интро",
+      "group": "Amiga и C64",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-2cb",
+      "title": "2cb",
+      "category": "Демо и интро",
+      "group": "Amiga и C64",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-concrete",
+      "title": "Concrete",
+      "category": "Демо и интро",
+      "group": "Amiga и C64",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-bier",
+      "title": "Bier",
+      "category": "Демо и интро",
+      "group": "Amiga и C64",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-second-reality-64",
+      "title": "Second Reality 64",
+      "category": "Демо и интро",
+      "group": "Amiga и C64",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-a-mind-is-born",
+      "title": "A Mind Is Born",
+      "category": "Демо и интро",
+      "group": "Amiga и C64",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-sound-vision",
+      "title": "Sound Vision",
+      "category": "Демо и интро",
+      "group": "Amiga и C64",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-gunnar-2",
+      "title": "Gunnar 2",
+      "category": "Демо и интро",
+      "group": "Amiga и C64",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-lapsuus",
+      "title": "Lapsuus",
+      "category": "Демо и интро",
+      "group": "Amiga и C64",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-second-reality",
+      "title": "Second Reality",
+      "category": "Демо и интро",
+      "group": "PC-эпоха",
+      "priority": "P0",
+      "status": "verified",
+      "what": "Демо для MS-DOS, которое Future Crew показали на Assembly 1993: набор двух- и трёхмерных эффектов, синхронизированных с музыкой.",
+      "who": "30 июля 1993, Assembly 1993 (Хельсинки), финская группа Future Crew. Первое место в PC-демо; публичный релиз — октябрь 1993.",
+      "hook": "В 2013 году, к 20-летию демо, Future Crew выложили исходный код и данные на GitHub под лицензией Unlicense — любой желающий может собрать легенду сам.",
+      "why": "Эталон эпохи PC: задал верхнюю планку для 1993 года, а его порты и ремейки продолжают вызывать уважение спустя десятилетия.",
+      "links": [
+        "Future Crew",
+        "Assembly",
+        "VGA",
+        "Scream Tracker."
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Second Reality»",
+          "kind": "primary"
+        },
+        {
+          "text": "Demozoo, production 108",
+          "kind": "secondary"
+        }
+      ],
+      "words": 81
+    },
+    {
+      "id": "demo-unreal",
+      "title": "Unreal",
+      "category": "Демо и интро",
+      "group": "PC-эпоха",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-panic",
+      "title": "Panic",
+      "category": "Демо и интро",
+      "group": "PC-эпоха",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-okiedokie",
+      "title": "Okiedokie",
+      "category": "Демо и интро",
+      "group": "PC-эпоха",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-world-domination",
+      "title": "World Domination",
+      "category": "Демо и интро",
+      "group": "PC-эпоха",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-amoeba",
+      "title": "Amoeba",
+      "category": "Демо и интро",
+      "group": "PC-эпоха",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-1999-fall-equals-winter",
+      "title": "1999 Fall Equals Winter",
+      "category": "Демо и интро",
+      "group": "PC-эпоха",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-kasparov",
+      "title": "Kasparov",
+      "category": "Демо и интро",
+      "group": "PC-эпоха",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-heaven-seven",
+      "title": "Heaven Seven",
+      "category": "Демо и интро",
+      "group": "PC-эпоха",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-fukwit-daddy",
+      "title": "fukwit daddy",
+      "category": "Демо и интро",
+      "group": "PC-эпоха",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-memories",
+      "title": "Memories",
+      "category": "Демо и интро",
+      "group": "PC-эпоха",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-project-genesis",
+      "title": "Project Genesis",
+      "category": "Демо и интро",
+      "group": "PC-эпоха",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-fr-025-the-popular-demo",
+      "title": "fr-025: the.popular.demo",
+      "category": "Демо и интро",
+      "group": "PC-эпоха",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-fr-030-candytron",
+      "title": "fr-030: candytron",
+      "category": "Демо и интро",
+      "group": "PC-эпоха",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-fr-041-debris",
+      "title": "fr-041: debris",
+      "category": "Демо и интро",
+      "group": "PC-эпоха",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-fr-029-dopplerdefekt",
+      "title": "fr-029: dopplerdefekt",
+      "category": "Демо и интро",
+      "group": "PC-эпоха",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-fr-075-passing-on",
+      "title": "fr-075: passing on",
+      "category": "Демо и интро",
+      "group": "PC-эпоха",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-fr-08-the-product",
+      "title": "fr-08: .the .product",
+      "category": "Демо и интро",
+      "group": "PC-эпоха",
+      "priority": "P0",
+      "status": "verified",
+      "what": "64-килобайтное интро Farbrausch: одиннадцатиминутное трёхмерное шоу с процедурными текстурами и синтезированной музыкой.",
+      "who": "Декабрь 2000, The Party 2000 (Орс, Дания), немецкая группа Farbrausch. Первое место в PC 64K Intro.",
+      "hook": "Вся графика и музыка генерируются кодом: текстуры строит процедурный генератор, звук — собственный синтезатор V2, а исполняемый файл упакован модифицированным UPX.",
+      "why": "Знаменует начало «эры 64k»: в этом классе решающим становится выбор между готовыми данными и процедурной генерацией, а упаковка кода выделяется в отдельное направление мастерства.",
+      "links": [
+        "Farbrausch",
+        "64K intro",
+        "процедурная генерация",
+        "UPX."
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Farbrausch»",
+          "kind": "primary"
+        },
+        {
+          "text": "Demozoo, production 10103",
+          "kind": "secondary"
+        }
+      ],
+      "words": 73
+    },
+    {
+      "id": "demo-masagin",
+      "title": "Masagin",
+      "category": "Демо и интро",
+      "group": "PC-эпоха",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-1995",
+      "title": "1995",
+      "category": "Демо и интро",
+      "group": "PC-эпоха",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-aesterozoa",
+      "title": "Aesterozoa",
+      "category": "Демо и интро",
+      "group": "PC-эпоха",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-stargazer",
+      "title": "Stargazer",
+      "category": "Демо и интро",
+      "group": "PC-эпоха",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-into-the-shadows",
+      "title": "Into the Shadows",
+      "category": "Демо и интро",
+      "group": "PC-эпоха",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-act-1",
+      "title": "Act 1",
+      "category": "Демо и интро",
+      "group": "PC-эпоха",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-juice",
+      "title": "Juice",
+      "category": "Демо и интро",
+      "group": "PC-эпоха",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-contrast",
+      "title": "Contrast",
+      "category": "Демо и интро",
+      "group": "PC-эпоха",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-toasted",
+      "title": "Toasted",
+      "category": "Демо и интро",
+      "group": "PC-эпоха",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-303",
+      "title": "303",
+      "category": "Демо и интро",
+      "group": "PC-эпоха",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-robotnik",
+      "title": "Robotnik",
+      "category": "Демо и интро",
+      "group": "PC-эпоха",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-machines-of-madness",
+      "title": "Machines of Madness",
+      "category": "Демо и интро",
+      "group": "PC-эпоха",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-verses",
+      "title": "Verses",
+      "category": "Демо и интро",
+      "group": "PC-эпоха",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-exobit",
+      "title": "Exobit",
+      "category": "Демо и интро",
+      "group": "PC-эпоха",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-planet-subotnik",
+      "title": "Planet Subotnik",
+      "category": "Демо и интро",
+      "group": "PC-эпоха",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-sunflower",
+      "title": "Sunflower",
+      "category": "Демо и интро",
+      "group": "PC-эпоха",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-chaos-theory",
+      "title": "Chaos Theory",
+      "category": "Демо и интро",
+      "group": "64k, 4k и мини-интро",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-offscreen-colonies",
+      "title": "Offscreen Colonies",
+      "category": "Демо и интро",
+      "group": "64k, 4k и мини-интро",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-darkness-lay-your-eyes-upon-me",
+      "title": "Darkness Lay Your Eyes Upon Me",
+      "category": "Демо и интро",
+      "group": "64k, 4k и мини-интро",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-lifeforce",
+      "title": "Lifeforce",
+      "category": "Демо и интро",
+      "group": "64k, 4k и мини-интро",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-iconoclast",
+      "title": "Iconoclast",
+      "category": "Демо и интро",
+      "group": "64k, 4k и мини-интро",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-the-butterfly-effect",
+      "title": "The Butterfly Effect",
+      "category": "Демо и интро",
+      "group": "64k, 4k и мини-интро",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-eon",
+      "title": "Eon",
+      "category": "Демо и интро",
+      "group": "64k, 4k и мини-интро",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-gaia-machina",
+      "title": "Gaia Machina",
+      "category": "Демо и интро",
+      "group": "64k, 4k и мини-интро",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-f-felix-s-workshop",
+      "title": "F — Felix's Workshop",
+      "category": "Демо и интро",
+      "group": "64k, 4k и мини-интро",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-fermi-paradox",
+      "title": "Fermi paradox",
+      "category": "Демо и интро",
+      "group": "64k, 4k и мини-интро",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-elevated",
+      "title": "Elevated",
+      "category": "Демо и интро",
+      "group": "64k, 4k и мини-интро",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-aether",
+      "title": "Aether",
+      "category": "Демо и интро",
+      "group": "64k, 4k и мини-интро",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-calyx",
+      "title": "Calyx",
+      "category": "Демо и интро",
+      "group": "64k, 4k и мини-интро",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-panic-room",
+      "title": "Panic Room",
+      "category": "Демо и интро",
+      "group": "64k, 4k и мини-интро",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-dead-ringer",
+      "title": "Dead Ringer",
+      "category": "Демо и интро",
+      "group": "64k, 4k и мини-интро",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-come-clean",
+      "title": "Come Clean",
+      "category": "Демо и интро",
+      "group": "64k, 4k и мини-интро",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-only-one-wish",
+      "title": "Only One Wish",
+      "category": "Демо и интро",
+      "group": "64k, 4k и мини-интро",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-enchanted",
+      "title": "Enchanted",
+      "category": "Демо и интро",
+      "group": "64k, 4k и мини-интро",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-hangar",
+      "title": "Hangar",
+      "category": "Демо и интро",
+      "group": "64k, 4k и мини-интро",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-kkrieger",
+      "title": ".kkrieger",
+      "category": "Демо и интро",
+      "group": "Процедурные игры и технодемо",
+      "priority": "P1",
+      "status": "verified",
+      "what": "Шутер от первого лица, целиком упакованный в 96 килобайт.",
+      "who": "Апрель 2004, Breakpoint 2004, немецкая группа .theprodukkt (подразделение Farbrausch). Первое место в компо 96k game; игра осталась в бета-версии.",
+      "hook": "В файле нет ни одной готовой текстуры или модели: геометрия, текстуры и уровни создаются процедурно при запуске, а размер игры — ровно 98 304 байта.",
+      "why": "Высшая точка процедурного направления: демо становится полноценной играбельной игрой и задаёт стандарт «дикой» компо, где лимит размера важнее жанра.",
+      "links": [
+        "Farbrausch",
+        "Breakpoint",
+        "процедурная генерация",
+        ".werkkzeug3."
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «.kkrieger»",
+          "kind": "primary"
+        },
+        {
+          "text": "scene.org, архив Breakpoint 2004 (kkrieger-beta.zip)",
+          "kind": "secondary"
+        }
+      ],
+      "words": 72
+    },
+    {
+      "id": "demo-detuned",
+      "title": ".detuned",
+      "category": "Демо и интро",
+      "group": "Процедурные игры и технодемо",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-doomsday",
+      "title": "Doomsday",
+      "category": "Демо и интро",
+      "group": "Процедурные игры и технодемо",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-future-crew",
+      "title": "Future Crew",
+      "category": "Группы",
+      "group": "1980-е и Amiga",
+      "priority": "P0",
+      "status": "verified",
+      "what": "Финская демогруппа, автор Second Reality и соорганизатор Assembly.",
+      "who": "Основана в 1986 году в Хельсинки; активна до середины 1990-х. Среди участников — Abyss, Psi, Purple, Skaven, Trug.",
+      "hook": "Из Future Crew выросла студия Remedy Entertainment, известная играми Max Payne и Control: демосцена стала кадровым цехом игровой индустрии.",
+      "why": "Ключевая группа первого поколения: её участники стояли у истоков Assembly и ранних PC-пати, а опыт демосцены позже привёл к созданию студии Remedy.",
+      "links": [
+        "Second Reality",
+        "Assembly",
+        "Remedy Entertainment",
+        "Skaven."
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Demoscene»",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia «Future Crew»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 67
+    },
+    {
+      "id": "demo-spaceballs",
+      "title": "Spaceballs",
+      "category": "Группы",
+      "group": "1980-е и Amiga",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-kefrens",
+      "title": "Kefrens",
+      "category": "Группы",
+      "group": "1980-е и Amiga",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-crusaders",
+      "title": "Crusaders",
+      "category": "Группы",
+      "group": "1980-е и Amiga",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-the-silents",
+      "title": "The Silents",
+      "category": "Группы",
+      "group": "1980-е и Amiga",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-complex",
+      "title": "Complex",
+      "category": "Группы",
+      "group": "1980-е и Amiga",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-rebels",
+      "title": "Rebels",
+      "category": "Группы",
+      "group": "1980-е и Amiga",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-accession",
+      "title": "Accession",
+      "category": "Группы",
+      "group": "1980-е и Amiga",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-1001-crew",
+      "title": "1001 Crew",
+      "category": "Группы",
+      "group": "1980-е и Amiga",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-the-judges",
+      "title": "The Judges",
+      "category": "Группы",
+      "group": "1980-е и Amiga",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-melon-dezign",
+      "title": "Melon Dezign",
+      "category": "Группы",
+      "group": "1980-е и Amiga",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-scoopex",
+      "title": "Scoopex",
+      "category": "Группы",
+      "group": "1980-е и Amiga",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-crionics",
+      "title": "Crionics",
+      "category": "Группы",
+      "group": "1980-е и Amiga",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-fairlight",
+      "title": "Fairlight",
+      "category": "Группы",
+      "group": "1980-е и Amiga",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-censor",
+      "title": "Censor",
+      "category": "Группы",
+      "group": "1980-е и Amiga",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-equinox",
+      "title": "Equinox",
+      "category": "Группы",
+      "group": "1980-е и Amiga",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-andromeda",
+      "title": "Andromeda",
+      "category": "Группы",
+      "group": "1980-е и Amiga",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-alcatraz",
+      "title": "Alcatraz",
+      "category": "Группы",
+      "group": "1980-е и Amiga",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-red-sector-inc",
+      "title": "Red Sector Inc",
+      "category": "Группы",
+      "group": "1980-е и Amiga",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-triton",
+      "title": "Triton",
+      "category": "Группы",
+      "group": "1980-е и Amiga",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-psychic-link",
+      "title": "Psychic Link",
+      "category": "Группы",
+      "group": "1980-е и Amiga",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-farbrausch",
+      "title": "Farbrausch",
+      "category": "Группы",
+      "group": "PC и 64k",
+      "priority": "P1",
+      "status": "verified",
+      "what": "Немецкая демогруппа, прославившаяся 64-килобайтными интро и процедурной графикой.",
+      "who": "Конец 1990-х — 2000-е, Германия. Известность пришла с fr-08: .the .product (The Party 2000); затем — fr-030: candytron, fr-041: debris и .kkrieger.",
+      "hook": "Для .kkrieger и своих демо группа построила собственный инструмент Werkkzeug, а исходники движка .werkkzeug3 выложила в открытый доступ в 2012 году.",
+      "why": "Поздняя знаковая группа: при минимальном размере продуктов она добивается выразительности, а открытые инструменты развивают смежные направления — упаковку и синтез звука.",
+      "links": [
+        "fr-08: .the .product",
+        ".kkrieger",
+        "64K intro",
+        "Farbrausch Werkkzeug."
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Farbrausch»",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia «.kkrieger»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 72
+    },
+    {
+      "id": "demo-theprodukkt",
+      "title": ".theprodukkt",
+      "category": "Группы",
+      "group": "PC и 64k",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-conspiracy",
+      "title": "Conspiracy",
+      "category": "Группы",
+      "group": "PC и 64k",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-haujobb",
+      "title": "Haujobb",
+      "category": "Группы",
+      "group": "PC и 64k",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-andromeda-software-development",
+      "title": "Andromeda Software Development",
+      "category": "Группы",
+      "group": "PC и 64k",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-oxygene",
+      "title": "Oxygene",
+      "category": "Группы",
+      "group": "PC и 64k",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-cubic-team",
+      "title": "Cubic Team",
+      "category": "Группы",
+      "group": "PC и 64k",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-een",
+      "title": "$een",
+      "category": "Группы",
+      "group": "PC и 64k",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-acme",
+      "title": "Acme",
+      "category": "Группы",
+      "group": "PC и 64k",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-rage",
+      "title": "Rage",
+      "category": "Группы",
+      "group": "PC и 64k",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-dubius",
+      "title": "Dubius",
+      "category": "Группы",
+      "group": "PC и 64k",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-electromotive-force",
+      "title": "Electromotive Force",
+      "category": "Группы",
+      "group": "PC и 64k",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-hypnotic",
+      "title": "Hypnotic",
+      "category": "Группы",
+      "group": "PC и 64k",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-amable",
+      "title": "Amable",
+      "category": "Группы",
+      "group": "PC и 64k",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-wonder",
+      "title": "Wonder",
+      "category": "Группы",
+      "group": "PC и 64k",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-kewlers",
+      "title": "Kewlers",
+      "category": "Группы",
+      "group": "PC и 64k",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-mfx",
+      "title": "MFX",
+      "category": "Группы",
+      "group": "PC и 64k",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-replay",
+      "title": "Replay",
+      "category": "Группы",
+      "group": "PC и 64k",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-elitegroup",
+      "title": "Elitegroup",
+      "category": "Группы",
+      "group": "PC и 64k",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-exceed",
+      "title": "Exceed",
+      "category": "Группы",
+      "group": "PC и 64k",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-soopadoopa",
+      "title": "SoopaDoopa",
+      "category": "Группы",
+      "group": "PC и 64k",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-odd",
+      "title": "ODD",
+      "category": "Группы",
+      "group": "PC и 64k",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-dual-crew",
+      "title": "Dual Crew",
+      "category": "Группы",
+      "group": "PC и 64k",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-shining",
+      "title": "Shining",
+      "category": "Группы",
+      "group": "PC и 64k",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-smash-designs",
+      "title": "Smash Designs",
+      "category": "Группы",
+      "group": "PC и 64k",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-the-obsessed-maniacs",
+      "title": "The Obsessed Maniacs",
+      "category": "Группы",
+      "group": "PC и 64k",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-dekadence",
+      "title": "Dekadence",
+      "category": "Группы",
+      "group": "Современная сцена",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-unreal-voodoo",
+      "title": "Unreal Voodoo",
+      "category": "Группы",
+      "group": "Современная сцена",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-crest",
+      "title": "Crest",
+      "category": "Группы",
+      "group": "Современная сцена",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-oxyron",
+      "title": "Oxyron",
+      "category": "Группы",
+      "group": "Современная сцена",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-ephidrena",
+      "title": "Ephidrena",
+      "category": "Группы",
+      "group": "Современная сцена",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-penumbra",
+      "title": "Penumbra",
+      "category": "Группы",
+      "group": "Современная сцена",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-mercury",
+      "title": "Mercury",
+      "category": "Группы",
+      "group": "Современная сцена",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-logicoma",
+      "title": "Logicoma",
+      "category": "Группы",
+      "group": "Современная сцена",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-loonies",
+      "title": "Loonies",
+      "category": "Группы",
+      "group": "Современная сцена",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-approximate",
+      "title": "Approximate",
+      "category": "Группы",
+      "group": "Современная сцена",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-ctrl-alt-test",
+      "title": "Ctrl-Alt-Test",
+      "category": "Группы",
+      "group": "Современная сцена",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-neuro",
+      "title": "Neuro",
+      "category": "Группы",
+      "group": "Современная сцена",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-orb",
+      "title": "Orb",
+      "category": "Группы",
+      "group": "Современная сцена",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-the-black-lotus",
+      "title": "The Black Lotus",
+      "category": "Группы",
+      "group": "Современная сцена",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-the-sands",
+      "title": "The Sands",
+      "category": "Группы",
+      "group": "Русскоязычная сцена",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-quite",
+      "title": "Quite",
+      "category": "Группы",
+      "group": "Русскоязычная сцена",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-crolyx",
+      "title": "Crolyx",
+      "category": "Группы",
+      "group": "Русскоязычная сцена",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-brain-control",
+      "title": "Brain Control",
+      "category": "Группы",
+      "group": "Русскоязычная сцена",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-stravaganza",
+      "title": "Stravaganza",
+      "category": "Группы",
+      "group": "Русскоязычная сцена",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-cyberpunks-unity",
+      "title": "CyberPunks Unity",
+      "category": "Группы",
+      "group": "Русскоязычная сцена",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-t-rex",
+      "title": "T-rex",
+      "category": "Группы",
+      "group": "Русскоязычная сцена",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-skrju",
+      "title": "Skrju",
+      "category": "Группы",
+      "group": "Русскоязычная сцена",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-critical-mass",
+      "title": "Critical Mass",
+      "category": "Группы",
+      "group": "Русскоязычная сцена",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-demarche",
+      "title": "Demarche",
+      "category": "Группы",
+      "group": "Русскоязычная сцена",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-mayhem",
+      "title": "Mayhem",
+      "category": "Группы",
+      "group": "Русскоязычная сцена",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-unlimit",
+      "title": "Unlimit",
+      "category": "Группы",
+      "group": "Русскоязычная сцена",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-excess",
+      "title": "Excess",
+      "category": "Группы",
+      "group": "Русскоязычная сцена",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-assembly",
+      "title": "Assembly",
+      "category": "Демопати",
+      "group": "Классика",
+      "priority": "P0",
+      "status": "verified",
+      "what": "Ежегодная демопати в Хельсинки, одна из старейших и крупнейших в мире.",
+      "who": "С 1992 года, Хельсинки, Финляндия. Первую Assembly организовали демогруппы Future Crew, Complex и Rebels.",
+      "hook": "Assembly выросла из встречи демосценеров и стала крупнейшим событием сцены: именно здесь прошли премьеры Second Reality и многих других легендарных работ.",
+      "why": "Ключевая пати эпохи: её дедлайн задаёт ритм демосцены, а победа здесь надолго закрепляет статус группы.",
+      "links": [
+        "Future Crew",
+        "Second Reality",
+        "The Party",
+        "Breakpoint."
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Assembly (demoparty)»",
+          "kind": "primary"
+        },
+        {
+          "text": "официальный сайт assembly.org",
+          "kind": "secondary"
+        }
+      ],
+      "words": 61
+    },
+    {
+      "id": "demo-the-party",
+      "title": "The Party",
+      "category": "Демопати",
+      "group": "Классика",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-the-gathering",
+      "title": "The Gathering",
+      "category": "Демопати",
+      "group": "Классика",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-evoke",
+      "title": "Evoke",
+      "category": "Демопати",
+      "group": "Классика",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-mekka-symposium",
+      "title": "Mekka & Symposium",
+      "category": "Демопати",
+      "group": "Классика",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-breakpoint",
+      "title": "Breakpoint",
+      "category": "Демопати",
+      "group": "Классика",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-revision",
+      "title": "Revision",
+      "category": "Демопати",
+      "group": "Классика",
+      "priority": "P0",
+      "status": "verified",
+      "what": "Демопати в Саарбрюккене, Германия, крупнейшая «чисто сценовая» пати в мире.",
+      "who": "С 2011 года, Саарбрюккен. Преемница Breakpoint; с 2014 года здесь вручают премию Meteoriks.",
+      "hook": "Revision приняла эстафету у Breakpoint: когда та закрылась после 2010 года, команда организаторов перенесла пати в Саарбрюккен и сохранила ежегодный ритм.",
+      "why": "Поздняя пати: её компо проверяют зрелость группы — здесь растут требования к синхронизации и процедурным эффектам, а премия Meteoriks прочно закрепляет авторитет лауреатов.",
+      "links": [
+        "Breakpoint",
+        "Meteoriks",
+        "Саарбрюккен."
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Revision (demoparty)»",
+          "kind": "primary"
+        },
+        {
+          "text": "официальный сайт revision-party.net",
+          "kind": "secondary"
+        }
+      ],
+      "words": 67
+    },
+    {
+      "id": "demo-the-ultimate-meeting",
+      "title": "The Ultimate Meeting",
+      "category": "Демопати",
+      "group": "Классика",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-euskal-encounter",
+      "title": "Euskal Encounter",
+      "category": "Демопати",
+      "group": "Классика",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-assembly-winter",
+      "title": "Assembly Winter",
+      "category": "Демопати",
+      "group": "Классика",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-alternative-party",
+      "title": "Alternative Party",
+      "category": "Демопати",
+      "group": "Классика",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-saturne-party",
+      "title": "Saturne Party",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-nordlicht",
+      "title": "Nordlicht",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-deadline",
+      "title": "Deadline",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-function",
+      "title": "Function",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-arok-party",
+      "title": "Arok Party",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-qbparty",
+      "title": "QBParty",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-bcn-party",
+      "title": "BCN Party",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-in-rcia",
+      "title": "Inércia",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-abstract",
+      "title": "Abstract",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-riverwash",
+      "title": "Riverwash",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-silly-venture",
+      "title": "Silly Venture",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-xenium",
+      "title": "Xenium",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-lost-party",
+      "title": "Lost Party",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-last-party",
+      "title": "Last Party",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-lato-ludzik-w",
+      "title": "Lato Ludzików",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-outline",
+      "title": "Outline",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-x",
+      "title": "X",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-takeover",
+      "title": "Takeover",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-bizarre",
+      "title": "Bizarre",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-somewhere-in-holland",
+      "title": "Somewhere in Holland",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-lovebyte",
+      "title": "Lovebyte",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-vip",
+      "title": "VIP",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-demojs",
+      "title": "DemoJS",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-cookie",
+      "title": "Cookie",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-datastorm",
+      "title": "Datastorm",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-gubbdata",
+      "title": "Gubbdata",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-compusphere",
+      "title": "Compusphere",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-birdie",
+      "title": "BIRDIE",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-dreamhack",
+      "title": "DreamHack",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-remedy",
+      "title": "Remedy",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-acg-hack",
+      "title": "ACG Hack",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-solskogen",
+      "title": "Solskogen",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-kindergarten",
+      "title": "Kindergarten",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-icons-artparty",
+      "title": "Icons Artparty",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-hackerence",
+      "title": "Hackerence",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-demobit",
+      "title": "Demobit",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-forever",
+      "title": "Forever",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-reunion",
+      "title": "Reunion",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-wired",
+      "title": "Wired",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-rewired",
+      "title": "Rewired",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-horde",
+      "title": "Horde",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-gardening",
+      "title": "Gardening",
+      "category": "Демопати",
+      "group": "Европа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-chaos-constructions",
+      "title": "Chaos Constructions",
+      "category": "Демопати",
+      "group": "Россия и СНГ",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-dihalt",
+      "title": "DiHalt",
+      "category": "Демопати",
+      "group": "Россия и СНГ",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-cafeparty",
+      "title": "CAFePARTY",
+      "category": "Демопати",
+      "group": "Россия и СНГ",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-enlight",
+      "title": "ENLiGHT",
+      "category": "Демопати",
+      "group": "Россия и СНГ",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-funtop",
+      "title": "FunTop",
+      "category": "Демопати",
+      "group": "Россия и СНГ",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-paradox",
+      "title": "Paradox",
+      "category": "Демопати",
+      "group": "Россия и СНГ",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-ascii",
+      "title": "ASCII",
+      "category": "Демопати",
+      "group": "Россия и СНГ",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-bk-maniya",
+      "title": "БК-мания",
+      "category": "Демопати",
+      "group": "Россия и СНГ",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-bytefall",
+      "title": "Bytefall",
+      "category": "Демопати",
+      "group": "Россия и СНГ",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-movement",
+      "title": "Movement",
+      "category": "Демопати",
+      "group": "Мир",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-7dx-party",
+      "title": "7DX Party",
+      "category": "Демопати",
+      "group": "Мир",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-naid",
+      "title": "NAID",
+      "category": "Демопати",
+      "group": "Мир",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-party",
+      "title": "@party",
+      "category": "Демопати",
+      "group": "Мир",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-blockparty",
+      "title": "Blockparty",
+      "category": "Демопати",
+      "group": "Мир",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-pixeljam",
+      "title": "PixelJam",
+      "category": "Демопати",
+      "group": "Мир",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-pilgrimage",
+      "title": "Pilgrimage",
+      "category": "Демопати",
+      "group": "Мир",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-demosplash",
+      "title": "Demosplash",
+      "category": "Демопати",
+      "group": "Мир",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-layerone-demoparty",
+      "title": "LayerOne Demoparty",
+      "category": "Демопати",
+      "group": "Мир",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-nvscene",
+      "title": "NVScene",
+      "category": "Демопати",
+      "group": "Мир",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-optimise",
+      "title": "Optimise",
+      "category": "Демопати",
+      "group": "Мир",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-flashparty",
+      "title": "Flashparty",
+      "category": "Демопати",
+      "group": "Мир",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-art-engine",
+      "title": "Art Engine",
+      "category": "Демопати",
+      "group": "Мир",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-flashback",
+      "title": "Flashback",
+      "category": "Демопати",
+      "group": "Мир",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-syntax-party",
+      "title": "Syntax Party",
+      "category": "Демопати",
+      "group": "Мир",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-nullarbor",
+      "title": "Nullarbor",
+      "category": "Демопати",
+      "group": "Мир",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-coven",
+      "title": "COVEN",
+      "category": "Демопати",
+      "group": "Мир",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-nova",
+      "title": "NOVA",
+      "category": "Демопати",
+      "group": "Мир",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-sundown",
+      "title": "Sundown",
+      "category": "Демопати",
+      "group": "Мир",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-plazma",
+      "title": "плазма",
+      "category": "Эффекты",
+      "group": "Классика",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-ogon",
+      "title": "огонь",
+      "category": "Эффекты",
+      "group": "Классика",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-raster-bars",
+      "title": "raster bars",
+      "category": "Эффекты",
+      "group": "Классика",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-copper-bars",
+      "title": "copper bars",
+      "category": "Эффекты",
+      "group": "Классика",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-kefrens-bars",
+      "title": "Kefrens bars",
+      "category": "Эффекты",
+      "group": "Классика",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-dycp",
+      "title": "DYCP",
+      "category": "Эффекты",
+      "group": "Классика",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-skroller",
+      "title": "скроллер",
+      "category": "Эффекты",
+      "group": "Классика",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-sin-scroller",
+      "title": "sin-scroller",
+      "category": "Эффекты",
+      "group": "Классика",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-zvezdnoe-pole",
+      "title": "звёздное поле",
+      "category": "Эффекты",
+      "group": "Классика",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-dot-tunnel",
+      "title": "dot tunnel",
+      "category": "Эффекты",
+      "group": "Классика",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-rotozoomer",
+      "title": "rotozoomer",
+      "category": "Эффекты",
+      "group": "Классика",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-tunnel",
+      "title": "туннель",
+      "category": "Эффекты",
+      "group": "Классика",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-shadebobs",
+      "title": "shadebobs",
+      "category": "Эффекты",
+      "group": "Классика",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-bobbing",
+      "title": "боббинг",
+      "category": "Эффекты",
+      "group": "Классика",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-metabolly",
+      "title": "метаболлы",
+      "category": "Эффекты",
+      "group": "Классика",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-vektornaya-grafika",
+      "title": "векторная графика",
+      "category": "Эффекты",
+      "group": "Классика",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-wireframe",
+      "title": "wireframe",
+      "category": "Эффекты",
+      "group": "Классика",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-skrolltekst",
+      "title": "скроллтекст",
+      "category": "Эффекты",
+      "group": "Классика",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-perelivy-palitry",
+      "title": "переливы палитры",
+      "category": "Эффекты",
+      "group": "Классика",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-sprite-multiplexing",
+      "title": "sprite multiplexing",
+      "category": "Эффекты",
+      "group": "Трюки железа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-raster-interrupt",
+      "title": "raster interrupt",
+      "category": "Эффекты",
+      "group": "Трюки железа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-copperlist",
+      "title": "copperlist",
+      "category": "Эффекты",
+      "group": "Трюки железа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-blitter",
+      "title": "blitter",
+      "category": "Эффекты",
+      "group": "Трюки железа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-ham-rezhim",
+      "title": "HAM-режим",
+      "category": "Эффекты",
+      "group": "Трюки железа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-half-brite",
+      "title": "half-brite",
+      "category": "Эффекты",
+      "group": "Трюки железа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-mode-7",
+      "title": "Mode 7",
+      "category": "Эффекты",
+      "group": "Трюки железа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-mode-x",
+      "title": "Mode X",
+      "category": "Эффекты",
+      "group": "Трюки железа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-chunky-mode",
+      "title": "chunky mode",
+      "category": "Эффекты",
+      "group": "Трюки железа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-planar-graphics",
+      "title": "planar graphics",
+      "category": "Эффекты",
+      "group": "Трюки железа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-overscan",
+      "title": "overscan",
+      "category": "Эффекты",
+      "group": "Трюки железа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-border-tricks",
+      "title": "border tricks",
+      "category": "Эффекты",
+      "group": "Трюки железа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-fli",
+      "title": "FLI",
+      "category": "Эффекты",
+      "group": "Трюки железа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-afli",
+      "title": "AFLI",
+      "category": "Эффекты",
+      "group": "Трюки железа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-vsp",
+      "title": "VSP",
+      "category": "Эффекты",
+      "group": "Трюки железа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-dypp",
+      "title": "DYPP",
+      "category": "Эффекты",
+      "group": "Трюки железа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-rastyazhenie-spraytov",
+      "title": "растяжение спрайтов",
+      "category": "Эффекты",
+      "group": "Трюки железа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-rastrovye-polosy",
+      "title": "растровые полосы",
+      "category": "Эффекты",
+      "group": "Трюки железа",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-voxel-space",
+      "title": "voxel space",
+      "category": "Эффекты",
+      "group": "3D и шейдеры",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-voxel-engine",
+      "title": "voxel engine",
+      "category": "Эффекты",
+      "group": "3D и шейдеры",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-raycaster",
+      "title": "raycaster",
+      "category": "Эффекты",
+      "group": "3D и шейдеры",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-raytracing",
+      "title": "raytracing",
+      "category": "Эффекты",
+      "group": "3D и шейдеры",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-raymarching",
+      "title": "raymarching",
+      "category": "Эффекты",
+      "group": "3D и шейдеры",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-sdf",
+      "title": "SDF",
+      "category": "Эффекты",
+      "group": "3D и шейдеры",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-fraktal-mandelbrota",
+      "title": "фрактал Мандельброта",
+      "category": "Эффекты",
+      "group": "3D и шейдеры",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-fraktal-zhyulia",
+      "title": "фрактал Жюлиа",
+      "category": "Эффекты",
+      "group": "3D и шейдеры",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-parallaks-skrolling",
+      "title": "параллакс-скроллинг",
+      "category": "Эффекты",
+      "group": "3D и шейдеры",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-bump-mapping",
+      "title": "bump mapping",
+      "category": "Эффекты",
+      "group": "3D и шейдеры",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-phong-shading",
+      "title": "Phong shading",
+      "category": "Эффекты",
+      "group": "3D и шейдеры",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-gouraud-shading",
+      "title": "Gouraud shading",
+      "category": "Эффекты",
+      "group": "3D и шейдеры",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-texture-mapping",
+      "title": "texture mapping",
+      "category": "Эффекты",
+      "group": "3D и шейдеры",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-z-buffer",
+      "title": "z-buffer",
+      "category": "Эффекты",
+      "group": "3D и шейдеры",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-sistema-chastic",
+      "title": "система частиц",
+      "category": "Эффекты",
+      "group": "3D и шейдеры",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-kletochnyy-avtomat",
+      "title": "клеточный автомат",
+      "category": "Эффекты",
+      "group": "3D и шейдеры",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-igra-zhizn",
+      "title": "игра «Жизнь»",
+      "category": "Эффекты",
+      "group": "3D и шейдеры",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-l-sistemy",
+      "title": "L-системы",
+      "category": "Эффекты",
+      "group": "3D и шейдеры",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-shum-perlina",
+      "title": "шум Перлина",
+      "category": "Эффекты",
+      "group": "3D и шейдеры",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-tvister",
+      "title": "твистер",
+      "category": "Эффекты",
+      "group": "3D и шейдеры",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-giperkub",
+      "title": "гиперкуб",
+      "category": "Эффекты",
+      "group": "3D и шейдеры",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-menger-sponge",
+      "title": "Menger sponge",
+      "category": "Эффекты",
+      "group": "3D и шейдеры",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-sierpinski",
+      "title": "Sierpinski",
+      "category": "Эффекты",
+      "group": "3D и шейдеры",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-fraktalnoe-plamya",
+      "title": "фрактальное пламя",
+      "category": "Эффекты",
+      "group": "3D и шейдеры",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-god-rays",
+      "title": "god rays",
+      "category": "Эффекты",
+      "group": "3D и шейдеры",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-bloom",
+      "title": "bloom",
+      "category": "Эффекты",
+      "group": "3D и шейдеры",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-depth-of-field",
+      "title": "depth of field",
+      "category": "Эффекты",
+      "group": "3D и шейдеры",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-ambient-occlusion",
+      "title": "ambient occlusion",
+      "category": "Эффекты",
+      "group": "3D и шейдеры",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-soft-shadows",
+      "title": "soft shadows",
+      "category": "Эффекты",
+      "group": "3D и шейдеры",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-hdr",
+      "title": "HDR",
+      "category": "Эффекты",
+      "group": "3D и шейдеры",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-chromatic-aberration",
+      "title": "chromatic aberration",
+      "category": "Эффекты",
+      "group": "3D и шейдеры",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-motion-blur",
+      "title": "motion blur",
+      "category": "Эффекты",
+      "group": "3D и шейдеры",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-postobrabotka",
+      "title": "постобработка",
+      "category": "Эффекты",
+      "group": "3D и шейдеры",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-sheydernyy-shum",
+      "title": "шейдерный шум",
+      "category": "Эффекты",
+      "group": "3D и шейдеры",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-normal-mapping",
+      "title": "нормал-маппинг",
+      "category": "Эффекты",
+      "group": "3D и шейдеры",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-environment-mapping",
+      "title": "environment mapping",
+      "category": "Эффекты",
+      "group": "3D и шейдеры",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-glenz-vectors",
+      "title": "Glenz vectors",
+      "category": "Эффекты",
+      "group": "3D и шейдеры",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-interferenciya",
+      "title": "интерференция",
+      "category": "Эффекты",
+      "group": "3D и шейдеры",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-commodore-64",
+      "title": "Commodore 64",
+      "category": "Платформы и железо",
+      "group": "8–16 бит",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-commodore-128",
+      "title": "Commodore 128",
+      "category": "Платформы и железо",
+      "group": "8–16 бит",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-vic-20",
+      "title": "VIC-20",
+      "category": "Платформы и железо",
+      "group": "8–16 бит",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-amiga-500",
+      "title": "Amiga 500",
+      "category": "Платформы и железо",
+      "group": "8–16 бит",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-amiga-1200",
+      "title": "Amiga 1200",
+      "category": "Платформы и железо",
+      "group": "8–16 бит",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-amiga-1000",
+      "title": "Amiga 1000",
+      "category": "Платформы и железо",
+      "group": "8–16 бит",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-amiga-2000",
+      "title": "Amiga 2000",
+      "category": "Платформы и железо",
+      "group": "8–16 бит",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-amiga-4000",
+      "title": "Amiga 4000",
+      "category": "Платформы и железо",
+      "group": "8–16 бит",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-atari-st",
+      "title": "Atari ST",
+      "category": "Платформы и железо",
+      "group": "8–16 бит",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-atari-800",
+      "title": "Atari 800",
+      "category": "Платформы и железо",
+      "group": "8–16 бит",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-zx-spectrum",
+      "title": "ZX Spectrum",
+      "category": "Платформы и железо",
+      "group": "8–16 бит",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-amstrad-cpc",
+      "title": "Amstrad CPC",
+      "category": "Платформы и железо",
+      "group": "8–16 бит",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-msx",
+      "title": "MSX",
+      "category": "Платформы и железо",
+      "group": "8–16 бит",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-apple-ii",
+      "title": "Apple II",
+      "category": "Платформы и железо",
+      "group": "8–16 бит",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-amiga-ocs-ecs",
+      "title": "Amiga OCS/ECS",
+      "category": "Платформы и железо",
+      "group": "8–16 бит",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-amiga-aga",
+      "title": "Amiga AGA",
+      "category": "Платформы и железо",
+      "group": "8–16 бит",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-sid-6581",
+      "title": "SID 6581",
+      "category": "Платформы и железо",
+      "group": "8–16 бит",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-paula",
+      "title": "Paula",
+      "category": "Платформы и железо",
+      "group": "8–16 бит",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-mos-6502",
+      "title": "MOS 6502",
+      "category": "Платформы и железо",
+      "group": "8–16 бит",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-motorola-68000",
+      "title": "Motorola 68000",
+      "category": "Платформы и железо",
+      "group": "8–16 бит",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-ibm-pc",
+      "title": "IBM PC",
+      "category": "Платформы и железо",
+      "group": "PC и консоли",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-ms-dos",
+      "title": "MS-DOS",
+      "category": "Платформы и железо",
+      "group": "PC и консоли",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-windows-95",
+      "title": "Windows 95",
+      "category": "Платформы и железо",
+      "group": "PC и консоли",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-windows-xp",
+      "title": "Windows XP",
+      "category": "Платформы и железо",
+      "group": "PC и консоли",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-vga",
+      "title": "VGA",
+      "category": "Платформы и железо",
+      "group": "PC и консоли",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-mode-13h",
+      "title": "Mode 13h",
+      "category": "Платформы и железо",
+      "group": "PC и консоли",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-sound-blaster",
+      "title": "Sound Blaster",
+      "category": "Платформы и железо",
+      "group": "PC и консоли",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-adlib",
+      "title": "AdLib",
+      "category": "Платформы и железо",
+      "group": "PC и консоли",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-gravis-ultrasound",
+      "title": "Gravis Ultrasound",
+      "category": "Платформы и железо",
+      "group": "PC и консоли",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-pc-speaker",
+      "title": "PC Speaker",
+      "category": "Платформы и железо",
+      "group": "PC и консоли",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-intel-486",
+      "title": "Intel 486",
+      "category": "Платформы и железо",
+      "group": "PC и консоли",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-pentium",
+      "title": "Pentium",
+      "category": "Платформы и железо",
+      "group": "PC и консоли",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-game-boy-advance",
+      "title": "Game Boy Advance",
+      "category": "Платформы и железо",
+      "group": "PC и консоли",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-nintendo-ds",
+      "title": "Nintendo DS",
+      "category": "Платформы и железо",
+      "group": "PC и консоли",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-playstation",
+      "title": "PlayStation",
+      "category": "Платформы и железо",
+      "group": "PC и консоли",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-playstation-3",
+      "title": "PlayStation 3",
+      "category": "Платформы и железо",
+      "group": "PC и консоли",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-xbox",
+      "title": "Xbox",
+      "category": "Платформы и железо",
+      "group": "PC и консоли",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-3dfx-voodoo",
+      "title": "3dfx Voodoo",
+      "category": "Платформы и железо",
+      "group": "Графика и API",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-geforce",
+      "title": "GeForce",
+      "category": "Платформы и железо",
+      "group": "Графика и API",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-directx",
+      "title": "DirectX",
+      "category": "Платформы и железо",
+      "group": "Графика и API",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-opengl",
+      "title": "OpenGL",
+      "category": "Платформы и железо",
+      "group": "Графика и API",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-glsl",
+      "title": "GLSL",
+      "category": "Платформы и железо",
+      "group": "Графика и API",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-webgl",
+      "title": "WebGL",
+      "category": "Платформы и железо",
+      "group": "Графика и API",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-webassembly",
+      "title": "WebAssembly",
+      "category": "Платформы и железо",
+      "group": "Графика и API",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-html5",
+      "title": "HTML5",
+      "category": "Платформы и железо",
+      "group": "Графика и API",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-javascript",
+      "title": "JavaScript",
+      "category": "Платформы и железо",
+      "group": "Графика и API",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-android",
+      "title": "Android",
+      "category": "Платформы и железо",
+      "group": "Современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-ios",
+      "title": "iOS",
+      "category": "Платформы и железо",
+      "group": "Современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-raspberry-pi",
+      "title": "Raspberry Pi",
+      "category": "Платформы и железо",
+      "group": "Современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-esp32",
+      "title": "ESP32",
+      "category": "Платформы и железо",
+      "group": "Современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-arduino",
+      "title": "Arduino",
+      "category": "Платформы и железо",
+      "group": "Современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-linux",
+      "title": "Linux",
+      "category": "Платформы и железо",
+      "group": "Современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-macos",
+      "title": "macOS",
+      "category": "Платформы и железо",
+      "group": "Современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-protracker",
+      "title": "ProTracker",
+      "category": "Инструменты",
+      "group": "Трекеры и музыка",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-scream-tracker-3",
+      "title": "Scream Tracker 3",
+      "category": "Инструменты",
+      "group": "Трекеры и музыка",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-fasttracker-2",
+      "title": "FastTracker 2",
+      "category": "Инструменты",
+      "group": "Трекеры и музыка",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-impulse-tracker",
+      "title": "Impulse Tracker",
+      "category": "Инструменты",
+      "group": "Трекеры и музыка",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-openmpt",
+      "title": "OpenMPT",
+      "category": "Инструменты",
+      "group": "Трекеры и музыка",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-milkytracker",
+      "title": "MilkyTracker",
+      "category": "Инструменты",
+      "group": "Трекеры и музыка",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-renoise",
+      "title": "Renoise",
+      "category": "Инструменты",
+      "group": "Трекеры и музыка",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-sunvox",
+      "title": "SunVox",
+      "category": "Инструменты",
+      "group": "Трекеры и музыка",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-jeskola-buzz",
+      "title": "Jeskola Buzz",
+      "category": "Инструменты",
+      "group": "Трекеры и музыка",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-logic-audio",
+      "title": "Logic Audio",
+      "category": "Инструменты",
+      "group": "Трекеры и музыка",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-fl-studio",
+      "title": "FL Studio",
+      "category": "Инструменты",
+      "group": "Трекеры и музыка",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-v2-synthesizer",
+      "title": "V2 synthesizer",
+      "category": "Инструменты",
+      "group": "Трекеры и музыка",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-4klang",
+      "title": "4klang",
+      "category": "Инструменты",
+      "group": "Трекеры и музыка",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-minifm",
+      "title": "MiniFM",
+      "category": "Инструменты",
+      "group": "Трекеры и музыка",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-fasm",
+      "title": "FASM",
+      "category": "Инструменты",
+      "group": "Ассемблеры и компиляторы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-nasm",
+      "title": "NASM",
+      "category": "Инструменты",
+      "group": "Ассемблеры и компиляторы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-tasm",
+      "title": "TASM",
+      "category": "Инструменты",
+      "group": "Ассемблеры и компиляторы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-masm",
+      "title": "MASM",
+      "category": "Инструменты",
+      "group": "Ассемблеры и компиляторы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-kickassembler",
+      "title": "KickAssembler",
+      "category": "Инструменты",
+      "group": "Ассемблеры и компиляторы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-acme-2",
+      "title": "ACME",
+      "category": "Инструменты",
+      "group": "Ассемблеры и компиляторы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-ca65",
+      "title": "ca65",
+      "category": "Инструменты",
+      "group": "Ассемблеры и компиляторы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-gnu-as",
+      "title": "GNU as",
+      "category": "Инструменты",
+      "group": "Ассемблеры и компиляторы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-c",
+      "title": "C++",
+      "category": "Инструменты",
+      "group": "Ассемблеры и компиляторы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-rust",
+      "title": "Rust",
+      "category": "Инструменты",
+      "group": "Ассемблеры и компиляторы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-zig",
+      "title": "Zig",
+      "category": "Инструменты",
+      "group": "Ассемблеры и компиляторы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-emscripten",
+      "title": "Emscripten",
+      "category": "Инструменты",
+      "group": "Ассемблеры и компиляторы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-crinkler",
+      "title": "Crinkler",
+      "category": "Инструменты",
+      "group": "Упаковщики и генераторы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-kkrunchy",
+      "title": "kkrunchy",
+      "category": "Инструменты",
+      "group": "Упаковщики и генераторы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-upx",
+      "title": "UPX",
+      "category": "Инструменты",
+      "group": "Упаковщики и генераторы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-apack",
+      "title": "APACK",
+      "category": "Инструменты",
+      "group": "Упаковщики и генераторы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-aplib",
+      "title": "aPLib",
+      "category": "Инструменты",
+      "group": "Упаковщики и генераторы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-lzma",
+      "title": "LZMA",
+      "category": "Инструменты",
+      "group": "Упаковщики и генераторы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-farbrausch-werkkzeug",
+      "title": "Farbrausch Werkkzeug",
+      "category": "Инструменты",
+      "group": "Упаковщики и генераторы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-werkkzeug3",
+      "title": ".werkkzeug3",
+      "category": "Инструменты",
+      "group": "Упаковщики и генераторы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-generator",
+      "title": "Generator",
+      "category": "Инструменты",
+      "group": "Упаковщики и генераторы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-tinyptc",
+      "title": "TinyPTC",
+      "category": "Инструменты",
+      "group": "Упаковщики и генераторы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-deluxe-paint",
+      "title": "Deluxe Paint",
+      "category": "Инструменты",
+      "group": "Графика и звук",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-brilliance",
+      "title": "Brilliance",
+      "category": "Инструменты",
+      "group": "Графика и звук",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-personal-paint",
+      "title": "Personal Paint",
+      "category": "Инструменты",
+      "group": "Графика и звук",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-autodesk-animator",
+      "title": "Autodesk Animator",
+      "category": "Инструменты",
+      "group": "Графика и звук",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-grafx2",
+      "title": "GrafX2",
+      "category": "Инструменты",
+      "group": "Графика и звук",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-aseprite",
+      "title": "Aseprite",
+      "category": "Инструменты",
+      "group": "Графика и звук",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-photoshop",
+      "title": "Photoshop",
+      "category": "Инструменты",
+      "group": "Графика и звук",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-gimp",
+      "title": "GIMP",
+      "category": "Инструменты",
+      "group": "Графика и звук",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-blender",
+      "title": "Blender",
+      "category": "Инструменты",
+      "group": "Графика и звук",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-3ds-max",
+      "title": "3ds Max",
+      "category": "Инструменты",
+      "group": "Графика и звук",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-maya",
+      "title": "Maya",
+      "category": "Инструменты",
+      "group": "Графика и звук",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-pov-ray",
+      "title": "POV-Ray",
+      "category": "Инструменты",
+      "group": "Графика и звук",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-shadertoy",
+      "title": "Shadertoy",
+      "category": "Инструменты",
+      "group": "Графика и звук",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-bonzomatic",
+      "title": "Bonzomatic",
+      "category": "Инструменты",
+      "group": "Графика и звук",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-shader-minifier",
+      "title": "Shader Minifier",
+      "category": "Инструменты",
+      "group": "Графика и звук",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-direct3d",
+      "title": "Direct3D",
+      "category": "Инструменты",
+      "group": "Графика и звук",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-hlsl",
+      "title": "HLSL",
+      "category": "Инструменты",
+      "group": "Графика и звук",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-three-js",
+      "title": "Three.js",
+      "category": "Инструменты",
+      "group": "Графика и звук",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-vice",
+      "title": "VICE",
+      "category": "Инструменты",
+      "group": "Эмуляторы",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-winuae",
+      "title": "WinUAE",
+      "category": "Инструменты",
+      "group": "Эмуляторы",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-dosbox",
+      "title": "DOSBox",
+      "category": "Инструменты",
+      "group": "Эмуляторы",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-hatari",
+      "title": "Hatari",
+      "category": "Инструменты",
+      "group": "Эмуляторы",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-fuse",
+      "title": "Fuse",
+      "category": "Инструменты",
+      "group": "Эмуляторы",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-mod",
+      "title": "MOD",
+      "category": "Музыка и форматы",
+      "group": "Форматы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-s3m",
+      "title": "S3M",
+      "category": "Музыка и форматы",
+      "group": "Форматы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-xm",
+      "title": "XM",
+      "category": "Музыка и форматы",
+      "group": "Форматы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-it",
+      "title": "IT",
+      "category": "Музыка и форматы",
+      "group": "Форматы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-med",
+      "title": "MED",
+      "category": "Музыка и форматы",
+      "group": "Форматы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-midi",
+      "title": "MIDI",
+      "category": "Музыка и форматы",
+      "group": "Форматы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-trekernaya-muzyka",
+      "title": "трекерная музыка",
+      "category": "Музыка и форматы",
+      "group": "Форматы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-chiptyun",
+      "title": "чиптюн",
+      "category": "Музыка и форматы",
+      "group": "Форматы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-modul",
+      "title": "модуль",
+      "category": "Музыка и форматы",
+      "group": "Форматы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-sempl",
+      "title": "сэмпл",
+      "category": "Музыка и форматы",
+      "group": "Форматы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-pattern",
+      "title": "паттерн",
+      "category": "Музыка и форматы",
+      "group": "Форматы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-softsynth",
+      "title": "softsynth",
+      "category": "Музыка и форматы",
+      "group": "Форматы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-sid",
+      "title": "SID",
+      "category": "Музыка и форматы",
+      "group": "Форматы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-ay-3-8910",
+      "title": "AY-3-8910",
+      "category": "Музыка и форматы",
+      "group": "Форматы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-ym2149",
+      "title": "YM2149",
+      "category": "Музыка и форматы",
+      "group": "Форматы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-ogg-vorbis",
+      "title": "Ogg Vorbis",
+      "category": "Музыка и форматы",
+      "group": "Форматы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-mp3",
+      "title": "MP3",
+      "category": "Музыка и форматы",
+      "group": "Форматы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-flac",
+      "title": "FLAC",
+      "category": "Музыка и форматы",
+      "group": "Форматы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-adpcm",
+      "title": "ADPCM",
+      "category": "Музыка и форматы",
+      "group": "Форматы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-8-bitnaya-muzyka",
+      "title": "8-битная музыка",
+      "category": "Музыка и форматы",
+      "group": "Форматы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-4-kanalnyy-treker",
+      "title": "4-канальный трекер",
+      "category": "Музыка и форматы",
+      "group": "Форматы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-demoscena",
+      "title": "Демосцена",
+      "category": "Понятия и жанры",
+      "group": "Исходные понятия",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-demo",
+      "title": "демо",
+      "category": "Понятия и жанры",
+      "group": "Исходные понятия",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-intro",
+      "title": "интро",
+      "category": "Понятия и жанры",
+      "group": "Исходные понятия",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-64k-intro",
+      "title": "64K intro",
+      "category": "Понятия и жанры",
+      "group": "Исходные понятия",
+      "priority": "P0",
+      "status": "verified",
+      "what": "Демо, исполняемый файл которого не превышает 64 килобайт (65 536 байт).",
+      "who": "Класс появился в начале 1990-х, когда демо выросли до многих мегабайт; лимит унаследован от максимального размера COM-файла.",
+      "hook": "Чтобы уложиться в лимит, группы сжимают исполняемый файл и генерируют текстуры, модели и звук процедурно — поэтому 64k-интро стало полигоном для алгоритмов, которые потом пришли в игры.",
+      "why": "Ключевой класс компо: жёсткий лимит в 64 килобайта заставляет авторов выбирать для каждого элемента между готовыми данными и процедурной генерацией.",
+      "links": [
+        "fr-08: .the .product",
+        "процедурная генерация",
+        "UPX",
+        "4K intro."
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Demoscene»",
+          "kind": "primary"
+        },
+        {
+          "text": "64k-scene.github.io, галерея 64k-интро",
+          "kind": "secondary"
+        }
+      ],
+      "words": 75
+    },
+    {
+      "id": "demo-4k-intro",
+      "title": "4K intro",
+      "category": "Понятия и жанры",
+      "group": "Исходные понятия",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-1k-intro",
+      "title": "1K intro",
+      "category": "Понятия и жанры",
+      "group": "Исходные понятия",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-256b-intro",
+      "title": "256b intro",
+      "category": "Понятия и жанры",
+      "group": "Исходные понятия",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-8k-intro",
+      "title": "8K intro",
+      "category": "Понятия и жанры",
+      "group": "Исходные понятия",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-megademo",
+      "title": "мегадемо",
+      "category": "Понятия и жанры",
+      "group": "Исходные понятия",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-cracktro",
+      "title": "Cracktro",
+      "category": "Понятия и жанры",
+      "group": "Исходные понятия",
+      "priority": "P0",
+      "status": "verified",
+      "what": "Заставка, которую крэкеры вставляли в начало взломанной программы: имя группы, приветы и пара эффектов.",
+      "who": "С начала 1980-х; первые текстовые заставки появились на Apple II. К середине 1980-х оформились в отдельный жанр с графикой и музыкой.",
+      "hook": "Соревнование за самую красивую заставку привело к появлению самостоятельных демо: в 1986 году группы 1001 Crew и The Judges выпустили демо, не привязанные к взломанному софту.",
+      "why": "Историческая отправная точка: ранние интро отрабатывали приёмы композиции и экономии места, и из них выросла самостоятельная демосцена.",
+      "links": [
+        "1001 Crew",
+        "The Judges",
+        "демосцена",
+        "скроллтекст."
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Demoscene»",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia «Crack intro»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 78
+    },
+    {
+      "id": "demo-krek",
+      "title": "крэк",
+      "category": "Понятия и жанры",
+      "group": "Исходные понятия",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-kreker",
+      "title": "крэкер",
+      "category": "Понятия и жанры",
+      "group": "Исходные понятия",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-priglashenie",
+      "title": "приглашение",
+      "category": "Понятия и жанры",
+      "group": "Исходные понятия",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-kompo",
+      "title": "компо",
+      "category": "Понятия и жанры",
+      "group": "Компо и пати",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-demopati",
+      "title": "демопати",
+      "category": "Понятия и жанры",
+      "group": "Компо и пати",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-wild-compo",
+      "title": "wild compo",
+      "category": "Понятия и жанры",
+      "group": "Компо и пати",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-fast-compo",
+      "title": "fast compo",
+      "category": "Понятия и жанры",
+      "group": "Компо и пати",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-golosovanie",
+      "title": "голосование",
+      "category": "Понятия и жанры",
+      "group": "Компо и пати",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-votepack",
+      "title": "votepack",
+      "category": "Понятия и жанры",
+      "group": "Компо и пати",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-dedlayn",
+      "title": "дедлайн",
+      "category": "Понятия и жанры",
+      "group": "Компо и пати",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-scena",
+      "title": "сцена",
+      "category": "Понятия и жанры",
+      "group": "Сцена и культура",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-uvazhenie",
+      "title": "уважение",
+      "category": "Понятия и жанры",
+      "group": "Сцена и культура",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-elita",
+      "title": "элита",
+      "category": "Понятия и жанры",
+      "group": "Сцена и культура",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-leymer",
+      "title": "леймер",
+      "category": "Понятия и жанры",
+      "group": "Сцена и культура",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-nik",
+      "title": "ник",
+      "category": "Понятия и жанры",
+      "group": "Сцена и культура",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-privety",
+      "title": "приветы",
+      "category": "Понятия и жанры",
+      "group": "Сцена и культура",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-diskmag",
+      "title": "дискмаг",
+      "category": "Понятия и жанры",
+      "group": "Сцена и культура",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-svopir",
+      "title": "свопир",
+      "category": "Понятия и жанры",
+      "group": "Сцена и культура",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-reliz",
+      "title": "релиз",
+      "category": "Понятия и жанры",
+      "group": "Сцена и культура",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-demopak",
+      "title": "демопак",
+      "category": "Понятия и жанры",
+      "group": "Сцена и культура",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-oldskul",
+      "title": "олдскул",
+      "category": "Понятия и жанры",
+      "group": "Сцена и культура",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-nyuskul",
+      "title": "ньюскул",
+      "category": "Понятия и жанры",
+      "group": "Сцена и культура",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-piksel-art",
+      "title": "пиксель-арт",
+      "category": "Понятия и жанры",
+      "group": "Сцена и культура",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-ascii-art",
+      "title": "ASCII-арт",
+      "category": "Понятия и жанры",
+      "group": "Сцена и культура",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-ansi-art",
+      "title": "ANSI-арт",
+      "category": "Понятия и жанры",
+      "group": "Сцена и культура",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-grafika-v-kompo",
+      "title": "графика в компо",
+      "category": "Понятия и жанры",
+      "group": "Сцена и культура",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-muzyka-v-kompo",
+      "title": "музыка в компо",
+      "category": "Понятия и жанры",
+      "group": "Сцена и культура",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-video-v-kompo",
+      "title": "видео в компо",
+      "category": "Понятия и жанры",
+      "group": "Сцена и культура",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-sinhronizaciya",
+      "title": "синхронизация",
+      "category": "Понятия и жанры",
+      "group": "Технические понятия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-procedurnaya-generaciya",
+      "title": "процедурная генерация",
+      "category": "Понятия и жанры",
+      "group": "Технические понятия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-code-golf",
+      "title": "code golf",
+      "category": "Понятия и жанры",
+      "group": "Технические понятия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-size-coding",
+      "title": "size coding",
+      "category": "Понятия и жанры",
+      "group": "Технические понятия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-realnoe-vremya",
+      "title": "реальное время",
+      "category": "Понятия и жанры",
+      "group": "Технические понятия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-chastota-kadrov",
+      "title": "частота кадров",
+      "category": "Понятия и жанры",
+      "group": "Технические понятия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-dvoynaya-buferizaciya",
+      "title": "двойная буферизация",
+      "category": "Понятия и жанры",
+      "group": "Технические понятия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-vertikalnaya-sinhronizaciya",
+      "title": "вертикальная синхронизация",
+      "category": "Понятия и жанры",
+      "group": "Технические понятия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-palitra",
+      "title": "палитра",
+      "category": "Понятия и жанры",
+      "group": "Технические понятия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-sprayt",
+      "title": "спрайт",
+      "category": "Понятия и жанры",
+      "group": "Технические понятия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-blitter-2",
+      "title": "блиттер",
+      "category": "Понятия и жанры",
+      "group": "Технические понятия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-rastrovoe-preryvanie",
+      "title": "растровое прерывание",
+      "category": "Понятия и жанры",
+      "group": "Технические понятия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-display-hack",
+      "title": "display hack",
+      "category": "Понятия и жанры",
+      "group": "Технические понятия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-ono-rabotalo-na-moey-mashine",
+      "title": "«оно работало на моей машине»",
+      "category": "Понятия и жанры",
+      "group": "Технические понятия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-demoscena-kak-nasledie-yunesko",
+      "title": "демосцена как наследие ЮНЕСКО",
+      "category": "Понятия и жанры",
+      "group": "Наследие",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-art-of-coding",
+      "title": "Art of Coding",
+      "category": "Понятия и жанры",
+      "group": "Наследие",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-meteoriks",
+      "title": "Meteoriks",
+      "category": "Понятия и жанры",
+      "group": "Наследие",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-scene-org-awards",
+      "title": "Scene.org Awards",
+      "category": "Понятия и жанры",
+      "group": "Наследие",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-otkrytyy-kod-second-reality",
+      "title": "открытый код Second Reality",
+      "category": "Понятия и жанры",
+      "group": "Наследие",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-pou-t-net",
+      "title": "pouët.net",
+      "category": "Площадки, медиа и награды",
+      "group": "Сайты и архивы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-scene-org",
+      "title": "scene.org",
+      "category": "Площадки, медиа и награды",
+      "group": "Сайты и архивы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-demozoo",
+      "title": "Demozoo",
+      "category": "Площадки, медиа и награды",
+      "group": "Сайты и архивы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-csdb",
+      "title": "CSDb",
+      "category": "Площадки, медиа и награды",
+      "group": "Сайты и архивы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-amiga-demoscene-archive",
+      "title": "Amiga Demoscene Archive",
+      "category": "Площадки, медиа и награды",
+      "group": "Сайты и архивы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-mod-archive",
+      "title": "Mod Archive",
+      "category": "Площадки, медиа и награды",
+      "group": "Сайты и архивы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-demoscene-ru",
+      "title": "Demoscene.ru",
+      "category": "Площадки, медиа и награды",
+      "group": "Сайты и архивы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-64k-scene-github-io",
+      "title": "64k-scene.github.io",
+      "category": "Площадки, медиа и награды",
+      "group": "Сайты и архивы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-demoscene-research",
+      "title": "Demoscene Research",
+      "category": "Площадки, медиа и награды",
+      "group": "Сайты и архивы",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-hugi",
+      "title": "Hugi",
+      "category": "Площадки, медиа и награды",
+      "group": "Медиа",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-imphobia",
+      "title": "Imphobia",
+      "category": "Площадки, медиа и награды",
+      "group": "Медиа",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-pain",
+      "title": "PAiN",
+      "category": "Площадки, медиа и награды",
+      "group": "Медиа",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-scene-world-magazine",
+      "title": "Scene World Magazine",
+      "category": "Площадки, медиа и награды",
+      "group": "Медиа",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-bitfellas",
+      "title": "BitFellas",
+      "category": "Площадки, медиа и награды",
+      "group": "Медиа",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-zine",
+      "title": "Zine",
+      "category": "Площадки, медиа и награды",
+      "group": "Медиа",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-assembly-tv",
+      "title": "Assembly TV",
+      "category": "Площадки, медиа и награды",
+      "group": "Медиа",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-the-art-of-the-algorithms",
+      "title": "The Art of the Algorithms",
+      "category": "Площадки, медиа и награды",
+      "group": "Медиа",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "demo-skaven",
+      "title": "Skaven",
+      "category": "Персоналии",
+      "group": "Future Crew",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-purple",
+      "title": "Purple",
+      "category": "Персоналии",
+      "group": "Future Crew",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-abyss",
+      "title": "Abyss",
+      "category": "Персоналии",
+      "group": "Future Crew",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-psi",
+      "title": "Psi",
+      "category": "Персоналии",
+      "group": "Future Crew",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-trug",
+      "title": "Trug",
+      "category": "Персоналии",
+      "group": "Future Crew",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-wildcat",
+      "title": "Wildcat",
+      "category": "Персоналии",
+      "group": "Future Crew",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-dune",
+      "title": "Dune",
+      "category": "Персоналии",
+      "group": "Future Crew",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-gore",
+      "title": "Gore",
+      "category": "Персоналии",
+      "group": "Future Crew",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-chaos",
+      "title": "chaos",
+      "category": "Персоналии",
+      "group": "Farbrausch",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-ryg",
+      "title": "ryg",
+      "category": "Персоналии",
+      "group": "Farbrausch",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-kb",
+      "title": "kb",
+      "category": "Персоналии",
+      "group": "Farbrausch",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-gizmo",
+      "title": "gizmo",
+      "category": "Персоналии",
+      "group": "Farbrausch",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-paz",
+      "title": "paz",
+      "category": "Персоналии",
+      "group": "Farbrausch",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-wayfinder",
+      "title": "wayfinder",
+      "category": "Персоналии",
+      "group": "Farbrausch",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-fiver2",
+      "title": "fiver2",
+      "category": "Персоналии",
+      "group": "Farbrausch",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-doj",
+      "title": "doj",
+      "category": "Персоналии",
+      "group": "Farbrausch",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-yoda",
+      "title": "yoda",
+      "category": "Персоналии",
+      "group": "Farbrausch",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "demo-boyc",
+      "title": "BoyC",
+      "category": "Персоналии",
+      "group": "Conspiracy и другие",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-gargaj",
+      "title": "Gargaj",
+      "category": "Персоналии",
+      "group": "Conspiracy и другие",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-zoom",
+      "title": "Zoom",
+      "category": "Персоналии",
+      "group": "Conspiracy и другие",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-lone-star",
+      "title": "Lone Star",
+      "category": "Персоналии",
+      "group": "Conspiracy и другие",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-captain",
+      "title": "Captain",
+      "category": "Персоналии",
+      "group": "Conspiracy и другие",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-lft",
+      "title": "lft",
+      "category": "Персоналии",
+      "group": "Conspiracy и другие",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-metalwar",
+      "title": "Metalwar",
+      "category": "Персоналии",
+      "group": "Conspiracy и другие",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-inigo-quilez",
+      "title": "Inigo Quilez",
+      "category": "Персоналии",
+      "group": "Conspiracy и другие",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-pehu",
+      "title": "Pehu",
+      "category": "Персоналии",
+      "group": "Организаторы и исследователи",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-markku-reunanen",
+      "title": "Markku Reunanen",
+      "category": "Персоналии",
+      "group": "Организаторы и исследователи",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-remedy-entertainment",
+      "title": "Remedy Entertainment",
+      "category": "Наследие и влияние",
+      "group": "Игры и индустрия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-max-payne",
+      "title": "Max Payne",
+      "category": "Наследие и влияние",
+      "group": "Игры и индустрия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-control",
+      "title": "Control",
+      "category": "Наследие и влияние",
+      "group": "Игры и индустрия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-alan-wake",
+      "title": "Alan Wake",
+      "category": "Наследие и влияние",
+      "group": "Игры и индустрия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-angry-birds",
+      "title": "Angry Birds",
+      "category": "Наследие и влияние",
+      "group": "Игры и индустрия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-jaakko-iisalo",
+      "title": "Jaakko Iisalo",
+      "category": "Наследие и влияние",
+      "group": "Игры и индустрия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-unity-technologies",
+      "title": "Unity Technologies",
+      "category": "Наследие и влияние",
+      "group": "Игры и индустрия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-spore",
+      "title": "Spore",
+      "category": "Наследие и влияние",
+      "group": "Игры и индустрия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-will-wright",
+      "title": "Will Wright",
+      "category": "Наследие и влияние",
+      "group": "Игры и индустрия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-maxis",
+      "title": "Maxis",
+      "category": "Наследие и влияние",
+      "group": "Игры и индустрия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-shadertoy-2",
+      "title": "Shadertoy",
+      "category": "Наследие и влияние",
+      "group": "Инструменты и практики",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-three-js-2",
+      "title": "Three.js",
+      "category": "Наследие и влияние",
+      "group": "Инструменты и практики",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-john-carmack",
+      "title": "John Carmack",
+      "category": "Наследие и влияние",
+      "group": "Инструменты и практики",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-fabien-sanglard",
+      "title": "Fabien Sanglard",
+      "category": "Наследие и влияние",
+      "group": "Инструменты и практики",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "demo-it-ceum",
+      "title": "IT-ceum",
+      "category": "Наследие и влияние",
+      "group": "Инструменты и практики",
+      "priority": "P1",
+      "status": "stub"
+    }
+  ]
+}

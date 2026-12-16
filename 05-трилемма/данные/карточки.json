@@ -1,0 +1,3953 @@
+{
+  "game": "cn",
+  "title": "Трилемма",
+  "version": 1,
+  "total": 468,
+  "filled": 10,
+  "cards": [
+    {
+      "id": "cn-magnavox-odyssey",
+      "title": "Magnavox Odyssey",
+      "category": "Консоли",
+      "group": "Поколение 1",
+      "priority": "P0",
+      "status": "verified",
+      "what": "Первая коммерческая домашняя игровая консоль.",
+      "who": "1972, Magnavox, Ральф Бер.",
+      "hook": "В консоли не было процессора вообще — только дискретная логика, а «игры» задавались прозрачными плёнками, которые накладывали на экран телевизора.",
+      "why": "Первая коммерческая домашняя консоль: простейшая электроника и доступная цена позволили ей вовремя занять пустую нишу. Именно с Odyssey начинается история домашних видеоигр.",
+      "links": [
+        "Pong",
+        "телевизор",
+        "плёнки-оверлеи."
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Magnavox Odyssey»",
+          "kind": "primary"
+        },
+        {
+          "text": "Computer History Museum",
+          "kind": "secondary"
+        }
+      ],
+      "words": 51
+    },
+    {
+      "id": "cn-odyssey-100",
+      "title": "Odyssey 100",
+      "category": "Консоли",
+      "group": "Поколение 1",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "cn-odyssey-200",
+      "title": "Odyssey 200",
+      "category": "Консоли",
+      "group": "Поколение 1",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "cn-coleco-telstar",
+      "title": "Coleco Telstar",
+      "category": "Консоли",
+      "group": "Поколение 1",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "cn-color-tv-game-nintendo",
+      "title": "Color TV-Game (Nintendo)",
+      "category": "Консоли",
+      "group": "Поколение 1",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "cn-atari-2600",
+      "title": "Atari 2600",
+      "category": "Консоли",
+      "group": "Поколение 2",
+      "priority": "P0",
+      "status": "verified",
+      "what": "Консоль на картриджах, задавшая формат домашних игр на десятилетие.",
+      "who": "Сентябрь 1977, Atari, $199.",
+      "hook": "Atari не мешала сторонним разработчикам делать игры — и к 1982-му держала около 80% рынка, а через год рынок рухнул именно из-за отсутствия контроля.",
+      "why": "Пример того, что доступность и открытость платформы могут обернуться против неё: сторонние разработчики обеспечили быстрый рост, а затем обвал рынка в 1983 году. Этот урок о балансе между свободой и контролем стал одним из главных в истории индустрии.",
+      "links": [
+        "крах 1983",
+        "Activision",
+        "картриджи."
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Atari 2600»",
+          "kind": "primary"
+        },
+        {
+          "text": "The New Yorker, 2014",
+          "kind": "secondary"
+        }
+      ],
+      "words": 75
+    },
+    {
+      "id": "cn-intellivision",
+      "title": "Intellivision",
+      "category": "Консоли",
+      "group": "Поколение 2",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "cn-colecovision",
+      "title": "ColecoVision",
+      "category": "Консоли",
+      "group": "Поколение 2",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "cn-atari-5200",
+      "title": "Atari 5200",
+      "category": "Консоли",
+      "group": "Поколение 2",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "cn-vectrex",
+      "title": "Vectrex",
+      "category": "Консоли",
+      "group": "Поколение 2",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "cn-fairchild-channel-f",
+      "title": "Fairchild Channel F",
+      "category": "Консоли",
+      "group": "Поколение 2",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "cn-bally-astrocade",
+      "title": "Bally Astrocade",
+      "category": "Консоли",
+      "group": "Поколение 2",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "cn-magnavox-odyssey-2",
+      "title": "Magnavox Odyssey²",
+      "category": "Консоли",
+      "group": "Поколение 2",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "cn-emerson-arcadia-2001",
+      "title": "Emerson Arcadia 2001",
+      "category": "Консоли",
+      "group": "Поколение 2",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "cn-atari-xegs",
+      "title": "Atari XEGS",
+      "category": "Консоли",
+      "group": "Поколение 2",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "cn-nes-famicom",
+      "title": "NES / Famicom",
+      "category": "Консоли",
+      "group": "Поколение 3",
+      "priority": "P0",
+      "status": "verified",
+      "what": "Консоль, вернувшая рынок после краха 1983 года.",
+      "who": "15 июля 1983 (Япония), 18 октября 1985 (США), Nintendo, $179,99.",
+      "hook": "Лок-аут-чип 10NES физически не давал запустить нелицензионную игру, а лицензия стоила 30% — так родилась современная платформенная модель.",
+      "why": "Поворотный момент: чтобы восстановить доверие к рынку после краха, Nintendo ввела жёсткий контроль качества и лицензирование. Эта модель, при всей спорности, вернула индустрию к жизни и определила правила для последующих платформ.",
+      "links": [
+        "Seal of Quality",
+        "10NES",
+        "Super Mario Bros."
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Nintendo Entertainment System»",
+          "kind": "primary"
+        },
+        {
+          "text": "документы суда Atari Games v. Nintendo",
+          "kind": "secondary"
+        }
+      ],
+      "words": 66
+    },
+    {
+      "id": "cn-sega-master-system",
+      "title": "Sega Master System",
+      "category": "Консоли",
+      "group": "Поколение 3",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "cn-atari-7800",
+      "title": "Atari 7800",
+      "category": "Консоли",
+      "group": "Поколение 3",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "cn-sg-1000",
+      "title": "SG-1000",
+      "category": "Консоли",
+      "group": "Поколение 3",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "cn-famicom-disk-system",
+      "title": "Famicom Disk System",
+      "category": "Консоли",
+      "group": "Поколение 3",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "cn-pc-engine",
+      "title": "PC Engine",
+      "category": "Консоли",
+      "group": "Поколение 3",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "cn-sharp-twin-famicom",
+      "title": "Sharp Twin Famicom",
+      "category": "Консоли",
+      "group": "Поколение 3",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "cn-casio-pv-1000",
+      "title": "Casio PV-1000",
+      "category": "Консоли",
+      "group": "Поколение 3",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "cn-sega-mark-iii",
+      "title": "Sega Mark III",
+      "category": "Консоли",
+      "group": "Поколение 3",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "cn-atari-xe",
+      "title": "Atari XE",
+      "category": "Консоли",
+      "group": "Поколение 3",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "cn-sega-genesis-mega-drive",
+      "title": "Sega Genesis / Mega Drive",
+      "category": "Консоли",
+      "group": "Поколение 4",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "cn-snes-super-famicom",
+      "title": "SNES / Super Famicom",
+      "category": "Консоли",
+      "group": "Поколение 4",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "cn-neo-geo-aes",
+      "title": "Neo Geo AES",
+      "category": "Консоли",
+      "group": "Поколение 4",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "cn-turbografx-16",
+      "title": "TurboGrafx-16",
+      "category": "Консоли",
+      "group": "Поколение 4",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "cn-sega-cd",
+      "title": "Sega CD",
+      "category": "Консоли",
+      "group": "Поколение 4",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "cn-sega-32x",
+      "title": "Sega 32X",
+      "category": "Консоли",
+      "group": "Поколение 4",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "cn-neo-geo-cd",
+      "title": "Neo Geo CD",
+      "category": "Консоли",
+      "group": "Поколение 4",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "cn-pc-engine-cd",
+      "title": "PC Engine CD",
+      "category": "Консоли",
+      "group": "Поколение 4",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "cn-genesis-nomad",
+      "title": "Genesis Nomad",
+      "category": "Консоли",
+      "group": "Поколение 4",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "cn-laseractive",
+      "title": "LaserActive",
+      "category": "Консоли",
+      "group": "Поколение 4",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "cn-cd-i",
+      "title": "CD-i",
+      "category": "Консоли",
+      "group": "Поколение 4",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "cn-super-grafx",
+      "title": "Super Grafx",
+      "category": "Консоли",
+      "group": "Поколение 4",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "cn-sega-saturn",
+      "title": "Sega Saturn",
+      "category": "Консоли",
+      "group": "Поколение 5",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-playstation",
+      "title": "PlayStation",
+      "category": "Консоли",
+      "group": "Поколение 5",
+      "priority": "P1",
+      "status": "verified",
+      "what": "CD-консоль, которая сменила лидера рынка.",
+      "who": "3 декабря 1994 (Япония), 9 сентября 1995 (США), Sony, $299.",
+      "hook": "Издатель платил Sony около ¥1800 за диск, из которых ¥1600 были комиссией, — и Sony принимала возврат непроданных дисков, чего не делала Nintendo с картриджами.",
+      "why": "Демонстрация того, что носитель может значить больше процессора: дешёвый CD сделал игры доступнее для издателей и покупателей. Это и обеспечило PlayStation широкую аудиторию и смену лидера рынка.",
+      "links": [
+        "CD-ROM",
+        "Square",
+        "Final Fantasy VII."
+      ],
+      "sources": [
+        {
+          "text": "Интервью с японскими издателями (Ёсики Окамото)",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia «PlayStation»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 67
+    },
+    {
+      "id": "cn-nintendo-64",
+      "title": "Nintendo 64",
+      "category": "Консоли",
+      "group": "Поколение 5",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-3do",
+      "title": "3DO",
+      "category": "Консоли",
+      "group": "Поколение 5",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-atari-jaguar",
+      "title": "Atari Jaguar",
+      "category": "Консоли",
+      "group": "Поколение 5",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-amiga-cd32",
+      "title": "Amiga CD32",
+      "category": "Консоли",
+      "group": "Поколение 5",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-virtual-boy",
+      "title": "Virtual Boy",
+      "category": "Консоли",
+      "group": "Поколение 5",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-pc-fx",
+      "title": "PC-FX",
+      "category": "Консоли",
+      "group": "Поколение 5",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-jaguar-cd",
+      "title": "Jaguar CD",
+      "category": "Консоли",
+      "group": "Поколение 5",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-fm-towns-marty",
+      "title": "FM Towns Marty",
+      "category": "Консоли",
+      "group": "Поколение 5",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-casio-loopy",
+      "title": "Casio Loopy",
+      "category": "Консоли",
+      "group": "Поколение 5",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-bandai-pippin",
+      "title": "Bandai Pippin",
+      "category": "Консоли",
+      "group": "Поколение 5",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-dreamcast",
+      "title": "Dreamcast",
+      "category": "Консоли",
+      "group": "Поколение 6",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-playstation-2",
+      "title": "PlayStation 2",
+      "category": "Консоли",
+      "group": "Поколение 6",
+      "priority": "P1",
+      "status": "verified",
+      "what": "Самая продаваемая консоль в истории.",
+      "who": "4 марта 2000 (Япония), Sony, $299.",
+      "hook": "Люди покупали её как DVD-плеер: на старте это был самый дешёвый DVD-проигрыватель на рынке, а игры шли бонусом.",
+      "why": "Классический пример «троянского коня»: консоль покупали прежде всего как недорогой DVD-плеер, а игры шли приятным дополнением. Именно это и обеспечило рекордные 160 млн проданных приставок.",
+      "links": [
+        "DVD",
+        "обратная совместимость",
+        "PS1."
+      ],
+      "sources": [
+        {
+          "text": "Sony, данные продаж",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia «PlayStation 2»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 54
+    },
+    {
+      "id": "cn-gamecube",
+      "title": "GameCube",
+      "category": "Консоли",
+      "group": "Поколение 6",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-xbox",
+      "title": "Xbox",
+      "category": "Консоли",
+      "group": "Поколение 6",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-nuon",
+      "title": "Nuon",
+      "category": "Консоли",
+      "group": "Поколение 6",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-xavix",
+      "title": "XaviX",
+      "category": "Консоли",
+      "group": "Поколение 6",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-v-smile",
+      "title": "V.Smile",
+      "category": "Консоли",
+      "group": "Поколение 6",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-leapster",
+      "title": "Leapster",
+      "category": "Консоли",
+      "group": "Поколение 6",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-tapwave-zodiac",
+      "title": "Tapwave Zodiac",
+      "category": "Консоли",
+      "group": "Поколение 6",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-n-gage",
+      "title": "N-Gage",
+      "category": "Консоли",
+      "group": "Поколение 6",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-game-wave",
+      "title": "Game Wave",
+      "category": "Консоли",
+      "group": "Поколение 6",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-zodiac-2",
+      "title": "Zodiac 2",
+      "category": "Консоли",
+      "group": "Поколение 6",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-xbox-360",
+      "title": "Xbox 360",
+      "category": "Консоли",
+      "group": "Поколение 7",
+      "priority": "P1",
+      "status": "estimate",
+      "what": "Консоль, начавшая HD-эпоху и онлайн-поколение.",
+      "who": "2005, Microsoft, $299,99 / $399,99.",
+      "hook": "На старте каждая консоль стоила Microsoft около $126 больше, чем за неё платили, а массовый брак («красное кольцо») обошёлся ещё более чем в миллиард долларов.",
+      "why": "Образцовый пример продажи в убыток: каждая консоль обходилась Microsoft дороже цены, а деньги возвращались на играх и подписке Xbox Live. Эта модель стала стандартом для игровых приставок, хотя и требует большой базы пользователей.",
+      "links": [
+        "Xbox Live",
+        "RROD",
+        "HD."
+      ],
+      "sources": [
+        {
+          "text": "iSuppli, разбор себестоимости",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia «Xbox 360»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 68
+    },
+    {
+      "id": "cn-playstation-3",
+      "title": "PlayStation 3",
+      "category": "Консоли",
+      "group": "Поколение 7",
+      "priority": "P1",
+      "status": "estimate",
+      "what": "Самая дорогая консоль своего поколения и самый известный пример убыточного старта.",
+      "who": "2006, Sony, $499 / $599.",
+      "hook": "Себестоимость версии за $599 оценивалась в $840 — то есть Sony теряла около $241 на каждой проданной консоли, а на версии за $499 — около $307.",
+      "why": "Наглядный пример невыгодного компромисса между мощностью и ценой: высокая себестоимость сделала старт убыточным, и поколение выиграла более доступная Wii. История показывает, как дорого обходится ставка на технологии в ущерб цене.",
+      "links": [
+        "Cell",
+        "Blu-ray",
+        "Wii."
+      ],
+      "sources": [
+        {
+          "text": "iSuppli, 2006",
+          "kind": "primary"
+        },
+        {
+          "text": "Ars Technica, 2006",
+          "kind": "secondary"
+        }
+      ],
+      "words": 72
+    },
+    {
+      "id": "cn-wii",
+      "title": "Wii",
+      "category": "Консоли",
+      "group": "Поколение 7",
+      "priority": "P1",
+      "status": "verified",
+      "what": "Консоль с жестовым управлением, выигравшая поколение слабым железом.",
+      "who": "19 ноября 2006, Nintendo, $249,99.",
+      "hook": "Она была примерно в десять раз слабее конкурентов по графике — и продалась тиражом 101,6 млн, потому что её покупали семьи, которых раньше игры не интересовали.",
+      "why": "Доказала, что победу приносит не гонка характеристик, а точный выбор аудитории: ставка на простоту и жестовое управление привлекла семьи, которые раньше не играли. Поколение выиграла самая слабая по графике консоль.",
+      "links": [
+        "Wii Remote",
+        "Wii Sports",
+        "casual."
+      ],
+      "sources": [
+        {
+          "text": "Nintendo IR, продажи",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia «Wii»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 69
+    },
+    {
+      "id": "cn-zeebo",
+      "title": "Zeebo",
+      "category": "Консоли",
+      "group": "Поколение 7",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-hyperscan",
+      "title": "HyperScan",
+      "category": "Консоли",
+      "group": "Поколение 7",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-evo-smart-console",
+      "title": "EVO Smart Console",
+      "category": "Консоли",
+      "group": "Поколение 7",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-phantom-tak-i-ne-vyshla",
+      "title": "Phantom (так и не вышла)",
+      "category": "Консоли",
+      "group": "Поколение 7",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-onlive-microconsole",
+      "title": "OnLive MicroConsole",
+      "category": "Консоли",
+      "group": "Поколение 7",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-wii-u",
+      "title": "Wii U",
+      "category": "Консоли",
+      "group": "Поколение 8",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-playstation-4",
+      "title": "PlayStation 4",
+      "category": "Консоли",
+      "group": "Поколение 8",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-xbox-one",
+      "title": "Xbox One",
+      "category": "Консоли",
+      "group": "Поколение 8",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-switch",
+      "title": "Switch",
+      "category": "Консоли",
+      "group": "Поколение 8",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-ouya",
+      "title": "Ouya",
+      "category": "Консоли",
+      "group": "Поколение 8",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-shield-android-tv",
+      "title": "Shield Android TV",
+      "category": "Консоли",
+      "group": "Поколение 8",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-gamestick",
+      "title": "GameStick",
+      "category": "Консоли",
+      "group": "Поколение 8",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-mad-catz-mojo",
+      "title": "Mad Catz MOJO",
+      "category": "Консоли",
+      "group": "Поколение 8",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-steam-machine-2015",
+      "title": "Steam Machine (2015)",
+      "category": "Консоли",
+      "group": "Поколение 8",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-shield-portable",
+      "title": "Shield Portable",
+      "category": "Консоли",
+      "group": "Поколение 8",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-playstation-5",
+      "title": "PlayStation 5",
+      "category": "Консоли",
+      "group": "Поколение 9",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-xbox-series-x",
+      "title": "Xbox Series X",
+      "category": "Консоли",
+      "group": "Поколение 9",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-xbox-series-s",
+      "title": "Xbox Series S",
+      "category": "Консоли",
+      "group": "Поколение 9",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-switch-2",
+      "title": "Switch 2",
+      "category": "Консоли",
+      "group": "Поколение 9",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-steam-deck",
+      "title": "Steam Deck",
+      "category": "Консоли",
+      "group": "Поколение 9",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-ps5-pro",
+      "title": "PS5 Pro",
+      "category": "Консоли",
+      "group": "Поколение 9",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-rog-ally",
+      "title": "ROG Ally",
+      "category": "Консоли",
+      "group": "Поколение 9",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-legion-go",
+      "title": "Legion Go",
+      "category": "Консоли",
+      "group": "Поколение 9",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-steam-machine-2026",
+      "title": "Steam Machine (2026)",
+      "category": "Консоли",
+      "group": "Поколение 9",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-analogue-pocket",
+      "title": "Analogue Pocket",
+      "category": "Консоли",
+      "group": "Поколение 9",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "cn-game-boy",
+      "title": "Game Boy",
+      "category": "Консоли",
+      "group": "Портативные",
+      "priority": "P2",
+      "status": "verified",
+      "what": "Портативная консоль на батарейках с зелёным экраном.",
+      "who": "21 апреля 1989 (Япония), Nintendo, $89,95.",
+      "hook": "У неё был слабый экран без подсветки, но 118,7 млн проданных штук — потому что в комплекте шёл Tetris, а батарейки жили десятки часов.",
+      "why": "Показал, что в портативном сегменте решают не характеристики, а автономность и удачный набор игр. Слабый экран не помешал Game Boy стать одной из самых массовых консолей в истории.",
+      "links": [
+        "Tetris",
+        "картриджи",
+        "портатив."
+      ],
+      "sources": [
+        {
+          "text": "Nintendo IR, продажи",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia «Game Boy»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 65
+    },
+    {
+      "id": "cn-game-boy-pocket",
+      "title": "Game Boy Pocket",
+      "category": "Консоли",
+      "group": "Портативные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-game-boy-color",
+      "title": "Game Boy Color",
+      "category": "Консоли",
+      "group": "Портативные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-game-boy-advance",
+      "title": "Game Boy Advance",
+      "category": "Консоли",
+      "group": "Портативные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-gba-sp",
+      "title": "GBA SP",
+      "category": "Консоли",
+      "group": "Портативные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-nintendo-ds",
+      "title": "Nintendo DS",
+      "category": "Консоли",
+      "group": "Портативные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-ds-lite",
+      "title": "DS Lite",
+      "category": "Консоли",
+      "group": "Портативные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-dsi",
+      "title": "DSi",
+      "category": "Консоли",
+      "group": "Портативные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-3ds",
+      "title": "3DS",
+      "category": "Консоли",
+      "group": "Портативные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-new-3ds",
+      "title": "New 3DS",
+      "category": "Консоли",
+      "group": "Портативные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-psp",
+      "title": "PSP",
+      "category": "Консоли",
+      "group": "Портативные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-psp-go",
+      "title": "PSP Go",
+      "category": "Консоли",
+      "group": "Портативные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-ps-vita",
+      "title": "PS Vita",
+      "category": "Консоли",
+      "group": "Портативные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-game-gear",
+      "title": "Game Gear",
+      "category": "Консоли",
+      "group": "Портативные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-atari-lynx",
+      "title": "Atari Lynx",
+      "category": "Консоли",
+      "group": "Портативные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-turboexpress",
+      "title": "TurboExpress",
+      "category": "Консоли",
+      "group": "Портативные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-neo-geo-pocket",
+      "title": "Neo Geo Pocket",
+      "category": "Консоли",
+      "group": "Портативные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-wonderswan",
+      "title": "WonderSwan",
+      "category": "Консоли",
+      "group": "Портативные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-game-com",
+      "title": "Game.com",
+      "category": "Консоли",
+      "group": "Портативные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-pok-mon-mini",
+      "title": "Pokémon Mini",
+      "category": "Консоли",
+      "group": "Портативные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-n-gage-qd",
+      "title": "N-Gage QD",
+      "category": "Консоли",
+      "group": "Портативные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-nes-classic",
+      "title": "NES Classic",
+      "category": "Консоли",
+      "group": "Ретро-возрождения",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-snes-classic",
+      "title": "SNES Classic",
+      "category": "Консоли",
+      "group": "Ретро-возрождения",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-genesis-mini",
+      "title": "Genesis Mini",
+      "category": "Консоли",
+      "group": "Ретро-возрождения",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-turbografx-16-mini",
+      "title": "TurboGrafx-16 Mini",
+      "category": "Консоли",
+      "group": "Ретро-возрождения",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-neo-geo-mini",
+      "title": "Neo Geo Mini",
+      "category": "Консоли",
+      "group": "Ретро-возрождения",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-playstation-classic",
+      "title": "PlayStation Classic",
+      "category": "Консоли",
+      "group": "Ретро-возрождения",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-atari-2600-2",
+      "title": "Atari 2600+",
+      "category": "Консоли",
+      "group": "Ретро-возрождения",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-intellivision-sprint",
+      "title": "Intellivision Sprint",
+      "category": "Консоли",
+      "group": "Ретро-возрождения",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-amiga-500-mini",
+      "title": "Amiga 500 Mini",
+      "category": "Консоли",
+      "group": "Ретро-возрождения",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-c64-mini",
+      "title": "C64 Mini",
+      "category": "Консоли",
+      "group": "Ретро-возрождения",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-mos-6507",
+      "title": "MOS 6507",
+      "category": "Чипы",
+      "group": "8-бит",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-mos-6502",
+      "title": "MOS 6502",
+      "category": "Чипы",
+      "group": "8-бит",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-mos-6510",
+      "title": "MOS 6510",
+      "category": "Чипы",
+      "group": "8-бит",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-ricoh-2a03",
+      "title": "Ricoh 2A03",
+      "category": "Чипы",
+      "group": "8-бит",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-ricoh-5a22",
+      "title": "Ricoh 5A22",
+      "category": "Чипы",
+      "group": "8-бит",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-wdc-65816",
+      "title": "WDC 65816",
+      "category": "Чипы",
+      "group": "8-бит",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-zilog-z80",
+      "title": "Zilog Z80",
+      "category": "Чипы",
+      "group": "8-бит",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-zilog-z80a",
+      "title": "Zilog Z80A",
+      "category": "Чипы",
+      "group": "8-бит",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-sharp-lr35902",
+      "title": "Sharp LR35902",
+      "category": "Чипы",
+      "group": "8-бит",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-gi-cp1610",
+      "title": "GI CP1610",
+      "category": "Чипы",
+      "group": "8-бит",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-motorola-6809",
+      "title": "Motorola 6809",
+      "category": "Чипы",
+      "group": "8-бит",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-hudson-huc6280",
+      "title": "Hudson HuC6280",
+      "category": "Чипы",
+      "group": "8-бит",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-ricoh-2c02-ppu",
+      "title": "Ricoh 2C02 (PPU)",
+      "category": "Чипы",
+      "group": "8-бит",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-tia",
+      "title": "TIA",
+      "category": "Чипы",
+      "group": "8-бит",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-pokey",
+      "title": "POKEY",
+      "category": "Чипы",
+      "group": "8-бит",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-antic",
+      "title": "ANTIC",
+      "category": "Чипы",
+      "group": "8-бит",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-gtia",
+      "title": "GTIA",
+      "category": "Чипы",
+      "group": "8-бит",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-maria",
+      "title": "MARIA",
+      "category": "Чипы",
+      "group": "8-бит",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-motorola-68000",
+      "title": "Motorola 68000",
+      "category": "Чипы",
+      "group": "16/32-бит",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-68010",
+      "title": "68010",
+      "category": "Чипы",
+      "group": "16/32-бит",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-68020",
+      "title": "68020",
+      "category": "Чипы",
+      "group": "16/32-бит",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-680ec20",
+      "title": "680EC20",
+      "category": "Чипы",
+      "group": "16/32-бит",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-nec-v810",
+      "title": "NEC V810",
+      "category": "Чипы",
+      "group": "16/32-бит",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-hitachi-sh-1",
+      "title": "Hitachi SH-1",
+      "category": "Чипы",
+      "group": "16/32-бит",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-sh-2",
+      "title": "SH-2",
+      "category": "Чипы",
+      "group": "16/32-бит",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-sh-4",
+      "title": "SH-4",
+      "category": "Чипы",
+      "group": "16/32-бит",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-mips-r3000a",
+      "title": "MIPS R3000A",
+      "category": "Чипы",
+      "group": "16/32-бит",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-r4000",
+      "title": "R4000",
+      "category": "Чипы",
+      "group": "16/32-бит",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-r4300i",
+      "title": "R4300i",
+      "category": "Чипы",
+      "group": "16/32-бит",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-nec-vr4300",
+      "title": "NEC VR4300",
+      "category": "Чипы",
+      "group": "16/32-бит",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-arm60",
+      "title": "ARM60",
+      "category": "Чипы",
+      "group": "16/32-бит",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-arm710",
+      "title": "ARM710",
+      "category": "Чипы",
+      "group": "16/32-бит",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-superh-sh7604",
+      "title": "SuperH SH7604",
+      "category": "Чипы",
+      "group": "16/32-бит",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-3do-custom-arm60",
+      "title": "3DO Custom ARM60",
+      "category": "Чипы",
+      "group": "16/32-бит",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-jaguar-tom",
+      "title": "Jaguar Tom",
+      "category": "Чипы",
+      "group": "16/32-бит",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-jaguar-jerry",
+      "title": "Jaguar Jerry",
+      "category": "Чипы",
+      "group": "16/32-бит",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-atari-panther-ne-vyshla",
+      "title": "Atari Panther (не вышла)",
+      "category": "Чипы",
+      "group": "16/32-бит",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-emotion-engine",
+      "title": "Emotion Engine",
+      "category": "Чипы",
+      "group": "Поколения 6–7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-graphics-synthesizer",
+      "title": "Graphics Synthesizer",
+      "category": "Чипы",
+      "group": "Поколения 6–7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-gekko",
+      "title": "Gekko",
+      "category": "Чипы",
+      "group": "Поколения 6–7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-flipper",
+      "title": "Flipper",
+      "category": "Чипы",
+      "group": "Поколения 6–7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-pentium-iii-coppermine",
+      "title": "Pentium III (Coppermine)",
+      "category": "Чипы",
+      "group": "Поколения 6–7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-nv2a",
+      "title": "NV2A",
+      "category": "Чипы",
+      "group": "Поколения 6–7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-xenon",
+      "title": "Xenon",
+      "category": "Чипы",
+      "group": "Поколения 6–7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-xenos",
+      "title": "Xenos",
+      "category": "Чипы",
+      "group": "Поколения 6–7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-cell-ppe-spe",
+      "title": "Cell (PPE + SPE)",
+      "category": "Чипы",
+      "group": "Поколения 6–7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-rsx",
+      "title": "RSX",
+      "category": "Чипы",
+      "group": "Поколения 6–7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-broadway",
+      "title": "Broadway",
+      "category": "Чипы",
+      "group": "Поколения 6–7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-hollywood",
+      "title": "Hollywood",
+      "category": "Чипы",
+      "group": "Поколения 6–7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-espresso",
+      "title": "Espresso",
+      "category": "Чипы",
+      "group": "Поколения 6–7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-latte",
+      "title": "Latte",
+      "category": "Чипы",
+      "group": "Поколения 6–7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-amd-jaguar-8-yader",
+      "title": "AMD Jaguar (8 ядер)",
+      "category": "Чипы",
+      "group": "Поколения 6–7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-amd-gcn-ps4",
+      "title": "AMD GCN (PS4)",
+      "category": "Чипы",
+      "group": "Поколения 6–7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-amd-durango",
+      "title": "AMD Durango",
+      "category": "Чипы",
+      "group": "Поколения 6–7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-arm-cortex-a57-switch",
+      "title": "ARM Cortex-A57 (Switch)",
+      "category": "Чипы",
+      "group": "Поколения 6–7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-tegra-x1",
+      "title": "Tegra X1",
+      "category": "Чипы",
+      "group": "Поколения 6–7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-tegra-x1-2",
+      "title": "Tegra X1+",
+      "category": "Чипы",
+      "group": "Поколения 6–7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-amd-zen-2",
+      "title": "AMD Zen 2",
+      "category": "Чипы",
+      "group": "Поколения 8–9",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-rdna-2",
+      "title": "RDNA 2",
+      "category": "Чипы",
+      "group": "Поколения 8–9",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-rdna-3",
+      "title": "RDNA 3",
+      "category": "Чипы",
+      "group": "Поколения 8–9",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-tegra-t239",
+      "title": "Tegra T239",
+      "category": "Чипы",
+      "group": "Поколения 8–9",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-apple-m-seriya-dlya-sravneniya",
+      "title": "Apple M-серия (для сравнения)",
+      "category": "Чипы",
+      "group": "Поколения 8–9",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-snapdragon-8-gen-2",
+      "title": "Snapdragon 8 Gen 2",
+      "category": "Чипы",
+      "group": "Поколения 8–9",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-amd-van-gogh-steam-deck",
+      "title": "AMD Van Gogh (Steam Deck)",
+      "category": "Чипы",
+      "group": "Поколения 8–9",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-z1-extreme",
+      "title": "Z1 Extreme",
+      "category": "Чипы",
+      "group": "Поколения 8–9",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-intel-core-ultra",
+      "title": "Intel Core Ultra",
+      "category": "Чипы",
+      "group": "Поколения 8–9",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-xclipse",
+      "title": "Xclipse",
+      "category": "Чипы",
+      "group": "Поколения 8–9",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-adreno",
+      "title": "Adreno",
+      "category": "Чипы",
+      "group": "Поколения 8–9",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-mali",
+      "title": "Mali",
+      "category": "Чипы",
+      "group": "Поколения 8–9",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-nvme-kontroller",
+      "title": "NVMe-контроллер",
+      "category": "Чипы",
+      "group": "Поколения 8–9",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-gddr6",
+      "title": "GDDR6",
+      "category": "Чипы",
+      "group": "Поколения 8–9",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-gddr6x",
+      "title": "GDDR6X",
+      "category": "Чипы",
+      "group": "Поколения 8–9",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-hbm2",
+      "title": "HBM2",
+      "category": "Чипы",
+      "group": "Поколения 8–9",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-ssd-kontroller-ps5",
+      "title": "SSD-контроллер PS5",
+      "category": "Чипы",
+      "group": "Поколения 8–9",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-audio-chip-tempest",
+      "title": "Audio-чип Tempest",
+      "category": "Чипы",
+      "group": "Поколения 8–9",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-10nes",
+      "title": "10NES",
+      "category": "Чипы",
+      "group": "Служебные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-cic-lok",
+      "title": "CIC-лок",
+      "category": "Чипы",
+      "group": "Служебные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-sega-tmss",
+      "title": "Sega TMSS",
+      "category": "Чипы",
+      "group": "Служебные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-regionalnyy-chip-snes",
+      "title": "региональный чип SNES",
+      "category": "Чипы",
+      "group": "Служебные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-mmu",
+      "title": "MMU",
+      "category": "Чипы",
+      "group": "Служебные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-dma-kontroller",
+      "title": "DMA-контроллер",
+      "category": "Чипы",
+      "group": "Служебные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-zvukovoy-dsp",
+      "title": "звуковой DSP",
+      "category": "Чипы",
+      "group": "Служебные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-videoenkoder",
+      "title": "видеоэнкодер",
+      "category": "Чипы",
+      "group": "Служебные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-besprovodnoy-modul",
+      "title": "беспроводной модуль",
+      "category": "Чипы",
+      "group": "Служебные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-bluetooth-chip",
+      "title": "Bluetooth-чип",
+      "category": "Чипы",
+      "group": "Служебные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-wi-fi-chip",
+      "title": "Wi-Fi-чип",
+      "category": "Чипы",
+      "group": "Служебные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-ik-priemnik",
+      "title": "ИК-приёмник",
+      "category": "Чипы",
+      "group": "Служебные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-kontroller-pitaniya",
+      "title": "контроллер питания",
+      "category": "Чипы",
+      "group": "Служебные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-ventilyator",
+      "title": "вентилятор",
+      "category": "Чипы",
+      "group": "Служебные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-svetovoy-pistolet",
+      "title": "световой пистолет",
+      "category": "Аксессуары",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-zapper",
+      "title": "Zapper",
+      "category": "Аксессуары",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-super-scope",
+      "title": "Super Scope",
+      "category": "Аксессуары",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-menacer",
+      "title": "Menacer",
+      "category": "Аксессуары",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-dzhoystik-atari",
+      "title": "джойстик Atari",
+      "category": "Аксессуары",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-geympad-nes",
+      "title": "геймпад NES",
+      "category": "Аксессуары",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-geympad-snes",
+      "title": "геймпад SNES",
+      "category": "Аксессуары",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-geympad-n64",
+      "title": "геймпад N64",
+      "category": "Аксессуары",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-dualshock",
+      "title": "DualShock",
+      "category": "Аксессуары",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-dualsense",
+      "title": "DualSense",
+      "category": "Аксессуары",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-wii-remote",
+      "title": "Wii Remote",
+      "category": "Аксессуары",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-nunchuk",
+      "title": "Nunchuk",
+      "category": "Аксессуары",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-classic-controller",
+      "title": "Classic Controller",
+      "category": "Аксессуары",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-gamepad-wii-u",
+      "title": "GamePad (Wii U)",
+      "category": "Аксессуары",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-kinect",
+      "title": "Kinect",
+      "category": "Аксессуары",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-playstation-move",
+      "title": "PlayStation Move",
+      "category": "Аксессуары",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-playstation-vr",
+      "title": "PlayStation VR",
+      "category": "Аксессуары",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-vr2",
+      "title": "VR2",
+      "category": "Аксессуары",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-rul",
+      "title": "руль",
+      "category": "Аксессуары",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-arkadnyy-stik",
+      "title": "аркадный стик",
+      "category": "Аксессуары",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-kartridzh",
+      "title": "картридж",
+      "category": "Аксессуары",
+      "group": "Память и носители",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-famicom-disk-card",
+      "title": "Famicom Disk Card",
+      "category": "Аксессуары",
+      "group": "Память и носители",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-memory-card-ps1",
+      "title": "Memory Card PS1",
+      "category": "Аксессуары",
+      "group": "Память и носители",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-memory-card-ps2",
+      "title": "Memory Card PS2",
+      "category": "Аксессуары",
+      "group": "Память и носители",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-karta-pamyati-vita",
+      "title": "карта памяти Vita",
+      "category": "Аксессуары",
+      "group": "Память и носители",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-hdd-xbox-360",
+      "title": "HDD Xbox 360",
+      "category": "Аксессуары",
+      "group": "Память и носители",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-hdd-ps3",
+      "title": "HDD PS3",
+      "category": "Аксессуары",
+      "group": "Память и носители",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-expansion-pak-n64",
+      "title": "Expansion Pak N64",
+      "category": "Аксессуары",
+      "group": "Память и носители",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-ram-pack",
+      "title": "RAM Pack",
+      "category": "Аксессуары",
+      "group": "Память и носители",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-gd-rom",
+      "title": "GD-ROM",
+      "category": "Аксессуары",
+      "group": "Память и носители",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-umd",
+      "title": "UMD",
+      "category": "Аксессуары",
+      "group": "Память и носители",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-game-pak",
+      "title": "Game Pak",
+      "category": "Аксессуары",
+      "group": "Память и носители",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-modem-famicom",
+      "title": "модем Famicom",
+      "category": "Аксессуары",
+      "group": "Сеть и сервисы",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-xbox-live",
+      "title": "Xbox Live",
+      "category": "Аксессуары",
+      "group": "Сеть и сервисы",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-playstation-network",
+      "title": "PlayStation Network",
+      "category": "Аксессуары",
+      "group": "Сеть и сервисы",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-nintendo-wi-fi-connection",
+      "title": "Nintendo Wi-Fi Connection",
+      "category": "Аксессуары",
+      "group": "Сеть и сервисы",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-seganet",
+      "title": "SegaNet",
+      "category": "Аксессуары",
+      "group": "Сеть и сервисы",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-dreamcast-broadband-adapter",
+      "title": "Dreamcast Broadband Adapter",
+      "category": "Аксессуары",
+      "group": "Сеть и сервисы",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-gamecube-broadband-adapter",
+      "title": "GameCube Broadband Adapter",
+      "category": "Аксессуары",
+      "group": "Сеть и сервисы",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-switch-online",
+      "title": "Switch Online",
+      "category": "Аксессуары",
+      "group": "Сеть и сервисы",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-game-pass",
+      "title": "Game Pass",
+      "category": "Аксессуары",
+      "group": "Сеть и сервисы",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-ps-plus",
+      "title": "PS Plus",
+      "category": "Аксессуары",
+      "group": "Сеть и сервисы",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-multitap",
+      "title": "Multitap",
+      "category": "Аксессуары",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-game-genie",
+      "title": "Game Genie",
+      "category": "Аксессуары",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-action-replay",
+      "title": "Action Replay",
+      "category": "Аксессуары",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-gameshark",
+      "title": "GameShark",
+      "category": "Аксессуары",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-rumble-pak",
+      "title": "Rumble Pak",
+      "category": "Аксессуары",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-transfer-pak",
+      "title": "Transfer Pak",
+      "category": "Аксессуары",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-e-reader",
+      "title": "e-Reader",
+      "category": "Аксессуары",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-gba-link-cable",
+      "title": "GBA Link Cable",
+      "category": "Аксессуары",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-four-score",
+      "title": "Four Score",
+      "category": "Аксессуары",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-advantage-arkadnyy-stik-nes",
+      "title": "Advantage (аркадный стик NES)",
+      "category": "Аксессуары",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-power-glove",
+      "title": "Power Glove",
+      "category": "Аксессуары",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-super-fx",
+      "title": "Super FX",
+      "category": "Аксессуары",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-sega-activator",
+      "title": "Sega Activator",
+      "category": "Аксессуары",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-kinect-2-0",
+      "title": "Kinect 2.0",
+      "category": "Аксессуары",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-hd-dvd-privod",
+      "title": "HD DVD-привод",
+      "category": "Аксессуары",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-playstation-tv",
+      "title": "PlayStation TV",
+      "category": "Аксессуары",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-steam-link",
+      "title": "Steam Link",
+      "category": "Аксессуары",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-dock-dlya-switch",
+      "title": "dock для Switch",
+      "category": "Аксессуары",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-pong-home",
+      "title": "Pong (Home)",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 1–3",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-combat",
+      "title": "Combat",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 1–3",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-space-invaders-2600",
+      "title": "Space Invaders (2600)",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 1–3",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-pac-man-2600",
+      "title": "Pac-Man (2600)",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 1–3",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-pitfall",
+      "title": "Pitfall!",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 1–3",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-river-raid",
+      "title": "River Raid",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 1–3",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-adventure",
+      "title": "Adventure",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 1–3",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-super-mario-bros",
+      "title": "Super Mario Bros",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 1–3",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-duck-hunt",
+      "title": "Duck Hunt",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 1–3",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-excitebike",
+      "title": "Excitebike",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 1–3",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-the-legend-of-zelda",
+      "title": "The Legend of Zelda",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 1–3",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-metroid",
+      "title": "Metroid",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 1–3",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-kid-icarus",
+      "title": "Kid Icarus",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 1–3",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-mega-man-2",
+      "title": "Mega Man 2",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 1–3",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-castlevania",
+      "title": "Castlevania",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 1–3",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-contra",
+      "title": "Contra",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 1–3",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-final-fantasy",
+      "title": "Final Fantasy",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 1–3",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-dragon-quest",
+      "title": "Dragon Quest",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 1–3",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-phantasy-star",
+      "title": "Phantasy Star",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 1–3",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-alex-kidd",
+      "title": "Alex Kidd",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 1–3",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-sonic-the-hedgehog",
+      "title": "Sonic the Hedgehog",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 4",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-sonic-2",
+      "title": "Sonic 2",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 4",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-streets-of-rage-2",
+      "title": "Streets of Rage 2",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 4",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-golden-axe",
+      "title": "Golden Axe",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 4",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-super-mario-world",
+      "title": "Super Mario World",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 4",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-super-mario-kart",
+      "title": "Super Mario Kart",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 4",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-f-zero",
+      "title": "F-Zero",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 4",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-star-fox",
+      "title": "Star Fox",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 4",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-donkey-kong-country",
+      "title": "Donkey Kong Country",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 4",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-chrono-trigger",
+      "title": "Chrono Trigger",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 4",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-secret-of-mana",
+      "title": "Secret of Mana",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 4",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-super-metroid",
+      "title": "Super Metroid",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 4",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-zelda-a-link-to-the-past",
+      "title": "Zelda: A Link to the Past",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 4",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-street-fighter-ii-snes",
+      "title": "Street Fighter II (SNES)",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 4",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-mortal-kombat-snes-genesis",
+      "title": "Mortal Kombat (SNES/Genesis)",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 4",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-nba-jam",
+      "title": "NBA Jam",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 4",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-madden-nfl",
+      "title": "Madden NFL",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 4",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-nhl-94",
+      "title": "NHL 94",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 4",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-samurai-shodown-neo-geo",
+      "title": "Samurai Shodown (Neo Geo)",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 4",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-metal-slug",
+      "title": "Metal Slug",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 4",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-super-mario-64",
+      "title": "Super Mario 64",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 5",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-mario-kart-64",
+      "title": "Mario Kart 64",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 5",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-goldeneye-007",
+      "title": "GoldenEye 007",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 5",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-zelda-ocarina-of-time",
+      "title": "Zelda: Ocarina of Time",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 5",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-perfect-dark",
+      "title": "Perfect Dark",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 5",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-final-fantasy-vii",
+      "title": "Final Fantasy VII",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 5",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-metal-gear-solid",
+      "title": "Metal Gear Solid",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 5",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-gran-turismo",
+      "title": "Gran Turismo",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 5",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-crash-bandicoot",
+      "title": "Crash Bandicoot",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 5",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-spyro",
+      "title": "Spyro",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 5",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-tekken-3",
+      "title": "Tekken 3",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 5",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-ridge-racer",
+      "title": "Ridge Racer",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 5",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-wipeout",
+      "title": "Wipeout",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 5",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-virtua-fighter-2",
+      "title": "Virtua Fighter 2",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 5",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-nights-into-dreams",
+      "title": "Nights into Dreams",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 5",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-panzer-dragoon",
+      "title": "Panzer Dragoon",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 5",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-mario-party",
+      "title": "Mario Party",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 5",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-pok-mon-stadium",
+      "title": "Pokémon Stadium",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 5",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-banjo-kazooie",
+      "title": "Banjo-Kazooie",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 5",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-halo",
+      "title": "Halo",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 6",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-halo-2",
+      "title": "Halo 2",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 6",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-grand-theft-auto-iii-taymingovyy",
+      "title": "Grand Theft Auto III (тайминговый)",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 6",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-gran-turismo-3",
+      "title": "Gran Turismo 3",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 6",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-metal-gear-solid-2",
+      "title": "Metal Gear Solid 2",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 6",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-final-fantasy-x",
+      "title": "Final Fantasy X",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 6",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-kingdom-hearts",
+      "title": "Kingdom Hearts",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 6",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-devil-may-cry",
+      "title": "Devil May Cry",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 6",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-resident-evil-4-gamecube",
+      "title": "Resident Evil 4 (GameCube)",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 6",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-metroid-prime",
+      "title": "Metroid Prime",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 6",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-zelda-wind-waker",
+      "title": "Zelda: Wind Waker",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 6",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-super-smash-bros-melee",
+      "title": "Super Smash Bros. Melee",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 6",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-pikmin",
+      "title": "Pikmin",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 6",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-animal-crossing",
+      "title": "Animal Crossing",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 6",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-shenmue",
+      "title": "Shenmue",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 6",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-sonic-adventure",
+      "title": "Sonic Adventure",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 6",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-jet-set-radio",
+      "title": "Jet Set Radio",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 6",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-phantasy-star-online",
+      "title": "Phantasy Star Online",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 6",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-dead-or-alive-3",
+      "title": "Dead or Alive 3",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 6",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-project-gotham-racing",
+      "title": "Project Gotham Racing",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 6",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-halo-3",
+      "title": "Halo 3",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-gears-of-war",
+      "title": "Gears of War",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-forza-motorsport",
+      "title": "Forza Motorsport",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-fable-ii",
+      "title": "Fable II",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-uncharted",
+      "title": "Uncharted",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-uncharted-2",
+      "title": "Uncharted 2",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-the-last-of-us",
+      "title": "The Last of Us",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-god-of-war-iii",
+      "title": "God of War III",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-killzone-2",
+      "title": "Killzone 2",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-littlebigplanet",
+      "title": "LittleBigPlanet",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-infamous",
+      "title": "inFamous",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-gran-turismo-5",
+      "title": "Gran Turismo 5",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-wii-sports",
+      "title": "Wii Sports",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-wii-fit",
+      "title": "Wii Fit",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-mario-galaxy",
+      "title": "Mario Galaxy",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-zelda-twilight-princess",
+      "title": "Zelda: Twilight Princess",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-super-smash-bros-brawl",
+      "title": "Super Smash Bros. Brawl",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-metroid-prime-3",
+      "title": "Metroid Prime 3",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-xenoblade-chronicles",
+      "title": "Xenoblade Chronicles",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-monster-hunter-tri",
+      "title": "Monster Hunter Tri",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколение 7",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-zelda-breath-of-the-wild",
+      "title": "Zelda: Breath of the Wild",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 8–9",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-super-mario-odyssey",
+      "title": "Super Mario Odyssey",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 8–9",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-animal-crossing-new-horizons",
+      "title": "Animal Crossing: New Horizons",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 8–9",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-splatoon-2",
+      "title": "Splatoon 2",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 8–9",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-mario-kart-8-deluxe",
+      "title": "Mario Kart 8 Deluxe",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 8–9",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-super-smash-bros-ultimate",
+      "title": "Super Smash Bros. Ultimate",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 8–9",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-pok-mon-sword-shield",
+      "title": "Pokémon Sword/Shield",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 8–9",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-spider-man",
+      "title": "Spider-Man",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 8–9",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-god-of-war-2018",
+      "title": "God of War (2018)",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 8–9",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-horizon-zero-dawn",
+      "title": "Horizon Zero Dawn",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 8–9",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-ghost-of-tsushima",
+      "title": "Ghost of Tsushima",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 8–9",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-the-last-of-us-part-ii",
+      "title": "The Last of Us Part II",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 8–9",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-halo-infinite",
+      "title": "Halo Infinite",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 8–9",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-forza-horizon-5",
+      "title": "Forza Horizon 5",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 8–9",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-starfield",
+      "title": "Starfield",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 8–9",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-demon-s-souls-remeyk",
+      "title": "Demon's Souls (ремейк)",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 8–9",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-ratchet-clank-rift-apart",
+      "title": "Ratchet & Clank: Rift Apart",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 8–9",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-returnal",
+      "title": "Returnal",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 8–9",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-zelda-tears-of-the-kingdom",
+      "title": "Zelda: Tears of the Kingdom",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 8–9",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-astro-bot",
+      "title": "Astro Bot",
+      "category": "Эксклюзивы и систем-селлеры",
+      "group": "Поколения 8–9",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-nintendo",
+      "title": "Nintendo",
+      "category": "Компании и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "verified",
+      "what": "Гибридная консоль: домашняя и портативная одновременно.",
+      "who": "3 марта 2017, Nintendo, $299,99.",
+      "hook": "Она объединила два рынка, которые двадцать лет считались разными, — и к осени 2026 года разошлась тиражом 157,2 млн, обогнав почти всё, кроме PS2.",
+      "why": "Итог трилеммы: Switch не стала выбирать между мощностью и ценой, а заново определила, чем может быть консоль. Гибридный формат объединил домашние и портативные игры и принёс рекордные продажи.",
+      "links": [
+        "Tegra X1",
+        "Switch 2",
+        "гибрид."
+      ],
+      "sources": [
+        {
+          "text": "Nintendo IR, данные на 30.09.2026",
+          "kind": "primary"
+        },
+        {
+          "text": "Gematsu",
+          "kind": "secondary"
+        }
+      ],
+      "words": 63
+    },
+    {
+      "id": "cn-sony-interactive-entertainment",
+      "title": "Sony Interactive Entertainment",
+      "category": "Компании и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-microsoft-gaming",
+      "title": "Microsoft Gaming",
+      "category": "Компании и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-sega",
+      "title": "Sega",
+      "category": "Компании и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-atari",
+      "title": "Atari",
+      "category": "Компании и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-mattel",
+      "title": "Mattel",
+      "category": "Компании и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-coleco",
+      "title": "Coleco",
+      "category": "Компании и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-magnavox",
+      "title": "Magnavox",
+      "category": "Компании и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-nec",
+      "title": "NEC",
+      "category": "Компании и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-snk",
+      "title": "SNK",
+      "category": "Компании и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-hudson-soft",
+      "title": "Hudson Soft",
+      "category": "Компании и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-bandai",
+      "title": "Bandai",
+      "category": "Компании и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-namco",
+      "title": "Namco",
+      "category": "Компании и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-konami",
+      "title": "Konami",
+      "category": "Компании и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-capcom",
+      "title": "Capcom",
+      "category": "Компании и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-square",
+      "title": "Square",
+      "category": "Компании и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-enix",
+      "title": "Enix",
+      "category": "Компании и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-electronic-arts",
+      "title": "Electronic Arts",
+      "category": "Компании и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-activision",
+      "title": "Activision",
+      "category": "Компании и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-ubisoft",
+      "title": "Ubisoft",
+      "category": "Компании и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-take-two",
+      "title": "Take-Two",
+      "category": "Компании и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-valve",
+      "title": "Valve",
+      "category": "Компании и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-epic-games",
+      "title": "Epic Games",
+      "category": "Компании и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-krafton",
+      "title": "Krafton",
+      "category": "Компании и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-mihoyo",
+      "title": "miHoYo",
+      "category": "Компании и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-google",
+      "title": "Google",
+      "category": "Компании и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-amazon",
+      "title": "Amazon",
+      "category": "Компании и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-ouya-inc",
+      "title": "Ouya Inc",
+      "category": "Компании и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-analogue",
+      "title": "Analogue",
+      "category": "Компании и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-hyperkin",
+      "title": "Hyperkin",
+      "category": "Компании и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-ralf-ber",
+      "title": "Ральф Бер",
+      "category": "Компании и люди",
+      "group": "Люди",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-nolan-bushnell",
+      "title": "Нолан Бушнелл",
+      "category": "Компании и люди",
+      "group": "Люди",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-hirosi-yamauti",
+      "title": "Хироси Ямаути",
+      "category": "Компании и люди",
+      "group": "Люди",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-sigeru-miyamoto",
+      "title": "Сигэру Миямото",
+      "category": "Компании и люди",
+      "group": "Люди",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-gumpey-ekoi",
+      "title": "Гумпэй Ёкои",
+      "category": "Компании и люди",
+      "group": "Люди",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-ken-kutaragi",
+      "title": "Кэн Кутараги",
+      "category": "Компании и люди",
+      "group": "Люди",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-keydzi-inatani",
+      "title": "Кэйдзи Инатани",
+      "category": "Компании и люди",
+      "group": "Люди",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-satoru-ivata",
+      "title": "Сатору Ивата",
+      "category": "Компании и люди",
+      "group": "Люди",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-tacumi-kimura",
+      "title": "Тацуми Кимура",
+      "category": "Компании и люди",
+      "group": "Люди",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-masayuki-ueda",
+      "title": "Масаюки Уэда",
+      "category": "Компании и люди",
+      "group": "Люди",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-piter-mur",
+      "title": "Питер Мур",
+      "category": "Компании и люди",
+      "group": "Люди",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-fil-harrison",
+      "title": "Фил Харрисон",
+      "category": "Компании и люди",
+      "group": "Люди",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-don-mettrik",
+      "title": "Дон Мэттрик",
+      "category": "Компании и люди",
+      "group": "Люди",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-robbi-bah",
+      "title": "Робби Бах",
+      "category": "Компании и люди",
+      "group": "Люди",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-fil-spenser",
+      "title": "Фил Спенсер",
+      "category": "Компании и люди",
+      "group": "Люди",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-dzhim-rayan",
+      "title": "Джим Райан",
+      "category": "Компании и люди",
+      "group": "Люди",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-dug-bouzer",
+      "title": "Дуг Боузер",
+      "category": "Компании и люди",
+      "group": "Люди",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-hirosi-macuda",
+      "title": "Хироси Мацуда",
+      "category": "Компании и люди",
+      "group": "Люди",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-esiaki-kodzima",
+      "title": "Ёсиаки Кодзима",
+      "category": "Компании и люди",
+      "group": "Люди",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-maykl-kacuragi",
+      "title": "Майкл Кацураги",
+      "category": "Компании и люди",
+      "group": "Люди",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-virtual-boy-2",
+      "title": "Virtual Boy",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-atari-jaguar-2",
+      "title": "Atari Jaguar",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-atari-5200-2",
+      "title": "Atari 5200",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-3do-2",
+      "title": "3DO",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-sega-32x-2",
+      "title": "Sega 32X",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-sega-cd-2",
+      "title": "Sega CD",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-dreamcast-2",
+      "title": "Dreamcast",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-wii-u-2",
+      "title": "Wii U",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-ps-vita-2",
+      "title": "PS Vita",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-ouya-2",
+      "title": "Ouya",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-stadia",
+      "title": "Stadia",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-phantom",
+      "title": "Phantom",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-nuon-2",
+      "title": "NUON",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-gizmondo",
+      "title": "Gizmondo",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-n-gage-2",
+      "title": "N-Gage",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-hyperscan-2",
+      "title": "HyperScan",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-zeebo-2",
+      "title": "Zeebo",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-game-com-2",
+      "title": "Game.com",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-casio-loopy-2",
+      "title": "Casio Loopy",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-playdia",
+      "title": "Playdia",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-pippin",
+      "title": "Pippin",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-cd-i-2",
+      "title": "CD-i",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-amiga-cd32-2",
+      "title": "Amiga CD32",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-laseractive-2",
+      "title": "LaserActive",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-fm-towns-marty-2",
+      "title": "FM Towns Marty",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-onlive",
+      "title": "OnLive",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-gamestick-2",
+      "title": "GameStick",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-steam-machine-2015-2",
+      "title": "Steam Machine (2015)",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-concord-kak-platformennyy-urok",
+      "title": "Concord (как платформенный урок)",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "cn-xbox-one-start-s-kinect",
+      "title": "Xbox One (старт с Kinect)",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    }
+  ]
+}

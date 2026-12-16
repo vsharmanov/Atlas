@@ -1,0 +1,4394 @@
+{
+  "game": "os",
+  "title": "Диспетчер",
+  "version": 1,
+  "total": 523,
+  "filled": 10,
+  "cards": [
+    {
+      "id": "os-gm-naa-i-o",
+      "title": "GM-NAA I/O",
+      "category": "Операционные системы",
+      "group": "Мейнфреймы",
+      "priority": "P0",
+      "status": "verified",
+      "what": "Первая операционная система: резидентный монитор для IBM 704.",
+      "who": "1956, General Motors Research и North American Aviation.",
+      "hook": "Она умела только одно — по управляющей карте переходить к следующей задаче, — и этого хватило, чтобы считаться ОС.",
+      "why": "Начало ОС с минимумом ресурсов: единственный сервис — «следующая задача». ОС появляется не как удобство, а как очередь заданий.",
+      "links": [
+        "IBM 704",
+        "пакетная обработка",
+        "JCL."
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «GM-NAA I/O»",
+          "kind": "primary"
+        },
+        {
+          "text": "Computer History Museum, таймлайн 1956",
+          "kind": "secondary"
+        }
+      ],
+      "words": 54
+    },
+    {
+      "id": "os-fms",
+      "title": "FMS",
+      "category": "Операционные системы",
+      "group": "Мейнфреймы",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-ibsys",
+      "title": "IBSYS",
+      "category": "Операционные системы",
+      "group": "Мейнфреймы",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-exec-i",
+      "title": "EXEC I",
+      "category": "Операционные системы",
+      "group": "Мейнфреймы",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-exec-ii",
+      "title": "EXEC II",
+      "category": "Операционные системы",
+      "group": "Мейнфреймы",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-exec-8",
+      "title": "EXEC 8",
+      "category": "Операционные системы",
+      "group": "Мейнфреймы",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-scope",
+      "title": "SCOPE",
+      "category": "Операционные системы",
+      "group": "Мейнфреймы",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-kronos",
+      "title": "KRONOS",
+      "category": "Операционные системы",
+      "group": "Мейнфреймы",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-nos",
+      "title": "NOS",
+      "category": "Операционные системы",
+      "group": "Мейнфреймы",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-nos-be",
+      "title": "NOS/BE",
+      "category": "Операционные системы",
+      "group": "Мейнфреймы",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-cos",
+      "title": "COS",
+      "category": "Операционные системы",
+      "group": "Мейнфреймы",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-ctss",
+      "title": "CTSS",
+      "category": "Операционные системы",
+      "group": "Мейнфреймы",
+      "priority": "P0",
+      "status": "verified",
+      "what": "Первая ОС с разделением времени общего назначения.",
+      "who": "Демонстрация — ноябрь 1961, MIT, на IBM 709; сервис — с 1963 года.",
+      "hook": "«Compatible» в названии означало, что пакетные и интерактивные задачи работают одновременно — впервые человек и лента могли пользоваться машиной вместе.",
+      "why": "Вводит вытеснение: задачу можно прервать и вернуться к ней. Впервые машина простаивает, ожидая человека.",
+      "links": [
+        "IBM 7090",
+        "Multics",
+        "ITS."
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Compatible Time-Sharing System»",
+          "kind": "primary"
+        },
+        {
+          "text": "MIT, история CTSS",
+          "kind": "secondary"
+        }
+      ],
+      "words": 54
+    },
+    {
+      "id": "os-os-360",
+      "title": "OS/360",
+      "category": "Операционные системы",
+      "group": "Мейнфреймы",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-dos-360",
+      "title": "DOS/360",
+      "category": "Операционные системы",
+      "group": "Мейнфреймы",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-its",
+      "title": "ITS",
+      "category": "Операционные системы",
+      "group": "Мейнфреймы",
+      "priority": "P0",
+      "status": "verified",
+      "what": "ОС лаборатории искусственного интеллекта MIT, намеренно несовместимая с CTSS и Multics.",
+      "who": "1964–1967, MIT, PDP-6, затем PDP-10.",
+      "hook": "В ней **не было защиты памяти**: любой пользователь мог положить машину целиком, и это считалось нормальным — защита казалась роскошью.",
+      "why": "Единое адресное пространство в чистом виде: максимум скорости, ноль гарантий.",
+      "links": [
+        "PDP-10",
+        "MDL",
+        "хакерская культура MIT."
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Incompatible Timesharing System»",
+          "kind": "primary"
+        },
+        {
+          "text": "архивы MIT AI Lab",
+          "kind": "secondary"
+        }
+      ],
+      "words": 46
+    },
+    {
+      "id": "os-bos-360",
+      "title": "BOS/360",
+      "category": "Операционные системы",
+      "group": "Мейнфреймы",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-os-vs1",
+      "title": "OS/VS1",
+      "category": "Операционные системы",
+      "group": "Мейнфреймы",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-os-vs2",
+      "title": "OS/VS2",
+      "category": "Операционные системы",
+      "group": "Мейнфреймы",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-mvs",
+      "title": "MVS",
+      "category": "Операционные системы",
+      "group": "Мейнфреймы",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-mvs-xa",
+      "title": "MVS/XA",
+      "category": "Операционные системы",
+      "group": "Мейнфреймы",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-os-390",
+      "title": "OS/390",
+      "category": "Операционные системы",
+      "group": "Мейнфреймы",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-z-os",
+      "title": "z/OS",
+      "category": "Операционные системы",
+      "group": "Мейнфреймы",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-cp-67",
+      "title": "CP-67",
+      "category": "Операционные системы",
+      "group": "Мейнфреймы",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-cp-cms",
+      "title": "CP/CMS",
+      "category": "Операционные системы",
+      "group": "Мейнфреймы",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-vm-370",
+      "title": "VM/370",
+      "category": "Операционные системы",
+      "group": "Мейнфреймы",
+      "priority": "P0",
+      "status": "verified",
+      "what": "Гипервизор, дающий каждому пользователю полноценную виртуальную машину.",
+      "who": "Анонс — 2 августа 1972, IBM, System/370.",
+      "hook": "Пользователь запускал внутри свой CMS и мог перезагружать «свой компьютер», не трогая чужие, — идея, которая вернулась только в 2000-х.",
+      "why": "Одна система может запускать другие как гостей, но гости потребляют общие ресурсы.",
+      "links": [
+        "CP-67",
+        "CMS",
+        "z/VM."
+      ],
+      "sources": [
+        {
+          "text": "IBM, история VM/370",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia «VM (operating system)»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 46
+    },
+    {
+      "id": "os-vm-sp",
+      "title": "VM/SP",
+      "category": "Операционные системы",
+      "group": "Мейнфреймы",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-vm-xa",
+      "title": "VM/XA",
+      "category": "Операционные системы",
+      "group": "Мейнфреймы",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-vm-esa",
+      "title": "VM/ESA",
+      "category": "Операционные системы",
+      "group": "Мейнфреймы",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-z-vm",
+      "title": "z/VM",
+      "category": "Операционные системы",
+      "group": "Мейнфреймы",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-tss-360",
+      "title": "TSS/360",
+      "category": "Операционные системы",
+      "group": "Мейнфреймы",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-mts",
+      "title": "MTS",
+      "category": "Операционные системы",
+      "group": "Мейнфреймы",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-music-sp",
+      "title": "MUSIC/SP",
+      "category": "Операционные системы",
+      "group": "Мейнфреймы",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-gcos",
+      "title": "GCOS",
+      "category": "Операционные системы",
+      "group": "Мейнфреймы",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-gcos-7",
+      "title": "GCOS 7",
+      "category": "Операционные системы",
+      "group": "Мейнфреймы",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-gcos-8",
+      "title": "GCOS 8",
+      "category": "Операционные системы",
+      "group": "Мейнфреймы",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-multics",
+      "title": "Multics",
+      "category": "Операционные системы",
+      "group": "Мейнфреймы",
+      "priority": "P0",
+      "status": "verified",
+      "what": "Многопользовательская ОС с сегментно-страничной памятью и кольцами защиты.",
+      "who": "Проект с 1964, рабочая версия — 1969, GE-645, затем Honeywell 6180.",
+      "hook": "Восемь колец защиты и иерархическая файловая система появились здесь — а известность систему получила как «та, из-за которой придумали Unix».",
+      "why": "Главный источник изоляции: даёт защиту от паники, но каждое обращение к памяти идёт через MMU и стоит скорости.",
+      "links": [
+        "Unix",
+        "кольца защиты",
+        "сегментация."
+      ],
+      "sources": [
+        {
+          "text": "multicians.org, история Multics",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia «Multics»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 57
+    },
+    {
+      "id": "os-os-400-i",
+      "title": "OS/400 (i)",
+      "category": "Операционные системы",
+      "group": "Мейнфреймы",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-vse-esa",
+      "title": "VSE/ESA",
+      "category": "Операционные системы",
+      "group": "Мейнфреймы",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-unix-v1",
+      "title": "Unix V1",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-v6",
+      "title": "V6",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-v7",
+      "title": "V7",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-bsd",
+      "title": "BSD",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-4-2bsd",
+      "title": "4.2BSD",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-4-3bsd",
+      "title": "4.3BSD",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-386bsd",
+      "title": "386BSD",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-freebsd",
+      "title": "FreeBSD",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-netbsd",
+      "title": "NetBSD",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-openbsd",
+      "title": "OpenBSD",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-dragonfly-bsd",
+      "title": "DragonFly BSD",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-sunos",
+      "title": "SunOS",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-solaris",
+      "title": "Solaris",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-illumos",
+      "title": "illumos",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-openindiana",
+      "title": "OpenIndiana",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-irix",
+      "title": "IRIX",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-hp-ux",
+      "title": "HP-UX",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-aix",
+      "title": "AIX",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-ultrix",
+      "title": "Ultrix",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-tru64",
+      "title": "Tru64",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-osf-1",
+      "title": "OSF/1",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-xenix",
+      "title": "Xenix",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-coherent",
+      "title": "Coherent",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-minix",
+      "title": "Minix",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-linux-1-0",
+      "title": "Linux 1.0",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-slackware",
+      "title": "Slackware",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-debian",
+      "title": "Debian",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-red-hat",
+      "title": "Red Hat",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-fedora",
+      "title": "Fedora",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-suse",
+      "title": "SUSE",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-ubuntu",
+      "title": "Ubuntu",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-arch",
+      "title": "Arch",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-gentoo",
+      "title": "Gentoo",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-alpine",
+      "title": "Alpine",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-android",
+      "title": "Android",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-chromeos",
+      "title": "ChromeOS",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-plan-9",
+      "title": "Plan 9",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-inferno",
+      "title": "Inferno",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-qnx",
+      "title": "QNX",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-nextstep",
+      "title": "NeXTSTEP",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-openstep",
+      "title": "OPENSTEP",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-macos",
+      "title": "macOS",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-darwin",
+      "title": "Darwin",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-ios",
+      "title": "iOS",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-tvos",
+      "title": "tvOS",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-cp-m",
+      "title": "CP/M",
+      "category": "Операционные системы",
+      "group": "Микро и ПК",
+      "priority": "P0",
+      "status": "verified",
+      "what": "ОС для 8-битных микрокомпьютеров, разделённая на CCP, BDOS и BIOS.",
+      "who": "1974, Digital Research, Гэри Килдолл.",
+      "hook": "Именно BIOS — тонкий слой под ОС — позволил одной и той же системе работать на десятках несовместимых машин.",
+      "why": "Тонкий слой абстракции делает систему переносимой: одно написанное решение удешевляет все будущие платформы.",
+      "links": [
+        "MS-DOS",
+        "S-100",
+        "8080/Z80."
+      ],
+      "sources": [
+        {
+          "text": "Computer History Museum, исходники CP/M",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia «CP/M»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 47
+    },
+    {
+      "id": "os-mp-m",
+      "title": "MP/M",
+      "category": "Операционные системы",
+      "group": "Микро и ПК",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-cp-m-86",
+      "title": "CP/M-86",
+      "category": "Операционные системы",
+      "group": "Микро и ПК",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-concurrent-cp-m",
+      "title": "Concurrent CP/M",
+      "category": "Операционные системы",
+      "group": "Микро и ПК",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-ms-dos-1-0",
+      "title": "MS-DOS 1.0",
+      "category": "Операционные системы",
+      "group": "Микро и ПК",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-3-3",
+      "title": "3.3",
+      "category": "Операционные системы",
+      "group": "Микро и ПК",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-5-0",
+      "title": "5.0",
+      "category": "Операционные системы",
+      "group": "Микро и ПК",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-6-22",
+      "title": "6.22",
+      "category": "Операционные системы",
+      "group": "Микро и ПК",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-pc-dos",
+      "title": "PC DOS",
+      "category": "Операционные системы",
+      "group": "Микро и ПК",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-dr-dos",
+      "title": "DR-DOS",
+      "category": "Операционные системы",
+      "group": "Микро и ПК",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-freedos",
+      "title": "FreeDOS",
+      "category": "Операционные системы",
+      "group": "Микро и ПК",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-apple-dos-3-3",
+      "title": "Apple DOS 3.3",
+      "category": "Операционные системы",
+      "group": "Микро и ПК",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-prodos",
+      "title": "ProDOS",
+      "category": "Операционные системы",
+      "group": "Микро и ПК",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-gs-os",
+      "title": "GS/OS",
+      "category": "Операционные системы",
+      "group": "Микро и ПК",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-system-1",
+      "title": "System 1",
+      "category": "Операционные системы",
+      "group": "Микро и ПК",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-system-7",
+      "title": "System 7",
+      "category": "Операционные системы",
+      "group": "Микро и ПК",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-mac-os-8",
+      "title": "Mac OS 8",
+      "category": "Операционные системы",
+      "group": "Микро и ПК",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-mac-os-9",
+      "title": "Mac OS 9",
+      "category": "Операционные системы",
+      "group": "Микро и ПК",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-amigaos-1-x",
+      "title": "AmigaOS 1.x",
+      "category": "Операционные системы",
+      "group": "Микро и ПК",
+      "priority": "P0",
+      "status": "estimate",
+      "what": "ОС домашнего компьютера с вытесняющей многозадачностью.",
+      "who": "1985, Commodore, Amiga 1000.",
+      "hook": "Ядро Exec занимало около 13 КБ — меньше, чем сегодняшняя иконка, — и при этом переключало задачи с приоритетами.",
+      "why": "Показывает достижимую компактность: 13 КБ на полноценную многозадачность.",
+      "links": [
+        "Exec",
+        "Intuition",
+        "Agnus/Denise/Paula."
+      ],
+      "sources": [
+        {
+          "text": "AmigaOS, официальная история",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia «Exec (Amiga)»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 37
+    },
+    {
+      "id": "os-2-x",
+      "title": "2.x",
+      "category": "Операционные системы",
+      "group": "Микро и ПК",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-3-x",
+      "title": "3.x",
+      "category": "Операционные системы",
+      "group": "Микро и ПК",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-4-1",
+      "title": "4.1",
+      "category": "Операционные системы",
+      "group": "Микро и ПК",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-atari-tos",
+      "title": "Atari TOS",
+      "category": "Операционные системы",
+      "group": "Микро и ПК",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-risc-os",
+      "title": "RISC OS",
+      "category": "Операционные системы",
+      "group": "Микро и ПК",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-geos",
+      "title": "GEOS",
+      "category": "Операционные системы",
+      "group": "Микро и ПК",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-windows-1-0",
+      "title": "Windows 1.0",
+      "category": "Операционные системы",
+      "group": "Микро и ПК",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-2-0",
+      "title": "2.0",
+      "category": "Операционные системы",
+      "group": "Микро и ПК",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-3-0",
+      "title": "3.0",
+      "category": "Операционные системы",
+      "group": "Микро и ПК",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-3-11",
+      "title": "3.11",
+      "category": "Операционные системы",
+      "group": "Микро и ПК",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-95",
+      "title": "95",
+      "category": "Операционные системы",
+      "group": "Микро и ПК",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-98",
+      "title": "98",
+      "category": "Операционные системы",
+      "group": "Микро и ПК",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-me",
+      "title": "ME",
+      "category": "Операционные системы",
+      "group": "Микро и ПК",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-nt-3-51",
+      "title": "NT 3.51",
+      "category": "Операционные системы",
+      "group": "Микро и ПК",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-nt-4-0",
+      "title": "NT 4.0",
+      "category": "Операционные системы",
+      "group": "Микро и ПК",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-windows-2000",
+      "title": "Windows 2000",
+      "category": "Операционные системы",
+      "group": "Микро и ПК",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "os-windows-xp",
+      "title": "Windows XP",
+      "category": "Операционные системы",
+      "group": "Windows и серверные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-vista",
+      "title": "Vista",
+      "category": "Операционные системы",
+      "group": "Windows и серверные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-7",
+      "title": "7",
+      "category": "Операционные системы",
+      "group": "Windows и серверные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-8",
+      "title": "8",
+      "category": "Операционные системы",
+      "group": "Windows и серверные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-10",
+      "title": "10",
+      "category": "Операционные системы",
+      "group": "Windows и серверные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-11",
+      "title": "11",
+      "category": "Операционные системы",
+      "group": "Windows и серверные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-windows-server-2003",
+      "title": "Windows Server 2003",
+      "category": "Операционные системы",
+      "group": "Windows и серверные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-2008",
+      "title": "2008",
+      "category": "Операционные системы",
+      "group": "Windows и серверные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-2012",
+      "title": "2012",
+      "category": "Операционные системы",
+      "group": "Windows и серверные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-2016",
+      "title": "2016",
+      "category": "Операционные системы",
+      "group": "Windows и серверные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-2019",
+      "title": "2019",
+      "category": "Операционные системы",
+      "group": "Windows и серверные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-2022",
+      "title": "2022",
+      "category": "Операционные системы",
+      "group": "Windows и серверные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-os-2-1-x",
+      "title": "OS/2 1.x",
+      "category": "Операционные системы",
+      "group": "Windows и серверные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-os-2-warp",
+      "title": "OS/2 Warp",
+      "category": "Операционные системы",
+      "group": "Windows и серверные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-beos",
+      "title": "BeOS",
+      "category": "Операционные системы",
+      "group": "Windows и серверные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-symbian",
+      "title": "Symbian",
+      "category": "Операционные системы",
+      "group": "Мобильные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-epoc",
+      "title": "EPOC",
+      "category": "Операционные системы",
+      "group": "Мобильные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-palm-os",
+      "title": "Palm OS",
+      "category": "Операционные системы",
+      "group": "Мобильные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-garnet-os",
+      "title": "Garnet OS",
+      "category": "Операционные системы",
+      "group": "Мобильные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-windows-ce",
+      "title": "Windows CE",
+      "category": "Операционные системы",
+      "group": "Мобильные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-pocket-pc",
+      "title": "Pocket PC",
+      "category": "Операционные системы",
+      "group": "Мобильные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-windows-mobile",
+      "title": "Windows Mobile",
+      "category": "Операционные системы",
+      "group": "Мобильные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-windows-phone-7",
+      "title": "Windows Phone 7",
+      "category": "Операционные системы",
+      "group": "Мобильные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-windows-phone-8",
+      "title": "Windows Phone 8",
+      "category": "Операционные системы",
+      "group": "Мобильные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-blackberry-os",
+      "title": "BlackBerry OS",
+      "category": "Операционные системы",
+      "group": "Мобильные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-blackberry-10",
+      "title": "BlackBerry 10",
+      "category": "Операционные системы",
+      "group": "Мобильные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-maemo",
+      "title": "Maemo",
+      "category": "Операционные системы",
+      "group": "Мобильные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-meego",
+      "title": "MeeGo",
+      "category": "Операционные системы",
+      "group": "Мобильные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-webos",
+      "title": "webOS",
+      "category": "Операционные системы",
+      "group": "Мобильные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-bada",
+      "title": "Bada",
+      "category": "Операционные системы",
+      "group": "Мобильные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-tizen",
+      "title": "Tizen",
+      "category": "Операционные системы",
+      "group": "Мобильные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-firefox-os",
+      "title": "Firefox OS",
+      "category": "Операционные системы",
+      "group": "Мобильные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-ubuntu-touch",
+      "title": "Ubuntu Touch",
+      "category": "Операционные системы",
+      "group": "Мобильные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-sailfish-os",
+      "title": "Sailfish OS",
+      "category": "Операционные системы",
+      "group": "Мобильные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-kaios",
+      "title": "KaiOS",
+      "category": "Операционные системы",
+      "group": "Мобильные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-harmonyos",
+      "title": "HarmonyOS",
+      "category": "Операционные системы",
+      "group": "Мобильные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-harmonyos-next",
+      "title": "HarmonyOS NEXT",
+      "category": "Операционные системы",
+      "group": "Мобильные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-aurora-os",
+      "title": "Aurora OS",
+      "category": "Операционные системы",
+      "group": "Мобильные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-postmarketos",
+      "title": "postmarketOS",
+      "category": "Операционные системы",
+      "group": "Мобильные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-symbian-3",
+      "title": "Symbian^3",
+      "category": "Операционные системы",
+      "group": "Мобильные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-series-40",
+      "title": "Series 40",
+      "category": "Операционные системы",
+      "group": "Мобильные",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "os-mach",
+      "title": "Mach",
+      "category": "Операционные системы",
+      "group": "Research",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-gnu-hurd",
+      "title": "GNU Hurd",
+      "category": "Операционные системы",
+      "group": "Research",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-amoeba",
+      "title": "Amoeba",
+      "category": "Операционные системы",
+      "group": "Research",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-sprite",
+      "title": "Sprite",
+      "category": "Операционные системы",
+      "group": "Research",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-v-system",
+      "title": "V system",
+      "category": "Операционные системы",
+      "group": "Research",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-locus",
+      "title": "Locus",
+      "category": "Операционные системы",
+      "group": "Research",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-chorus",
+      "title": "Chorus",
+      "category": "Операционные системы",
+      "group": "Research",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-spring",
+      "title": "Spring",
+      "category": "Операционные системы",
+      "group": "Research",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-l4",
+      "title": "L4",
+      "category": "Операционные системы",
+      "group": "Research",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-fiasco",
+      "title": "Fiasco",
+      "category": "Операционные системы",
+      "group": "Research",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-sel4",
+      "title": "seL4",
+      "category": "Операционные системы",
+      "group": "Research",
+      "priority": "P2",
+      "status": "verified",
+      "what": "Микроядро с формальным доказательством функциональной корректности.",
+      "who": "Разработка с 2004, публикация — 2009, NICTA/Data61; ARM, x86, RISC-V.",
+      "hook": "Доказано математически, что реализация соответствует спецификации — то есть «паника исключена» здесь не маркетинг, а теорема.",
+      "why": "Паника исключена математически, но каждый новый модуль требует формального доказательства, и сроки разработки растут в разы.",
+      "links": [
+        "L4",
+        "capability",
+        "верификация."
+      ],
+      "sources": [
+        {
+          "text": "sel4.systems",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia «seL4»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 48
+    },
+    {
+      "id": "os-singularity",
+      "title": "Singularity",
+      "category": "Операционные системы",
+      "group": "Research",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-helios",
+      "title": "Helios",
+      "category": "Операционные системы",
+      "group": "Research",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-barrelfish",
+      "title": "Barrelfish",
+      "category": "Операционные системы",
+      "group": "Research",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-eros",
+      "title": "EROS",
+      "category": "Операционные системы",
+      "group": "Research",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-coyotos",
+      "title": "Coyotos",
+      "category": "Операционные системы",
+      "group": "Research",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-keykos",
+      "title": "KeyKOS",
+      "category": "Операционные системы",
+      "group": "Research",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-genode",
+      "title": "Genode",
+      "category": "Операционные системы",
+      "group": "Research",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-helenos",
+      "title": "HelenOS",
+      "category": "Операционные системы",
+      "group": "Research",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-redox",
+      "title": "Redox",
+      "category": "Операционные системы",
+      "group": "Research",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-theseus",
+      "title": "Theseus",
+      "category": "Операционные системы",
+      "group": "Research",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-managarm",
+      "title": "Managarm",
+      "category": "Операционные системы",
+      "group": "Research",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-toaruos",
+      "title": "ToaruOS",
+      "category": "Операционные системы",
+      "group": "Research",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-sortix",
+      "title": "Sortix",
+      "category": "Операционные системы",
+      "group": "Research",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-k42",
+      "title": "K42",
+      "category": "Операционные системы",
+      "group": "Research",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-sawmill",
+      "title": "Sawmill",
+      "category": "Операционные системы",
+      "group": "Research",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-tornado",
+      "title": "Tornado",
+      "category": "Операционные системы",
+      "group": "Research",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-nemesis",
+      "title": "Nemesis",
+      "category": "Операционные системы",
+      "group": "Research",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-scout",
+      "title": "Scout",
+      "category": "Операционные системы",
+      "group": "Research",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-exokernel",
+      "title": "Exokernel",
+      "category": "Операционные системы",
+      "group": "Research",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-templeos",
+      "title": "TempleOS",
+      "category": "Операционные системы",
+      "group": "Hobby и арт",
+      "priority": "P2",
+      "status": "verified",
+      "what": "ОС, написанная одним человеком с нуля, с собственным языком HolyC.",
+      "who": "С 2003 (как J Operating System), имя TempleOS — с 2013, Терри Дэвис, x86-64.",
+      "hook": "Всё работало в ring 0 и в едином адресном пространстве, без пейджинга: любая ошибка приложения роняла всю машину.",
+      "why": "Показывает, что абсолютная скорость неотделима от абсолютной хрупкости: без защиты любая ошибка роняет машину.",
+      "links": [
+        "HolyC",
+        "единое адресное пространство",
+        "ring 0."
+      ],
+      "sources": [
+        {
+          "text": "Архив templeos.org",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia «TempleOS»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 56
+    },
+    {
+      "id": "os-collapse-os",
+      "title": "Collapse OS",
+      "category": "Операционные системы",
+      "group": "Hobby и арт",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-menuetos",
+      "title": "MenuetOS",
+      "category": "Операционные системы",
+      "group": "Hobby и арт",
+      "priority": "P2",
+      "status": "verified",
+      "what": "GUI-ОС, целиком написанная на ассемблере и помещающаяся на дискету.",
+      "who": "MenuetOS — 2000, Вилле Турьянмаа; KolibriOS — форк 2004 года, около 1,44 МБ.",
+      "hook": "Ассемблер здесь не оптимизация, а идеология: система с окнами, файлами и сетью меньше, чем одна фотография.",
+      "why": "Подтверждает, что выбор чистого ассемблера экономит ресурсы, но сильно ограничивает набор доступных готовых компонентов.",
+      "links": [
+        "FASM",
+        "дискета 1",
+        "44 МБ",
+        "KolibriOS."
+      ],
+      "sources": [
+        {
+          "text": "Официальные сайты MenuetOS и KolibriOS",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia",
+          "kind": "secondary"
+        }
+      ],
+      "words": 52
+    },
+    {
+      "id": "os-menuet64",
+      "title": "Menuet64",
+      "category": "Операционные системы",
+      "group": "Hobby и арт",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-kolibrios",
+      "title": "KolibriOS",
+      "category": "Операционные системы",
+      "group": "Hobby и арт",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-serenityos",
+      "title": "SerenityOS",
+      "category": "Операционные системы",
+      "group": "Hobby и арт",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-haiku",
+      "title": "Haiku",
+      "category": "Операционные системы",
+      "group": "Hobby и арт",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-aros",
+      "title": "AROS",
+      "category": "Операционные системы",
+      "group": "Hobby и арт",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-morphos",
+      "title": "MorphOS",
+      "category": "Операционные системы",
+      "group": "Hobby и арт",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-skyos",
+      "title": "SkyOS",
+      "category": "Операционные системы",
+      "group": "Hobby и арт",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-syllable",
+      "title": "Syllable",
+      "category": "Операционные системы",
+      "group": "Hobby и арт",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-syllable-server",
+      "title": "Syllable Server",
+      "category": "Операционные системы",
+      "group": "Hobby и арт",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-reactos",
+      "title": "ReactOS",
+      "category": "Операционные системы",
+      "group": "Hobby и арт",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-atheos",
+      "title": "AtheOS",
+      "category": "Операционные системы",
+      "group": "Hobby и арт",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-visopsys",
+      "title": "Visopsys",
+      "category": "Операционные системы",
+      "group": "Hobby и арт",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-phantom-os",
+      "title": "Phantom OS",
+      "category": "Операционные системы",
+      "group": "Hobby и арт",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-oberon-system",
+      "title": "Oberon System",
+      "category": "Операционные системы",
+      "group": "Hobby и арт",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-linfinity",
+      "title": "Linfinity",
+      "category": "Операционные системы",
+      "group": "Hobby и арт",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-freevms",
+      "title": "FreeVMS",
+      "category": "Операционные системы",
+      "group": "Hobby и арт",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-zeta",
+      "title": "Zeta",
+      "category": "Операционные системы",
+      "group": "Hobby и арт",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-vxworks",
+      "title": "VxWorks",
+      "category": "Операционные системы",
+      "group": "RTOS",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-qnx-neutrino",
+      "title": "QNX Neutrino",
+      "category": "Операционные системы",
+      "group": "RTOS",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-freertos",
+      "title": "FreeRTOS",
+      "category": "Операционные системы",
+      "group": "RTOS",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-zephyr",
+      "title": "Zephyr",
+      "category": "Операционные системы",
+      "group": "RTOS",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-rtems",
+      "title": "RTEMS",
+      "category": "Операционные системы",
+      "group": "RTOS",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-threadx",
+      "title": "ThreadX",
+      "category": "Операционные системы",
+      "group": "RTOS",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-nuttx",
+      "title": "NuttX",
+      "category": "Операционные системы",
+      "group": "RTOS",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-chibios",
+      "title": "ChibiOS",
+      "category": "Операционные системы",
+      "group": "RTOS",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-contiki",
+      "title": "Contiki",
+      "category": "Операционные системы",
+      "group": "RTOS",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-contiki-ng",
+      "title": "Contiki-NG",
+      "category": "Операционные системы",
+      "group": "RTOS",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-tinyos",
+      "title": "TinyOS",
+      "category": "Операционные системы",
+      "group": "RTOS",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-riot",
+      "title": "RIOT",
+      "category": "Операционные системы",
+      "group": "RTOS",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-c-os",
+      "title": "µC/OS",
+      "category": "Операционные системы",
+      "group": "RTOS",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-autosar",
+      "title": "AUTOSAR",
+      "category": "Операционные системы",
+      "group": "RTOS",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-esp-idf",
+      "title": "ESP-IDF",
+      "category": "Операционные системы",
+      "group": "RTOS",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-mbed-os",
+      "title": "Mbed OS",
+      "category": "Операционные системы",
+      "group": "RTOS",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-liteos",
+      "title": "LiteOS",
+      "category": "Операционные системы",
+      "group": "RTOS",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-integrity",
+      "title": "Integrity",
+      "category": "Операционные системы",
+      "group": "RTOS",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-pikeos",
+      "title": "PikeOS",
+      "category": "Операционные системы",
+      "group": "RTOS",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-safertos",
+      "title": "SafeRTOS",
+      "category": "Операционные системы",
+      "group": "RTOS",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-astra-linux",
+      "title": "Astra Linux",
+      "category": "Операционные системы",
+      "group": "Региональные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-alt-linux",
+      "title": "ALT Linux",
+      "category": "Операционные системы",
+      "group": "Региональные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-red-os",
+      "title": "RED OS",
+      "category": "Операционные системы",
+      "group": "Региональные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-rosa-linux",
+      "title": "ROSA Linux",
+      "category": "Операционные системы",
+      "group": "Региональные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-kylin",
+      "title": "Kylin",
+      "category": "Операционные системы",
+      "group": "Региональные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-neokylin",
+      "title": "NeoKylin",
+      "category": "Операционные системы",
+      "group": "Региональные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-openkylin",
+      "title": "OpenKylin",
+      "category": "Операционные системы",
+      "group": "Региональные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-deepin",
+      "title": "Deepin",
+      "category": "Операционные системы",
+      "group": "Региональные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-uos",
+      "title": "UOS",
+      "category": "Операционные системы",
+      "group": "Региональные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-openharmony",
+      "title": "OpenHarmony",
+      "category": "Операционные системы",
+      "group": "Региональные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-red-star-os",
+      "title": "Red Star OS",
+      "category": "Операционные системы",
+      "group": "Региональные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-tron",
+      "title": "TRON",
+      "category": "Операционные системы",
+      "group": "Региональные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-itron",
+      "title": "ITRON",
+      "category": "Операционные системы",
+      "group": "Региональные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-btron",
+      "title": "BTRON",
+      "category": "Операционные системы",
+      "group": "Региональные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-boss-gnu-linux",
+      "title": "BOSS GNU/Linux",
+      "category": "Операционные системы",
+      "group": "Региональные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-bharos",
+      "title": "BharOS",
+      "category": "Операционные системы",
+      "group": "Региональные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-elbrus-os",
+      "title": "Elbrus OS",
+      "category": "Операционные системы",
+      "group": "Региональные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-msvs",
+      "title": "МСВС",
+      "category": "Операционные системы",
+      "group": "Региональные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-avrora",
+      "title": "«Аврора»",
+      "category": "Операционные системы",
+      "group": "Региональные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-openeuler",
+      "title": "OpenEuler",
+      "category": "Операционные системы",
+      "group": "Региональные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-anolis-os",
+      "title": "Anolis OS",
+      "category": "Операционные системы",
+      "group": "Региональные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-loongnix",
+      "title": "Loongnix",
+      "category": "Операционные системы",
+      "group": "Региональные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-ubuntu-kylin",
+      "title": "Ubuntu Kylin",
+      "category": "Операционные системы",
+      "group": "Региональные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-startos",
+      "title": "StartOS",
+      "category": "Операционные системы",
+      "group": "Региональные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-magic-linux",
+      "title": "Magic Linux",
+      "category": "Операционные системы",
+      "group": "Региональные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-ibm-704",
+      "title": "IBM 704",
+      "category": "Архитектуры",
+      "group": "Мейнфрейм",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-7090",
+      "title": "7090",
+      "category": "Архитектуры",
+      "group": "Мейнфрейм",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-system-360",
+      "title": "System/360",
+      "category": "Архитектуры",
+      "group": "Мейнфрейм",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-system-370",
+      "title": "System/370",
+      "category": "Архитектуры",
+      "group": "Мейнфрейм",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-ge-645",
+      "title": "GE-645",
+      "category": "Архитектуры",
+      "group": "Мейнфрейм",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-univac-1107",
+      "title": "UNIVAC 1107",
+      "category": "Архитектуры",
+      "group": "Мейнфрейм",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-cdc-6000",
+      "title": "CDC 6000",
+      "category": "Архитектуры",
+      "group": "Мейнфрейм",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-burroughs-b5000",
+      "title": "Burroughs B5000",
+      "category": "Архитектуры",
+      "group": "Мейнфрейм",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-pdp-1",
+      "title": "PDP-1",
+      "category": "Архитектуры",
+      "group": "Мини",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-pdp-8",
+      "title": "PDP-8",
+      "category": "Архитектуры",
+      "group": "Мини",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-pdp-10",
+      "title": "PDP-10",
+      "category": "Архитектуры",
+      "group": "Мини",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-pdp-11",
+      "title": "PDP-11",
+      "category": "Архитектуры",
+      "group": "Мини",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-vax",
+      "title": "VAX",
+      "category": "Архитектуры",
+      "group": "Мини",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-prime-50",
+      "title": "Prime 50",
+      "category": "Архитектуры",
+      "group": "Мини",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-hp-3000",
+      "title": "HP 3000",
+      "category": "Архитектуры",
+      "group": "Мини",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-dg-nova",
+      "title": "DG Nova",
+      "category": "Архитектуры",
+      "group": "Мини",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-intel-8080",
+      "title": "Intel 8080",
+      "category": "Архитектуры",
+      "group": "Микро",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-8086",
+      "title": "8086",
+      "category": "Архитектуры",
+      "group": "Микро",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-80286",
+      "title": "80286",
+      "category": "Архитектуры",
+      "group": "Микро",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-386",
+      "title": "386",
+      "category": "Архитектуры",
+      "group": "Микро",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-486",
+      "title": "486",
+      "category": "Архитектуры",
+      "group": "Микро",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-pentium",
+      "title": "Pentium",
+      "category": "Архитектуры",
+      "group": "Микро",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-mos-6502",
+      "title": "MOS 6502",
+      "category": "Архитектуры",
+      "group": "Микро",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-z80",
+      "title": "Z80",
+      "category": "Архитектуры",
+      "group": "Микро",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-68000",
+      "title": "68000",
+      "category": "Архитектуры",
+      "group": "Микро",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-68030",
+      "title": "68030",
+      "category": "Архитектуры",
+      "group": "Микро",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-68040",
+      "title": "68040",
+      "category": "Архитектуры",
+      "group": "Микро",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-powerpc",
+      "title": "PowerPC",
+      "category": "Архитектуры",
+      "group": "Микро",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-alpha",
+      "title": "Alpha",
+      "category": "Архитектуры",
+      "group": "Микро",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-sparc",
+      "title": "SPARC",
+      "category": "Архитектуры",
+      "group": "Микро",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-mips",
+      "title": "MIPS",
+      "category": "Архитектуры",
+      "group": "RISC и современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-pa-risc",
+      "title": "PA-RISC",
+      "category": "Архитектуры",
+      "group": "RISC и современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-armv7",
+      "title": "ARMv7",
+      "category": "Архитектуры",
+      "group": "RISC и современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-armv8",
+      "title": "ARMv8",
+      "category": "Архитектуры",
+      "group": "RISC и современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-risc-v",
+      "title": "RISC-V",
+      "category": "Архитектуры",
+      "group": "RISC и современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-itanium",
+      "title": "Itanium",
+      "category": "Архитектуры",
+      "group": "RISC и современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-x86-64",
+      "title": "x86-64",
+      "category": "Архитектуры",
+      "group": "RISC и современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-power",
+      "title": "POWER",
+      "category": "Архитектуры",
+      "group": "RISC и современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-ultrasparc",
+      "title": "UltraSPARC",
+      "category": "Архитектуры",
+      "group": "RISC и современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-cell",
+      "title": "Cell",
+      "category": "Архитектуры",
+      "group": "RISC и современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-tegra",
+      "title": "Tegra",
+      "category": "Архитектуры",
+      "group": "RISC и современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-apple-silicon",
+      "title": "Apple Silicon",
+      "category": "Архитектуры",
+      "group": "RISC и современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-loongarch",
+      "title": "LoongArch",
+      "category": "Архитектуры",
+      "group": "RISC и современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-elbrus",
+      "title": "Elbrus",
+      "category": "Архитектуры",
+      "group": "RISC и современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-snapdragon",
+      "title": "Snapdragon",
+      "category": "Архитектуры",
+      "group": "RISC и современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-lineynaya-adresaciya",
+      "title": "линейная адресация",
+      "category": "Механизмы",
+      "group": "Память",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-overlei",
+      "title": "оверлеи",
+      "category": "Механизмы",
+      "group": "Память",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-svopping",
+      "title": "своппинг",
+      "category": "Механизмы",
+      "group": "Память",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-stranichnaya-pamyat",
+      "title": "страничная память",
+      "category": "Механизмы",
+      "group": "Память",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-segmentaciya",
+      "title": "сегментация",
+      "category": "Механизмы",
+      "group": "Память",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-segmentno-stranichnaya",
+      "title": "сегментно-страничная",
+      "category": "Механизмы",
+      "group": "Память",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-tlb",
+      "title": "TLB",
+      "category": "Механизмы",
+      "group": "Память",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-copy-on-write",
+      "title": "copy-on-write",
+      "category": "Механизмы",
+      "group": "Память",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-demand-paging",
+      "title": "demand paging",
+      "category": "Механизмы",
+      "group": "Память",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-razdelyaemaya-pamyat",
+      "title": "разделяемая память",
+      "category": "Механизмы",
+      "group": "Память",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-numa-pamyat",
+      "title": "NUMA-память",
+      "category": "Механизмы",
+      "group": "Память",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-huge-pages",
+      "title": "huge pages",
+      "category": "Механизмы",
+      "group": "Память",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-memory-ballooning",
+      "title": "memory ballooning",
+      "category": "Механизмы",
+      "group": "Память",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-ksm",
+      "title": "KSM",
+      "category": "Механизмы",
+      "group": "Память",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-oom-killer",
+      "title": "OOM-killer",
+      "category": "Механизмы",
+      "group": "Память",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-kolca-zaschity",
+      "title": "кольца защиты",
+      "category": "Механизмы",
+      "group": "Защита",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-rezhim-supervizora",
+      "title": "режим супервизора",
+      "category": "Механизмы",
+      "group": "Защита",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-capability",
+      "title": "capability",
+      "category": "Механизмы",
+      "group": "Защита",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-acl",
+      "title": "ACL",
+      "category": "Механизмы",
+      "group": "Защита",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-selinux",
+      "title": "SELinux",
+      "category": "Механизмы",
+      "group": "Защита",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-seccomp",
+      "title": "seccomp",
+      "category": "Механизмы",
+      "group": "Защита",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-pesochnica",
+      "title": "песочница",
+      "category": "Механизмы",
+      "group": "Защита",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-aslr",
+      "title": "ASLR",
+      "category": "Механизмы",
+      "group": "Защита",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-dep",
+      "title": "DEP",
+      "category": "Механизмы",
+      "group": "Защита",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-stack-canary",
+      "title": "stack canary",
+      "category": "Механизмы",
+      "group": "Защита",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-cheri",
+      "title": "CHERI",
+      "category": "Механизмы",
+      "group": "Защита",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-verifikaciya-yadra",
+      "title": "верификация ядра",
+      "category": "Механизмы",
+      "group": "Защита",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-fat",
+      "title": "FAT",
+      "category": "Механизмы",
+      "group": "Файлы и хранилище",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-ntfs",
+      "title": "NTFS",
+      "category": "Механизмы",
+      "group": "Файлы и хранилище",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-ext2",
+      "title": "ext2",
+      "category": "Механизмы",
+      "group": "Файлы и хранилище",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-ext4",
+      "title": "ext4",
+      "category": "Механизмы",
+      "group": "Файлы и хранилище",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-xfs",
+      "title": "XFS",
+      "category": "Механизмы",
+      "group": "Файлы и хранилище",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-zfs",
+      "title": "ZFS",
+      "category": "Механизмы",
+      "group": "Файлы и хранилище",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-btrfs",
+      "title": "Btrfs",
+      "category": "Механизмы",
+      "group": "Файлы и хранилище",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-hfs",
+      "title": "HFS+",
+      "category": "Механизмы",
+      "group": "Файлы и хранилище",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-apfs",
+      "title": "APFS",
+      "category": "Механизмы",
+      "group": "Файлы и хранилище",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-bfs",
+      "title": "BFS",
+      "category": "Механизмы",
+      "group": "Файлы и хранилище",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-9p",
+      "title": "9P",
+      "category": "Механизмы",
+      "group": "Файлы и хранилище",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-vfs",
+      "title": "VFS",
+      "category": "Механизмы",
+      "group": "Файлы и хранилище",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-pipes",
+      "title": "pipes",
+      "category": "Механизмы",
+      "group": "Связь",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-sokety",
+      "title": "сокеты",
+      "category": "Механизмы",
+      "group": "Связь",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-rpc",
+      "title": "RPC",
+      "category": "Механизмы",
+      "group": "Связь",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-soobscheniya",
+      "title": "сообщения",
+      "category": "Механизмы",
+      "group": "Связь",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-razdelyaemaya-pamyat-ipc",
+      "title": "разделяемая память IPC",
+      "category": "Механизмы",
+      "group": "Связь",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-signaly",
+      "title": "сигналы",
+      "category": "Механизмы",
+      "group": "Связь",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-semafory",
+      "title": "семафоры",
+      "category": "Механизмы",
+      "group": "Связь",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-myuteksy",
+      "title": "мьютексы",
+      "category": "Механизмы",
+      "group": "Связь",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-ocheredi-soobscheniy",
+      "title": "очереди сообщений",
+      "category": "Механизмы",
+      "group": "Связь",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-d-bus",
+      "title": "D-Bus",
+      "category": "Механизмы",
+      "group": "Связь",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-com-corba",
+      "title": "COM/CORBA",
+      "category": "Механизмы",
+      "group": "Связь",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-grpc",
+      "title": "gRPC",
+      "category": "Механизмы",
+      "group": "Связь",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-gipervizor-tipa-1",
+      "title": "гипервизор типа 1",
+      "category": "Механизмы",
+      "group": "Виртуализация",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-tipa-2",
+      "title": "типа 2",
+      "category": "Механизмы",
+      "group": "Виртуализация",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-paravirtualizaciya",
+      "title": "паравиртуализация",
+      "category": "Механизмы",
+      "group": "Виртуализация",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-apparatnaya-virtualizaciya",
+      "title": "аппаратная виртуализация",
+      "category": "Механизмы",
+      "group": "Виртуализация",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-konteynery",
+      "title": "контейнеры",
+      "category": "Механизмы",
+      "group": "Виртуализация",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-namespaces",
+      "title": "namespaces",
+      "category": "Механизмы",
+      "group": "Виртуализация",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-cgroups",
+      "title": "cgroups",
+      "category": "Механизмы",
+      "group": "Виртуализация",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-live-migration",
+      "title": "live migration",
+      "category": "Механизмы",
+      "group": "Виртуализация",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-snapshot",
+      "title": "snapshot",
+      "category": "Механизмы",
+      "group": "Виртуализация",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-mikrovm",
+      "title": "микроVM",
+      "category": "Механизмы",
+      "group": "Виртуализация",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-unikernel",
+      "title": "unikernel",
+      "category": "Механизмы",
+      "group": "Виртуализация",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-wasm-rantaym",
+      "title": "WASM-рантайм",
+      "category": "Механизмы",
+      "group": "Виртуализация",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-komandnaya-stroka",
+      "title": "командная строка",
+      "category": "Механизмы",
+      "group": "Интерфейс",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-tui",
+      "title": "TUI",
+      "category": "Механизмы",
+      "group": "Интерфейс",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-gui",
+      "title": "GUI",
+      "category": "Механизмы",
+      "group": "Интерфейс",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-okonnyy-menedzher",
+      "title": "оконный менеджер",
+      "category": "Механизмы",
+      "group": "Интерфейс",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-kompozitor",
+      "title": "композитор",
+      "category": "Механизмы",
+      "group": "Интерфейс",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-drag-and-drop",
+      "title": "drag-and-drop",
+      "category": "Механизмы",
+      "group": "Интерфейс",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-uvedomleniya",
+      "title": "уведомления",
+      "category": "Механизмы",
+      "group": "Интерфейс",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-golosovoy-vvod",
+      "title": "голосовой ввод",
+      "category": "Механизмы",
+      "group": "Интерфейс",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-touch-zhesty",
+      "title": "touch-жесты",
+      "category": "Механизмы",
+      "group": "Интерфейс",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-accessibility-api",
+      "title": "accessibility API",
+      "category": "Механизмы",
+      "group": "Интерфейс",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-remote-desktop",
+      "title": "remote desktop",
+      "category": "Механизмы",
+      "group": "Интерфейс",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-web-ui",
+      "title": "web-UI",
+      "category": "Механизмы",
+      "group": "Интерфейс",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-posix",
+      "title": "POSIX",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-system-v-abi",
+      "title": "System V ABI",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-elf",
+      "title": "ELF",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-fhs",
+      "title": "FHS",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-lsb",
+      "title": "LSB",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-ansi-c",
+      "title": "ANSI C",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-iso-c",
+      "title": "ISO C",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-unicode",
+      "title": "Unicode",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-ascii",
+      "title": "ASCII",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-ebcdic",
+      "title": "EBCDIC",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-utf-8",
+      "title": "UTF-8",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-ieee-754",
+      "title": "IEEE 754",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-pci",
+      "title": "PCI",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-usb",
+      "title": "USB",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-sata",
+      "title": "SATA",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-nvme",
+      "title": "NVMe",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-uefi",
+      "title": "UEFI",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-bios",
+      "title": "BIOS",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-acpi",
+      "title": "ACPI",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-apm",
+      "title": "APM",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-pnp",
+      "title": "PnP",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-vesa",
+      "title": "VESA",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-vga",
+      "title": "VGA",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-hdmi",
+      "title": "HDMI",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-displayport",
+      "title": "DisplayPort",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-ethernet",
+      "title": "Ethernet",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-tcp-ip",
+      "title": "TCP/IP",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-ipv4",
+      "title": "IPv4",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-ipv6",
+      "title": "IPv6",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-dns",
+      "title": "DNS",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-http",
+      "title": "HTTP",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-smtp",
+      "title": "SMTP",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-ftp",
+      "title": "FTP",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-ssh",
+      "title": "SSH",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-tls",
+      "title": "TLS",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-ldap",
+      "title": "LDAP",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-kerberos",
+      "title": "Kerberos",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-nfs",
+      "title": "NFS",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-smb",
+      "title": "SMB",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-x11",
+      "title": "X11",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-wayland",
+      "title": "Wayland",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-opengl",
+      "title": "OpenGL",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-vulkan",
+      "title": "Vulkan",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-posix-threads",
+      "title": "POSIX Threads",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-c-groups",
+      "title": "C groups",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-systemd",
+      "title": "systemd",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-oci",
+      "title": "OCI",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-wasi",
+      "title": "WASI",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-ecma-262",
+      "title": "ECMA-262",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-iso-8601",
+      "title": "ISO 8601",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-fred-bruks",
+      "title": "Фред Брукс",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-fernando-korbato",
+      "title": "Фернандо Корбато",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-edsger-deykstra",
+      "title": "Эдсгер Дейкстра",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-per-brinch-hansen",
+      "title": "Пер Бринч Хансен",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-ken-tompson",
+      "title": "Кен Томпсон",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-dennis-ritchi",
+      "title": "Деннис Ритчи",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-brayan-kernigan",
+      "title": "Брайан Керниган",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-rob-payk",
+      "title": "Роб Пайк",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-linus-torvalds",
+      "title": "Линус Торвальдс",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-endryu-tanenbaum",
+      "title": "Эндрю Таненбаум",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-richard-stollman",
+      "title": "Ричард Столлман",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-teo-de-raadt",
+      "title": "Тео де Раадт",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-deyv-katler",
+      "title": "Дэйв Катлер",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-gordon-bell",
+      "title": "Гордон Белл",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-moris-uilks",
+      "title": "Морис Уилкс",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-dzhon-makkarti",
+      "title": "Джон Маккарти",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-alan-key",
+      "title": "Алан Кэй",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-barbara-liskov",
+      "title": "Барбара Лисков",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-batler-lempson",
+      "title": "Батлер Лэмпсон",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-chak-teker",
+      "title": "Чак Тэкер",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-robert-metkalf",
+      "title": "Роберт Меткалф",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-dug-engelbart",
+      "title": "Дуг Энгельбарт",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-adel-goldberg",
+      "title": "Адель Голдберг",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-devid-patterson",
+      "title": "Дэвид Паттерсон",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-dzhon-hennessi",
+      "title": "Джон Хеннесси",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-tim-berners-li",
+      "title": "Тим Бернерс-Ли",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-bill-dzhoy",
+      "title": "Билл Джой",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-mark-vayzer",
+      "title": "Марк Вайзер",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-skott-maknili",
+      "title": "Скотт Макнили",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-dzhon-geydzh",
+      "title": "Джон Гейдж",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-endi-behtolshaym",
+      "title": "Энди Бехтольшайм",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-keydzi-kavahara",
+      "title": "Кэйдзи Кавахара",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-stiv-dzhobs",
+      "title": "Стив Джобс",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-stiv-voznyak",
+      "title": "Стив Возняк",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-bill-geyts",
+      "title": "Билл Гейтс",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-pol-allen",
+      "title": "Пол Аллен",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-geri-kildoll",
+      "title": "Гэри Килдолл",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-ted-nelson",
+      "title": "Тед Нельсон",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-duglas-makilroy",
+      "title": "Дуглас Макилрой",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-alan-tyuring",
+      "title": "Алан Тьюринг",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-dzhon-fon-neyman",
+      "title": "Джон фон Нейман",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-greys-hopper",
+      "title": "Грейс Хоппер",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-dzhim-gettis",
+      "title": "Джим Геттис",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-dzhon-osterhut",
+      "title": "Джон Остерхут",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-larri-uoll",
+      "title": "Ларри Уолл",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-gvido-van-rossum",
+      "title": "Гвидо ван Россум",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-dzheyms-gosling",
+      "title": "Джеймс Гослинг",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-anders-heylsberg",
+      "title": "Андерс Хейлсберг",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-brendan-ayk",
+      "title": "Брендан Айк",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-rass-koks",
+      "title": "Расс Кокс",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-pol-makkaski",
+      "title": "Пол Маккаски",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-dzhordan-habbard",
+      "title": "Джордан Хаббард",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-mett-dillon",
+      "title": "Мэтт Диллон",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-hans-rayzer",
+      "title": "Ханс Райзер",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-kris-lattner",
+      "title": "Крис Латтнер",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-brayan-kantrell",
+      "title": "Брайан Кантрелл",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-dzhonatan-shapiro",
+      "title": "Джонатан Шапиро",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-bill-mogridzh",
+      "title": "Билл Могридж",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-les-varda",
+      "title": "Лес Варда",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-seymur-krey",
+      "title": "Сеймур Крэй",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-dzhin-amdal",
+      "title": "Джин Амдал",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-martin-richards",
+      "title": "Мартин Ричардс",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-niklaus-virt",
+      "title": "Никлаус Вирт",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-dennis-ellison",
+      "title": "Деннис Эллисон",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-tss-360-2",
+      "title": "TSS/360",
+      "category": "Легендарные сбои",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-os-360-sryv-srokov",
+      "title": "OS/360 (срыв сроков)",
+      "category": "Легендарные сбои",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-multics-kommercheskiy-proval",
+      "title": "Multics (коммерческий провал)",
+      "category": "Легендарные сбои",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-ariane-5",
+      "title": "Ariane 5",
+      "category": "Легендарные сбои",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-therac-25",
+      "title": "Therac-25",
+      "category": "Легендарные сбои",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-cherv-morrisa",
+      "title": "червь Морриса",
+      "category": "Легендарные сбои",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-y2k",
+      "title": "Y2K",
+      "category": "Легендарные сбои",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-cih",
+      "title": "CIH",
+      "category": "Легендарные сбои",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-iloveyou",
+      "title": "ILOVEYOU",
+      "category": "Легендарные сбои",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-code-red",
+      "title": "Code Red",
+      "category": "Легендарные сбои",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-sql-slammer",
+      "title": "SQL Slammer",
+      "category": "Легендарные сбои",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-blaster",
+      "title": "Blaster",
+      "category": "Легендарные сбои",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-sasser",
+      "title": "Sasser",
+      "category": "Легендарные сбои",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-conficker",
+      "title": "Conficker",
+      "category": "Легендарные сбои",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-stuxnet",
+      "title": "Stuxnet",
+      "category": "Легендарные сбои",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-heartbleed",
+      "title": "Heartbleed",
+      "category": "Легендарные сбои",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-shellshock",
+      "title": "Shellshock",
+      "category": "Легендарные сбои",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-wannacry",
+      "title": "WannaCry",
+      "category": "Легендарные сбои",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-notpetya",
+      "title": "NotPetya",
+      "category": "Легендарные сбои",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-meltdown-spectre",
+      "title": "Meltdown/Spectre",
+      "category": "Легендарные сбои",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-log4shell",
+      "title": "Log4Shell",
+      "category": "Легендарные сбои",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-crowdstrike-2024",
+      "title": "CrowdStrike 2024",
+      "category": "Легендарные сбои",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-knight-capital",
+      "title": "Knight Capital",
+      "category": "Легендарные сбои",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-stadia",
+      "title": "Stadia",
+      "category": "Легендарные сбои",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-windows-phone",
+      "title": "Windows Phone",
+      "category": "Легендарные сбои",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-symbian-poterya-rynka",
+      "title": "Symbian (потеря рынка)",
+      "category": "Легендарные сбои",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-palm-webos",
+      "title": "Palm webOS",
+      "category": "Легендарные сбои",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-blackberry-10-2",
+      "title": "BlackBerry 10",
+      "category": "Легендарные сбои",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-maemo-meego",
+      "title": "Maemo/MeeGo",
+      "category": "Легендарные сбои",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-firefox-os-2",
+      "title": "Firefox OS",
+      "category": "Легендарные сбои",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-ubuntu-touch-2",
+      "title": "Ubuntu Touch",
+      "category": "Легендарные сбои",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-bada-2",
+      "title": "Bada",
+      "category": "Легендарные сбои",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-tizen-smartfony",
+      "title": "Tizen (смартфоны)",
+      "category": "Легендарные сбои",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-harmonyos-pervaya-versiya",
+      "title": "HarmonyOS (первая версия)",
+      "category": "Легендарные сбои",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "os-aurora-os-vnedrenie",
+      "title": "Aurora OS (внедрение)",
+      "category": "Легендарные сбои",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    }
+  ]
+}

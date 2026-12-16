@@ -1,0 +1,2925 @@
+{
+  "game": "sec",
+  "title": "Эксплойт",
+  "version": 1,
+  "total": 339,
+  "filled": 10,
+  "cards": [
+    {
+      "id": "sec-perepolnenie-bufera",
+      "title": "переполнение буфера",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-oshibka-v-obrabotke-vvoda",
+      "title": "ошибка в обработке ввода",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-inekciya-komand",
+      "title": "инъекция команд",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-sql-inekciya",
+      "title": "SQL-инъекция",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-mezhsaytovyy-skripting",
+      "title": "межсайтовый скриптинг",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-poddelka-zaprosa",
+      "title": "подделка запроса",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-nebezopasnaya-deserializaciya",
+      "title": "небезопасная десериализация",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-obhod-puti",
+      "title": "обход пути",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-gonka-sostoyaniy",
+      "title": "гонка состояний",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-celochislennoe-perepolnenie",
+      "title": "целочисленное переполнение",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-nulevoy-ukazatel",
+      "title": "нулевой указатель",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-utechka-pamyati",
+      "title": "утечка памяти",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-nekorrektnaya-proverka-prav",
+      "title": "некорректная проверка прав",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-povyshenie-privilegiy",
+      "title": "повышение привилегий",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-slaboe-hranenie-paroley",
+      "title": "слабое хранение паролей",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-povtornoe-ispolzovanie-parolya",
+      "title": "повторное использование пароля",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-otsutstvie-ogranicheniya-popytok",
+      "title": "отсутствие ограничения попыток",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-predskazuemyy-token",
+      "title": "предсказуемый токен",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-nebezopasnyy-kriptoalgoritm",
+      "title": "небезопасный криптоалгоритм",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-slabyy-generator-sluchaynyh-chisel",
+      "title": "слабый генератор случайных чисел",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-ustarevshaya-biblioteka",
+      "title": "устаревшая библиотека",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-nebezopasnye-zavisimosti",
+      "title": "небезопасные зависимости",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-podmena-paketa",
+      "title": "подмена пакета",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-taypskvotting",
+      "title": "тайпсквоттинг",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-fishing",
+      "title": "фишинг",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-socialnaya-inzheneriya",
+      "title": "социальная инженерия",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-vredonosnoe-vlozhenie",
+      "title": "вредоносное вложение",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-poddelnyy-sayt",
+      "title": "поддельный сайт",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-perehvat-sessii",
+      "title": "перехват сессии",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-fiksaciya-sessii",
+      "title": "фиксация сессии",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-csrf",
+      "title": "CSRF",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-klikdzheking",
+      "title": "кликджекинг",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-open-redirect",
+      "title": "open redirect",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-ssrf",
+      "title": "SSRF",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-xxe",
+      "title": "XXE",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-nebezopasnyy-cors",
+      "title": "небезопасный CORS",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-utechka-cherez-logi",
+      "title": "утечка через логи",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-otkrytyy-baket",
+      "title": "открытый бакет",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-otkrytaya-baza",
+      "title": "открытая база",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-defoltnyy-parol",
+      "title": "дефолтный пароль",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-otkrytyy-port",
+      "title": "открытый порт",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-otsutstvie-shifrovaniya",
+      "title": "отсутствие шифрования",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-slabyy-tls",
+      "title": "слабый TLS",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-nebezopasnyy-wi-fi",
+      "title": "небезопасный Wi-Fi",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-poddelnaya-tochka-dostupa",
+      "title": "поддельная точка доступа",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-ataka-na-dns",
+      "title": "атака на DNS",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-otravlenie-kesha",
+      "title": "отравление кэша",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-podmena-sertifikata",
+      "title": "подмена сертификата",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-uyazvimost-v-proshivke",
+      "title": "уязвимость в прошивке",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-ataka-na-cepochku-postavok",
+      "title": "атака на цепочку поставок",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-komprometaciya-sborki",
+      "title": "компрометация сборки",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-vredonosnoe-obnovlenie",
+      "title": "вредоносное обновление",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-insayder",
+      "title": "инсайдер",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-uvolennyy-sotrudnik",
+      "title": "уволенный сотрудник",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-izbytochnye-prava",
+      "title": "избыточные права",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-otsutstvie-segmentacii",
+      "title": "отсутствие сегментации",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-bokovoe-peremeschenie",
+      "title": "боковое перемещение",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-shifrovalschik",
+      "title": "шифровальщик",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-krazha-bekapov",
+      "title": "кража бэкапов",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-otsutstvie-plana-vosstanovleniya",
+      "title": "отсутствие плана восстановления",
+      "category": "Классы уязвимостей",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-parol",
+      "title": "пароль",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "verified",
+      "what": "Первый массовый способ подтвердить, что ты — это ты.",
+      "who": "Практика с 1960-х; в многопользовательских системах — с CTSS (1961).",
+      "hook": "В CTSS пароли хранились в открытом виде в одном файле, и однажды их случайно напечатали в приветственном сообщении всем пользователям.",
+      "why": "Пароль — первая и самая массовая преграда доступа: дёшево и удобно, но надёжность полностью зависит от человека. История CTSS показывает, как цена простоты проявляется в утечках.",
+      "links": [
+        "хеширование",
+        "2FA",
+        "менеджер паролей."
+      ],
+      "sources": [
+        {
+          "text": "MIT, история CTSS",
+          "kind": "primary"
+        },
+        {
+          "text": "NIST SP 800-63",
+          "kind": "secondary"
+        }
+      ],
+      "words": 65
+    },
+    {
+      "id": "sec-politika-paroley",
+      "title": "политика паролей",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-menedzher-paroley",
+      "title": "менеджер паролей",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-dvuhfaktornaya-autentifikaciya",
+      "title": "двухфакторная аутентификация",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-apparatnyy-klyuch",
+      "title": "аппаратный ключ",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-odnorazovyy-kod",
+      "title": "одноразовый код",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-passkeys",
+      "title": "passkeys",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "verified",
+      "what": "Беспарольный вход с помощью криптографического ключа на устройстве.",
+      "who": "FIDO2 — 2018, WebAuthn — 2019, W3C и FIDO Alliance.",
+      "hook": "Пароль никуда не передаётся: устройство доказывает владение ключом, поэтому украсть «пароль» физически нечего.",
+      "why": "Passkeys сохраняют привычную дверь входа, но делают кражу секрета бессмысленной: пароль никуда не передаётся. Это радикально снижает риск фишинга и утечек.",
+      "links": [
+        "2FA",
+        "биометрия",
+        "фишинг."
+      ],
+      "sources": [
+        {
+          "text": "W3C WebAuthn",
+          "kind": "primary"
+        },
+        {
+          "text": "FIDO Alliance, спецификации",
+          "kind": "secondary"
+        }
+      ],
+      "words": 52
+    },
+    {
+      "id": "sec-biometriya",
+      "title": "биометрия",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-sso",
+      "title": "SSO",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-oauth",
+      "title": "OAuth",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-openid-connect",
+      "title": "OpenID Connect",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-saml",
+      "title": "SAML",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-rbac",
+      "title": "RBAC",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-abac",
+      "title": "ABAC",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-naimenshie-privilegii",
+      "title": "наименьшие привилегии",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-razdelenie-obyazannostey",
+      "title": "разделение обязанностей",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-audit-dostupa",
+      "title": "аудит доступа",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-zhurnalirovanie",
+      "title": "журналирование",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-siem",
+      "title": "SIEM",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-korrelyaciya-sobytiy",
+      "title": "корреляция событий",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-edr",
+      "title": "EDR",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-antivirus",
+      "title": "антивирус",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-pesochnica",
+      "title": "песочница",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-segmentaciya-seti",
+      "title": "сегментация сети",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-mezhsetevoy-ekran",
+      "title": "межсетевой экран",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "verified",
+      "what": "Устройство или программа, фильтрующая трафик по правилам.",
+      "who": "Конец 1980-х; массово — с 1990-х (пакетные фильтры, затем stateful).",
+      "hook": "Первые файрволы были про простую идею: «внутри доверяем, снаружи нет», — и именно это предположение потом оказалось главной уязвимостью.",
+      "why": "Первый периметр защиты: файрвол отделяет внешний трафик от внутреннего, но не защищает от угроз внутри сети. Это ограничение позже привело к модели Zero Trust.",
+      "links": [
+        "DMZ",
+        "zero trust",
+        "сегментация."
+      ],
+      "sources": [
+        {
+          "text": "NIST SP 800-41",
+          "kind": "primary"
+        },
+        {
+          "text": "IEEE, публикации 1990-х",
+          "kind": "secondary"
+        }
+      ],
+      "words": 60
+    },
+    {
+      "id": "sec-vlan",
+      "title": "VLAN",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-mikrosegmentaciya",
+      "title": "микросегментация",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-dmz",
+      "title": "DMZ",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-vpn",
+      "title": "VPN",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-zero-trust",
+      "title": "zero trust",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "verified",
+      "what": "Модель, в которой ни одному запросу не доверяют по умолчанию — даже изнутри сети.",
+      "who": "Термин популяризирован в 2010-х; формализация — NIST SP 800-207 (2020).",
+      "hook": "Она отменяет главный принцип первых файрволов — «внутри безопасно» — и заменяет его проверкой каждого запроса.",
+      "why": "Zero Trust меняет модель доверия: периметр исчезает, проверяется каждый запрос, а стоимость обработки растёт. Тем самым закрывается слабое место первых файрволов — предположение, что внутри сети безопасно.",
+      "links": [
+        "mTLS",
+        "RBAC",
+        "микросегментация."
+      ],
+      "sources": [
+        {
+          "text": "NIST SP 800-207",
+          "kind": "primary"
+        },
+        {
+          "text": "публикации Forrester",
+          "kind": "secondary"
+        }
+      ],
+      "words": 67
+    },
+    {
+      "id": "sec-mtls",
+      "title": "mTLS",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-shifrovanie-diska",
+      "title": "шифрование диска",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-shifrovanie-v-tranzite",
+      "title": "шифрование в транзите",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-upravlenie-klyuchami",
+      "title": "управление ключами",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-hsm",
+      "title": "HSM",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-kms",
+      "title": "KMS",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-rezervnoe-kopirovanie",
+      "title": "резервное копирование",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-3-2-1",
+      "title": "3-2-1",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-oflayn-kopiya",
+      "title": "офлайн-копия",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-proverka-vosstanovleniya",
+      "title": "проверка восстановления",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-plan-reagirovaniya",
+      "title": "план реагирования",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-uchebnye-trevogi",
+      "title": "учебные тревоги",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-patch-menedzhment",
+      "title": "патч-менеджмент",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-inventarizaciya-aktivov",
+      "title": "инвентаризация активов",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-skanirovanie-uyazvimostey",
+      "title": "сканирование уязвимостей",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-pentest",
+      "title": "пентест",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-bug-bounty",
+      "title": "bug bounty",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "verified",
+      "what": "Программа выплат внешним исследователям за найденные уязвимости.",
+      "who": "Первые программы — 1990-е (NetBSD, Mozilla), массовыми стали в 2010-х.",
+      "hook": "Компании платят не за атаку, а за отказ от неё: цена находки ниже цены инцидента, и это делает оборону экономически выгодной.",
+      "why": "Bug bounty показывает, что обнаружение можно сделать экономически выгодным: цена находки ниже цены инцидента. Программы встраивают внешних исследователей в оборону, поощряя раскрытие уязвимостей.",
+      "links": [
+        "disclosure",
+        "CVSS",
+        "пентест."
+      ],
+      "sources": [
+        {
+          "text": "NIST, материалы по vulnerability disclosure",
+          "kind": "primary"
+        },
+        {
+          "text": "HackerOne, отчёты",
+          "kind": "secondary"
+        }
+      ],
+      "words": 61
+    },
+    {
+      "id": "sec-code-review",
+      "title": "code review",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-sast",
+      "title": "SAST",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-dast",
+      "title": "DAST",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-sca",
+      "title": "SCA",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-podpis-artefaktov",
+      "title": "подпись артефактов",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-sbom",
+      "title": "SBOM",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-vosproizvodimye-sborki",
+      "title": "воспроизводимые сборки",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-izolirovannaya-sreda",
+      "title": "изолированная среда",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-rate-limiting",
+      "title": "rate limiting",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-waf",
+      "title": "WAF",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-kapcha",
+      "title": "капча",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-validaciya-vvoda",
+      "title": "валидация ввода",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-parametrizovannye-zaprosy",
+      "title": "параметризованные запросы",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-ekranirovanie",
+      "title": "экранирование",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-csp",
+      "title": "CSP",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-httponly",
+      "title": "HttpOnly",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-samesite",
+      "title": "SameSite",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-hsts",
+      "title": "HSTS",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-proverka-sertifikatov",
+      "title": "проверка сертификатов",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-pinning",
+      "title": "pinning",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-rotaciya-sekretov",
+      "title": "ротация секретов",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-vault",
+      "title": "vault",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-dlp",
+      "title": "DLP",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-klassifikaciya-dannyh",
+      "title": "классификация данных",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-minimizaciya-dannyh",
+      "title": "минимизация данных",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-pravo-na-udalenie",
+      "title": "право на удаление",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-uvedomlenie-ob-utechke",
+      "title": "уведомление об утечке",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-obuchenie-sotrudnikov",
+      "title": "обучение сотрудников",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-fishing-simulyaciya",
+      "title": "фишинг-симуляция",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-storozhevye-akkaunty",
+      "title": "сторожевые аккаунты",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-honeypot",
+      "title": "honeypot",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-threat-modeling",
+      "title": "threat modeling",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-stride",
+      "title": "STRIDE",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-tablica-riskov",
+      "title": "таблица рисков",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-kpi-bezopasnosti",
+      "title": "KPI безопасности",
+      "category": "Меры защиты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-des",
+      "title": "DES",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-3des",
+      "title": "3DES",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-aes",
+      "title": "AES",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-rsa",
+      "title": "RSA",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-diffie-hellman",
+      "title": "Diffie–Hellman",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "verified",
+      "what": "Схема, где ключ шифрования можно публиковать, а секретным остаётся только второй ключ.",
+      "who": "1976, Уитфилд Диффи и Мартин Хеллман; RSA — 1977, Ривест, Шамир, Адлеман.",
+      "hook": "До этого обе стороны должны были заранее договориться о секрете — то есть сначала встретиться; новый метод впервые позволил безопасно общаться незнакомцам.",
+      "why": "Метод сделал возможным шифрование канала между незнакомцами и защиту транзакций — ценой дополнительных вычислений. Это одна из основ современного защищённого интернета.",
+      "links": [
+        "TLS",
+        "сертификаты",
+        "RSA."
+      ],
+      "sources": [
+        {
+          "text": "Diffie, Hellman, 1976",
+          "kind": "primary"
+        },
+        {
+          "text": "RSA, 1977",
+          "kind": "secondary"
+        },
+        {
+          "text": "NIST",
+          "kind": "secondary"
+        }
+      ],
+      "words": 67
+    },
+    {
+      "id": "sec-ecc",
+      "title": "ECC",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-sha-1",
+      "title": "SHA-1",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-sha-2",
+      "title": "SHA-2",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-sha-3",
+      "title": "SHA-3",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-hmac",
+      "title": "HMAC",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-pbkdf2",
+      "title": "PBKDF2",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-bcrypt",
+      "title": "bcrypt",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-scrypt",
+      "title": "scrypt",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-argon2",
+      "title": "Argon2",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-tls-1-0",
+      "title": "TLS 1.0",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "verified",
+      "what": "Протокол шифрования веб-трафика.",
+      "who": "SSL — 1995, Netscape; TLS 1.0 — 1999; TLS 1.3 — 2018.",
+      "hook": "Первые версии SSL содержали ошибки, которые годами не считались критичными, — и именно поэтому протокол переписывали трижды.",
+      "why": "SSL/TLS — основа защиты транзакций: без шифрования канала онлайн-торговля невозможна, но за защиту платят задержкой и стоимостью. Три переписывания протокола показывают цену обнаруженных со временем ошибок.",
+      "links": [
+        "сертификаты",
+        "HTTPS",
+        "Let's Encrypt."
+      ],
+      "sources": [
+        {
+          "text": "RFC 8446",
+          "kind": "primary"
+        },
+        {
+          "text": "IETF, история TLS",
+          "kind": "secondary"
+        }
+      ],
+      "words": 58
+    },
+    {
+      "id": "sec-tls-1-2",
+      "title": "TLS 1.2",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-tls-1-3",
+      "title": "TLS 1.3",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-ssl-3-0",
+      "title": "SSL 3.0",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-ipsec",
+      "title": "IPsec",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-ssh",
+      "title": "SSH",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-pgp",
+      "title": "PGP",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-s-mime",
+      "title": "S/MIME",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-x-509",
+      "title": "X.509",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-ocsp",
+      "title": "OCSP",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-ct-certificate-transparency",
+      "title": "CT (Certificate Transparency)",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-owasp-top-10",
+      "title": "OWASP Top 10",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-cwe",
+      "title": "CWE",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-cvss",
+      "title": "CVSS",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-cve",
+      "title": "CVE",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-nist-sp-800-53",
+      "title": "NIST SP 800-53",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-iso-27001",
+      "title": "ISO 27001",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-pci-dss",
+      "title": "PCI DSS",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-gdpr",
+      "title": "GDPR",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-hipaa",
+      "title": "HIPAA",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-soc-2",
+      "title": "SOC 2",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-fido2",
+      "title": "FIDO2",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-webauthn",
+      "title": "WebAuthn",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-saml-2-0",
+      "title": "SAML 2.0",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-oauth-2-1",
+      "title": "OAuth 2.1",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-cherv-morrisa-1988",
+      "title": "червь Морриса (1988)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "verified",
+      "what": "Первый массовый сетевой инцидент и организация, созданная для реакции на такие события.",
+      "who": "2 ноября 1988; CERT/CC основан в 1988 при Университете Карнеги — Меллона.",
+      "hook": "Инцидент показал, что защита — это не продукт, а процесс: реагировать пришлось вручную, по телефону, потому что общего канала оповещения не существовало.",
+      "why": "Инцидент показал, что защита — это процесс, а не продукт: важной метрикой становится время до оповещения. С него началось формирование практик обнаружения и реагирования (CERT/CC).",
+      "links": [
+        "координация",
+        "уязвимости",
+        "патчи."
+      ],
+      "sources": [
+        {
+          "text": "CERT/CC, отчёт 1988",
+          "kind": "primary"
+        },
+        {
+          "text": "судебные документы",
+          "kind": "secondary"
+        }
+      ],
+      "words": 71
+    },
+    {
+      "id": "sec-michelangelo-1992",
+      "title": "Michelangelo (1992)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-iloveyou-2000",
+      "title": "ILOVEYOU (2000)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-code-red-2001",
+      "title": "Code Red (2001)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-nimda-2001",
+      "title": "Nimda (2001)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-sql-slammer-2003",
+      "title": "SQL Slammer (2003)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-blaster-2003",
+      "title": "Blaster (2003)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-sasser-2004",
+      "title": "Sasser (2004)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-utechka-tjx-2007",
+      "title": "утечка TJX (2007)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-conficker-2008",
+      "title": "Conficker (2008)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-stuxnet-2010",
+      "title": "Stuxnet (2010)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-sony-pictures-2014",
+      "title": "Sony Pictures (2014)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-heartbleed-2014",
+      "title": "Heartbleed (2014)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "verified",
+      "what": "Уязвимость в популярной криптобиблиотеке, из-за которой серверы отдавали куски своей памяти.",
+      "who": "Обнаружена в 2014 (OpenSSL), затронула значительную часть интернета.",
+      "hook": "Ошибка была в проверке длины ответа — то есть в одной строке, которую никто не проверял годами, а исправление потребовало массовой смены сертификатов.",
+      "why": "Heartbleed наглядно показала цену общей зависимости: ошибка в одной библиотеке затрагивает тысячи систем. История стала доводом в пользу аудита и управления патчами.",
+      "links": [
+        "OpenSSL",
+        "supply chain",
+        "патч-менеджмент."
+      ],
+      "sources": [
+        {
+          "text": "NVD, CVE-2014-0160",
+          "kind": "primary"
+        },
+        {
+          "text": "публичные отчёты 2014",
+          "kind": "secondary"
+        }
+      ],
+      "words": 64
+    },
+    {
+      "id": "sec-target-2013",
+      "title": "Target (2013)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-opm-2015",
+      "title": "OPM (2015)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-ashley-madison-2015",
+      "title": "Ashley Madison (2015)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-mirai-2016",
+      "title": "Mirai (2016)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-wannacry-2017",
+      "title": "WannaCry (2017)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "estimate",
+      "what": "Массовая атака шифровальщика, остановившая больницы и компании в 2017 году.",
+      "who": "Май 2017; уязвимость в протоколе общего доступа Windows.",
+      "hook": "Патч для закрытой уязвимости существовал за два месяца до атаки — но множество систем не были обновлены.",
+      "why": "Главный урок: патч существовал, но его не применяли, и именно это определило масштаб бедствия. Так в повестку вошёл «долг обновлений» — отложенные патчи как накопленный риск.",
+      "links": [
+        "бэкапы",
+        "патч-менеджмент",
+        "изоляция."
+      ],
+      "sources": [
+        {
+          "text": "NVD, CVE-2017-0144",
+          "kind": "primary"
+        },
+        {
+          "text": "отчёты CERT",
+          "kind": "secondary"
+        }
+      ],
+      "words": 61
+    },
+    {
+      "id": "sec-notpetya-2017",
+      "title": "NotPetya (2017)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-equifax-2017",
+      "title": "Equifax (2017)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-marriott-2018",
+      "title": "Marriott (2018)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-capital-one-2019",
+      "title": "Capital One (2019)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-colonial-pipeline-2021",
+      "title": "Colonial Pipeline (2021)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-kaseya-2021",
+      "title": "Kaseya (2021)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-log4shell-2021",
+      "title": "Log4Shell (2021)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-solarwinds-2020",
+      "title": "SolarWinds (2020)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-moveit-2023",
+      "title": "MOVEit (2023)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-change-healthcare-2024",
+      "title": "Change Healthcare (2024)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-crowdstrike-2024",
+      "title": "CrowdStrike (2024)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-utechka-twitter-2022",
+      "title": "утечка Twitter (2022)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-uber-2016",
+      "title": "Uber (2016)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-yahoo-2013",
+      "title": "Yahoo (2013)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-adobe-2013",
+      "title": "Adobe (2013)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-ebay-2014",
+      "title": "eBay (2014)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-home-depot-2014",
+      "title": "Home Depot (2014)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-anthem-2015",
+      "title": "Anthem (2015)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-adult-friend-finder-2016",
+      "title": "Adult Friend Finder (2016)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-friendfinder-2016",
+      "title": "FriendFinder (2016)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-river-city-media-2017",
+      "title": "River City Media (2017)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-deep-root-analytics-2017",
+      "title": "Deep Root Analytics (2017)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-accenture-2017",
+      "title": "Accenture (2017)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-deloitte-2017",
+      "title": "Deloitte (2017)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-uber-2017",
+      "title": "Uber (2017)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-facebook-cambridge-analytica-2018",
+      "title": "Facebook Cambridge Analytica (2018)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-singhealth-2018",
+      "title": "SingHealth (2018)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-british-airways-2018",
+      "title": "British Airways (2018)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-cathay-pacific-2018",
+      "title": "Cathay Pacific (2018)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-quest-diagnostics-2019",
+      "title": "Quest Diagnostics (2019)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-first-american-2019",
+      "title": "First American (2019)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-desjardins-2019",
+      "title": "Desjardins (2019)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-zoom-2020",
+      "title": "Zoom (2020)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-microsoft-exchange-2021",
+      "title": "Microsoft Exchange (2021)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-nvidia-2022",
+      "title": "Nvidia (2022)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-lastpass-2022",
+      "title": "LastPass (2022)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-okta-2022",
+      "title": "Okta (2022)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-23andme-2023",
+      "title": "23andMe (2023)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-mgm-2023",
+      "title": "MGM (2023)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-cl0p-2023",
+      "title": "Cl0p (2023)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-snowflake-2024",
+      "title": "Snowflake (2024)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-robert-morris",
+      "title": "Роберт Моррис",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-klifford-stoll",
+      "title": "Клиффорд Столл",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-yudzhin-spafford",
+      "title": "Юджин Спаффорд",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-den-farmer",
+      "title": "Дэн Фармер",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-uiets-venema",
+      "title": "Уиетс Венема",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-keti-hafner",
+      "title": "Кэти Хафнер",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-bryus-shnayer",
+      "title": "Брюс Шнайер",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-ross-anderson",
+      "title": "Росс Андерсон",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-miksi-kon",
+      "title": "Микси Кон",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-tecuo-kavahara",
+      "title": "Тэцуо Кавахара",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-markus-hatchins",
+      "title": "Маркус Хатчинс",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-kevin-mitnik-kak-istoricheskiy-fakt",
+      "title": "Кевин Митник (как исторический факт)",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-dzhon-dreyper",
+      "title": "Джон Дрейпер",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-adrian-lamo",
+      "title": "Адриан Ламо",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-barnabi-dzhek",
+      "title": "Барнаби Джек",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-helvar-flake",
+      "title": "Хэлвар Флаке",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-uindl",
+      "title": "Уиндл",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-arian-evans",
+      "title": "Ариан Эванс",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-troy-hant",
+      "title": "Трой Хант",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-brayan-krebs",
+      "title": "Брайан Кребс",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-kim-zatter",
+      "title": "Ким Заттер",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-mett-bleyz",
+      "title": "Мэтт Блэйз",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-dmitriy-alperovich",
+      "title": "Дмитрий Альперович",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-aleks-stamos",
+      "title": "Алекс Стамос",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-ketrin-heyl",
+      "title": "Кэтрин Хейл",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-kris-roberts",
+      "title": "Крис Робертс",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-piter-noyman",
+      "title": "Питер Нойман",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-den-gir",
+      "title": "Дэн Гир",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-syuzan-land",
+      "title": "Сьюзан Ланд",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-devid-uiler",
+      "title": "Дэвид Уилер",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-mikko-hipponen",
+      "title": "Микко Хиппонен",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-mett-bishop",
+      "title": "Мэтт Бишоп",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-stiv-belovin",
+      "title": "Стив Беловин",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-shon-metkalf",
+      "title": "Шон Меткалф",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-daniel-missler",
+      "title": "Даниэль Мисслер",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-rik-hanna",
+      "title": "Рик Ханна",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-dzhennifer-grannik",
+      "title": "Дженнифер Гранник",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-uilyam-chezvik",
+      "title": "Уильям Чезвик",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-amos-fiat",
+      "title": "Амос Фиат",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-adi-shamir",
+      "title": "Ади Шамир",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-nmap",
+      "title": "Nmap",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-wireshark",
+      "title": "Wireshark",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-tcpdump",
+      "title": "tcpdump",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-nessus",
+      "title": "Nessus",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-openvas",
+      "title": "OpenVAS",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-qualys",
+      "title": "Qualys",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-burp-suite",
+      "title": "Burp Suite",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-owasp-zap",
+      "title": "OWASP ZAP",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-metasploit-kak-klass-instrumentov",
+      "title": "Metasploit (как класс инструментов)",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-kali-linux",
+      "title": "Kali Linux",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-john-the-ripper",
+      "title": "John the Ripper",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-hashcat",
+      "title": "Hashcat",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-aircrack-ng",
+      "title": "Aircrack-ng",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-snort",
+      "title": "Snort",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-suricata",
+      "title": "Suricata",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-zeek",
+      "title": "Zeek",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-splunk",
+      "title": "Splunk",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-elk",
+      "title": "ELK",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-graylog",
+      "title": "Graylog",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-wazuh",
+      "title": "Wazuh",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-ossec",
+      "title": "OSSEC",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-falco",
+      "title": "Falco",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-sysdig",
+      "title": "Sysdig",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-trivy",
+      "title": "Trivy",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-snyk",
+      "title": "Snyk",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-dependabot",
+      "title": "Dependabot",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-renovate",
+      "title": "Renovate",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-sonarqube",
+      "title": "SonarQube",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-semgrep",
+      "title": "Semgrep",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-bandit",
+      "title": "Bandit",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-gitleaks",
+      "title": "Gitleaks",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-trufflehog",
+      "title": "TruffleHog",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-vault-2",
+      "title": "Vault",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-keycloak",
+      "title": "Keycloak",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-openssl",
+      "title": "OpenSSL",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-gnupg",
+      "title": "GnuPG",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-certbot",
+      "title": "Certbot",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-let-s-encrypt",
+      "title": "Let's Encrypt",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-yubikey",
+      "title": "YubiKey",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-duo",
+      "title": "Duo",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-okta-kak-produkt",
+      "title": "Okta (как продукт)",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-cloudflare-access",
+      "title": "Cloudflare Access",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-tailscale",
+      "title": "Tailscale",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-wireguard",
+      "title": "WireGuard",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-openvpn",
+      "title": "OpenVPN",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-pfsense",
+      "title": "pfSense",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-iptables",
+      "title": "iptables",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-nftables",
+      "title": "nftables",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-fail2ban",
+      "title": "fail2ban",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-modsecurity",
+      "title": "ModSecurity",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-crowdsec",
+      "title": "CrowdSec",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-velociraptor",
+      "title": "Velociraptor",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-thehive",
+      "title": "TheHive",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-misp",
+      "title": "MISP",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-virustotal",
+      "title": "VirusTotal",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-shodan-kak-obzor",
+      "title": "Shodan (как обзор)",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-censys",
+      "title": "Censys",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-have-i-been-pwned",
+      "title": "Have I Been Pwned",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "sec-dehashed",
+      "title": "DeHashed",
+      "category": "Инструменты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    }
+  ]
+}

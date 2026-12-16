@@ -1,0 +1,4817 @@
+{
+  "game": "gm",
+  "title": "Тизер",
+  "version": 1,
+  "total": 576,
+  "filled": 10,
+  "cards": [
+    {
+      "id": "gm-spacewar",
+      "title": "Spacewar!",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "verified",
+      "what": "Одна из первых настоящих видеоигр: два корабля стреляют друг в друга у звезды.",
+      "who": "1962, MIT, Стив Расселл и студенты на PDP-1.",
+      "hook": "Игра никогда не продавалась: она разошлась по университетским машинам вместе с исходниками, и первый турнир по ней провели в 1972 году.",
+      "why": "Точка отсчёта видеоигр: эксперимент без рынка, жанра и массовой аудитории показал, что компьютер может быть площадкой для игры. Его свободное распространение вместе с исходниками стало примером ранней хакерской культуры.",
+      "links": [
+        "PDP-1",
+        "хакерская культура",
+        "Computer Space."
+      ],
+      "sources": [
+        {
+          "text": "Computer History Museum",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia «Spacewar!»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 71
+    },
+    {
+      "id": "gm-computer-space",
+      "title": "Computer Space",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-pong",
+      "title": "Pong",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "verified",
+      "what": "Аркадный автомат с двумя ракетками и мячом.",
+      "who": "1972, Atari, Нолан Бушнелл и Аллан Алькорн.",
+      "hook": "Первый прототип поставили в бар и через несколько дней обнаружили, что автомат забит монетами: сломался механизм сдачи, а не игра.",
+      "why": "Именно с Pong видеоигры стали самостоятельным рынком: обычный автомат в баре приносил деньги без участия разработчика. Успех показал, что на игре можно устойчиво зарабатывать, и породил аркадную индустрию.",
+      "links": [
+        "Computer Space",
+        "Magnavox Odyssey",
+        "аркады."
+      ],
+      "sources": [
+        {
+          "text": "Atari, история компании",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia «Pong»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 62
+    },
+    {
+      "id": "gm-magnavox-odyssey-igry",
+      "title": "Magnavox Odyssey-игры",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-tank-1974",
+      "title": "Tank (1974)",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-gran-trak-10",
+      "title": "Gran Trak 10",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-breakout",
+      "title": "Breakout",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-gun-fight",
+      "title": "Gun Fight",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-sea-wolf",
+      "title": "Sea Wolf",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-night-driver",
+      "title": "Night Driver",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-space-invaders",
+      "title": "Space Invaders",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-asteroids",
+      "title": "Asteroids",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-lunar-lander",
+      "title": "Lunar Lander",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-pac-man",
+      "title": "Pac-Man",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-missile-command",
+      "title": "Missile Command",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-battlezone",
+      "title": "Battlezone",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-defender",
+      "title": "Defender",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-donkey-kong",
+      "title": "Donkey Kong",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-frogger",
+      "title": "Frogger",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-galaga",
+      "title": "Galaga",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-centipede",
+      "title": "Centipede",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-tempest",
+      "title": "Tempest",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-zork",
+      "title": "Zork",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-colossal-cave-adventure",
+      "title": "Colossal Cave Adventure",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-mystery-house",
+      "title": "Mystery House",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-rogue",
+      "title": "Rogue",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-wizardry",
+      "title": "Wizardry",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-ultima-i",
+      "title": "Ultima I",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-ultima-iii",
+      "title": "Ultima III",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-king-s-quest",
+      "title": "King's Quest",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-m-u-l-e",
+      "title": "M.U.L.E",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-archon",
+      "title": "Archon",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-elite",
+      "title": "Elite",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-bruce-lee",
+      "title": "Bruce Lee",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-manic-miner",
+      "title": "Manic Miner",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-jet-set-willy",
+      "title": "Jet Set Willy",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-pitfall",
+      "title": "Pitfall!",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-combat",
+      "title": "Combat",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-adventure-atari-2600",
+      "title": "Adventure (Atari 2600)",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-e-t",
+      "title": "E.T",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "verified",
+      "what": "Игра по фильму, сделанная за пять недель.",
+      "who": "1982, Atari, Говард Скотт Варшоу, Atari 2600.",
+      "hook": "Напечатали около 5 млн картриджей, продали примерно 1,5 млн, а остальное, по легенде, закопали в пустыне Нью-Мексико — и раскопки 2014 года это подтвердили.",
+      "why": "Классический пример разрыва между ожиданиями и результатом: громкое имя фильма и пять недель на разработку обернулись провалом, который часто связывают с крахом рынка 1983 года. Заодно это самый известный символ нераспроданных картриджей, закопанных в пустыне.",
+      "links": [
+        "крах 1983",
+        "лицензионные игры",
+        "Atari."
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Atari video game burial»",
+          "kind": "primary"
+        },
+        {
+          "text": "The New Yorker, 2014",
+          "kind": "secondary"
+        }
+      ],
+      "words": 73
+    },
+    {
+      "id": "gm-yars-revenge",
+      "title": "Yars' Revenge",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-river-raid",
+      "title": "River Raid",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-kaboom",
+      "title": "Kaboom!",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-microsoft-flight-simulator",
+      "title": "Microsoft Flight Simulator",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-flight-simulator-ii",
+      "title": "Flight Simulator II",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-lode-runner",
+      "title": "Lode Runner",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-choplifter",
+      "title": "Choplifter",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-karateka",
+      "title": "Karateka",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-tetris",
+      "title": "Tetris",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "verified",
+      "what": "Головоломка с падающими фигурами и игра, которая продала портативную консоль.",
+      "who": "1984, Алексей Пажитнов, «Электроника-60»; бандл с Game Boy — 1989.",
+      "hook": "Самая продаваемая игра эпохи была написана в СССР человеком, который не получал за неё отчислений, а права на Запад ушли через государственное объединение «Элорг».",
+      "why": "Игра, которая идеально подошла портативному формату: короткая партия умещается в несколько минут и не требует долгой концентрации. В связке с Game Boy она показала, что головоломка и автономность важнее графической мощи.",
+      "links": [
+        "Game Boy",
+        "«Элорг»",
+        "головоломки."
+      ],
+      "sources": [
+        {
+          "text": "BBC, история Tetris",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia",
+          "kind": "secondary"
+        }
+      ],
+      "words": 75
+    },
+    {
+      "id": "gm-super-mario-bros",
+      "title": "Super Mario Bros",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "verified",
+      "what": "Платформер, который продавал консоль.",
+      "who": "13 сентября 1985 (Япония), Nintendo, Сигэру Миямото.",
+      "hook": "Первый уровень спроектирован так, чтобы игрок учился прыгать, не читая ни одного слова инструкции.",
+      "why": "Игра, ради которой покупали консоль: её успех сделал Famicom и NES опорой Nintendo и показал, что один яркий герой способен продавать платформу. Марио стал эталонным маскотом, на который десятилетиями равнялась индустрия.",
+      "links": [
+        "Famicom/NES",
+        "Donkey Kong",
+        "платформеры."
+      ],
+      "sources": [
+        {
+          "text": "Nintendo, архив",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia «Super Mario Bros.»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 56
+    },
+    {
+      "id": "gm-duck-hunt",
+      "title": "Duck Hunt",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-excitebike",
+      "title": "Excitebike",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-balloon-fight",
+      "title": "Balloon Fight",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-ice-climber",
+      "title": "Ice Climber",
+      "category": "Игры",
+      "group": "1962–1985",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "gm-the-legend-of-zelda",
+      "title": "The Legend of Zelda",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-metroid",
+      "title": "Metroid",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-castlevania",
+      "title": "Castlevania",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-contra",
+      "title": "Contra",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-mega-man-2",
+      "title": "Mega Man 2",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-super-mario-bros-3",
+      "title": "Super Mario Bros. 3",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-super-mario-world",
+      "title": "Super Mario World",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-sonic-the-hedgehog",
+      "title": "Sonic the Hedgehog",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-streets-of-rage",
+      "title": "Streets of Rage",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-golden-axe",
+      "title": "Golden Axe",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-phantasy-star",
+      "title": "Phantasy Star",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-final-fantasy",
+      "title": "Final Fantasy",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-dragon-quest",
+      "title": "Dragon Quest",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-chrono-trigger",
+      "title": "Chrono Trigger",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-secret-of-mana",
+      "title": "Secret of Mana",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-earthbound",
+      "title": "EarthBound",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-simcity",
+      "title": "SimCity",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-populous",
+      "title": "Populous",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-civilization",
+      "title": "Civilization",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-dune-ii",
+      "title": "Dune II",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-warcraft",
+      "title": "Warcraft",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-command-conquer",
+      "title": "Command & Conquer",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-doom",
+      "title": "Doom",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "verified",
+      "what": "Шутер от первого лица, распространявшийся по схеме shareware.",
+      "who": "10 декабря 1993, id Software.",
+      "hook": "Первый эпизод отдавали бесплатно, остальное — за $40: за год так продали больше, чем любая игра по обычной схеме, а слово «doom clone» стало названием жанра.",
+      "why": "DOOM превратил shareware в образцовую схему распространения: первый эпизод бесплатно знакомил с игрой, а платили только те, кто хотел продолжения. Успех показал, что демо-версия может быть не затратой, а главным каналом продаж.",
+      "links": [
+        "shareware",
+        "моды",
+        "Quake."
+      ],
+      "sources": [
+        {
+          "text": "id Software, история",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia «Doom (1993)»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 71
+    },
+    {
+      "id": "gm-doom-ii",
+      "title": "Doom II",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-wolfenstein-3d",
+      "title": "Wolfenstein 3D",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-quake",
+      "title": "Quake",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-duke-nukem-3d",
+      "title": "Duke Nukem 3D",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-heretic",
+      "title": "Heretic",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-hexen",
+      "title": "Hexen",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-myst",
+      "title": "Myst",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-the-7th-guest",
+      "title": "The 7th Guest",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-monkey-island",
+      "title": "Monkey Island",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-day-of-the-tentacle",
+      "title": "Day of the Tentacle",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-sam-max",
+      "title": "Sam & Max",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-full-throttle",
+      "title": "Full Throttle",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-gabriel-knight",
+      "title": "Gabriel Knight",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-alone-in-the-dark",
+      "title": "Alone in the Dark",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-resident-evil",
+      "title": "Resident Evil",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-tomb-raider",
+      "title": "Tomb Raider",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-metal-gear-solid",
+      "title": "Metal Gear Solid",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-final-fantasy-vii",
+      "title": "Final Fantasy VII",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-super-mario-64",
+      "title": "Super Mario 64",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-mario-kart-64",
+      "title": "Mario Kart 64",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-goldeneye-007",
+      "title": "GoldenEye 007",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-pok-mon-red-green",
+      "title": "Pokémon Red/Green",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-tetris-game-boy",
+      "title": "Tetris (Game Boy)",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-street-fighter-ii",
+      "title": "Street Fighter II",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-mortal-kombat",
+      "title": "Mortal Kombat",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-nba-jam",
+      "title": "NBA Jam",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-fifa-international-soccer",
+      "title": "FIFA International Soccer",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-sensible-soccer",
+      "title": "Sensible Soccer",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-championship-manager",
+      "title": "Championship Manager",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-lemmings",
+      "title": "Lemmings",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-worms",
+      "title": "Worms",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-transport-tycoon",
+      "title": "Transport Tycoon",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-theme-park",
+      "title": "Theme Park",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-theme-hospital",
+      "title": "Theme Hospital",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-syndicate",
+      "title": "Syndicate",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-x-com",
+      "title": "X-COM",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-master-of-orion",
+      "title": "Master of Orion",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-master-of-magic",
+      "title": "Master of Magic",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-heroes-of-might-and-magic",
+      "title": "Heroes of Might and Magic",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-might-and-magic",
+      "title": "Might and Magic",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-ultima-underworld",
+      "title": "Ultima Underworld",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-system-shock",
+      "title": "System Shock",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-thief",
+      "title": "Thief",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-descent",
+      "title": "Descent",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-wing-commander",
+      "title": "Wing Commander",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-privateer",
+      "title": "Privateer",
+      "category": "Игры",
+      "group": "1986–1995",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-half-life",
+      "title": "Half-Life",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "verified",
+      "what": "Шутер, который рассказывал историю без катсцен.",
+      "who": "19 ноября 1998, Valve, на движке Quake.",
+      "hook": "Вся игра идёт от первого лица без единого ролика: сюжет подаётся через окружение и скрипты, а не через видео.",
+      "why": "Half-Life показала, что историю в игре можно рассказывать без катсцен — через окружение, скрипты и происходящее перед глазами. Этот приём стал ориентиром для сюжетных шутеров, но сделал производство сложнее и дороже.",
+      "links": [
+        "Quake",
+        "Steam",
+        "immersive sim."
+      ],
+      "sources": [
+        {
+          "text": "Valve, архив",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia «Half-Life»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 63
+    },
+    {
+      "id": "gm-half-life-2",
+      "title": "Half-Life 2",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-counter-strike",
+      "title": "Counter-Strike",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-team-fortress-2",
+      "title": "Team Fortress 2",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-portal",
+      "title": "Portal",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-portal-2",
+      "title": "Portal 2",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-baldur-s-gate",
+      "title": "Baldur's Gate",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-baldur-s-gate-ii",
+      "title": "Baldur's Gate II",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-planescape-torment",
+      "title": "Planescape: Torment",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-fallout",
+      "title": "Fallout",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-fallout-2",
+      "title": "Fallout 2",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-fallout-3",
+      "title": "Fallout 3",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-the-elder-scrolls-iii-morrowind",
+      "title": "The Elder Scrolls III: Morrowind",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-oblivion",
+      "title": "Oblivion",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-skyrim",
+      "title": "Skyrim",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-neverwinter-nights",
+      "title": "Neverwinter Nights",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-starcraft",
+      "title": "StarCraft",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-warcraft-iii",
+      "title": "Warcraft III",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-diablo",
+      "title": "Diablo",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-diablo-ii",
+      "title": "Diablo II",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-world-of-warcraft",
+      "title": "World of Warcraft",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "verified",
+      "what": "Подписочная MMO, самая успешная в истории жанра.",
+      "who": "23 ноября 2004, Blizzard.",
+      "hook": "Пик — около 12 млн подписчиков в 2010 году: это больше, чем население многих стран, и всё это оплачивалось ежемесячно.",
+      "why": "WoW закрепил модель «игра как сервис»: разработчики получали деньги не за проданную коробку, а за ежемесячную подписку. Миллионы подписчиков показали, что онлайновый мир способен жить годами и приносить стабильный доход.",
+      "links": [
+        "подписка",
+        "рейды",
+        "гильдии."
+      ],
+      "sources": [
+        {
+          "text": "Blizzard, отчёты Activision Blizzard",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia",
+          "kind": "secondary"
+        }
+      ],
+      "words": 61
+    },
+    {
+      "id": "gm-everquest",
+      "title": "EverQuest",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-ultima-online",
+      "title": "Ultima Online",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-the-sims",
+      "title": "The Sims",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-simcity-4",
+      "title": "SimCity 4",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-rollercoaster-tycoon",
+      "title": "RollerCoaster Tycoon",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-the-sims-2",
+      "title": "The Sims 2",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-grand-theft-auto-iii",
+      "title": "Grand Theft Auto III",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-vice-city",
+      "title": "Vice City",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-san-andreas",
+      "title": "San Andreas",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-gta-iv",
+      "title": "GTA IV",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-halo",
+      "title": "Halo",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-halo-2",
+      "title": "Halo 2",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-halo-3",
+      "title": "Halo 3",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-gears-of-war",
+      "title": "Gears of War",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-call-of-duty",
+      "title": "Call of Duty",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-call-of-duty-4",
+      "title": "Call of Duty 4",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-medal-of-honor",
+      "title": "Medal of Honor",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-battlefield-1942",
+      "title": "Battlefield 1942",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-battlefield-2",
+      "title": "Battlefield 2",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-counter-strike-source",
+      "title": "Counter-Strike: Source",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-deus-ex",
+      "title": "Deus Ex",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-system-shock-2",
+      "title": "System Shock 2",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-bioshock",
+      "title": "BioShock",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-mass-effect",
+      "title": "Mass Effect",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-mass-effect-2",
+      "title": "Mass Effect 2",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-knights-of-the-old-republic",
+      "title": "Knights of the Old Republic",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-jade-empire",
+      "title": "Jade Empire",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-dragon-age-origins",
+      "title": "Dragon Age: Origins",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-the-witcher",
+      "title": "The Witcher",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-the-witcher-2",
+      "title": "The Witcher 2",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-gothic",
+      "title": "Gothic",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-s-t-a-l-k-e-r",
+      "title": "S.T.A.L.K.E.R",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-metro-2033",
+      "title": "Metro 2033",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-crysis",
+      "title": "Crysis",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-far-cry",
+      "title": "Far Cry",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-assassin-s-creed",
+      "title": "Assassin's Creed",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-prince-of-persia-sands-of-time",
+      "title": "Prince of Persia: Sands of Time",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-splinter-cell",
+      "title": "Splinter Cell",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-hitman",
+      "title": "Hitman",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-max-payne",
+      "title": "Max Payne",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-mafia",
+      "title": "Mafia",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-god-of-war",
+      "title": "God of War",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-shadow-of-the-colossus",
+      "title": "Shadow of the Colossus",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-ico",
+      "title": "Ico",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-uncharted",
+      "title": "Uncharted",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-uncharted-2",
+      "title": "Uncharted 2",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-journey",
+      "title": "Journey",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-flower",
+      "title": "Flower",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-braid",
+      "title": "Braid",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-super-meat-boy",
+      "title": "Super Meat Boy",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-limbo",
+      "title": "Limbo",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-world-of-goo",
+      "title": "World of Goo",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-minecraft",
+      "title": "Minecraft",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "verified",
+      "what": "Песочница, проданная в раннем доступе до того, как стала «нормальной» игрой.",
+      "who": "Alpha — 2009, релиз — 18 ноября 2011, Mojang, Маркус Перссон.",
+      "hook": "Люди платили за незаконченную игру и сами решали, какой она станет; в 2014-м Microsoft купила Mojang за $2,5 млрд.",
+      "why": "Minecraft показал силу раннего доступа и пользовательского контента: люди платили за незаконченную игру и сами определяли, чем она станет. Этот опыт стал ориентиром для независимых разработчиков и площадок вроде Roblox.",
+      "links": [
+        "ранний доступ",
+        "моды",
+        "Roblox."
+      ],
+      "sources": [
+        {
+          "text": "Mojang, блог",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia «Minecraft»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 71
+    },
+    {
+      "id": "gm-terraria",
+      "title": "Terraria",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-dwarf-fortress",
+      "title": "Dwarf Fortress",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-cave-story",
+      "title": "Cave Story",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-n",
+      "title": "N",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-auditorium",
+      "title": "Auditorium",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-angry-birds",
+      "title": "Angry Birds",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-plants-vs-zombies",
+      "title": "Plants vs. Zombies",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-bejeweled",
+      "title": "Bejeweled",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-peggle",
+      "title": "Peggle",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-farmville",
+      "title": "FarmVille",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-zynga-poker",
+      "title": "Zynga Poker",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-doodle-jump",
+      "title": "Doodle Jump",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-fruit-ninja",
+      "title": "Fruit Ninja",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-cut-the-rope",
+      "title": "Cut the Rope",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-canabalt",
+      "title": "Canabalt",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-robot-unicorn-attack",
+      "title": "Robot Unicorn Attack",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-desktop-tower-defense",
+      "title": "Desktop Tower Defense",
+      "category": "Игры",
+      "group": "1996–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "gm-the-elder-scrolls-v-skyrim",
+      "title": "The Elder Scrolls V: Skyrim",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-dark-souls",
+      "title": "Dark Souls",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-dark-souls-iii",
+      "title": "Dark Souls III",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-bloodborne",
+      "title": "Bloodborne",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-elden-ring",
+      "title": "Elden Ring",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-sekiro",
+      "title": "Sekiro",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-the-witcher-3",
+      "title": "The Witcher 3",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-cyberpunk-2077",
+      "title": "Cyberpunk 2077",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-baldur-s-gate-3",
+      "title": "Baldur's Gate 3",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-divinity-original-sin-2",
+      "title": "Divinity: Original Sin 2",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-disco-elysium",
+      "title": "Disco Elysium",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-hades",
+      "title": "Hades",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-dead-cells",
+      "title": "Dead Cells",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-slay-the-spire",
+      "title": "Slay the Spire",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-into-the-breach",
+      "title": "Into the Breach",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-ftl",
+      "title": "FTL",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-return-of-the-obra-dinn",
+      "title": "Return of the Obra Dinn",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-outer-wilds",
+      "title": "Outer Wilds",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-celeste",
+      "title": "Celeste",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-undertale",
+      "title": "Undertale",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-deltarune",
+      "title": "Deltarune",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-stardew-valley",
+      "title": "Stardew Valley",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-animal-crossing-new-horizons",
+      "title": "Animal Crossing: New Horizons",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-the-last-of-us-part-ii",
+      "title": "The Last of Us Part II",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-god-of-war-2018",
+      "title": "God of War (2018)",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-spider-man",
+      "title": "Spider-Man",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-horizon-zero-dawn",
+      "title": "Horizon Zero Dawn",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-ghost-of-tsushima",
+      "title": "Ghost of Tsushima",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-red-dead-redemption-2",
+      "title": "Red Dead Redemption 2",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-gta-v",
+      "title": "GTA V",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-gta-online",
+      "title": "GTA Online",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-fortnite",
+      "title": "Fortnite",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-pubg",
+      "title": "PUBG",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-apex-legends",
+      "title": "Apex Legends",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-overwatch",
+      "title": "Overwatch",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-overwatch-2",
+      "title": "Overwatch 2",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-valorant",
+      "title": "Valorant",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-league-of-legends",
+      "title": "League of Legends",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-dota-2",
+      "title": "Dota 2",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-cs-go",
+      "title": "CS:GO",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-rainbow-six-siege",
+      "title": "Rainbow Six Siege",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-destiny",
+      "title": "Destiny",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-destiny-2",
+      "title": "Destiny 2",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-the-division",
+      "title": "The Division",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-anthem",
+      "title": "Anthem",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-fallout-76",
+      "title": "Fallout 76",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-no-man-s-sky",
+      "title": "No Man's Sky",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "verified",
+      "what": "Космическая песочница с процедурными планетами, ставшая символом разрыва обещаний.",
+      "who": "Август 2016, Hello Games, Шон Мюррей.",
+      "hook": "На старте не было заявленного мультиплеера и части функций; через два года бесплатных обновлений игра стала тем, что обещали, — редкий случай «обратного» разрыва.",
+      "why": "Самый известный пример того, что провальный запуск можно исправить: два года бесплатных обновлений вернули игре заявленное содержание. История показывает, что восстановление доверия возможно, но стоит лет работы и репутации.",
+      "links": [
+        "Cyberpunk 2077",
+        "Anthem",
+        "Hello Games."
+      ],
+      "sources": [
+        {
+          "text": "Hello Games, обновления",
+          "kind": "primary"
+        },
+        {
+          "text": "Vice, разбор бэклэша",
+          "kind": "secondary"
+        }
+      ],
+      "words": 68
+    },
+    {
+      "id": "gm-star-citizen",
+      "title": "Star Citizen",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-elite-dangerous",
+      "title": "Elite Dangerous",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-death-stranding",
+      "title": "Death Stranding",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-control",
+      "title": "Control",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-alan-wake-2",
+      "title": "Alan Wake 2",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-it-takes-two",
+      "title": "It Takes Two",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-overcooked",
+      "title": "Overcooked",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-among-us",
+      "title": "Among Us",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-fall-guys",
+      "title": "Fall Guys",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-roblox",
+      "title": "Roblox",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-minecraft-bedrock",
+      "title": "Minecraft (Bedrock)",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-genshin-impact",
+      "title": "Genshin Impact",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-honkai-star-rail",
+      "title": "Honkai: Star Rail",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-palworld",
+      "title": "Palworld",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-helldivers-2",
+      "title": "Helldivers 2",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-lethal-company",
+      "title": "Lethal Company",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-balatro",
+      "title": "Balatro",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-vampire-survivors",
+      "title": "Vampire Survivors",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-powerwash-simulator",
+      "title": "PowerWash Simulator",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-microsoft-flight-simulator-2020",
+      "title": "Microsoft Flight Simulator (2020)",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-half-life-alyx",
+      "title": "Half-Life: Alyx",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-beat-saber",
+      "title": "Beat Saber",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-pok-mon-go",
+      "title": "Pokémon GO",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-candy-crush-saga",
+      "title": "Candy Crush Saga",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-clash-of-clans",
+      "title": "Clash of Clans",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-clash-royale",
+      "title": "Clash Royale",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-homescapes",
+      "title": "Homescapes",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-coin-master",
+      "title": "Coin Master",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-royal-match",
+      "title": "Royal Match",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-monopoly-go",
+      "title": "Monopoly GO!",
+      "category": "Игры",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-arkada",
+      "title": "аркада",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-kliker",
+      "title": "кликер",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-platformer",
+      "title": "платформер",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-ranner",
+      "title": "раннер",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-golovolomka",
+      "title": "головоломка",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-tekstovyy-kvest",
+      "title": "текстовый квест",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-graficheskoe-priklyuchenie",
+      "title": "графическое приключение",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-vizualnaya-novella",
+      "title": "визуальная новелла",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-rpg",
+      "title": "RPG",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-jrpg",
+      "title": "jRPG",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-crpg",
+      "title": "cRPG",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-action-rpg",
+      "title": "action-RPG",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-roguelike",
+      "title": "roguelike",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-roguelite",
+      "title": "roguelite",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-metroidvaniya",
+      "title": "метроидвания",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-immersive-sim",
+      "title": "immersive sim",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-stels",
+      "title": "стелс",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-shuter-ot-pervogo-lica",
+      "title": "шутер от первого лица",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-shuter-ot-tretego-lica",
+      "title": "шутер от третьего лица",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-geroyskiy-shuter",
+      "title": "геройский шутер",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-takticheskiy-shuter",
+      "title": "тактический шутер",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-battle-royale",
+      "title": "battle royale",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-extraction-shooter",
+      "title": "extraction shooter",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-survival-horror",
+      "title": "survival horror",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-survival-craft",
+      "title": "survival-craft",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-sandbox",
+      "title": "sandbox",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-open-world",
+      "title": "open world",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-mmo",
+      "title": "MMO",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-mmo-rpg",
+      "title": "MMO-RPG",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-moba",
+      "title": "MOBA",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-rts",
+      "title": "RTS",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-taktika",
+      "title": "тактика",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-poshagovaya-strategiya",
+      "title": "пошаговая стратегия",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-4x",
+      "title": "4X",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-globalnaya-strategiya",
+      "title": "глобальная стратегия",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-vargeym",
+      "title": "варгейм",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-gradostroitelstvo",
+      "title": "градостроительство",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-ekonomicheskaya-strategiya",
+      "title": "экономическая стратегия",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-menedzhment",
+      "title": "менеджмент",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-taykun",
+      "title": "тайкун",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-simulyator",
+      "title": "симулятор",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-aviasimulyator",
+      "title": "авиасимулятор",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-avtosimulyator",
+      "title": "автосимулятор",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-kosmosimulyator",
+      "title": "космосимулятор",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-ferma",
+      "title": "ферма",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-ritm-igra",
+      "title": "ритм-игра",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-muzykalnaya",
+      "title": "музыкальная",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-fayting",
+      "title": "файтинг",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-platformer-fayting",
+      "title": "платформер-файтинг",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-sportivnyy",
+      "title": "спортивный",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-gonochnyy",
+      "title": "гоночный",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-kibersport",
+      "title": "киберспорт",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-kazualnaya",
+      "title": "казуальная",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-hyper-casual",
+      "title": "hyper-casual",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-cozy",
+      "title": "cozy",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-idle",
+      "title": "idle",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-auto-battler",
+      "title": "auto-battler",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-tower-defense",
+      "title": "tower defense",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-card-game",
+      "title": "card game",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-nastolnaya-adaptaciya",
+      "title": "настольная адаптация",
+      "category": "Жанры",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-pdp-1",
+      "title": "PDP-1",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-plato",
+      "title": "PLATO",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-arkadnyy-avtomat",
+      "title": "аркадный автомат",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-magnavox-odyssey",
+      "title": "Magnavox Odyssey",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-atari-2600",
+      "title": "Atari 2600",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-apple-ii",
+      "title": "Apple II",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-commodore-64",
+      "title": "Commodore 64",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-zx-spectrum",
+      "title": "ZX Spectrum",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-nes",
+      "title": "NES",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-sega-genesis",
+      "title": "Sega Genesis",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-snes",
+      "title": "SNES",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-game-boy",
+      "title": "Game Boy",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-ms-dos",
+      "title": "MS-DOS",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-amiga",
+      "title": "Amiga",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-arkadnye-zaly-90-h",
+      "title": "аркадные залы 90-х",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-playstation",
+      "title": "PlayStation",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-nintendo-64",
+      "title": "Nintendo 64",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-dreamcast",
+      "title": "Dreamcast",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-ps2",
+      "title": "PS2",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-xbox",
+      "title": "Xbox",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-gamecube",
+      "title": "GameCube",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-game-boy-advance",
+      "title": "Game Boy Advance",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-nintendo-ds",
+      "title": "Nintendo DS",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-psp",
+      "title": "PSP",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-xbox-live-arcade",
+      "title": "Xbox Live Arcade",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-steam",
+      "title": "Steam",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-app-store",
+      "title": "App Store",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-google-play",
+      "title": "Google Play",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-brauzernye-portaly",
+      "title": "браузерные порталы",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-facebook-games",
+      "title": "Facebook Games",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-wii",
+      "title": "Wii",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-ps3",
+      "title": "PS3",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-xbox-360",
+      "title": "Xbox 360",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-ps4",
+      "title": "PS4",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-xbox-one",
+      "title": "Xbox One",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-switch",
+      "title": "Switch",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-vr-garnitury",
+      "title": "VR-гарнитуры",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-stadia",
+      "title": "Stadia",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-game-pass",
+      "title": "Game Pass",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-ugc-platformy-roblox-fortnite-creative",
+      "title": "UGC-платформы (Roblox, Fortnite Creative)",
+      "category": "Платформы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-atari",
+      "title": "Atari",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-nintendo",
+      "title": "Nintendo",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-sega",
+      "title": "Sega",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-sony",
+      "title": "Sony",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-microsoft",
+      "title": "Microsoft",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-activision",
+      "title": "Activision",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-electronic-arts",
+      "title": "Electronic Arts",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-ubisoft",
+      "title": "Ubisoft",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-take-two",
+      "title": "Take-Two",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-rockstar",
+      "title": "Rockstar",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-valve",
+      "title": "Valve",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-id-software",
+      "title": "id Software",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-epic-games",
+      "title": "Epic Games",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-blizzard",
+      "title": "Blizzard",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-riot-games",
+      "title": "Riot Games",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-mojang",
+      "title": "Mojang",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-cd-projekt",
+      "title": "CD Projekt",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-larian",
+      "title": "Larian",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-bioware",
+      "title": "BioWare",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-bethesda",
+      "title": "Bethesda",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-obsidian",
+      "title": "Obsidian",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-naughty-dog",
+      "title": "Naughty Dog",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-santa-monica-studio",
+      "title": "Santa Monica Studio",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-insomniac",
+      "title": "Insomniac",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-guerrilla",
+      "title": "Guerrilla",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-fromsoftware",
+      "title": "FromSoftware",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-capcom",
+      "title": "Capcom",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-konami",
+      "title": "Konami",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-square",
+      "title": "Square",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-enix",
+      "title": "Enix",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-bandai-namco",
+      "title": "Bandai Namco",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-koei-tecmo",
+      "title": "Koei Tecmo",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-sega-am2",
+      "title": "Sega AM2",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-rare",
+      "title": "Rare",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-lionhead",
+      "title": "Lionhead",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-bullfrog",
+      "title": "Bullfrog",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-westwood",
+      "title": "Westwood",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-interplay",
+      "title": "Interplay",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-black-isle",
+      "title": "Black Isle",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-troika",
+      "title": "Troika",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-looking-glass",
+      "title": "Looking Glass",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-ion-storm",
+      "title": "Ion Storm",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-3d-realms",
+      "title": "3D Realms",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-apogee",
+      "title": "Apogee",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-new-world-computing",
+      "title": "New World Computing",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-microprose",
+      "title": "MicroProse",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-firaxis",
+      "title": "Firaxis",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-paradox",
+      "title": "Paradox",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-creative-assembly",
+      "title": "Creative Assembly",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-supergiant",
+      "title": "Supergiant",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-team-cherry",
+      "title": "Team Cherry",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-motion-twin",
+      "title": "Motion Twin",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-concernedape",
+      "title": "ConcernedApe",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-toby-fox",
+      "title": "Toby Fox",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-za-um",
+      "title": "ZA/UM",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-hello-games",
+      "title": "Hello Games",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-cloud-imperium",
+      "title": "Cloud Imperium",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-digital-extremes",
+      "title": "Digital Extremes",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-gsc-game-world",
+      "title": "GSC Game World",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-4a-games",
+      "title": "4A Games",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-crytek",
+      "title": "Crytek",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-remedy",
+      "title": "Remedy",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-kojima-productions",
+      "title": "Kojima Productions",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-platinumgames",
+      "title": "PlatinumGames",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-level-5",
+      "title": "Level-5",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-game-freak",
+      "title": "Game Freak",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-niantic",
+      "title": "Niantic",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-king",
+      "title": "King",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-supercell",
+      "title": "Supercell",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-zynga",
+      "title": "Zynga",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-rovio",
+      "title": "Rovio",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-habby",
+      "title": "Habby",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-mihoyo",
+      "title": "miHoYo",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-hoyoverse",
+      "title": "HoYoverse",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-nexon",
+      "title": "Nexon",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-ncsoft",
+      "title": "NCSoft",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-pearl-abyss",
+      "title": "Pearl Abyss",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-krafton",
+      "title": "Krafton",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-unknown-worlds",
+      "title": "Unknown Worlds",
+      "category": "Студии и люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-nolan-bushnell",
+      "title": "Нолан Бушнелл",
+      "category": "Студии и люди",
+      "group": "Люди",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-sigeru-miyamoto",
+      "title": "Сигэру Миямото",
+      "category": "Студии и люди",
+      "group": "Люди",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-aleksey-pazhitnov",
+      "title": "Алексей Пажитнов",
+      "category": "Студии и люди",
+      "group": "Люди",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-dzhon-karmak",
+      "title": "Джон Кармак",
+      "category": "Студии и люди",
+      "group": "Люди",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-dzhon-romero",
+      "title": "Джон Ромеро",
+      "category": "Студии и люди",
+      "group": "Люди",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-geyb-nyuell",
+      "title": "Гейб Ньюэлл",
+      "category": "Студии и люди",
+      "group": "Люди",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-uill-rayt",
+      "title": "Уилл Райт",
+      "category": "Студии и люди",
+      "group": "Люди",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-piter-moline",
+      "title": "Питер Молиньё",
+      "category": "Студии и люди",
+      "group": "Люди",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-sid-meyer",
+      "title": "Сид Мейер",
+      "category": "Студии и люди",
+      "group": "Люди",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-hideo-kodzima",
+      "title": "Хидэо Кодзима",
+      "category": "Студии и люди",
+      "group": "Люди",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-hidetaka-miyadzaki",
+      "title": "Хидэтака Миядзаки",
+      "category": "Студии и люди",
+      "group": "Люди",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-todd-govard",
+      "title": "Тодд Говард",
+      "category": "Студии и люди",
+      "group": "Люди",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-markus-persson",
+      "title": "Маркус Перссон",
+      "category": "Студии и люди",
+      "group": "Люди",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-tobi-foks",
+      "title": "Тоби Фокс",
+      "category": "Студии и люди",
+      "group": "Люди",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-erik-baroun",
+      "title": "Эрик Бароун",
+      "category": "Студии и люди",
+      "group": "Люди",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-vins-zampella",
+      "title": "Винс Зампелла",
+      "category": "Студии и люди",
+      "group": "Люди",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-kris-avellon",
+      "title": "Крис Авеллон",
+      "category": "Студии и люди",
+      "group": "Люди",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-dzheyson-shrayer-zhurnalist",
+      "title": "Джейсон Шрайер (журналист)",
+      "category": "Студии и люди",
+      "group": "Люди",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-e-t-2",
+      "title": "E.T",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-krah-1983",
+      "title": "крах 1983",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-atari-5200",
+      "title": "Atari 5200",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-daikatana",
+      "title": "Daikatana",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-duke-nukem-forever",
+      "title": "Duke Nukem Forever",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-aliens-colonial-marines",
+      "title": "Aliens: Colonial Marines",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-ride-to-hell",
+      "title": "Ride to Hell",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-sonic-2006",
+      "title": "Sonic 2006",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-too-human",
+      "title": "Too Human",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-lair",
+      "title": "Lair",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-haze",
+      "title": "Haze",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-anthem-2",
+      "title": "Anthem",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-mass-effect-andromeda",
+      "title": "Mass Effect: Andromeda",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-fallout-76-start",
+      "title": "Fallout 76 (старт)",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-no-man-s-sky-start",
+      "title": "No Man's Sky (старт)",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-cyberpunk-2077-konsolnyy-start",
+      "title": "Cyberpunk 2077 (консольный старт)",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-battlefield-2042",
+      "title": "Battlefield 2042",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-concord",
+      "title": "Concord",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-crucible",
+      "title": "Crucible",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-artifact",
+      "title": "Artifact",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-overwatch-2-pve",
+      "title": "Overwatch 2 (PvE)",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-diablo-immortal-reakciya",
+      "title": "Diablo Immortal (реакция)",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-stadia-2",
+      "title": "Stadia",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-onlive",
+      "title": "OnLive",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-ouya",
+      "title": "Ouya",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-pok-mon-go-start",
+      "title": "Pokémon GO (старт)",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-simcity-2013",
+      "title": "SimCity (2013)",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-spore",
+      "title": "Spore",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-fable-obeschaniya",
+      "title": "Fable (обещания)",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-killzone-2-treyler",
+      "title": "Killzone 2 (трейлер)",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-watch-dogs-daungreyd",
+      "title": "Watch Dogs (даунгрейд)",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-the-day-before",
+      "title": "The Day Before",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-gollum",
+      "title": "Gollum",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-redfall",
+      "title": "Redfall",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-suicide-squad",
+      "title": "Suicide Squad",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-skull-and-bones",
+      "title": "Skull and Bones",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-star-wars-battlefront-ii-lutboksy",
+      "title": "Star Wars Battlefront II (лутбоксы)",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-fortnite-save-the-world",
+      "title": "Fortnite Save the World",
+      "category": "Провалы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-zhizni",
+      "title": "жизни",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-ochki",
+      "title": "очки",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-taymer",
+      "title": "таймер",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-urovni",
+      "title": "уровни",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-bossy",
+      "title": "боссы",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-sohranenie",
+      "title": "сохранение",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-parol",
+      "title": "пароль",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-chekpoynt",
+      "title": "чекпойнт",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-avtoseyv",
+      "title": "автосейв",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-inventar",
+      "title": "инвентарь",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-ekipirovka",
+      "title": "экипировка",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-lut",
+      "title": "лут",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-kraft",
+      "title": "крафт",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-derevo-navykov",
+      "title": "дерево навыков",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-prokachka",
+      "title": "прокачка",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-klassy",
+      "title": "классы",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-moralnyy-vybor",
+      "title": "моральный выбор",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-dialogi",
+      "title": "диалоги",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-katsceny",
+      "title": "катсцены",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-otkrytyy-mir",
+      "title": "открытый мир",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-karta",
+      "title": "карта",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-fast-trevel",
+      "title": "фаст-тревел",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-procedurnaya-generaciya",
+      "title": "процедурная генерация",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-sid",
+      "title": "сид",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-permadeath",
+      "title": "permadeath",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-stels-2",
+      "title": "стелс",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-kraft-baza",
+      "title": "крафт-база",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-stroitelstvo",
+      "title": "строительство",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-ekonomika",
+      "title": "экономика",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-torgovlya",
+      "title": "торговля",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-reputaciya",
+      "title": "репутация",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-frakcii",
+      "title": "фракции",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-kvesty",
+      "title": "квесты",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-pobochnye-zadaniya",
+      "title": "побочные задания",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-kollekcionnye-predmety",
+      "title": "коллекционные предметы",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-dostizheniya",
+      "title": "достижения",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-liderbordy",
+      "title": "лидерборды",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-multipleer",
+      "title": "мультиплеер",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-kooperativ",
+      "title": "кооператив",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-pvp",
+      "title": "PvP",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-reyting",
+      "title": "рейтинг",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-sezony",
+      "title": "сезоны",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-boevoy-propusk",
+      "title": "боевой пропуск",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-ezhednevnye-zadaniya",
+      "title": "ежедневные задания",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-energiya",
+      "title": "энергия",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-gacha",
+      "title": "гача",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-mikrotranzakcii",
+      "title": "микротранзакции",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-ugc",
+      "title": "UGC",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-mody",
+      "title": "моды",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "gm-striming",
+      "title": "стриминг",
+      "category": "Механики",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    }
+  ]
+}

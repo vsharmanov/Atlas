@@ -1,0 +1,9 @@
+﻿# Служебные папки MultiTool
+.gigatool/
+.multitool/
+
+# Системный мусор
+Thumbs.db
+desktop.ini
+.DS_Store
+*.tmp

@@ -1,0 +1,3713 @@
+{
+  "game": "net",
+  "title": "Пакет",
+  "version": 1,
+  "total": 438,
+  "filled": 10,
+  "cards": [
+    {
+      "id": "net-arpanet-imp",
+      "title": "ARPANET IMP",
+      "category": "Протоколы",
+      "group": "Канальный и сетевой",
+      "priority": "P2",
+      "status": "verified",
+      "what": "Первый узел сети с коммутацией пакетов — специализированный мини-компьютер, а не хост.",
+      "who": "1969, BBN Technologies, проект ARPA; первый IMP установлен в UCLA в сентябре.",
+      "hook": "Первое сообщение должно было быть словом «LOGIN», но сеть упала после двух букв — «LO», и это до сих пор считается первым сообщением в интернете.",
+      "why": "Точка, с которой началась сеть, сегодня называемая интернетом: всего четыре узла и ручная маршрутизация. Скромный масштаб не помешал проверить саму идею коммутации пакетов, на которой держится современная связь.",
+      "links": [
+        "NCP",
+        "BBN",
+        "коммутация пакетов."
+      ],
+      "sources": [
+        {
+          "text": "BBN, отчёты по ARPANET",
+          "kind": "primary"
+        },
+        {
+          "text": "Computer History Museum, «Internet History»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 77
+    },
+    {
+      "id": "net-ncp",
+      "title": "NCP",
+      "category": "Протоколы",
+      "group": "Канальный и сетевой",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-ip",
+      "title": "IP",
+      "category": "Протоколы",
+      "group": "Канальный и сетевой",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-ipv4",
+      "title": "IPv4",
+      "category": "Протоколы",
+      "group": "Канальный и сетевой",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-ipv6",
+      "title": "IPv6",
+      "category": "Протоколы",
+      "group": "Канальный и сетевой",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-icmp",
+      "title": "ICMP",
+      "category": "Протоколы",
+      "group": "Канальный и сетевой",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-igmp",
+      "title": "IGMP",
+      "category": "Протоколы",
+      "group": "Канальный и сетевой",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-arp",
+      "title": "ARP",
+      "category": "Протоколы",
+      "group": "Канальный и сетевой",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rarp",
+      "title": "RARP",
+      "category": "Протоколы",
+      "group": "Канальный и сетевой",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-ndp",
+      "title": "NDP",
+      "category": "Протоколы",
+      "group": "Канальный и сетевой",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-ethernet",
+      "title": "Ethernet",
+      "category": "Протоколы",
+      "group": "Канальный и сетевой",
+      "priority": "P2",
+      "status": "verified",
+      "what": "Семейство технологий локальной сети с общей средой и контролем коллизий.",
+      "who": "1973, Xerox PARC, Роберт Меткалф; стандарт IEEE 802.3 — 1983.",
+      "hook": "В первой версии все компьютеры буквально кричали в один кабель, а при одновременной передаче возникала коллизия — отсюда правило «слушай перед передачей».",
+      "why": "Первый массовый способ соединить компьютеры в одной локальной сети: общая среда давала высокую скорость, но чем больше участников, тем чаще возникали коллизии. Правило «слушай перед передачей» стало основой локальных сетей на десятилетия.",
+      "links": [
+        "коммутатор",
+        "CSMA/CD",
+        "витая пара."
+      ],
+      "sources": [
+        {
+          "text": "IEEE 802.3",
+          "kind": "primary"
+        },
+        {
+          "text": "Xerox PARC, история Ethernet",
+          "kind": "secondary"
+        }
+      ],
+      "words": 74
+    },
+    {
+      "id": "net-token-ring",
+      "title": "Token Ring",
+      "category": "Протоколы",
+      "group": "Канальный и сетевой",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-fddi",
+      "title": "FDDI",
+      "category": "Протоколы",
+      "group": "Канальный и сетевой",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-atm",
+      "title": "ATM",
+      "category": "Протоколы",
+      "group": "Канальный и сетевой",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-x-25",
+      "title": "X.25",
+      "category": "Протоколы",
+      "group": "Канальный и сетевой",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-frame-relay",
+      "title": "Frame Relay",
+      "category": "Протоколы",
+      "group": "Канальный и сетевой",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-ppp",
+      "title": "PPP",
+      "category": "Протоколы",
+      "group": "Канальный и сетевой",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-slip",
+      "title": "SLIP",
+      "category": "Протоколы",
+      "group": "Канальный и сетевой",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-hdlc",
+      "title": "HDLC",
+      "category": "Протоколы",
+      "group": "Канальный и сетевой",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-vlan-802-1q",
+      "title": "VLAN 802.1Q",
+      "category": "Протоколы",
+      "group": "Канальный и сетевой",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-stp",
+      "title": "STP",
+      "category": "Протоколы",
+      "group": "Канальный и сетевой",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rstp",
+      "title": "RSTP",
+      "category": "Протоколы",
+      "group": "Канальный и сетевой",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-lacp",
+      "title": "LACP",
+      "category": "Протоколы",
+      "group": "Канальный и сетевой",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-lldp",
+      "title": "LLDP",
+      "category": "Протоколы",
+      "group": "Канальный и сетевой",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-cdp",
+      "title": "CDP",
+      "category": "Протоколы",
+      "group": "Канальный и сетевой",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-mpls",
+      "title": "MPLS",
+      "category": "Протоколы",
+      "group": "Канальный и сетевой",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-gre",
+      "title": "GRE",
+      "category": "Протоколы",
+      "group": "Канальный и сетевой",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-ipsec",
+      "title": "IPsec",
+      "category": "Протоколы",
+      "group": "Канальный и сетевой",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-nat",
+      "title": "NAT",
+      "category": "Протоколы",
+      "group": "Канальный и сетевой",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-pat",
+      "title": "PAT",
+      "category": "Протоколы",
+      "group": "Канальный и сетевой",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-tcp",
+      "title": "TCP",
+      "category": "Протоколы",
+      "group": "Транспорт",
+      "priority": "P2",
+      "status": "verified",
+      "what": "Транспортный протокол с подтверждениями, повторами и управлением перегрузкой.",
+      "who": "1974 (статья Кана и Серфа), стандарт — RFC 793, 1981.",
+      "hook": "Надёжность сделана не «железом», а договорённостью: если получатель молчит, отправитель повторяет — и именно это порождает эффект «чем хуже сеть, тем медленнее всё».",
+      "why": "TCP впервые сделал надёжную доставку данных предметом договорённости между узлами, а не свойством железа. Его принцип подтверждений и повторов защищает данные от потерь, но показывает и цену надёжности — задержку.",
+      "links": [
+        "IP",
+        "UDP",
+        "управление перегрузкой."
+      ],
+      "sources": [
+        {
+          "text": "RFC 793",
+          "kind": "primary"
+        },
+        {
+          "text": "статья «A Protocol for Packet Network Intercommunication», 1974",
+          "kind": "secondary"
+        }
+      ],
+      "words": 71
+    },
+    {
+      "id": "net-udp",
+      "title": "UDP",
+      "category": "Протоколы",
+      "group": "Транспорт",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-sctp",
+      "title": "SCTP",
+      "category": "Протоколы",
+      "group": "Транспорт",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-dccp",
+      "title": "DCCP",
+      "category": "Протоколы",
+      "group": "Транспорт",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-quic",
+      "title": "QUIC",
+      "category": "Протоколы",
+      "group": "Транспорт",
+      "priority": "P2",
+      "status": "verified",
+      "what": "Транспортный протокол поверх UDP с шифрованием и мультиплексированием.",
+      "who": "2012, Google; стандарт RFC 9000 — 2021.",
+      "hook": "Он решает проблему, которую TCP создал сам: пока один поток ждёт потерянный пакет, остальные стоят, — QUIC разносит их по независимым потокам.",
+      "why": "QUIC убрал характерную для TCP блокировку очереди: потоки передаются независимо, поэтому потеря одного пакета не останавливает остальные. Платой стала более высокая вычислительная нагрузка, но именно на QUIC работает современный HTTP/3.",
+      "links": [
+        "UDP",
+        "HTTP/3",
+        "TLS 1.3."
+      ],
+      "sources": [
+        {
+          "text": "RFC 9000",
+          "kind": "primary"
+        },
+        {
+          "text": "Google, публикации о QUIC",
+          "kind": "secondary"
+        }
+      ],
+      "words": 67
+    },
+    {
+      "id": "net-rtp",
+      "title": "RTP",
+      "category": "Протоколы",
+      "group": "Транспорт",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rtcp",
+      "title": "RTCP",
+      "category": "Протоколы",
+      "group": "Транспорт",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-sctp-multihoming",
+      "title": "SCTP multihoming",
+      "category": "Протоколы",
+      "group": "Транспорт",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-cubic",
+      "title": "Cubic",
+      "category": "Протоколы",
+      "group": "Транспорт",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-reno",
+      "title": "Reno",
+      "category": "Протоколы",
+      "group": "Транспорт",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-tahoe",
+      "title": "Tahoe",
+      "category": "Протоколы",
+      "group": "Транспорт",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-vegas",
+      "title": "Vegas",
+      "category": "Протоколы",
+      "group": "Транспорт",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-bbr",
+      "title": "BBR",
+      "category": "Протоколы",
+      "group": "Транспорт",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-sack",
+      "title": "SACK",
+      "category": "Протоколы",
+      "group": "Транспорт",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-ecn",
+      "title": "ECN",
+      "category": "Протоколы",
+      "group": "Транспорт",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-nagle",
+      "title": "Nagle",
+      "category": "Протоколы",
+      "group": "Транспорт",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-slow-start",
+      "title": "Slow Start",
+      "category": "Протоколы",
+      "group": "Транспорт",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-fast-retransmit",
+      "title": "Fast Retransmit",
+      "category": "Протоколы",
+      "group": "Транспорт",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-path-mtu-discovery",
+      "title": "Path MTU Discovery",
+      "category": "Протоколы",
+      "group": "Транспорт",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-selective-ack",
+      "title": "Selective ACK",
+      "category": "Протоколы",
+      "group": "Транспорт",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-dns",
+      "title": "DNS",
+      "category": "Протоколы",
+      "group": "Имена и адреса",
+      "priority": "P2",
+      "status": "verified",
+      "what": "Распределённая система имён, превращающая адрес в доменное имя.",
+      "who": "1983–1984, Пол Мокапетрис и Джон Постел; RFC 1034/1035.",
+      "hook": "Вся система держится на 13 корневых серверах, но их физически сотни — за счёт anycast один адрес отвечает из десятков точек мира.",
+      "why": "DNS избавил пользователей от запоминания числовых адресов и сделал сеть удобной для людей. Кэширование ускорило установку соединений, но породило обратную сторону: записи могут какое-то время отставать от реальности.",
+      "links": [
+        "anycast",
+        "корневые серверы",
+        "DNSSEC."
+      ],
+      "sources": [
+        {
+          "text": "RFC 1034/1035",
+          "kind": "primary"
+        },
+        {
+          "text": "ICANN, документация о корневых серверах",
+          "kind": "secondary"
+        }
+      ],
+      "words": 66
+    },
+    {
+      "id": "net-dhcp",
+      "title": "DHCP",
+      "category": "Протоколы",
+      "group": "Имена и адреса",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-bootp",
+      "title": "BOOTP",
+      "category": "Протоколы",
+      "group": "Имена и адреса",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-mdns",
+      "title": "mDNS",
+      "category": "Протоколы",
+      "group": "Имена и адреса",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-dns-over-https",
+      "title": "DNS-over-HTTPS",
+      "category": "Протоколы",
+      "group": "Имена и адреса",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-dns-over-tls",
+      "title": "DNS-over-TLS",
+      "category": "Протоколы",
+      "group": "Имена и адреса",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-dnssec",
+      "title": "DNSSEC",
+      "category": "Протоколы",
+      "group": "Имена и адреса",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-edns",
+      "title": "EDNS",
+      "category": "Протоколы",
+      "group": "Имена и адреса",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-tsig",
+      "title": "TSIG",
+      "category": "Протоколы",
+      "group": "Имена и адреса",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-whois",
+      "title": "Whois",
+      "category": "Протоколы",
+      "group": "Имена и адреса",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rdap",
+      "title": "RDAP",
+      "category": "Протоколы",
+      "group": "Имена и адреса",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-anycast",
+      "title": "Anycast",
+      "category": "Протоколы",
+      "group": "Имена и адреса",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-cidr",
+      "title": "CIDR",
+      "category": "Протоколы",
+      "group": "Имена и адреса",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-nat64",
+      "title": "NAT64",
+      "category": "Протоколы",
+      "group": "Имена и адреса",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-cgnat",
+      "title": "CGNAT",
+      "category": "Протоколы",
+      "group": "Имена и адреса",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-telnet",
+      "title": "Telnet",
+      "category": "Протоколы",
+      "group": "Прикладные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-ftp",
+      "title": "FTP",
+      "category": "Протоколы",
+      "group": "Прикладные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-sftp",
+      "title": "SFTP",
+      "category": "Протоколы",
+      "group": "Прикладные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-tftp",
+      "title": "TFTP",
+      "category": "Протоколы",
+      "group": "Прикладные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-scp",
+      "title": "SCP",
+      "category": "Протоколы",
+      "group": "Прикладные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-smtp",
+      "title": "SMTP",
+      "category": "Протоколы",
+      "group": "Прикладные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-pop3",
+      "title": "POP3",
+      "category": "Протоколы",
+      "group": "Прикладные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-imap",
+      "title": "IMAP",
+      "category": "Протоколы",
+      "group": "Прикладные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-mime",
+      "title": "MIME",
+      "category": "Протоколы",
+      "group": "Прикладные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-nntp",
+      "title": "NNTP",
+      "category": "Протоколы",
+      "group": "Прикладные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-gopher",
+      "title": "Gopher",
+      "category": "Протоколы",
+      "group": "Прикладные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-finger",
+      "title": "Finger",
+      "category": "Протоколы",
+      "group": "Прикладные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-http-0-9",
+      "title": "HTTP/0.9",
+      "category": "Протоколы",
+      "group": "Прикладные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-http-1-0",
+      "title": "HTTP/1.0",
+      "category": "Протоколы",
+      "group": "Прикладные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-http-1-1",
+      "title": "HTTP/1.1",
+      "category": "Протоколы",
+      "group": "Прикладные",
+      "priority": "P2",
+      "status": "verified",
+      "what": "Протокол прикладного уровня, на котором держится веб.",
+      "who": "1997, RFC 2068/2616, рабочая группа IETF.",
+      "hook": "В первой версии на каждое изображение открывалось отдельное соединение, и браузеры годами обходили это хаками вроде «шести параллельных загрузок».",
+      "why": "HTTP/1.1 стал основой массового веб-трафика: кэширование и заголовки позволили обслуживать миллионы страниц. Одновременно проявилась проблема множества соединений на одну страницу, которая позже привела к созданию HTTP/2.",
+      "links": [
+        "WWW",
+        "HTTP/2",
+        "HTTPS."
+      ],
+      "sources": [
+        {
+          "text": "RFC 2616",
+          "kind": "primary"
+        },
+        {
+          "text": "W3C, история HTTP",
+          "kind": "secondary"
+        }
+      ],
+      "words": 58
+    },
+    {
+      "id": "net-http-2",
+      "title": "HTTP/2",
+      "category": "Протоколы",
+      "group": "Прикладные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-http-3",
+      "title": "HTTP/3",
+      "category": "Протоколы",
+      "group": "Прикладные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-https",
+      "title": "HTTPS",
+      "category": "Протоколы",
+      "group": "Прикладные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-ssl",
+      "title": "SSL",
+      "category": "Протоколы",
+      "group": "Прикладные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-tls",
+      "title": "TLS",
+      "category": "Протоколы",
+      "group": "Прикладные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-websocket",
+      "title": "WebSocket",
+      "category": "Протоколы",
+      "group": "Прикладные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-webrtc",
+      "title": "WebRTC",
+      "category": "Протоколы",
+      "group": "Прикладные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-spdy",
+      "title": "SPDY",
+      "category": "Протоколы",
+      "group": "Прикладные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-sip",
+      "title": "SIP",
+      "category": "Протоколы",
+      "group": "Прикладные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-xmpp",
+      "title": "XMPP",
+      "category": "Протоколы",
+      "group": "Прикладные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-irc",
+      "title": "IRC",
+      "category": "Протоколы",
+      "group": "Прикладные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-ldap",
+      "title": "LDAP",
+      "category": "Протоколы",
+      "group": "Прикладные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-kerberos",
+      "title": "Kerberos",
+      "category": "Протоколы",
+      "group": "Прикладные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-ntp",
+      "title": "NTP",
+      "category": "Протоколы",
+      "group": "Прикладные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-snmp",
+      "title": "SNMP",
+      "category": "Протоколы",
+      "group": "Прикладные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-syslog",
+      "title": "Syslog",
+      "category": "Протоколы",
+      "group": "Прикладные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-ssh",
+      "title": "SSH",
+      "category": "Протоколы",
+      "group": "Прикладные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-nfs",
+      "title": "NFS",
+      "category": "Протоколы",
+      "group": "Прикладные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-smb",
+      "title": "SMB",
+      "category": "Протоколы",
+      "group": "Прикладные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-netbios",
+      "title": "NetBIOS",
+      "category": "Протоколы",
+      "group": "Прикладные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-bgp",
+      "title": "BGP",
+      "category": "Протоколы",
+      "group": "Маршрутизация",
+      "priority": "P2",
+      "status": "verified",
+      "what": "Протокол маршрутизации между автономными системами, то есть между провайдерами.",
+      "who": "1989, стандарт RFC 4271 (BGP-4 — 1994).",
+      "hook": "Он доверяет соседям: если провайдер объявит чужие адреса своими, трафик пойдёт к нему — и никакой проверки в базовом протоколе нет.",
+      "why": "BGP связал между собой сети разных провайдеров по всему миру, но построен на доверии: базовый протокол не проверяет чужие объявления маршрутов. Поэтому одна ошибка или злой умысел способны направить трафик не туда и нарушить работу чужих сетей.",
+      "links": [
+        "AS",
+        "RPKI",
+        "BGP-хайджек YouTube."
+      ],
+      "sources": [
+        {
+          "text": "RFC 4271",
+          "kind": "primary"
+        },
+        {
+          "text": "NANOG, материалы по инцидентам",
+          "kind": "secondary"
+        }
+      ],
+      "words": 74
+    },
+    {
+      "id": "net-ospf",
+      "title": "OSPF",
+      "category": "Протоколы",
+      "group": "Маршрутизация",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rip",
+      "title": "RIP",
+      "category": "Протоколы",
+      "group": "Маршрутизация",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-is-is",
+      "title": "IS-IS",
+      "category": "Протоколы",
+      "group": "Маршрутизация",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-eigrp",
+      "title": "EIGRP",
+      "category": "Протоколы",
+      "group": "Маршрутизация",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-igrp",
+      "title": "IGRP",
+      "category": "Протоколы",
+      "group": "Маршрутизация",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-pim",
+      "title": "PIM",
+      "category": "Протоколы",
+      "group": "Маршрутизация",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-msdp",
+      "title": "MSDP",
+      "category": "Протоколы",
+      "group": "Маршрутизация",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-bgp-atributy",
+      "title": "BGP-атрибуты",
+      "category": "Протоколы",
+      "group": "Маршрутизация",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-route-reflector",
+      "title": "route reflector",
+      "category": "Протоколы",
+      "group": "Маршрутизация",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-communities",
+      "title": "communities",
+      "category": "Протоколы",
+      "group": "Маршрутизация",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rpki",
+      "title": "RPKI",
+      "category": "Протоколы",
+      "group": "Маршрутизация",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-anycast-routing",
+      "title": "anycast routing",
+      "category": "Протоколы",
+      "group": "Маршрутизация",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-traffic-engineering",
+      "title": "traffic engineering",
+      "category": "Протоколы",
+      "group": "Маршрутизация",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-mpls-te",
+      "title": "MPLS-TE",
+      "category": "Протоколы",
+      "group": "Маршрутизация",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-vpls",
+      "title": "VPLS",
+      "category": "Протоколы",
+      "group": "Маршрутизация",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-sd-wan",
+      "title": "SD-WAN",
+      "category": "Протоколы",
+      "group": "Маршрутизация",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-segment-routing",
+      "title": "segment routing",
+      "category": "Протоколы",
+      "group": "Маршрутизация",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-bfd",
+      "title": "BFD",
+      "category": "Протоколы",
+      "group": "Маршрутизация",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-graceful-restart",
+      "title": "graceful restart",
+      "category": "Протоколы",
+      "group": "Маршрутизация",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-bittorrent",
+      "title": "BitTorrent",
+      "category": "Протоколы",
+      "group": "Прикладные и распределённые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-dht",
+      "title": "DHT",
+      "category": "Протоколы",
+      "group": "Прикладные и распределённые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-gnutella",
+      "title": "Gnutella",
+      "category": "Протоколы",
+      "group": "Прикладные и распределённые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-edonkey",
+      "title": "eDonkey",
+      "category": "Протоколы",
+      "group": "Прикладные и распределённые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-napster",
+      "title": "Napster",
+      "category": "Протоколы",
+      "group": "Прикладные и распределённые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-usenet",
+      "title": "Usenet",
+      "category": "Протоколы",
+      "group": "Прикладные и распределённые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-uucp",
+      "title": "UUCP",
+      "category": "Протоколы",
+      "group": "Прикладные и распределённые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-grpc",
+      "title": "gRPC",
+      "category": "Протоколы",
+      "group": "Прикладные и распределённые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-soap",
+      "title": "SOAP",
+      "category": "Протоколы",
+      "group": "Прикладные и распределённые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-xml-rpc",
+      "title": "XML-RPC",
+      "category": "Протоколы",
+      "group": "Прикладные и распределённые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rest",
+      "title": "REST",
+      "category": "Протоколы",
+      "group": "Прикладные и распределённые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-graphql",
+      "title": "GraphQL",
+      "category": "Протоколы",
+      "group": "Прикладные и распределённые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-mqtt",
+      "title": "MQTT",
+      "category": "Протоколы",
+      "group": "Прикладные и распределённые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-amqp",
+      "title": "AMQP",
+      "category": "Протоколы",
+      "group": "Прикладные и распределённые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-stomp",
+      "title": "STOMP",
+      "category": "Протоколы",
+      "group": "Прикладные и распределённые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-coap",
+      "title": "CoAP",
+      "category": "Протоколы",
+      "group": "Прикладные и распределённые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-oauth-2-0",
+      "title": "OAuth 2.0",
+      "category": "Протоколы",
+      "group": "Прикладные и распределённые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-openid-connect",
+      "title": "OpenID Connect",
+      "category": "Протоколы",
+      "group": "Прикладные и распределённые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-saml",
+      "title": "SAML",
+      "category": "Протоколы",
+      "group": "Прикладные и распределённые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-wireguard",
+      "title": "WireGuard",
+      "category": "Протоколы",
+      "group": "Прикладные и распределённые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-arpanet",
+      "title": "ARPANET",
+      "category": "Сети и организации",
+      "group": "Исторические сети",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-satnet",
+      "title": "SATNET",
+      "category": "Сети и организации",
+      "group": "Исторические сети",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-milnet",
+      "title": "MILNET",
+      "category": "Сети и организации",
+      "group": "Исторические сети",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-nsfnet",
+      "title": "NSFNET",
+      "category": "Сети и организации",
+      "group": "Исторические сети",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-csnet",
+      "title": "CSNET",
+      "category": "Сети и организации",
+      "group": "Исторические сети",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-bitnet",
+      "title": "BITNET",
+      "category": "Сети и организации",
+      "group": "Исторические сети",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-fidonet",
+      "title": "FidoNet",
+      "category": "Сети и организации",
+      "group": "Исторические сети",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-uucp-set",
+      "title": "UUCP-сеть",
+      "category": "Сети и организации",
+      "group": "Исторические сети",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-usenet-2",
+      "title": "Usenet",
+      "category": "Сети и организации",
+      "group": "Исторические сети",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-telenet",
+      "title": "Telenet",
+      "category": "Сети и организации",
+      "group": "Исторические сети",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-tymnet",
+      "title": "Tymnet",
+      "category": "Сети и организации",
+      "group": "Исторические сети",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-compuserve",
+      "title": "CompuServe",
+      "category": "Сети и организации",
+      "group": "Исторические сети",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-aol",
+      "title": "AOL",
+      "category": "Сети и организации",
+      "group": "Исторические сети",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-prodigy",
+      "title": "Prodigy",
+      "category": "Сети и организации",
+      "group": "Исторические сети",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-genie",
+      "title": "GEnie",
+      "category": "Сети и организации",
+      "group": "Исторические сети",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-minitel",
+      "title": "Minitel",
+      "category": "Сети и организации",
+      "group": "Исторические сети",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-relcom",
+      "title": "Relcom",
+      "category": "Сети и организации",
+      "group": "Исторические сети",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-glasnet",
+      "title": "GlasNet",
+      "category": "Сети и организации",
+      "group": "Исторические сети",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-uunet",
+      "title": "UUNET",
+      "category": "Сети и организации",
+      "group": "Операторы и обмены",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-psinet",
+      "title": "PSINet",
+      "category": "Сети и организации",
+      "group": "Операторы и обмены",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-bbn",
+      "title": "BBN",
+      "category": "Сети и организации",
+      "group": "Операторы и обмены",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-level-3",
+      "title": "Level 3",
+      "category": "Сети и организации",
+      "group": "Операторы и обмены",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-cogent",
+      "title": "Cogent",
+      "category": "Сети и организации",
+      "group": "Операторы и обмены",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-ntt",
+      "title": "NTT",
+      "category": "Сети и организации",
+      "group": "Операторы и обмены",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-tata-communications",
+      "title": "Tata Communications",
+      "category": "Сети и организации",
+      "group": "Операторы и обмены",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-hurricane-electric",
+      "title": "Hurricane Electric",
+      "category": "Сети и организации",
+      "group": "Операторы и обмены",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-telia",
+      "title": "Telia",
+      "category": "Сети и организации",
+      "group": "Операторы и обмены",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-kddi",
+      "title": "KDDI",
+      "category": "Сети и организации",
+      "group": "Операторы и обмены",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-china-telecom",
+      "title": "China Telecom",
+      "category": "Сети и организации",
+      "group": "Операторы и обмены",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-china-unicom",
+      "title": "China Unicom",
+      "category": "Сети и организации",
+      "group": "Операторы и обмены",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rostelecom",
+      "title": "Rostelecom",
+      "category": "Сети и организации",
+      "group": "Операторы и обмены",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-mts",
+      "title": "MTS",
+      "category": "Сети и организации",
+      "group": "Операторы и обмены",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-beeline",
+      "title": "Beeline",
+      "category": "Сети и организации",
+      "group": "Операторы и обмены",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-megafon",
+      "title": "Megafon",
+      "category": "Сети и организации",
+      "group": "Операторы и обмены",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-de-cix",
+      "title": "DE-CIX",
+      "category": "Сети и организации",
+      "group": "Операторы и обмены",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-ams-ix",
+      "title": "AMS-IX",
+      "category": "Сети и организации",
+      "group": "Операторы и обмены",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-linx",
+      "title": "LINX",
+      "category": "Сети и организации",
+      "group": "Операторы и обмены",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-mae-east",
+      "title": "MAE-East",
+      "category": "Сети и организации",
+      "group": "Операторы и обмены",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-cisco",
+      "title": "Cisco",
+      "category": "Сети и организации",
+      "group": "Компании",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-juniper",
+      "title": "Juniper",
+      "category": "Сети и организации",
+      "group": "Компании",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-3com",
+      "title": "3Com",
+      "category": "Сети и организации",
+      "group": "Компании",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-dec",
+      "title": "DEC",
+      "category": "Сети и организации",
+      "group": "Компании",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-ibm",
+      "title": "IBM",
+      "category": "Сети и организации",
+      "group": "Компании",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-sun",
+      "title": "Sun",
+      "category": "Сети и организации",
+      "group": "Компании",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-novell",
+      "title": "Novell",
+      "category": "Сети и организации",
+      "group": "Компании",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-netscape",
+      "title": "Netscape",
+      "category": "Сети и организации",
+      "group": "Компании",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-akamai",
+      "title": "Akamai",
+      "category": "Сети и организации",
+      "group": "Компании",
+      "priority": "P2",
+      "status": "verified",
+      "what": "Сеть доставки контента, ставящая копии данных ближе к пользователю.",
+      "who": "1998, Массачусетский технологический институт; основатели — Том Литон и Дэниел Левин.",
+      "hook": "Задача была сформулирована как математика: как разложить копии по тысячам серверов, чтобы среднее расстояние до пользователя стало минимальным.",
+      "why": "Первый опыт сокращения задержки не за счёт пропускной способности каналов, а за счёт географии — копии данных ставились ближе к пользователю. Идея сети доставки контента изменила облик современного веба и легла в основу подобных систем вроде Netflix Open Connect.",
+      "links": [
+        "кэш",
+        "anycast",
+        "Netflix Open Connect."
+      ],
+      "sources": [
+        {
+          "text": "Akamai, история компании",
+          "kind": "primary"
+        },
+        {
+          "text": "MIT, публикации по CDN",
+          "kind": "secondary"
+        }
+      ],
+      "words": 77
+    },
+    {
+      "id": "net-cloudflare",
+      "title": "Cloudflare",
+      "category": "Сети и организации",
+      "group": "Компании",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-fastly",
+      "title": "Fastly",
+      "category": "Сети и организации",
+      "group": "Компании",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-limelight",
+      "title": "Limelight",
+      "category": "Сети и организации",
+      "group": "Компании",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-aws",
+      "title": "AWS",
+      "category": "Сети и организации",
+      "group": "Компании",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-azure",
+      "title": "Azure",
+      "category": "Сети и организации",
+      "group": "Компании",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-gcp",
+      "title": "GCP",
+      "category": "Сети и организации",
+      "group": "Компании",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-digitalocean",
+      "title": "DigitalOcean",
+      "category": "Сети и организации",
+      "group": "Компании",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-hetzner",
+      "title": "Hetzner",
+      "category": "Сети и организации",
+      "group": "Компании",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-ovh",
+      "title": "OVH",
+      "category": "Сети и организации",
+      "group": "Компании",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-equinix",
+      "title": "Equinix",
+      "category": "Сети и организации",
+      "group": "Компании",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-digital-realty",
+      "title": "Digital Realty",
+      "category": "Сети и организации",
+      "group": "Компании",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-arista",
+      "title": "Arista",
+      "category": "Сети и организации",
+      "group": "Компании",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-broadcom",
+      "title": "Broadcom",
+      "category": "Сети и организации",
+      "group": "Компании",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-icann",
+      "title": "ICANN",
+      "category": "Сети и организации",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-iana",
+      "title": "IANA",
+      "category": "Сети и организации",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-ietf",
+      "title": "IETF",
+      "category": "Сети и организации",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-isoc",
+      "title": "ISOC",
+      "category": "Сети и организации",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-w3c",
+      "title": "W3C",
+      "category": "Сети и организации",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-ieee",
+      "title": "IEEE",
+      "category": "Сети и организации",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-itu",
+      "title": "ITU",
+      "category": "Сети и организации",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-ripe-ncc",
+      "title": "RIPE NCC",
+      "category": "Сети и организации",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-arin",
+      "title": "ARIN",
+      "category": "Сети и организации",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-apnic",
+      "title": "APNIC",
+      "category": "Сети и организации",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-lacnic",
+      "title": "LACNIC",
+      "category": "Сети и организации",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-afrinic",
+      "title": "AfriNIC",
+      "category": "Сети и организации",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-cert-cc",
+      "title": "CERT/CC",
+      "category": "Сети и организации",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-first",
+      "title": "FIRST",
+      "category": "Сети и организации",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-nanog",
+      "title": "NANOG",
+      "category": "Сети и организации",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-iab",
+      "title": "IAB",
+      "category": "Сети и организации",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-irtf",
+      "title": "IRTF",
+      "category": "Сети и организации",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-icann-gac",
+      "title": "ICANN GAC",
+      "category": "Сети и организации",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-root-servers",
+      "title": "root servers",
+      "category": "Сети и организации",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-tld-reestry",
+      "title": "TLD-реестры",
+      "category": "Сети и организации",
+      "group": "Управление",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-modem-300",
+      "title": "модем 300",
+      "category": "Технологии",
+      "group": "Доступ",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-1200",
+      "title": "1200",
+      "category": "Технологии",
+      "group": "Доступ",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-2400",
+      "title": "2400",
+      "category": "Технологии",
+      "group": "Доступ",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-9600",
+      "title": "9600",
+      "category": "Технологии",
+      "group": "Доступ",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-14-4k",
+      "title": "14.4k",
+      "category": "Технологии",
+      "group": "Доступ",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-28-8k",
+      "title": "28.8k",
+      "category": "Технологии",
+      "group": "Доступ",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-33-6k",
+      "title": "33.6k",
+      "category": "Технологии",
+      "group": "Доступ",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-56k",
+      "title": "56k",
+      "category": "Технологии",
+      "group": "Доступ",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-isdn",
+      "title": "ISDN",
+      "category": "Технологии",
+      "group": "Доступ",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-adsl",
+      "title": "ADSL",
+      "category": "Технологии",
+      "group": "Доступ",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-vdsl",
+      "title": "VDSL",
+      "category": "Технологии",
+      "group": "Доступ",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-kabelnyy-modem",
+      "title": "кабельный модем",
+      "category": "Технологии",
+      "group": "Доступ",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-t1",
+      "title": "T1",
+      "category": "Технологии",
+      "group": "Доступ",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-t3",
+      "title": "T3",
+      "category": "Технологии",
+      "group": "Доступ",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-oc-3",
+      "title": "OC-3",
+      "category": "Технологии",
+      "group": "Доступ",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-oc-48",
+      "title": "OC-48",
+      "category": "Технологии",
+      "group": "Доступ",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-dwdm",
+      "title": "DWDM",
+      "category": "Технологии",
+      "group": "Доступ",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-pon",
+      "title": "PON",
+      "category": "Технологии",
+      "group": "Доступ",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-optovolokno",
+      "title": "оптоволокно",
+      "category": "Технологии",
+      "group": "Доступ",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-vitaya-para",
+      "title": "витая пара",
+      "category": "Технологии",
+      "group": "Доступ",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-10base5",
+      "title": "10BASE5",
+      "category": "Технологии",
+      "group": "Локальные сети",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-10base2",
+      "title": "10BASE2",
+      "category": "Технологии",
+      "group": "Локальные сети",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-10base-t",
+      "title": "10BASE-T",
+      "category": "Технологии",
+      "group": "Локальные сети",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-100base-tx",
+      "title": "100BASE-TX",
+      "category": "Технологии",
+      "group": "Локальные сети",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-1000base-t",
+      "title": "1000BASE-T",
+      "category": "Технологии",
+      "group": "Локальные сети",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-10gbase-t",
+      "title": "10GBASE-T",
+      "category": "Технологии",
+      "group": "Локальные сети",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-wi-fi-802-11b",
+      "title": "Wi-Fi 802.11b",
+      "category": "Технологии",
+      "group": "Локальные сети",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-g",
+      "title": "g",
+      "category": "Технологии",
+      "group": "Локальные сети",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-n",
+      "title": "n",
+      "category": "Технологии",
+      "group": "Локальные сети",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-ac",
+      "title": "ac",
+      "category": "Технологии",
+      "group": "Локальные сети",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-ax",
+      "title": "ax",
+      "category": "Технологии",
+      "group": "Локальные сети",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-bluetooth",
+      "title": "Bluetooth",
+      "category": "Технологии",
+      "group": "Локальные сети",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-poe",
+      "title": "PoE",
+      "category": "Технологии",
+      "group": "Локальные сети",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-sfp-modul",
+      "title": "SFP-модуль",
+      "category": "Технологии",
+      "group": "Локальные сети",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-patch-panel",
+      "title": "патч-панель",
+      "category": "Технологии",
+      "group": "Локальные сети",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-gsm",
+      "title": "GSM",
+      "category": "Технологии",
+      "group": "Мобильные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-cdma",
+      "title": "CDMA",
+      "category": "Технологии",
+      "group": "Мобильные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-2g",
+      "title": "2G",
+      "category": "Технологии",
+      "group": "Мобильные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-gprs",
+      "title": "GPRS",
+      "category": "Технологии",
+      "group": "Мобильные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-edge",
+      "title": "EDGE",
+      "category": "Технологии",
+      "group": "Мобильные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-3g",
+      "title": "3G",
+      "category": "Технологии",
+      "group": "Мобильные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-umts",
+      "title": "UMTS",
+      "category": "Технологии",
+      "group": "Мобильные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-hspa",
+      "title": "HSPA",
+      "category": "Технологии",
+      "group": "Мобильные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-4g",
+      "title": "4G",
+      "category": "Технологии",
+      "group": "Мобильные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-lte",
+      "title": "LTE",
+      "category": "Технологии",
+      "group": "Мобильные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-5g",
+      "title": "5G",
+      "category": "Технологии",
+      "group": "Мобильные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-nr",
+      "title": "NR",
+      "category": "Технологии",
+      "group": "Мобильные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-sputnik-geo",
+      "title": "спутник GEO",
+      "category": "Технологии",
+      "group": "Мобильные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-leo",
+      "title": "LEO",
+      "category": "Технологии",
+      "group": "Мобильные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-vsat",
+      "title": "VSAT",
+      "category": "Технологии",
+      "group": "Мобильные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-kommutaciya-paketov",
+      "title": "коммутация пакетов",
+      "category": "Технологии",
+      "group": "Инфраструктура",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-kommutaciya-kanalov",
+      "title": "коммутация каналов",
+      "category": "Технологии",
+      "group": "Инфраструктура",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-kommutator-l2",
+      "title": "коммутатор L2",
+      "category": "Технологии",
+      "group": "Инфраструктура",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-marshrutizator-l3",
+      "title": "маршрутизатор L3",
+      "category": "Технологии",
+      "group": "Инфраструктура",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-balansirovschik",
+      "title": "балансировщик",
+      "category": "Технологии",
+      "group": "Инфраструктура",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-obratnyy-proksi",
+      "title": "обратный прокси",
+      "category": "Технологии",
+      "group": "Инфраструктура",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-vpn-koncentrator",
+      "title": "VPN-концентратор",
+      "category": "Технологии",
+      "group": "Инфраструктура",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-cdn-uzel",
+      "title": "CDN-узел",
+      "category": "Технологии",
+      "group": "Инфраструктура",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-kesh",
+      "title": "кэш",
+      "category": "Технологии",
+      "group": "Инфраструктура",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-dns-rezolver",
+      "title": "DNS-резолвер",
+      "category": "Технологии",
+      "group": "Инфраструктура",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-kornevoy-server",
+      "title": "корневой сервер",
+      "category": "Технологии",
+      "group": "Инфраструктура",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-pop",
+      "title": "PoP",
+      "category": "Технологии",
+      "group": "Инфраструктура",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-datacentr",
+      "title": "датацентр",
+      "category": "Технологии",
+      "group": "Инфраструктура",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-kross-konnekt",
+      "title": "кросс-коннект",
+      "category": "Технологии",
+      "group": "Инфраструктура",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-sla",
+      "title": "SLA",
+      "category": "Технологии",
+      "group": "Инфраструктура",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-setevoy-ekran",
+      "title": "сетевой экран",
+      "category": "Технологии",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-ids-ips",
+      "title": "IDS/IPS",
+      "category": "Технологии",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-waf",
+      "title": "WAF",
+      "category": "Технологии",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-ddos-mitigaciya",
+      "title": "DDoS-митигация",
+      "category": "Технологии",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-setevoy-analizator",
+      "title": "сетевой анализатор",
+      "category": "Технологии",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-trassirovka",
+      "title": "трассировка",
+      "category": "Технологии",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-ping",
+      "title": "ping",
+      "category": "Технологии",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-netflow",
+      "title": "netflow",
+      "category": "Технологии",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-sflow",
+      "title": "sFlow",
+      "category": "Технологии",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-sinteticheskiy-monitoring",
+      "title": "синтетический мониторинг",
+      "category": "Технологии",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rum",
+      "title": "RUM",
+      "category": "Технологии",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-apm",
+      "title": "APM",
+      "category": "Технологии",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-service-mesh",
+      "title": "service mesh",
+      "category": "Технологии",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-overleynaya-set",
+      "title": "оверлейная сеть",
+      "category": "Технологии",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-tunnel",
+      "title": "туннель",
+      "category": "Технологии",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-pervoe-soobschenie-arpanet-1969",
+      "title": "первое сообщение ARPANET (1969)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-pervyy-e-mail-1971",
+      "title": "первый e-mail (1971)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-tcp-ip-flag-day-1983",
+      "title": "TCP/IP flag day (1983)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-dns-1984",
+      "title": "DNS (1984)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-cherv-morrisa-1988",
+      "title": "червь Морриса (1988)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "verified",
+      "what": "Первый массовый сетевой червь, остановивший значительную часть раннего интернета.",
+      "who": "2 ноября 1988, Роберт Моррис, Cornell.",
+      "hook": "Ошибка была в самой программе: она размножалась быстрее, чем автор рассчитывал, и забивала машины копиями.",
+      "why": "Первый массовый инцидент такого рода: он показал, насколько ранняя сеть уязвима, когда одна программа способна вывести из строя множество машин сразу. После этого случая сетевую безопасность перестали считать теоретической проблемой.",
+      "links": [
+        "Sendmail",
+        "finger",
+        "CERT/CC."
+      ],
+      "sources": [
+        {
+          "text": "CERT/CC, отчёт 1988",
+          "kind": "primary"
+        },
+        {
+          "text": "судебные документы",
+          "kind": "secondary"
+        }
+      ],
+      "words": 60
+    },
+    {
+      "id": "net-www-1989",
+      "title": "WWW (1989)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-mosaic-1993",
+      "title": "Mosaic (1993)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-netscape-ipo-1995",
+      "title": "Netscape IPO (1995)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-puzyr-dotkomov-2000",
+      "title": "пузырь доткомов (2000)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-krah-2001",
+      "title": "крах 2001",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-wikipedia-2001",
+      "title": "Wikipedia (2001)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-aws-2006",
+      "title": "AWS (2006)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-iphone-2007",
+      "title": "iPhone (2007)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-bgp-haydzhek-youtube-2008",
+      "title": "BGP-хайджек YouTube (2008)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "verified",
+      "what": "Инцидент, когда пакистанский провайдер случайно объявил маршруты YouTube на весь мир.",
+      "who": "24 февраля 2008, Pakistan Telecom и PCCW.",
+      "hook": "Вместо блокировки одного сайта внутри страны трафик YouTube на несколько часов ушёл в Пакистан и «пропал» для половины планеты.",
+      "why": "Самый известный наглядный урок о доверии в интернете: сеть держится на заявлениях провайдеров, а не на их проверке. Инцидент показал, как одна локальная ошибка маршрутизации может на несколько часов отрезать от сайта половину мира.",
+      "links": [
+        "BGP",
+        "RPKI",
+        "AS."
+      ],
+      "sources": [
+        {
+          "text": "NANOG, разбор инцидента",
+          "kind": "primary"
+        },
+        {
+          "text": "публикации RIPE",
+          "kind": "secondary"
+        }
+      ],
+      "words": 71
+    },
+    {
+      "id": "net-otklyucheniya-v-egipte-2011",
+      "title": "отключения в Египте (2011)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-sopa-2012",
+      "title": "SOPA (2012)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-snowden-2013",
+      "title": "Snowden (2013)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-ddos-na-dyn-2016",
+      "title": "DDoS на Dyn (2016)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-wannacry-2017",
+      "title": "WannaCry (2017)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-sboy-cloudflare-2019",
+      "title": "сбой Cloudflare (2019)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-dns-flag-day-2019",
+      "title": "DNS flag day (2019)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-sboy-aws-2020",
+      "title": "сбой AWS (2020)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-starlink-2020",
+      "title": "Starlink (2020)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-sboy-facebook-2021",
+      "title": "сбой Facebook (2021)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-kaseya-2021",
+      "title": "Kaseya (2021)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-ipv6-launch-2012",
+      "title": "IPv6 launch (2012)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-http-3-rfc-2022",
+      "title": "HTTP/3 RFC (2022)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-otklyuchenie-kazahstana-2022",
+      "title": "отключение Казахстана (2022)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-sboy-azure-2023",
+      "title": "сбой Azure (2023)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-crowdstrike-2024",
+      "title": "CrowdStrike (2024)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-let-s-encrypt-2015",
+      "title": "Let's Encrypt (2015)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-github-2008",
+      "title": "GitHub (2008)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-netflix-open-connect-2011",
+      "title": "Netflix Open Connect (2011)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-quic-rfc-2021",
+      "title": "QUIC RFC (2021)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-tls-1-3-2018",
+      "title": "TLS 1.3 (2018)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-dnssec-root-2010",
+      "title": "DNSSEC root (2010)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rpki-rollout",
+      "title": "RPKI rollout",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-5g-zapusk",
+      "title": "5G запуск",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-pervaya-veb-kamera",
+      "title": "первая веб-камера",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-pervyy-poiskovik",
+      "title": "первый поисковик",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-archie-1990",
+      "title": "Archie (1990)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-veronica",
+      "title": "Veronica",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-gopher-katalog",
+      "title": "Gopher-каталог",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-yahoo-1994",
+      "title": "Yahoo! (1994)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-google-1998",
+      "title": "Google (1998)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-bittorrent-2001",
+      "title": "BitTorrent (2001)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-wikileaks-kabeli-2010",
+      "title": "WikiLeaks-кабели (2010)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-arab-spring-2011",
+      "title": "Arab Spring (2011)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-stuxnet-2010",
+      "title": "Stuxnet (2010)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-mirai-2016",
+      "title": "Mirai (2016)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-log4shell-2021",
+      "title": "Log4Shell (2021)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-pol-beran",
+      "title": "Пол Бэран",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-donald-devis",
+      "title": "Дональд Дэвис",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-leonard-kleynrok",
+      "title": "Леонард Клейнрок",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-lourens-roberts",
+      "title": "Лоуренс Робертс",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-bob-kan",
+      "title": "Боб Кан",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-vint-serf",
+      "title": "Винт Серф",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-dzhon-postel",
+      "title": "Джон Постел",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-stiv-kroker",
+      "title": "Стив Крокер",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rey-tomlinson",
+      "title": "Рэй Томлинсон",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-dug-engelbart",
+      "title": "Дуг Энгельбарт",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-tim-berners-li",
+      "title": "Тим Бернерс-Ли",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-mark-andrissen",
+      "title": "Марк Андриссен",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-robert-metkalf",
+      "title": "Роберт Меткалф",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-devid-klark",
+      "title": "Дэвид Кларк",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-dzhon-kristian",
+      "title": "Джон Кристиан",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-dzhon-cho",
+      "title": "Джон Чо",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-skott-bredner",
+      "title": "Скотт Брэднер",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-den-kaminskiy",
+      "title": "Дэн Каминский",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-pol-viksi",
+      "title": "Пол Викси",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-dzheff-hyuston",
+      "title": "Джефф Хьюстон",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-tim-brey",
+      "title": "Тим Брэй",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-brem-koen",
+      "title": "Брэм Коэн",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-dzhastin-frankel",
+      "title": "Джастин Франкель",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-shon-fenning",
+      "title": "Шон Фэннинг",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-van-dzheykobson",
+      "title": "Ван Джейкобсон",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-salli-floyd",
+      "title": "Салли Флойд",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-larri-peterson",
+      "title": "Ларри Петерсон",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-devid-uezeroll",
+      "title": "Дэвид Уэзеролл",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-dzhen-reksford",
+      "title": "Джен Рексфорд",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-redkliff",
+      "title": "Рэдклифф",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-stiv-dis",
+      "title": "Стив Дис",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-erik-ollman",
+      "title": "Эрик Оллман",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-marshall-rouz",
+      "title": "Маршалл Роуз",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-dzhon-meyhill",
+      "title": "Джон Мейхилл",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-dzhon-gilmor",
+      "title": "Джон Гилмор",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-mitch-keypor",
+      "title": "Митч Кейпор",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-dzhon-kens",
+      "title": "Джон Кенс",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-kreyg-partridzh",
+      "title": "Крейг Партридж",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-pol-mokapetris",
+      "title": "Пол Мокапетрис",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-radia-perlman",
+      "title": "Радиа Перлман",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-donald-istleyk",
+      "title": "Дональд Истлейк",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-bryus-shnayer",
+      "title": "Брюс Шнайер",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-ross-anderson",
+      "title": "Росс Андерсон",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-den-giri",
+      "title": "Дэн Гири",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-toni-beyts",
+      "title": "Тони Бейтс",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-gordon-bell",
+      "title": "Гордон Белл",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-uesli-klark",
+      "title": "Уэсли Кларк",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-charlz-klayn",
+      "title": "Чарльз Клайн",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-leonard-bosak",
+      "title": "Леонард Босак",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-stiv-voznyak-set",
+      "title": "Стив Возняк (сеть)",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-bill-dzhoy",
+      "title": "Билл Джой",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-endryu-tanenbaum-seti",
+      "title": "Эндрю Таненбаум (сети)",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-dzhim-grey",
+      "title": "Джим Грей",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-lesli-lemport",
+      "title": "Лесли Лэмпорт",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-barbara-liskov-raspredelennye",
+      "title": "Барбара Лисков (распределённые)",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-fernando-korbato-set",
+      "title": "Фернандо Корбато (сеть)",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-tom-liton",
+      "title": "Том Литон",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rfc-791-ip",
+      "title": "RFC 791 (IP)",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rfc-793-tcp",
+      "title": "RFC 793 (TCP)",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rfc-768-udp",
+      "title": "RFC 768 (UDP)",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rfc-1034-1035-dns",
+      "title": "RFC 1034/1035 (DNS)",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rfc-2616-http-1-1",
+      "title": "RFC 2616 (HTTP/1.1)",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rfc-7540-http-2",
+      "title": "RFC 7540 (HTTP/2)",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rfc-9114-http-3",
+      "title": "RFC 9114 (HTTP/3)",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rfc-8446-tls-1-3",
+      "title": "RFC 8446 (TLS 1.3)",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rfc-1918-chastnye-adresa",
+      "title": "RFC 1918 (частные адреса)",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rfc-2460-ipv6",
+      "title": "RFC 2460 (IPv6)",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rfc-4291-adresaciya-ipv6",
+      "title": "RFC 4291 (адресация IPv6)",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rfc-5321-smtp",
+      "title": "RFC 5321 (SMTP)",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rfc-5322-format-pisma",
+      "title": "RFC 5322 (формат письма)",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rfc-1939-pop3",
+      "title": "RFC 1939 (POP3)",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rfc-2131-dhcp",
+      "title": "RFC 2131 (DHCP)",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rfc-826-arp",
+      "title": "RFC 826 (ARP)",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rfc-1058-rip",
+      "title": "RFC 1058 (RIP)",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rfc-2328-ospf",
+      "title": "RFC 2328 (OSPF)",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rfc-4271-bgp-4",
+      "title": "RFC 4271 (BGP-4)",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rfc-3031-mpls",
+      "title": "RFC 3031 (MPLS)",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rfc-2474-dscp",
+      "title": "RFC 2474 (DSCP)",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rfc-3168-ecn",
+      "title": "RFC 3168 (ECN)",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rfc-6298-rto",
+      "title": "RFC 6298 (RTO)",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rfc-2018-sack",
+      "title": "RFC 2018 (SACK)",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rfc-9000-quic",
+      "title": "RFC 9000 (QUIC)",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rfc-9300-http-3",
+      "title": "RFC 9300 (HTTP/3)",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rfc-3986-uri",
+      "title": "RFC 3986 (URI)",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rfc-6265-cookies",
+      "title": "RFC 6265 (cookies)",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rfc-6749-oauth",
+      "title": "RFC 6749 (OAuth)",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "net-rfc-7519-jwt",
+      "title": "RFC 7519 (JWT)",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    }
+  ]
+}

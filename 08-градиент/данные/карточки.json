@@ -1,0 +1,3050 @@
+{
+  "game": "ai",
+  "title": "Градиент",
+  "version": 1,
+  "total": 355,
+  "filled": 10,
+  "cards": [
+    {
+      "id": "ai-perceptron",
+      "title": "перцептрон",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "verified",
+      "what": "Первая обучаемая модель, которая классифицировала простые изображения.",
+      "who": "1958, Cornell Aeronautical Laboratory, Фрэнк Розенблатт.",
+      "hook": "Машина была аналоговой: веса хранились в потенциометрах, а «обучение» заключалось в физической подстройке сопротивлений.",
+      "why": "Первая обучаемая модель: один слой и немного данных, но впервые параметры подбирались системой автоматически. Этот принцип — настройка параметров по данным — лёг в основу всех последующих нейросетей.",
+      "links": [
+        "адалин",
+        "обратное распространение",
+        "MNIST."
+      ],
+      "sources": [
+        {
+          "text": "Rosenblatt, «The Perceptron», 1958",
+          "kind": "primary"
+        },
+        {
+          "text": "Cornell, архив",
+          "kind": "secondary"
+        }
+      ],
+      "words": 55
+    },
+    {
+      "id": "ai-adalin",
+      "title": "адалин",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-madlayn",
+      "title": "мадлайн",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-markovskaya-cep",
+      "title": "марковская цепь",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-bayesovskaya-set",
+      "title": "байесовская сеть",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-skrytaya-markovskaya-model",
+      "title": "скрытая марковская модель",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-k-blizhayshih-sosedey",
+      "title": "k-ближайших соседей",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-lineynaya-regressiya",
+      "title": "линейная регрессия",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-logisticheskaya-regressiya",
+      "title": "логистическая регрессия",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-metod-opornyh-vektorov",
+      "title": "метод опорных векторов",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-reshayuschee-derevo",
+      "title": "решающее дерево",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-sluchaynyy-les",
+      "title": "случайный лес",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-gradientnyy-busting",
+      "title": "градиентный бустинг",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-xgboost",
+      "title": "XGBoost",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-lightgbm",
+      "title": "LightGBM",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-catboost",
+      "title": "CatBoost",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-naivnyy-bayes",
+      "title": "наивный Байес",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-gaussov-process",
+      "title": "гауссов процесс",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-em-algoritm",
+      "title": "EM-алгоритм",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-smes-gaussian",
+      "title": "смесь гауссиан",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-k-means",
+      "title": "k-means",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-dbscan",
+      "title": "DBSCAN",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-pca",
+      "title": "PCA",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-t-sne",
+      "title": "t-SNE",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-umap",
+      "title": "UMAP",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-avtoenkoder",
+      "title": "автоэнкодер",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-variacionnyy-avtoenkoder",
+      "title": "вариационный автоэнкодер",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-gan",
+      "title": "GAN",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-dcgan",
+      "title": "DCGAN",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-stylegan",
+      "title": "StyleGAN",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-diffuzionnaya-model",
+      "title": "диффузионная модель",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-svertochnaya-set",
+      "title": "свёрточная сеть",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-lenet-5",
+      "title": "LeNet-5",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "verified",
+      "what": "Свёрточная сеть для распознавания рукописных цифр.",
+      "who": "1998, AT&T Bell Labs, Ян Лекун.",
+      "hook": "Она читала реальные чеки в банках США — то есть нейросеть зарабатывала деньги задолго до того, как это стало модным.",
+      "why": "LeNet-5 — первая практическая свёрточная сеть: при достатке данных и умеренных вычислениях она достигала высокой точности. Её применение в банках доказало промышленную пригодность нейросетей задолго до нынешнего бума.",
+      "links": [
+        "MNIST",
+        "свёртки",
+        "AlexNet."
+      ],
+      "sources": [
+        {
+          "text": "LeCun et al., «Gradient-Based Learning Applied to Document Recognition», 1998",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia «LeNet»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 60
+    },
+    {
+      "id": "ai-alexnet",
+      "title": "AlexNet",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "verified",
+      "what": "Сеть, которая выиграла ImageNet с большим отрывом и запустила эпоху глубокого обучения.",
+      "who": "2012, Университет Торонто, Алекс Крижевский, Илья Суцкевер, Джеффри Хинтон.",
+      "hook": "Прорыв дала не архитектура, а две видеокарты: обучение на GPU ускорило процесс примерно в десятки раз.",
+      "why": "AlexNet обозначила перелом: главным ресурсом обучения стали вычисления, а данные — топливом прогресса. Успех на GPU показал, что масштаб железа способен изменить целую область.",
+      "links": [
+        "ImageNet",
+        "CUDA",
+        "ResNet."
+      ],
+      "sources": [
+        {
+          "text": "Krizhevsky et al., «ImageNet Classification with Deep CNN», 2012",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia «AlexNet»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 61
+    },
+    {
+      "id": "ai-vgg",
+      "title": "VGG",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-resnet",
+      "title": "ResNet",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-inception",
+      "title": "Inception",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-mobilenet",
+      "title": "MobileNet",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-efficientnet",
+      "title": "EfficientNet",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-yolo",
+      "title": "YOLO",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-u-net",
+      "title": "U-Net",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-mask-r-cnn",
+      "title": "Mask R-CNN",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-rekurrentnaya-set",
+      "title": "рекуррентная сеть",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-lstm",
+      "title": "LSTM",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-gru",
+      "title": "GRU",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-seq2seq",
+      "title": "seq2seq",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-attention",
+      "title": "attention",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-transformer",
+      "title": "трансформер",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "verified",
+      "what": "Архитектура на механизме внимания, ставшая основой современных языковых моделей.",
+      "who": "2017, Google, статья «Attention Is All You Need».",
+      "hook": "Она отказалась от рекуррентности — то есть от «памяти по порядку» — и заменила её вниманием ко всем словам сразу, что позволило считать параллельно.",
+      "why": "Трансформер дал главный скачок масштаба: одна архитектура обслуживает текст, код, изображения и звук. Отказ от рекуррентности в пользу внимания позволил обучать модели параллельно на больших данных.",
+      "links": [
+        "attention",
+        "BERT",
+        "GPT",
+        "scaling laws."
+      ],
+      "sources": [
+        {
+          "text": "Vaswani et al., 2017",
+          "kind": "primary"
+        },
+        {
+          "text": "Google Research",
+          "kind": "secondary"
+        }
+      ],
+      "words": 67
+    },
+    {
+      "id": "ai-bert",
+      "title": "BERT",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-gpt-1",
+      "title": "GPT-1",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-gpt-2",
+      "title": "GPT-2",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-gpt-3",
+      "title": "GPT-3",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "verified",
+      "what": "Языковая модель с 175 млрд параметров, показавшая обучение «по нескольким примерам».",
+      "who": "2020, OpenAI.",
+      "hook": "Её не учили конкретным задачам: она научилась решать их из текста промпта, и это заметили уже после обучения.",
+      "why": "GPT-3 показала, что большая модель способна решать новые задачи без дообучения, прямо из текста запроса. Вместе с тем её поведение остаётся трудно предсказуемым.",
+      "links": [
+        "трансформер",
+        "few-shot",
+        "RLHF."
+      ],
+      "sources": [
+        {
+          "text": "Brown et al., «Language Models are Few-Shot Learners», 2020",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia «GPT-3»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 54
+    },
+    {
+      "id": "ai-gpt-4",
+      "title": "GPT-4",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-t5",
+      "title": "T5",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-roberta",
+      "title": "RoBERTa",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-llama",
+      "title": "LLama",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-mistral",
+      "title": "Mistral",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-clip",
+      "title": "CLIP",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-dall",
+      "title": "DALL",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-e",
+      "title": "E",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-stable-diffusion",
+      "title": "Stable Diffusion",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-whisper",
+      "title": "Whisper",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-alphago",
+      "title": "AlphaGo",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "verified",
+      "what": "Система, победившая чемпиона мира по го.",
+      "who": "2016, DeepMind; матч с Ли Седолем — март 2016.",
+      "hook": "Игра считалась недоступной для машин из-за огромного числа вариантов, но система научилась оценивать позицию, а не перебирать все ходы.",
+      "why": "AlphaGo показала возможности обучения с подкреплением: система оценивала позицию, а не перебирала все ходы. Матч стал публичным доказательством того, что машина способна обыграть человека в игре с огромным числом вариантов.",
+      "links": [
+        "MCTS",
+        "AlphaZero",
+        "RL."
+      ],
+      "sources": [
+        {
+          "text": "DeepMind, публикации 2016",
+          "kind": "primary"
+        },
+        {
+          "text": "Nature, статья",
+          "kind": "secondary"
+        }
+      ],
+      "words": 64
+    },
+    {
+      "id": "ai-alphazero",
+      "title": "AlphaZero",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-muzero",
+      "title": "MuZero",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-dqn",
+      "title": "DQN",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-a3c",
+      "title": "A3C",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-ppo",
+      "title": "PPO",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-word2vec",
+      "title": "word2vec",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "verified",
+      "what": "Метод, превращающий слова в векторы, где близкие по смыслу слова стоят рядом.",
+      "who": "2013, Google, Томас Миколов.",
+      "hook": "Арифметика на смыслах работает: «король» минус «мужчина» плюс «женщина» даёт «королеву».",
+      "why": "Word2Vec ввёл в широкое употребление эмбеддинги: смысл слова получил числовое представление и стал вычислительным ресурсом. На эмбеддингах позже выросли современные языковые модели и системы поиска.",
+      "links": [
+        "эмбеддинги",
+        "трансформер",
+        "RAG."
+      ],
+      "sources": [
+        {
+          "text": "Mikolov et al., «Efficient Estimation of Word Representations», 2013",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia «Word2vec»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 52
+    },
+    {
+      "id": "ai-glove",
+      "title": "GloVe",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-fasttext",
+      "title": "FastText",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-embeddingi-predlozheniy",
+      "title": "эмбеддинги предложений",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-rekomendatelnaya-model",
+      "title": "рекомендательная модель",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-matrichnaya-faktorizaciya",
+      "title": "матричная факторизация",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-faktornaya-mashina",
+      "title": "факторная машина",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-deepfm",
+      "title": "DeepFM",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-grafovaya-neyroset",
+      "title": "графовая нейросеть",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-gnn",
+      "title": "GNN",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-neyronnyy-tyuring",
+      "title": "нейронный Тьюринг",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-rag-sistema",
+      "title": "RAG-система",
+      "category": "Модели",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-mnist",
+      "title": "MNIST",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-cifar-10",
+      "title": "CIFAR-10",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-cifar-100",
+      "title": "CIFAR-100",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-imagenet",
+      "title": "ImageNet",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-coco",
+      "title": "COCO",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-pascal-voc",
+      "title": "Pascal VOC",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-open-images",
+      "title": "Open Images",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-imdb-reviews",
+      "title": "IMDB reviews",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-20-newsgroups",
+      "title": "20 Newsgroups",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-reuters-21578",
+      "title": "Reuters-21578",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-penn-treebank",
+      "title": "Penn Treebank",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-wikitext",
+      "title": "WikiText",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-common-crawl",
+      "title": "Common Crawl",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-the-pile",
+      "title": "The Pile",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-c4",
+      "title": "C4",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-bookscorpus",
+      "title": "BooksCorpus",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-squad",
+      "title": "SQuAD",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-glue",
+      "title": "GLUE",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-superglue",
+      "title": "SuperGLUE",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-wmt",
+      "title": "WMT",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-iwslt",
+      "title": "IWSLT",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-librispeech",
+      "title": "LibriSpeech",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-audioset",
+      "title": "AudioSet",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-kinetics",
+      "title": "Kinetics",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-ucf101",
+      "title": "UCF101",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-cityscapes",
+      "title": "Cityscapes",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-kitti",
+      "title": "KITTI",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-nuscenes",
+      "title": "nuScenes",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-waymo-open",
+      "title": "Waymo Open",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-humaneval",
+      "title": "HumanEval",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-mbpp",
+      "title": "MBPP",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-gsm8k",
+      "title": "GSM8K",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-mmlu",
+      "title": "MMLU",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-hellaswag",
+      "title": "HellaSwag",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-triviaqa",
+      "title": "TriviaQA",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-natural-questions",
+      "title": "Natural Questions",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-ms-marco",
+      "title": "MS MARCO",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-lama",
+      "title": "LAMA",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-fever",
+      "title": "FEVER",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-winograd",
+      "title": "Winograd",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-snli",
+      "title": "SNLI",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-multinli",
+      "title": "MultiNLI",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-ag-news",
+      "title": "AG News",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-amazon-reviews",
+      "title": "Amazon Reviews",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-movielens",
+      "title": "Movielens",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-netflix-prize",
+      "title": "Netflix Prize",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-kaggle-titanic",
+      "title": "Kaggle Titanic",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-uci-iris",
+      "title": "UCI Iris",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-boston-housing",
+      "title": "Boston Housing",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-ptb-xl",
+      "title": "PTB-XL",
+      "category": "Датасеты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-obuchenie-s-uchitelem",
+      "title": "обучение с учителем",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-bez-uchitelya",
+      "title": "без учителя",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-s-podkrepleniem",
+      "title": "с подкреплением",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-samokontrol",
+      "title": "самоконтроль",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-funkciya-poter",
+      "title": "функция потерь",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-gradientnyy-spusk",
+      "title": "градиентный спуск",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-obratnoe-rasprostranenie",
+      "title": "обратное распространение",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "verified",
+      "what": "Метод обучения многослойных сетей, который сделал возможным современный глубокий ИИ.",
+      "who": "1986, Дэвид Румельхарт, Джеффри Хинтон, Рональд Уильямс (идея восходит к 1970-м).",
+      "hook": "Формула позволяет узнать, как виноват каждый вес в ошибке сети, — но работает только на гладких функциях, поэтому её популярность зависела от выбора активаций.",
+      "why": "Метод сделал возможными многослойные сети: с ростом числа слоёв качество растёт, но интерпретируемость падает. Этот компромисс определил развитие глубокого обучения.",
+      "links": [
+        "градиентный спуск",
+        "ReLU",
+        "AlexNet."
+      ],
+      "sources": [
+        {
+          "text": "Rumelhart, Hinton, Williams, Nature, 1986",
+          "kind": "primary"
+        },
+        {
+          "text": "обзор Schmidhuber",
+          "kind": "secondary"
+        }
+      ],
+      "words": 65
+    },
+    {
+      "id": "ai-skorost-obucheniya",
+      "title": "скорость обучения",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-epoha",
+      "title": "эпоха",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-batch",
+      "title": "батч",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-epoha-shag",
+      "title": "эпоха/шаг",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-pereobuchenie",
+      "title": "переобучение",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-nedoobuchenie",
+      "title": "недообучение",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-regulyarizaciya",
+      "title": "регуляризация",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-dropout",
+      "title": "dropout",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-early-stopping",
+      "title": "early stopping",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-kross-validaciya",
+      "title": "кросс-валидация",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-otlozhennaya-vyborka",
+      "title": "отложенная выборка",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-utechka-dannyh",
+      "title": "утечка данных",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-disbalans-klassov",
+      "title": "дисбаланс классов",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-metrika-accuracy",
+      "title": "метрика accuracy",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-precision",
+      "title": "precision",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-recall",
+      "title": "recall",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-f1",
+      "title": "F1",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-roc-auc",
+      "title": "ROC-AUC",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-pr-krivaya",
+      "title": "PR-кривая",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-matrica-oshibok",
+      "title": "матрица ошибок",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-funkciya-aktivacii",
+      "title": "функция активации",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-relu",
+      "title": "ReLU",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-sigmoida",
+      "title": "сигмоида",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-softmax",
+      "title": "softmax",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-inicializaciya-vesov",
+      "title": "инициализация весов",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-normalizaciya",
+      "title": "нормализация",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-batch-norm",
+      "title": "batch norm",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-ostatochnye-svyazi",
+      "title": "остаточные связи",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-zatuhanie-gradienta",
+      "title": "затухание градиента",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-vzryv-gradienta",
+      "title": "взрыв градиента",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-klipping",
+      "title": "клиппинг",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-optimizator-sgd",
+      "title": "оптимизатор SGD",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-momentum",
+      "title": "momentum",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-adam",
+      "title": "Adam",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-adamw",
+      "title": "AdamW",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-learning-rate-schedule",
+      "title": "learning rate schedule",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-warmup",
+      "title": "warmup",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-embedding",
+      "title": "эмбеддинг",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-one-hot",
+      "title": "one-hot",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-tokenizaciya",
+      "title": "токенизация",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-bpe",
+      "title": "BPE",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-attention-2",
+      "title": "attention",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-self-attention",
+      "title": "self-attention",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-multi-head",
+      "title": "multi-head",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-pozicionnoe-kodirovanie",
+      "title": "позиционное кодирование",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-kontekstnoe-okno",
+      "title": "контекстное окно",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-temperatura",
+      "title": "температура",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-top-k",
+      "title": "top-k",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-beam-search",
+      "title": "beam search",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-gallyucinaciya",
+      "title": "галлюцинация",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-rlhf",
+      "title": "RLHF",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-fine-tuning",
+      "title": "fine-tuning",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-lora",
+      "title": "LoRA",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-distillyaciya",
+      "title": "дистилляция",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-kvantizaciya",
+      "title": "квантизация",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-pruning",
+      "title": "прунинг",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-inferens",
+      "title": "инференс",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-latency",
+      "title": "latency",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-throughput",
+      "title": "throughput",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-tpu-gpu",
+      "title": "TPU/GPU",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-mlops",
+      "title": "MLOps",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-dreyf-dannyh",
+      "title": "дрейф данных",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-a-b-test",
+      "title": "A/B-тест",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-interpretiruemost",
+      "title": "интерпретируемость",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-shap",
+      "title": "SHAP",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-lime",
+      "title": "LIME",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-adversarial-example",
+      "title": "adversarial example",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-catastrophic-forgetting",
+      "title": "catastrophic forgetting",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-scaling-laws",
+      "title": "scaling laws",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-emergent-abilities",
+      "title": "emergent abilities",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-alignment",
+      "title": "alignment",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-red-teaming",
+      "title": "red teaming",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-benchmark",
+      "title": "бенчмарк",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-uorren-makkallok",
+      "title": "Уоррен Маккаллок",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-uolter-pitts",
+      "title": "Уолтер Питтс",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-alan-tyuring",
+      "title": "Алан Тьюринг",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-dzhon-fon-neyman",
+      "title": "Джон фон Нейман",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-frenk-rozenblatt",
+      "title": "Фрэнк Розенблатт",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-marvin-minskiy",
+      "title": "Марвин Минский",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-dzhon-makkarti",
+      "title": "Джон Маккарти",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-klod-shennon",
+      "title": "Клод Шеннон",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-dzheffri-hinton",
+      "title": "Джеффри Хинтон",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-yoshua-benzhio",
+      "title": "Йошуа Бенжио",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-yan-lekun",
+      "title": "Ян Лекун",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-yurgen-shmidhuber",
+      "title": "Юрген Шмидхубер",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-devid-rumelhart",
+      "title": "Дэвид Румельхарт",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-ronald-uilyams",
+      "title": "Рональд Уильямс",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-pol-uebbos",
+      "title": "Пол Уэббос",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-dzhon-hopfild",
+      "title": "Джон Хопфилд",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-terrens-sezhnoski",
+      "title": "Терренс Сежноски",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-maykl-dzhordan",
+      "title": "Майкл Джордан",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-endryu-ng",
+      "title": "Эндрю Нг",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-dafna-koshman",
+      "title": "Дафна Кошман",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-styuart-rassell",
+      "title": "Стюарт Расселл",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-piter-norvig",
+      "title": "Питер Норвиг",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-dzhuda-perl",
+      "title": "Джуда Перл",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-vladimir-vapnik",
+      "title": "Владимир Вапник",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-aleksey-chervonenkis",
+      "title": "Алексей Червоненкис",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-korrina-kortes",
+      "title": "Коррина Кортес",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-vladimir-vovk",
+      "title": "Владимир Вовк",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-leo-breyman",
+      "title": "Лео Брейман",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-dzherom-fridman",
+      "title": "Джером Фридман",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-trevor-hasti",
+      "title": "Тревор Хасти",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-robert-tibshirani",
+      "title": "Роберт Тибширани",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-ilya-suckever",
+      "title": "Илья Суцкевер",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-aleks-krizhevskiy",
+      "title": "Алекс Крижевский",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-dzheff-din",
+      "title": "Джефф Дин",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-andrey-karpaty",
+      "title": "Андрей Карпаты",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-timnit-gebru",
+      "title": "Тимнит Гебру",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-fey-fey-li",
+      "title": "Фей-Фей Ли",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-demis-hassabis",
+      "title": "Демис Хассабис",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-devid-silver",
+      "title": "Дэвид Сильвер",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-oriol-vinyals",
+      "title": "Ориол Виньялс",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-eshli-vasvani",
+      "title": "Эшли Васвани",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-nozomu-sidzu",
+      "title": "Нозому Сидзу",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-dzheykob-devlin",
+      "title": "Джейкоб Девлин",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-tomas-mikolov",
+      "title": "Томас Миколов",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-kristofer-ola",
+      "title": "Кристофер Ола",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-dario-amodei",
+      "title": "Дарио Амодеи",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-sem-altman",
+      "title": "Сэм Альтман",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-richard-satton",
+      "title": "Ричард Саттон",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-endryu-barto",
+      "title": "Эндрю Барто",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-styuart-richards",
+      "title": "Стюарт Ричардс",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-brendan-leyk",
+      "title": "Брендан Лейк",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-geri-markus",
+      "title": "Гэри Маркус",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-devid-ferruchchi",
+      "title": "Дэвид Ферруччи",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-sintiya-rudin",
+      "title": "Синтия Рудин",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-manuela-velasko",
+      "title": "Мануэла Веласко",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-rey-kurcveyl",
+      "title": "Рэй Курцвейл",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-dzhon-sirl",
+      "title": "Джон Сирл",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-hubert-dreyfus",
+      "title": "Хуберт Дрейфус",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-duglas-lenat",
+      "title": "Дуглас Ленат",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-bendzhamin-blum",
+      "title": "Бенджамин Блум",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-perforacionnye-karty",
+      "title": "перфорационные карты",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-lampa",
+      "title": "лампа",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-tranzistor",
+      "title": "транзистор",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-integralnaya-shema",
+      "title": "интегральная схема",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-superkompyuter-cray",
+      "title": "суперкомпьютер Cray",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-connection-machine",
+      "title": "Connection Machine",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-massiv-fpga",
+      "title": "массив FPGA",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-gpu-geforce-256",
+      "title": "GPU GeForce 256",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-cuda",
+      "title": "CUDA",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-tesla-v100",
+      "title": "Tesla V100",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-a100",
+      "title": "A100",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-h100",
+      "title": "H100",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-tpu-v1",
+      "title": "TPU v1",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-tpu-v4",
+      "title": "TPU v4",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-npu",
+      "title": "NPU",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-tensor-core",
+      "title": "Tensor Core",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-infiniband",
+      "title": "InfiniBand",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-nvlink",
+      "title": "NVLink",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-klaster-na-1000-gpu",
+      "title": "кластер на 1000 GPU",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-google-tpu-pod",
+      "title": "Google TPU pod",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-aws-trainium",
+      "title": "AWS Trainium",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-inferentia",
+      "title": "Inferentia",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-apple-neural-engine",
+      "title": "Apple Neural Engine",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-snapdragon-npu",
+      "title": "Snapdragon NPU",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-jetson",
+      "title": "Jetson",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-raspberry-pi",
+      "title": "Raspberry Pi",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-falcon-180b-klass",
+      "title": "Falcon 180B-класс",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-stoechnyy-klaster",
+      "title": "стоечный кластер",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-zhidkostnoe-ohlazhdenie",
+      "title": "жидкостное охлаждение",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-datacentr-100-mvt",
+      "title": "датацентр 100 МВт",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-energopotreblenie-inferensa",
+      "title": "энергопотребление инференса",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-kvantovyy-soprocessor",
+      "title": "квантовый сопроцессор",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-opticheskiy-interkonnekt",
+      "title": "оптический интерконнект",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-hbm",
+      "title": "HBM",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-gddr6",
+      "title": "GDDR6",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-nvme-massiv",
+      "title": "NVMe-массив",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-set-400g",
+      "title": "сеть 400G",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-planirovschik-slurm",
+      "title": "планировщик Slurm",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-kubernetes",
+      "title": "Kubernetes",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-ray",
+      "title": "Ray",
+      "category": "Железо",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-dartmutskaya-konferenciya-1956",
+      "title": "Дартмутская конференция (1956)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-perceptron-1958",
+      "title": "перцептрон (1958)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-eliza-1966",
+      "title": "ELIZA (1966)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "verified",
+      "what": "Программа-собеседник, имитирующая психотерапевта.",
+      "who": "1966, MIT, Джозеф Вейценбаум.",
+      "hook": "В ней не было никакой модели мира — только подстановки фраз, но люди всё равно рассказывали ей личное и просили поговорить с ней наедине.",
+      "why": "Первый зафиксированный «эффект ELIZA»: пользователи видят интеллект там, где его нет. Наблюдение стало важным предупреждением для создателей диалоговых систем.",
+      "links": [
+        "чат-боты",
+        "галлюцинация",
+        "эффект ELIZA."
+      ],
+      "sources": [
+        {
+          "text": "Weizenbaum, «ELIZA», CACM, 1966",
+          "kind": "primary"
+        },
+        {
+          "text": "MIT, архив",
+          "kind": "secondary"
+        }
+      ],
+      "words": 50
+    },
+    {
+      "id": "ai-mycin-1972",
+      "title": "MYCIN (1972)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "verified",
+      "what": "Экспертная система для диагностики инфекций крови.",
+      "who": "1972–1976, Stanford, Эдвард Шортлифф.",
+      "hook": "На тестах она ставила диагнозы не хуже врачей, но её так и не внедрили: врачи не доверяли выводу, который нельзя было объяснить, и боялись ответственности.",
+      "why": "MYCIN показала, что высокое качество диагноза само по себе не гарантирует внедрения. Отказ врачей доверять необъяснимому выводу стал ранним уроком о важности интерпретируемости.",
+      "links": [
+        "экспертные системы",
+        "интерпретируемость",
+        "«зима ИИ»."
+      ],
+      "sources": [
+        {
+          "text": "Shortliffe, «MYCIN», 1976",
+          "kind": "primary"
+        },
+        {
+          "text": "Stanford, отчёты",
+          "kind": "secondary"
+        }
+      ],
+      "words": 58
+    },
+    {
+      "id": "ai-pervyy-bum-ekspertnyh-sistem",
+      "title": "первый бум экспертных систем",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-doklad-laythilla-1973",
+      "title": "доклад Лайтхилла (1973)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-zima-ii-1974",
+      "title": "«зима ИИ» (1974)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-pyatoe-pokolenie-1982",
+      "title": "пятое поколение (1982)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-obratnoe-rasprostranenie-1986",
+      "title": "обратное распространение (1986)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-vtoraya-zima-1987",
+      "title": "вторая зима (1987)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-deep-blue-1997",
+      "title": "Deep Blue (1997)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-lstm-1997",
+      "title": "LSTM (1997)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-imagenet-2009",
+      "title": "ImageNet (2009)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-alexnet-2012",
+      "title": "AlexNet (2012)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-google-brain",
+      "title": "Google Brain",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-word2vec-2013",
+      "title": "Word2Vec (2013)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-gan-2014",
+      "title": "GAN (2014)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-alphago-2016",
+      "title": "AlphaGo (2016)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-transformer-2017",
+      "title": "Transformer (2017)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-bert-2018",
+      "title": "BERT (2018)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-gpt-2-2019",
+      "title": "GPT-2 (2019)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-gpt-3-2020",
+      "title": "GPT-3 (2020)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-alphafold-2020",
+      "title": "AlphaFold (2020)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-dall-2",
+      "title": "DALL",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-e-2021",
+      "title": "E (2021)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-chatgpt-2022",
+      "title": "ChatGPT (2022)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-gpt-4-2023",
+      "title": "GPT-4 (2023)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-otkrytye-modeli-2023",
+      "title": "открытые модели (2023)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-regulyatornye-debaty-2023",
+      "title": "регуляторные дебаты (2023)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-multimodalnost",
+      "title": "мультимодальность",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-agenty-2024",
+      "title": "агенты (2024)",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-model-sela-internet",
+      "title": "«модель съела интернет»",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-licenzionnye-iski",
+      "title": "лицензионные иски",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-energokrizis-datacentrov",
+      "title": "энергокризис датацентров",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-deficit-gpu",
+      "title": "дефицит GPU",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-otkrytye-datasety-i-ih-otzyv",
+      "title": "открытые датасеты и их отзыв",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-benchmark-gonka",
+      "title": "бенчмарк-гонка",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-utechka-promptov",
+      "title": "утечка промптов",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-jailbreak",
+      "title": "jailbreak",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-gallyucinacii-v-prode",
+      "title": "галлюцинации в проде",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-mlops-bum",
+      "title": "MLOps-бум",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-pik-haypa",
+      "title": "пик хайпа",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-korporativnye-vnedreniya",
+      "title": "корпоративные внедрения",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-ai-agent-v-brauzere",
+      "title": "«AI-агент в браузере»",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "ai-regulirovanie",
+      "title": "регулирование",
+      "category": "События",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    }
+  ]
+}

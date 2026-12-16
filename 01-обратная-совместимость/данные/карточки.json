@@ -1,0 +1,4970 @@
+{
+  "game": "pc",
+  "title": "Обратная совместимость",
+  "version": 1,
+  "total": 595,
+  "filled": 10,
+  "cards": [
+    {
+      "id": "pc-altair-8800",
+      "title": "Altair 8800",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "verified",
+      "what": "Первый массовый домашний компьютер в виде набора для сборки.",
+      "who": "Январь 1975, MITS, разработчик Эд Робертс. Набор — $397, собранный — $621.",
+      "hook": "В базовой комплектации было 256 байт памяти, а вводить программу приходилось тумблерами: клавиатуры и экрана не существовало.",
+      "why": "Показывает низшую точку отсчёта: минимальная память, ручной ввод, интерфейс из лампочек. Задаёт меру «до удобства».",
+      "links": [
+        "Shugart SA-400 (дисковод)",
+        "шина S-100",
+        "Altair BASIC (1975)."
+      ],
+      "sources": [
+        {
+          "text": "Computer History Museum, каталог",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia «Altair 8800»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 53
+    },
+    {
+      "id": "pc-imsai-8080",
+      "title": "IMSAI 8080",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-sphere-1",
+      "title": "Sphere 1",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-sol-20",
+      "title": "Sol-20",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-apple-i",
+      "title": "Apple I",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-apple-ii",
+      "title": "Apple II",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "verified",
+      "what": "Первый массовый персональный компьютер с цветной графикой и открытыми слотами расширения.",
+      "who": "1977, Apple, Стив Возняк.",
+      "hook": "Машину продала не графика, а таблица: VisiCalc (1979) превратил домашний компьютер в бухгалтерский инструмент, и люди покупали Apple II ради одной программы.",
+      "why": "На примере VisiCalc видно, что одна программа способна приносить доход, не увеличивая мощность машины: экосистема оказывается важнее тактовой частоты.",
+      "links": [
+        "VisiCalc",
+        "дискета 5",
+        "25″",
+        "Apple DOS."
+      ],
+      "sources": [
+        {
+          "text": "Apple II History Project",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia «Apple II»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 56
+    },
+    {
+      "id": "pc-trs-80-model-i",
+      "title": "TRS-80 Model I",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-commodore-pet-2001",
+      "title": "Commodore PET 2001",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-heathkit-h8",
+      "title": "Heathkit H8",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-atari-400",
+      "title": "Atari 400",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-atari-800",
+      "title": "Atari 800",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ti-99-4",
+      "title": "TI-99/4",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ti-99-4a",
+      "title": "TI-99/4A",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-vic-20",
+      "title": "VIC-20",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-zx80",
+      "title": "ZX80",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-osborne-1",
+      "title": "Osborne 1",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ibm-pc-5150",
+      "title": "IBM PC 5150",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "verified",
+      "what": "Персональный компьютер IBM на открытой архитектуре.",
+      "who": "12 августа 1981, IBM. Базовая цена — $1565.",
+      "hook": "IBM собрала машину из готовых деталей и опубликовала документацию — и этим случайно создала индустрию клонов, которая потом обогнала саму IBM.",
+      "why": "Момент, когда «совместимость важнее дизайна»: открытая архитектура даёт рост, но отнимает контроль.",
+      "links": [
+        "MS-DOS",
+        "шина ISA",
+        "Compaq Portable."
+      ],
+      "sources": [
+        {
+          "text": "IBM Archives",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia «IBM PC»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 47
+    },
+    {
+      "id": "pc-bbc-micro",
+      "title": "BBC Micro",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-commodore-64",
+      "title": "Commodore 64",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "estimate",
+      "what": "Самый продаваемый однокорпусный компьютер в истории.",
+      "who": "1982, Commodore, цена $595.",
+      "hook": "Внутри стоял чип SID, который умел синтезировать три голоса с фильтрами — на домашней машине, дешевле многих конкурентов.",
+      "why": "Пример того, как дешёвое железо и одна гениальная деталь создают культовый статус: звук здесь становится самостоятельным ресурсом.",
+      "links": [
+        "SID 6581",
+        "MOS 6510",
+        "джойстик."
+      ],
+      "sources": [
+        {
+          "text": "Commodore 64 — Wikipedia",
+          "kind": "primary"
+        },
+        {
+          "text": "Computer History Museum",
+          "kind": "secondary"
+        }
+      ],
+      "words": 45
+    },
+    {
+      "id": "pc-zx-spectrum",
+      "title": "ZX Spectrum",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-kaypro-ii",
+      "title": "Kaypro II",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-dec-rainbow-100",
+      "title": "DEC Rainbow 100",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-hp-150",
+      "title": "HP-150",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-apple-lisa",
+      "title": "Apple Lisa",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-compaq-portable",
+      "title": "Compaq Portable",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "verified",
+      "what": "Первый портативный компьютер, полностью совместимый с IBM PC.",
+      "who": "1983, Compaq, $3590.",
+      "hook": "BIOS был написан заново «с чистого листа» командой инженеров — и именно это доказало, что клонировать IBM законно.",
+      "why": "Доказывает, что совместимую с чужой архитектуру можно выпускать дешевле оригинала, не нарушая закон.",
+      "links": [
+        "IBM PC",
+        "reverse engineering BIOS",
+        "«IBM-совместимый»."
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Compaq Portable»",
+          "kind": "primary"
+        },
+        {
+          "text": "Computer History Museum",
+          "kind": "secondary"
+        }
+      ],
+      "words": 42
+    },
+    {
+      "id": "pc-coleco-adam",
+      "title": "Coleco Adam",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-atari-800xl",
+      "title": "Atari 800XL",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-commodore-plus-4",
+      "title": "Commodore Plus/4",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-sinclair-ql",
+      "title": "Sinclair QL",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-trs-80-model-100",
+      "title": "TRS-80 Model 100",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-nec-pc-8801",
+      "title": "NEC PC-8801",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-sharp-x1",
+      "title": "Sharp X1",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-fujitsu-fm-7",
+      "title": "Fujitsu FM-7",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-xerox-star-8010",
+      "title": "Xerox Star 8010",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-macintosh-128k",
+      "title": "Macintosh 128K",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ibm-pcjr",
+      "title": "IBM PCjr",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ibm-pc-at",
+      "title": "IBM PC/AT",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-amstrad-cpc-464",
+      "title": "Amstrad CPC 464",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-sanyo-mbc-550",
+      "title": "Sanyo MBC-550",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-mattel-aquarius",
+      "title": "Mattel Aquarius",
+      "category": "Машины",
+      "group": "1975–1984",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-amiga-1000",
+      "title": "Amiga 1000",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "estimate",
+      "what": "Домашний компьютер с вытесняющей многозадачностью и собственными чипами.",
+      "who": "23 июля 1985, Commodore, $1295.",
+      "hook": "Ядро Exec занимало около 13 килобайт, а машина с 256 КБ памяти умела переключать задачи, пока PC всё ещё ждал нажатия клавиши.",
+      "why": "Первый «бесплатный» скачок производительности: вытеснение даёт вторую очередь задач без покупки железа.",
+      "links": [
+        "Exec",
+        "Agnus/Denise/Paula",
+        "AmigaOS."
+      ],
+      "sources": [
+        {
+          "text": "AmigaOS — официальная история",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia «Amiga 1000»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 47
+    },
+    {
+      "id": "pc-amiga-500",
+      "title": "Amiga 500",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-amiga-2000",
+      "title": "Amiga 2000",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-atari-st",
+      "title": "Atari ST",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-atari-mega-st",
+      "title": "Atari Mega ST",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-apple-iigs",
+      "title": "Apple IIgs",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-macintosh-plus",
+      "title": "Macintosh Plus",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-macintosh-se",
+      "title": "Macintosh SE",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-macintosh-ii",
+      "title": "Macintosh II",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-compaq-deskpro-386",
+      "title": "Compaq Deskpro 386",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ibm-ps-2-model-50",
+      "title": "IBM PS/2 Model 50",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ibm-ps-2-model-70",
+      "title": "IBM PS/2 Model 70",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-next-cube",
+      "title": "NeXT Cube",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "verified",
+      "what": "Рабочая станция с объектной средой разработки.",
+      "who": "1988, NeXT, Стив Джобс. Цена — от $6500.",
+      "hook": "Именно на NeXT Тим Бернерс-Ли написал первый браузер и первый веб-сервер в 1990 году — Всемирная паутина родилась на машине, которая коммерчески провалилась.",
+      "why": "Показывает, что «инструмент для других» может стоить дороже, чем продукт: выигрывает не тот, кто продал, а тот, на кого пересели.",
+      "links": [
+        "NeXTSTEP",
+        "Objective-C",
+        "WorldWideWeb (браузер)."
+      ],
+      "sources": [
+        {
+          "text": "CERN, история WWW",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia «NeXT Computer»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 57
+    },
+    {
+      "id": "pc-sparcstation-1",
+      "title": "SPARCstation 1",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-sun-3-60",
+      "title": "Sun 3/60",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-sgi-iris-4d",
+      "title": "SGI IRIS 4D",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-hp-9000-300",
+      "title": "HP 9000/300",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-vaxstation-2000",
+      "title": "VAXstation 2000",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-acorn-archimedes-300",
+      "title": "Acorn Archimedes 300",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-amstrad-pc1512",
+      "title": "Amstrad PC1512",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-commodore-128",
+      "title": "Commodore 128",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-zx-spectrum-128",
+      "title": "ZX Spectrum 128",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-sharp-x68000",
+      "title": "Sharp X68000",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-nec-pc-9801vm",
+      "title": "NEC PC-9801VM",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ibm-pc-convertible",
+      "title": "IBM PC Convertible",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-toshiba-t1100",
+      "title": "Toshiba T1100",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-zenith-supersport",
+      "title": "Zenith SupersPort",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-compaq-slt-286",
+      "title": "Compaq SLT/286",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-poqet-pc",
+      "title": "Poqet PC",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-atari-portfolio",
+      "title": "Atari Portfolio",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-macintosh-portable",
+      "title": "Macintosh Portable",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ibm-ps-1",
+      "title": "IBM PS/1",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-amiga-3000",
+      "title": "Amiga 3000",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-macintosh-classic",
+      "title": "Macintosh Classic",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-macintosh-lc",
+      "title": "Macintosh LC",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-nextstation",
+      "title": "NeXTstation",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-hp-95lx",
+      "title": "HP 95LX",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-commodore-cdtv",
+      "title": "Commodore CDTV",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-amiga-1200",
+      "title": "Amiga 1200",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-amiga-4000",
+      "title": "Amiga 4000",
+      "category": "Машины",
+      "group": "1985–1992",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pc-dell-dimension-xps-p90",
+      "title": "Dell Dimension XPS P90",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-gateway-2000-p5-90",
+      "title": "Gateway 2000 P5-90",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-compaq-presario-425",
+      "title": "Compaq Presario 425",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ibm-aptiva",
+      "title": "IBM Aptiva",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-packard-bell-legend",
+      "title": "Packard Bell Legend",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-power-macintosh-8100",
+      "title": "Power Macintosh 8100",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-powerbook-100",
+      "title": "PowerBook 100",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-powerbook-5300",
+      "title": "PowerBook 5300",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-power-mac-g3",
+      "title": "Power Mac G3",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-imac-g3",
+      "title": "iMac G3",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "verified",
+      "what": "Моноблочный компьютер, который вернул Apple к жизни.",
+      "who": "1998, Apple, $1299.",
+      "hook": "У него не было дисковода гибких дисков — и это решение, а не экономия: Apple объявила флоппи-диск мёртвым за десять лет до того, как он умер у всех.",
+      "why": "Наглядный случай, когда отказ от функции снижает цену, но повышает риск.",
+      "links": [
+        "USB",
+        "CD-ROM",
+        "«всё в одном»."
+      ],
+      "sources": [
+        {
+          "text": "Apple, архив пресс-релизов 1998",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia «iMac G3»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 49
+    },
+    {
+      "id": "pc-ibook-g3",
+      "title": "iBook G3",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-amiga-4000t",
+      "title": "Amiga 4000T",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-sgi-indy",
+      "title": "SGI Indy",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-sgi-o2",
+      "title": "SGI O2",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-sgi-octane",
+      "title": "SGI Octane",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-sun-ultra-1",
+      "title": "Sun Ultra 1",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-sun-ultra-5",
+      "title": "Sun Ultra 5",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-hp-kayak",
+      "title": "HP Kayak",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-alphastation-200",
+      "title": "AlphaStation 200",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-bebox",
+      "title": "BeBox",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-sony-vaio-pcv-90",
+      "title": "Sony VAIO PCV-90",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-toshiba-libretto-50",
+      "title": "Toshiba Libretto 50",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-thinkpad-701c",
+      "title": "ThinkPad 701C",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "verified",
+      "what": "Субноутбук с раскладывающейся клавиатурой.",
+      "who": "1995, IBM.",
+      "hook": "Клавиатура «бабочка» в сложенном виде была уже корпуса, а в открытом — шире его; механизм состоял из сотен деталей и стоил как отдельная машина.",
+      "why": "Пример инженерного подвига, который не масштабируется: красивый, дорогой, тупиковый.",
+      "links": [
+        "Ноутбуки",
+        "эргономика",
+        "стоимость BOM."
+      ],
+      "sources": [
+        {
+          "text": "IBM ThinkPad 701C — Wikipedia",
+          "kind": "primary"
+        },
+        {
+          "text": "коллекция Музея компьютеров",
+          "kind": "secondary"
+        }
+      ],
+      "words": 39
+    },
+    {
+      "id": "pc-thinkpad-600",
+      "title": "ThinkPad 600",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-compaq-armada",
+      "title": "Compaq Armada",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-dell-latitude-cp",
+      "title": "Dell Latitude CP",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-apple-emate-300",
+      "title": "Apple eMate 300",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-newton-messagepad-2100",
+      "title": "Newton MessagePad 2100",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-casio-cassiopeia",
+      "title": "Casio Cassiopeia",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-hp-jornada",
+      "title": "HP Jornada",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-psion-series-5",
+      "title": "Psion Series 5",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-acorn-riscpc",
+      "title": "Acorn RiscPC",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-sony-vaio-c1-picturebook",
+      "title": "Sony VAIO C1 PictureBook",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-panasonic-toughbook",
+      "title": "Panasonic Toughbook",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-thinkpad-240",
+      "title": "ThinkPad 240",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-compaq-deskpro-en",
+      "title": "Compaq Deskpro EN",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-gateway-solo",
+      "title": "Gateway Solo",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-power-mac-g4",
+      "title": "Power Mac G4",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-sgi-fuel",
+      "title": "SGI Fuel",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-sun-blade-100",
+      "title": "Sun Blade 100",
+      "category": "Машины",
+      "group": "1993–2000",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-powerbook-g4-titanium",
+      "title": "PowerBook G4 Titanium",
+      "category": "Машины",
+      "group": "2001–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ibook-g4",
+      "title": "iBook G4",
+      "category": "Машины",
+      "group": "2001–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-power-mac-g5",
+      "title": "Power Mac G5",
+      "category": "Машины",
+      "group": "2001–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-mac-pro",
+      "title": "Mac Pro",
+      "category": "Машины",
+      "group": "2001–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-macbook",
+      "title": "MacBook",
+      "category": "Машины",
+      "group": "2001–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-macbook-air-2008",
+      "title": "MacBook Air 2008",
+      "category": "Машины",
+      "group": "2001–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-macbook-pro-unibody",
+      "title": "MacBook Pro Unibody",
+      "category": "Машины",
+      "group": "2001–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-imac-g4",
+      "title": "iMac G4",
+      "category": "Машины",
+      "group": "2001–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-imac-g5",
+      "title": "iMac G5",
+      "category": "Машины",
+      "group": "2001–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-mac-mini",
+      "title": "Mac mini",
+      "category": "Машины",
+      "group": "2001–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-dell-dimension-8400",
+      "title": "Dell Dimension 8400",
+      "category": "Машины",
+      "group": "2001–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-dell-xps-m1330",
+      "title": "Dell XPS M1330",
+      "category": "Машины",
+      "group": "2001–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-hp-pavilion-dv6000",
+      "title": "HP Pavilion dv6000",
+      "category": "Машины",
+      "group": "2001–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-alienware-aurora",
+      "title": "Alienware Aurora",
+      "category": "Машины",
+      "group": "2001–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-sony-vaio-z",
+      "title": "Sony VAIO Z",
+      "category": "Машины",
+      "group": "2001–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-thinkpad-t40",
+      "title": "ThinkPad T40",
+      "category": "Машины",
+      "group": "2001–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-thinkpad-x60",
+      "title": "ThinkPad X60",
+      "category": "Машины",
+      "group": "2001–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-thinkpad-t60",
+      "title": "ThinkPad T60",
+      "category": "Машины",
+      "group": "2001–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-asus-eee-pc-701",
+      "title": "Asus Eee PC 701",
+      "category": "Машины",
+      "group": "2001–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-msi-wind",
+      "title": "MSI Wind",
+      "category": "Машины",
+      "group": "2001–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-acer-aspire-one",
+      "title": "Acer Aspire One",
+      "category": "Машины",
+      "group": "2001–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-toshiba-port-g-r500",
+      "title": "Toshiba Portégé R500",
+      "category": "Машины",
+      "group": "2001–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-toughbook-cf-19",
+      "title": "Toughbook CF-19",
+      "category": "Машины",
+      "group": "2001–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-fujitsu-lifebook",
+      "title": "Fujitsu Lifebook",
+      "category": "Машины",
+      "group": "2001–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-compaq-presario",
+      "title": "Compaq Presario",
+      "category": "Машины",
+      "group": "2001–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-emachines",
+      "title": "eMachines",
+      "category": "Машины",
+      "group": "2001–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-gateway-fx",
+      "title": "Gateway FX",
+      "category": "Машины",
+      "group": "2001–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-dell-inspiron-1525",
+      "title": "Dell Inspiron 1525",
+      "category": "Машины",
+      "group": "2001–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-hp-mini-1000",
+      "title": "HP Mini 1000",
+      "category": "Машины",
+      "group": "2001–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ideapad-s10",
+      "title": "IdeaPad S10",
+      "category": "Машины",
+      "group": "2001–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-samsung-nc10",
+      "title": "Samsung NC10",
+      "category": "Машины",
+      "group": "2001–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-sony-vaio-p",
+      "title": "Sony VAIO P",
+      "category": "Машины",
+      "group": "2001–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-macbook-air-2010",
+      "title": "MacBook Air 2010",
+      "category": "Машины",
+      "group": "2001–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-dell-adamo",
+      "title": "Dell Adamo",
+      "category": "Машины",
+      "group": "2001–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-hp-envy-14",
+      "title": "HP Envy 14",
+      "category": "Машины",
+      "group": "2001–2010",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pc-macbook-air-2011",
+      "title": "MacBook Air 2011",
+      "category": "Машины",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-macbook-pro-retina",
+      "title": "MacBook Pro Retina",
+      "category": "Машины",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-imac-5k",
+      "title": "iMac 5K",
+      "category": "Машины",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-mac-pro-2013",
+      "title": "Mac Pro 2013",
+      "category": "Машины",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-macbook-12",
+      "title": "MacBook 12″",
+      "category": "Машины",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-surface-pro-3",
+      "title": "Surface Pro 3",
+      "category": "Машины",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-surface-book",
+      "title": "Surface Book",
+      "category": "Машины",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-surface-laptop",
+      "title": "Surface Laptop",
+      "category": "Машины",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-dell-xps-13",
+      "title": "Dell XPS 13",
+      "category": "Машины",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-razer-blade",
+      "title": "Razer Blade",
+      "category": "Машины",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-thinkpad-x1-carbon",
+      "title": "ThinkPad X1 Carbon",
+      "category": "Машины",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-asus-zenbook",
+      "title": "Asus ZenBook",
+      "category": "Машины",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-hp-spectre",
+      "title": "HP Spectre",
+      "category": "Машины",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-lenovo-yoga",
+      "title": "Lenovo Yoga",
+      "category": "Машины",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-acer-swift",
+      "title": "Acer Swift",
+      "category": "Машины",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-framework-laptop",
+      "title": "Framework Laptop",
+      "category": "Машины",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-system76-lemur-pro",
+      "title": "System76 Lemur Pro",
+      "category": "Машины",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-purism-librem-14",
+      "title": "Purism Librem 14",
+      "category": "Машины",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-macbook-air-m1",
+      "title": "MacBook Air M1",
+      "category": "Машины",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "verified",
+      "what": "Первый массовый ноутбук на ARM-системе-на-кристалле без вентилятора.",
+      "who": "Ноябрь 2020, Apple, $999.",
+      "hook": "Машина без кулера обгоняла по производительности на ватт большинство x86-ноутбуков — то есть тишина оказалась фичей, а не компромиссом.",
+      "why": "Подводит черту: стоимость одного байта перестаёт быть ограничением, на первый план выходят тепло и энергопотребление.",
+      "links": [
+        "Apple M1",
+        "ARM",
+        "переход Apple Silicon."
+      ],
+      "sources": [
+        {
+          "text": "Apple, пресс-релиз ноября 2020",
+          "kind": "primary"
+        },
+        {
+          "text": "AnandTech, обзор M1",
+          "kind": "secondary"
+        }
+      ],
+      "words": 45
+    },
+    {
+      "id": "pc-macbook-pro-m1-pro",
+      "title": "MacBook Pro M1 Pro",
+      "category": "Машины",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-mac-studio",
+      "title": "Mac Studio",
+      "category": "Машины",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-mac-mini-m2",
+      "title": "Mac mini M2",
+      "category": "Машины",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-surface-pro-9",
+      "title": "Surface Pro 9",
+      "category": "Машины",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-thinkpad-x1-fold",
+      "title": "ThinkPad X1 Fold",
+      "category": "Машины",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-steam-deck",
+      "title": "Steam Deck",
+      "category": "Машины",
+      "group": "2011–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-intel-4004",
+      "title": "Intel 4004",
+      "category": "Процессоры",
+      "group": "1971–1984",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-8008",
+      "title": "8008",
+      "category": "Процессоры",
+      "group": "1971–1984",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-8080",
+      "title": "8080",
+      "category": "Процессоры",
+      "group": "1971–1984",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-8085",
+      "title": "8085",
+      "category": "Процессоры",
+      "group": "1971–1984",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-zilog-z80",
+      "title": "Zilog Z80",
+      "category": "Процессоры",
+      "group": "1971–1984",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-mos-6502",
+      "title": "MOS 6502",
+      "category": "Процессоры",
+      "group": "1971–1984",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-6507",
+      "title": "6507",
+      "category": "Процессоры",
+      "group": "1971–1984",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-6510",
+      "title": "6510",
+      "category": "Процессоры",
+      "group": "1971–1984",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-motorola-6800",
+      "title": "Motorola 6800",
+      "category": "Процессоры",
+      "group": "1971–1984",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-6809",
+      "title": "6809",
+      "category": "Процессоры",
+      "group": "1971–1984",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-68000",
+      "title": "68000",
+      "category": "Процессоры",
+      "group": "1971–1984",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-68010",
+      "title": "68010",
+      "category": "Процессоры",
+      "group": "1971–1984",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-intel-8086",
+      "title": "Intel 8086",
+      "category": "Процессоры",
+      "group": "1971–1984",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-8088",
+      "title": "8088",
+      "category": "Процессоры",
+      "group": "1971–1984",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-80286",
+      "title": "80286",
+      "category": "Процессоры",
+      "group": "1971–1984",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-zilog-z8000",
+      "title": "Zilog Z8000",
+      "category": "Процессоры",
+      "group": "1971–1984",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-rca-1802",
+      "title": "RCA 1802",
+      "category": "Процессоры",
+      "group": "1971–1984",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-signetics-2650",
+      "title": "Signetics 2650",
+      "category": "Процессоры",
+      "group": "1971–1984",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ti-tms9900",
+      "title": "TI TMS9900",
+      "category": "Процессоры",
+      "group": "1971–1984",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-wdc-65816",
+      "title": "WDC 65816",
+      "category": "Процессоры",
+      "group": "1971–1984",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-80386",
+      "title": "80386",
+      "category": "Процессоры",
+      "group": "1985–1994",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-80486",
+      "title": "80486",
+      "category": "Процессоры",
+      "group": "1985–1994",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-pentium",
+      "title": "Pentium",
+      "category": "Процессоры",
+      "group": "1985–1994",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-pentium-pro",
+      "title": "Pentium Pro",
+      "category": "Процессоры",
+      "group": "1985–1994",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-pentium-mmx",
+      "title": "Pentium MMX",
+      "category": "Процессоры",
+      "group": "1985–1994",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-68020",
+      "title": "68020",
+      "category": "Процессоры",
+      "group": "1985–1994",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-68030",
+      "title": "68030",
+      "category": "Процессоры",
+      "group": "1985–1994",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-68040",
+      "title": "68040",
+      "category": "Процессоры",
+      "group": "1985–1994",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-motorola-88100",
+      "title": "Motorola 88100",
+      "category": "Процессоры",
+      "group": "1985–1994",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-sparc",
+      "title": "SPARC",
+      "category": "Процессоры",
+      "group": "1985–1994",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-mips-r2000",
+      "title": "MIPS R2000",
+      "category": "Процессоры",
+      "group": "1985–1994",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-r3000",
+      "title": "R3000",
+      "category": "Процессоры",
+      "group": "1985–1994",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-r4000",
+      "title": "R4000",
+      "category": "Процессоры",
+      "group": "1985–1994",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-pa-risc-7000",
+      "title": "PA-RISC 7000",
+      "category": "Процессоры",
+      "group": "1985–1994",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-alpha-21064",
+      "title": "Alpha 21064",
+      "category": "Процессоры",
+      "group": "1985–1994",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-powerpc-601",
+      "title": "PowerPC 601",
+      "category": "Процессоры",
+      "group": "1985–1994",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-603",
+      "title": "603",
+      "category": "Процессоры",
+      "group": "1985–1994",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-604",
+      "title": "604",
+      "category": "Процессоры",
+      "group": "1985–1994",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-arm2",
+      "title": "ARM2",
+      "category": "Процессоры",
+      "group": "1985–1994",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-arm6",
+      "title": "ARM6",
+      "category": "Процессоры",
+      "group": "1985–1994",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-pentium-ii",
+      "title": "Pentium II",
+      "category": "Процессоры",
+      "group": "1995–2004",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-pentium-iii",
+      "title": "Pentium III",
+      "category": "Процессоры",
+      "group": "1995–2004",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-pentium-4",
+      "title": "Pentium 4",
+      "category": "Процессоры",
+      "group": "1995–2004",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-celeron",
+      "title": "Celeron",
+      "category": "Процессоры",
+      "group": "1995–2004",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-amd-k6",
+      "title": "AMD K6",
+      "category": "Процессоры",
+      "group": "1995–2004",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-athlon",
+      "title": "Athlon",
+      "category": "Процессоры",
+      "group": "1995–2004",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-athlon-xp",
+      "title": "Athlon XP",
+      "category": "Процессоры",
+      "group": "1995–2004",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-athlon-64",
+      "title": "Athlon 64",
+      "category": "Процессоры",
+      "group": "1995–2004",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-duron",
+      "title": "Duron",
+      "category": "Процессоры",
+      "group": "1995–2004",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-powerpc-g3",
+      "title": "PowerPC G3",
+      "category": "Процессоры",
+      "group": "1995–2004",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-g4",
+      "title": "G4",
+      "category": "Процессоры",
+      "group": "1995–2004",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-g5",
+      "title": "G5",
+      "category": "Процессоры",
+      "group": "1995–2004",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ultrasparc",
+      "title": "UltraSPARC",
+      "category": "Процессоры",
+      "group": "1995–2004",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-mips-r10000",
+      "title": "MIPS R10000",
+      "category": "Процессоры",
+      "group": "1995–2004",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-alpha-21264",
+      "title": "Alpha 21264",
+      "category": "Процессоры",
+      "group": "1995–2004",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-itanium",
+      "title": "Itanium",
+      "category": "Процессоры",
+      "group": "1995–2004",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-pentium-m",
+      "title": "Pentium M",
+      "category": "Процессоры",
+      "group": "1995–2004",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-core",
+      "title": "Core",
+      "category": "Процессоры",
+      "group": "1995–2004",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-core-2-duo",
+      "title": "Core 2 Duo",
+      "category": "Процессоры",
+      "group": "1995–2004",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-transmeta-crusoe",
+      "title": "Transmeta Crusoe",
+      "category": "Процессоры",
+      "group": "1995–2004",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-via-c3",
+      "title": "VIA C3",
+      "category": "Процессоры",
+      "group": "1995–2004",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-arm7",
+      "title": "ARM7",
+      "category": "Процессоры",
+      "group": "1995–2004",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-arm9",
+      "title": "ARM9",
+      "category": "Процессоры",
+      "group": "1995–2004",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-xscale",
+      "title": "XScale",
+      "category": "Процессоры",
+      "group": "1995–2004",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-cell",
+      "title": "Cell",
+      "category": "Процессоры",
+      "group": "1995–2004",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-core-i7-nehalem",
+      "title": "Core i7 Nehalem",
+      "category": "Процессоры",
+      "group": "2005–2014",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-sandy-bridge",
+      "title": "Sandy Bridge",
+      "category": "Процессоры",
+      "group": "2005–2014",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ivy-bridge",
+      "title": "Ivy Bridge",
+      "category": "Процессоры",
+      "group": "2005–2014",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-haswell",
+      "title": "Haswell",
+      "category": "Процессоры",
+      "group": "2005–2014",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-phenom",
+      "title": "Phenom",
+      "category": "Процессоры",
+      "group": "2005–2014",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-phenom-ii",
+      "title": "Phenom II",
+      "category": "Процессоры",
+      "group": "2005–2014",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-bulldozer",
+      "title": "Bulldozer",
+      "category": "Процессоры",
+      "group": "2005–2014",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-fusion-apu",
+      "title": "Fusion APU",
+      "category": "Процессоры",
+      "group": "2005–2014",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-apple-a4",
+      "title": "Apple A4",
+      "category": "Процессоры",
+      "group": "2005–2014",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-a5",
+      "title": "A5",
+      "category": "Процессоры",
+      "group": "2005–2014",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-a6",
+      "title": "A6",
+      "category": "Процессоры",
+      "group": "2005–2014",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-a7",
+      "title": "A7",
+      "category": "Процессоры",
+      "group": "2005–2014",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-snapdragon-s4",
+      "title": "Snapdragon S4",
+      "category": "Процессоры",
+      "group": "2005–2014",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-tegra-2",
+      "title": "Tegra 2",
+      "category": "Процессоры",
+      "group": "2005–2014",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-tegra-4",
+      "title": "Tegra 4",
+      "category": "Процессоры",
+      "group": "2005–2014",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ryzen",
+      "title": "Ryzen",
+      "category": "Процессоры",
+      "group": "2015–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ryzen-5000",
+      "title": "Ryzen 5000",
+      "category": "Процессоры",
+      "group": "2015–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-threadripper",
+      "title": "Threadripper",
+      "category": "Процессоры",
+      "group": "2015–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-apple-m1",
+      "title": "Apple M1",
+      "category": "Процессоры",
+      "group": "2015–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-m1-pro-max",
+      "title": "M1 Pro/Max",
+      "category": "Процессоры",
+      "group": "2015–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-m2",
+      "title": "M2",
+      "category": "Процессоры",
+      "group": "2015–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-m3",
+      "title": "M3",
+      "category": "Процессоры",
+      "group": "2015–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-snapdragon-x-elite",
+      "title": "Snapdragon X Elite",
+      "category": "Процессоры",
+      "group": "2015–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-epyc",
+      "title": "EPYC",
+      "category": "Процессоры",
+      "group": "2015–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-sifive-risc-v",
+      "title": "SiFive RISC-V",
+      "category": "Процессоры",
+      "group": "2015–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-s-100",
+      "title": "S-100",
+      "category": "Компоненты и шины",
+      "group": "Шины и порты",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-isa-8",
+      "title": "ISA 8",
+      "category": "Компоненты и шины",
+      "group": "Шины и порты",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-isa-16",
+      "title": "ISA 16",
+      "category": "Компоненты и шины",
+      "group": "Шины и порты",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-mca",
+      "title": "MCA",
+      "category": "Компоненты и шины",
+      "group": "Шины и порты",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-eisa",
+      "title": "EISA",
+      "category": "Компоненты и шины",
+      "group": "Шины и порты",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-vlb",
+      "title": "VLB",
+      "category": "Компоненты и шины",
+      "group": "Шины и порты",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-pci",
+      "title": "PCI",
+      "category": "Компоненты и шины",
+      "group": "Шины и порты",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-agp",
+      "title": "AGP",
+      "category": "Компоненты и шины",
+      "group": "Шины и порты",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-pci-x",
+      "title": "PCI-X",
+      "category": "Компоненты и шины",
+      "group": "Шины и порты",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-pcie",
+      "title": "PCIe",
+      "category": "Компоненты и шины",
+      "group": "Шины и порты",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-usb-1-0",
+      "title": "USB 1.0",
+      "category": "Компоненты и шины",
+      "group": "Шины и порты",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-usb-2-0",
+      "title": "USB 2.0",
+      "category": "Компоненты и шины",
+      "group": "Шины и порты",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-usb-c",
+      "title": "USB-C",
+      "category": "Компоненты и шины",
+      "group": "Шины и порты",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-thunderbolt",
+      "title": "Thunderbolt",
+      "category": "Компоненты и шины",
+      "group": "Шины и порты",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-firewire",
+      "title": "FireWire",
+      "category": "Компоненты и шины",
+      "group": "Шины и порты",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-scsi",
+      "title": "SCSI",
+      "category": "Компоненты и шины",
+      "group": "Шины и порты",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ide-ata",
+      "title": "IDE/ATA",
+      "category": "Компоненты и шины",
+      "group": "Шины и порты",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-sata",
+      "title": "SATA",
+      "category": "Компоненты и шины",
+      "group": "Шины и порты",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-nvme",
+      "title": "NVMe",
+      "category": "Компоненты и шины",
+      "group": "Шины и порты",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-pcmcia",
+      "title": "PCMCIA",
+      "category": "Компоненты и шины",
+      "group": "Шины и порты",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-mda",
+      "title": "MDA",
+      "category": "Компоненты и шины",
+      "group": "Дисплеи",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-cga",
+      "title": "CGA",
+      "category": "Компоненты и шины",
+      "group": "Дисплеи",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ega",
+      "title": "EGA",
+      "category": "Компоненты и шины",
+      "group": "Дисплеи",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-vga",
+      "title": "VGA",
+      "category": "Компоненты и шины",
+      "group": "Дисплеи",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-svga",
+      "title": "SVGA",
+      "category": "Компоненты и шины",
+      "group": "Дисплеи",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-xga",
+      "title": "XGA",
+      "category": "Компоненты и шины",
+      "group": "Дисплеи",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-tft",
+      "title": "TFT",
+      "category": "Компоненты и шины",
+      "group": "Дисплеи",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-dvi",
+      "title": "DVI",
+      "category": "Компоненты и шины",
+      "group": "Дисплеи",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-hdmi",
+      "title": "HDMI",
+      "category": "Компоненты и шины",
+      "group": "Дисплеи",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-displayport",
+      "title": "DisplayPort",
+      "category": "Компоненты и шины",
+      "group": "Дисплеи",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-retina",
+      "title": "Retina",
+      "category": "Компоненты и шины",
+      "group": "Дисплеи",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-oled",
+      "title": "OLED",
+      "category": "Компоненты и шины",
+      "group": "Дисплеи",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-4k",
+      "title": "4K",
+      "category": "Компоненты и шины",
+      "group": "Дисплеи",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-144-gc",
+      "title": "144 Гц",
+      "category": "Компоненты и шины",
+      "group": "Дисплеи",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-e-ink",
+      "title": "E-ink",
+      "category": "Компоненты и шины",
+      "group": "Дисплеи",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-perfolenta",
+      "title": "перфолента",
+      "category": "Компоненты и шины",
+      "group": "Накопители",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-perfokarta",
+      "title": "перфокарта",
+      "category": "Компоненты и шины",
+      "group": "Накопители",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-kompakt-kasseta",
+      "title": "компакт-кассета",
+      "category": "Компоненты и шины",
+      "group": "Накопители",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-disketa-8",
+      "title": "дискета 8″",
+      "category": "Компоненты и шины",
+      "group": "Накопители",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-5-25",
+      "title": "5,25″",
+      "category": "Компоненты и шины",
+      "group": "Накопители",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-3-5",
+      "title": "3,5″",
+      "category": "Компоненты и шины",
+      "group": "Накопители",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-iomega-zip",
+      "title": "Iomega Zip",
+      "category": "Компоненты и шины",
+      "group": "Накопители",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-jaz",
+      "title": "Jaz",
+      "category": "Компоненты и шины",
+      "group": "Накопители",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-hdd-5-mb",
+      "title": "HDD 5 МБ",
+      "category": "Компоненты и шины",
+      "group": "Накопители",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-hdd-20-mb",
+      "title": "HDD 20 МБ",
+      "category": "Компоненты и шины",
+      "group": "Накопители",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-hdd-1-gb",
+      "title": "HDD 1 ГБ",
+      "category": "Компоненты и шины",
+      "group": "Накопители",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-cd-rom",
+      "title": "CD-ROM",
+      "category": "Компоненты и шины",
+      "group": "Накопители",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-cd-r",
+      "title": "CD-R",
+      "category": "Компоненты и шины",
+      "group": "Накопители",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-dvd",
+      "title": "DVD",
+      "category": "Компоненты и шины",
+      "group": "Накопители",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-blu-ray",
+      "title": "Blu-ray",
+      "category": "Компоненты и шины",
+      "group": "Накопители",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-usb-fleshka",
+      "title": "USB-флешка",
+      "category": "Компоненты и шины",
+      "group": "Накопители",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-sd-karta",
+      "title": "SD-карта",
+      "category": "Компоненты и шины",
+      "group": "Накопители",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ssd-sata",
+      "title": "SSD SATA",
+      "category": "Компоненты и шины",
+      "group": "Накопители",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ssd-nvme",
+      "title": "SSD NVMe",
+      "category": "Компоненты и шины",
+      "group": "Накопители",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-strimer",
+      "title": "стример",
+      "category": "Компоненты и шины",
+      "group": "Накопители",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-pc-speaker",
+      "title": "PC Speaker",
+      "category": "Компоненты и шины",
+      "group": "Звук",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-adlib",
+      "title": "AdLib",
+      "category": "Компоненты и шины",
+      "group": "Звук",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-sound-blaster",
+      "title": "Sound Blaster",
+      "category": "Компоненты и шины",
+      "group": "Звук",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-gravis-ultrasound",
+      "title": "Gravis Ultrasound",
+      "category": "Компоненты и шины",
+      "group": "Звук",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-roland-mt-32",
+      "title": "Roland MT-32",
+      "category": "Компоненты и шины",
+      "group": "Звук",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-covox",
+      "title": "Covox",
+      "category": "Компоненты и шины",
+      "group": "Звук",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-midi-interfeys",
+      "title": "MIDI-интерфейс",
+      "category": "Компоненты и шины",
+      "group": "Звук",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ac-97",
+      "title": "AC’97",
+      "category": "Компоненты и шины",
+      "group": "Звук",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-usb-audio",
+      "title": "USB-аудио",
+      "category": "Компоненты и шины",
+      "group": "Звук",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-kodek-realtek",
+      "title": "кодек Realtek",
+      "category": "Компоненты и шины",
+      "group": "Звук",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ibm-model-m",
+      "title": "IBM Model M",
+      "category": "Компоненты и шины",
+      "group": "Ввод",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-mysh",
+      "title": "мышь",
+      "category": "Компоненты и шины",
+      "group": "Ввод",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-trekbol",
+      "title": "трекбол",
+      "category": "Компоненты и шины",
+      "group": "Ввод",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-svetovoe-pero",
+      "title": "световое перо",
+      "category": "Компоненты и шины",
+      "group": "Ввод",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-dzhoystik",
+      "title": "джойстик",
+      "category": "Компоненты и шины",
+      "group": "Ввод",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-geympad",
+      "title": "геймпад",
+      "category": "Компоненты и шины",
+      "group": "Ввод",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-rul",
+      "title": "руль",
+      "category": "Компоненты и шины",
+      "group": "Ввод",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-vr-shlem",
+      "title": "VR-шлем",
+      "category": "Компоненты и шины",
+      "group": "Ввод",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-tachpad",
+      "title": "тачпад",
+      "category": "Компоненты и шины",
+      "group": "Ввод",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-tachskrin",
+      "title": "тачскрин",
+      "category": "Компоненты и шины",
+      "group": "Ввод",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-skaner",
+      "title": "сканер",
+      "category": "Компоненты и шины",
+      "group": "Ввод",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-planshet-wacom",
+      "title": "планшет Wacom",
+      "category": "Компоненты и шины",
+      "group": "Ввод",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-mikrofon",
+      "title": "микрофон",
+      "category": "Компоненты и шины",
+      "group": "Ввод",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-veb-kamera",
+      "title": "веб-камера",
+      "category": "Компоненты и шины",
+      "group": "Ввод",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-skaner-otpechatkov",
+      "title": "сканер отпечатков",
+      "category": "Компоненты и шины",
+      "group": "Ввод",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-kinect",
+      "title": "Kinect",
+      "category": "Компоненты и шины",
+      "group": "Ввод",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-leap-motion",
+      "title": "Leap Motion",
+      "category": "Компоненты и шины",
+      "group": "Ввод",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-perchatka-vr",
+      "title": "перчатка VR",
+      "category": "Компоненты и шины",
+      "group": "Ввод",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-stilus",
+      "title": "стилус",
+      "category": "Компоненты и шины",
+      "group": "Ввод",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-trekpoint",
+      "title": "трекпоинт",
+      "category": "Компоненты и шины",
+      "group": "Ввод",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-modem-300",
+      "title": "модем 300",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-1200",
+      "title": "1200",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-2400",
+      "title": "2400",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-9600",
+      "title": "9600",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-56k",
+      "title": "56k",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-isdn",
+      "title": "ISDN",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-adsl",
+      "title": "ADSL",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-kabelnyy-modem",
+      "title": "кабельный модем",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-wi-fi-802-11b",
+      "title": "Wi-Fi 802.11b",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-g",
+      "title": "g",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-n",
+      "title": "n",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ac",
+      "title": "ac",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ax",
+      "title": "ax",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ethernet",
+      "title": "Ethernet",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-setevaya-karta",
+      "title": "сетевая карта",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ik-port",
+      "title": "ИК-порт",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-bluetooth-1-0",
+      "title": "Bluetooth 1.0",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-2-0",
+      "title": "2.0",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-4-0",
+      "title": "4.0",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-5-0",
+      "title": "5.0",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-lte-modem",
+      "title": "LTE-модем",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-5g-modem",
+      "title": "5G-модем",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-gps-modul",
+      "title": "GPS-модуль",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-tv-tyuner",
+      "title": "TV-тюнер",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-videozahvat",
+      "title": "видеозахват",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-dok-stanciya",
+      "title": "док-станция",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-kvm-pereklyuchatel",
+      "title": "KVM-переключатель",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-raid-kontroller",
+      "title": "RAID-контроллер",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-kartrider",
+      "title": "картридер",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-printer-matrichnyy",
+      "title": "принтер матричный",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-lazernyy",
+      "title": "лазерный",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-struynyy",
+      "title": "струйный",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-plotter",
+      "title": "плоттер",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ibp",
+      "title": "ИБП",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-blok-pitaniya-at",
+      "title": "блок питания AT",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-atx",
+      "title": "ATX",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-kuler",
+      "title": "кулер",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-radiator",
+      "title": "радиатор",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-termopasta",
+      "title": "термопаста",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-korpus-atx",
+      "title": "корпус ATX",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-vodyanoe-ohlazhdenie",
+      "title": "водяное охлаждение",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-nfc",
+      "title": "NFC",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-esim",
+      "title": "eSIM",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-giroskop",
+      "title": "гироскоп",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-akselerometr",
+      "title": "акселерометр",
+      "category": "Компоненты и шины",
+      "group": "Связь и прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-cp-m",
+      "title": "CP/M",
+      "category": "Операционные системы",
+      "group": "Микро и DOS",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-mp-m",
+      "title": "MP/M",
+      "category": "Операционные системы",
+      "group": "Микро и DOS",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-cp-m-86",
+      "title": "CP/M-86",
+      "category": "Операционные системы",
+      "group": "Микро и DOS",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ms-dos-1-0",
+      "title": "MS-DOS 1.0",
+      "category": "Операционные системы",
+      "group": "Микро и DOS",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-2-0-2",
+      "title": "2.0",
+      "category": "Операционные системы",
+      "group": "Микро и DOS",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-3-3",
+      "title": "3.3",
+      "category": "Операционные системы",
+      "group": "Микро и DOS",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-5-0-2",
+      "title": "5.0",
+      "category": "Операционные системы",
+      "group": "Микро и DOS",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-6-22",
+      "title": "6.22",
+      "category": "Операционные системы",
+      "group": "Микро и DOS",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-pc-dos",
+      "title": "PC DOS",
+      "category": "Операционные системы",
+      "group": "Микро и DOS",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-dr-dos",
+      "title": "DR-DOS",
+      "category": "Операционные системы",
+      "group": "Микро и DOS",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-freedos",
+      "title": "FreeDOS",
+      "category": "Операционные системы",
+      "group": "Микро и DOS",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-apple-dos-3-3",
+      "title": "Apple DOS 3.3",
+      "category": "Операционные системы",
+      "group": "Микро и DOS",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-prodos",
+      "title": "ProDOS",
+      "category": "Операционные системы",
+      "group": "Микро и DOS",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-gs-os",
+      "title": "GS/OS",
+      "category": "Операционные системы",
+      "group": "Микро и DOS",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-trs-dos",
+      "title": "TRS-DOS",
+      "category": "Операционные системы",
+      "group": "Микро и DOS",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ucsd-p-system",
+      "title": "UCSD p-System",
+      "category": "Операционные системы",
+      "group": "Микро и DOS",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-commodore-kernal",
+      "title": "Commodore KERNAL",
+      "category": "Операционные системы",
+      "group": "Микро и DOS",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-geos",
+      "title": "GEOS",
+      "category": "Операционные системы",
+      "group": "Микро и DOS",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-system-1",
+      "title": "System 1",
+      "category": "Операционные системы",
+      "group": "GUI-эпоха",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-system-6",
+      "title": "System 6",
+      "category": "Операционные системы",
+      "group": "GUI-эпоха",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-system-7",
+      "title": "System 7",
+      "category": "Операционные системы",
+      "group": "GUI-эпоха",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-mac-os-8",
+      "title": "Mac OS 8",
+      "category": "Операционные системы",
+      "group": "GUI-эпоха",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-mac-os-9",
+      "title": "Mac OS 9",
+      "category": "Операционные системы",
+      "group": "GUI-эпоха",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-amigaos-1-x",
+      "title": "AmigaOS 1.x",
+      "category": "Операционные системы",
+      "group": "GUI-эпоха",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-2-x",
+      "title": "2.x",
+      "category": "Операционные системы",
+      "group": "GUI-эпоха",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-3-x",
+      "title": "3.x",
+      "category": "Операционные системы",
+      "group": "GUI-эпоха",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-atari-tos",
+      "title": "Atari TOS",
+      "category": "Операционные системы",
+      "group": "GUI-эпоха",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-risc-os",
+      "title": "RISC OS",
+      "category": "Операционные системы",
+      "group": "GUI-эпоха",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-os-2-1-x",
+      "title": "OS/2 1.x",
+      "category": "Операционные системы",
+      "group": "GUI-эпоха",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-os-2-warp",
+      "title": "OS/2 Warp",
+      "category": "Операционные системы",
+      "group": "GUI-эпоха",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-windows-1-0",
+      "title": "Windows 1.0",
+      "category": "Операционные системы",
+      "group": "GUI-эпоха",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-windows-3-1",
+      "title": "Windows 3.1",
+      "category": "Операционные системы",
+      "group": "GUI-эпоха",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-windows-2-0",
+      "title": "Windows 2.0",
+      "category": "Операционные системы",
+      "group": "Windows и NT",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-3-0",
+      "title": "3.0",
+      "category": "Операционные системы",
+      "group": "Windows и NT",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-95",
+      "title": "95",
+      "category": "Операционные системы",
+      "group": "Windows и NT",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-98",
+      "title": "98",
+      "category": "Операционные системы",
+      "group": "Windows и NT",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-me",
+      "title": "ME",
+      "category": "Операционные системы",
+      "group": "Windows и NT",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-nt-3-1",
+      "title": "NT 3.1",
+      "category": "Операционные системы",
+      "group": "Windows и NT",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-nt-4-0",
+      "title": "NT 4.0",
+      "category": "Операционные системы",
+      "group": "Windows и NT",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-2000",
+      "title": "2000",
+      "category": "Операционные системы",
+      "group": "Windows и NT",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-xp",
+      "title": "XP",
+      "category": "Операционные системы",
+      "group": "Windows и NT",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-vista",
+      "title": "Vista",
+      "category": "Операционные системы",
+      "group": "Windows и NT",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-7",
+      "title": "7",
+      "category": "Операционные системы",
+      "group": "Windows и NT",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-8",
+      "title": "8",
+      "category": "Операционные системы",
+      "group": "Windows и NT",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-10",
+      "title": "10",
+      "category": "Операционные системы",
+      "group": "Windows и NT",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-11",
+      "title": "11",
+      "category": "Операционные системы",
+      "group": "Windows и NT",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-vms",
+      "title": "VMS",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ultrix",
+      "title": "Ultrix",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-sunos",
+      "title": "SunOS",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-solaris",
+      "title": "Solaris",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-irix",
+      "title": "IRIX",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-hp-ux",
+      "title": "HP-UX",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-aix",
+      "title": "AIX",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-tru64",
+      "title": "Tru64",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-nextstep",
+      "title": "NeXTSTEP",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-openstep",
+      "title": "OPENSTEP",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-beos",
+      "title": "BeOS",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-qnx",
+      "title": "QNX",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-os-9",
+      "title": "OS-9",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-freebsd",
+      "title": "FreeBSD",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-netbsd",
+      "title": "NetBSD",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-openbsd",
+      "title": "OpenBSD",
+      "category": "Операционные системы",
+      "group": "Unix-линия",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-linux-1-0",
+      "title": "Linux 1.0",
+      "category": "Операционные системы",
+      "group": "Современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-slackware",
+      "title": "Slackware",
+      "category": "Операционные системы",
+      "group": "Современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-debian",
+      "title": "Debian",
+      "category": "Операционные системы",
+      "group": "Современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-red-hat",
+      "title": "Red Hat",
+      "category": "Операционные системы",
+      "group": "Современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-suse",
+      "title": "SUSE",
+      "category": "Операционные системы",
+      "group": "Современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ubuntu",
+      "title": "Ubuntu",
+      "category": "Операционные системы",
+      "group": "Современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-arch",
+      "title": "Arch",
+      "category": "Операционные системы",
+      "group": "Современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-alpine",
+      "title": "Alpine",
+      "category": "Операционные системы",
+      "group": "Современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-basic",
+      "title": "BASIC",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-pascal",
+      "title": "Pascal",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-c",
+      "title": "C",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-c-2",
+      "title": "C++",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-c-3",
+      "title": "C#",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-fortran",
+      "title": "Fortran",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-cobol",
+      "title": "COBOL",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-lisp",
+      "title": "Lisp",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-scheme",
+      "title": "Scheme",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-prolog",
+      "title": "Prolog",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-smalltalk",
+      "title": "Smalltalk",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-objective-c",
+      "title": "Objective-C",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-java",
+      "title": "Java",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-javascript",
+      "title": "JavaScript",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-typescript",
+      "title": "TypeScript",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-python",
+      "title": "Python",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ruby",
+      "title": "Ruby",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-perl",
+      "title": "Perl",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-php",
+      "title": "PHP",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-lua",
+      "title": "Lua",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-tcl",
+      "title": "Tcl",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-go",
+      "title": "Go",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-rust",
+      "title": "Rust",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-swift",
+      "title": "Swift",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-kotlin",
+      "title": "Kotlin",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-object-pascal",
+      "title": "Object Pascal",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-visual-basic",
+      "title": "Visual Basic",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-assembler-x86",
+      "title": "ассемблер x86",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-assembler-6502",
+      "title": "ассемблер 6502",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-forth",
+      "title": "Forth",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-apl",
+      "title": "APL",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-logo",
+      "title": "Logo",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ada",
+      "title": "Ada",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-modula-2",
+      "title": "Modula-2",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-oberon",
+      "title": "Oberon",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-haskell",
+      "title": "Haskell",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ml",
+      "title": "ML",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-erlang",
+      "title": "Erlang",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-sql",
+      "title": "SQL",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-awk",
+      "title": "AWK",
+      "category": "Языки",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-visicalc",
+      "title": "VisiCalc",
+      "category": "Программы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-lotus-1-2-3",
+      "title": "Lotus 1-2-3",
+      "category": "Программы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-wordstar",
+      "title": "WordStar",
+      "category": "Программы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-wordperfect",
+      "title": "WordPerfect",
+      "category": "Программы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-dbase-ii",
+      "title": "dBase II",
+      "category": "Программы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-microsoft-word",
+      "title": "Microsoft Word",
+      "category": "Программы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-excel",
+      "title": "Excel",
+      "category": "Программы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-norton-utilities",
+      "title": "Norton Utilities",
+      "category": "Программы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-norton-commander",
+      "title": "Norton Commander",
+      "category": "Программы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-turbo-pascal",
+      "title": "Turbo Pascal",
+      "category": "Программы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-zork",
+      "title": "Zork",
+      "category": "Программы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-microsoft-flight-simulator",
+      "title": "Microsoft Flight Simulator",
+      "category": "Программы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-doom",
+      "title": "DOOM",
+      "category": "Программы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-quake",
+      "title": "Quake",
+      "category": "Программы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-netscape-navigator",
+      "title": "Netscape Navigator",
+      "category": "Программы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-internet-explorer",
+      "title": "Internet Explorer",
+      "category": "Программы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-photoshop",
+      "title": "Photoshop",
+      "category": "Программы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-winamp",
+      "title": "Winamp",
+      "category": "Программы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-icq",
+      "title": "ICQ",
+      "category": "Программы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-napster",
+      "title": "Napster",
+      "category": "Программы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-steam",
+      "title": "Steam",
+      "category": "Программы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-itunes",
+      "title": "iTunes",
+      "category": "Программы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-minecraft",
+      "title": "Minecraft",
+      "category": "Программы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-wikipedia",
+      "title": "Wikipedia",
+      "category": "Программы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-chatgpt",
+      "title": "ChatGPT",
+      "category": "Программы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ed-roberts",
+      "title": "Эд Робертс",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-geri-kildoll",
+      "title": "Гэри Килдолл",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-stiv-voznyak",
+      "title": "Стив Возняк",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-stiv-dzhobs",
+      "title": "Стив Джобс",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-bill-geyts",
+      "title": "Билл Гейтс",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-pol-allen",
+      "title": "Пол Аллен",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-dug-engelbart",
+      "title": "Дуг Энгельбарт",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-alan-key",
+      "title": "Алан Кэй",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-dennis-ritchi",
+      "title": "Деннис Ритчи",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ken-tompson",
+      "title": "Кен Томпсон",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-brayan-kernigan",
+      "title": "Брайан Керниган",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-niklaus-virt",
+      "title": "Никлаус Вирт",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-donald-knut",
+      "title": "Дональд Кнут",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-greys-hopper",
+      "title": "Грейс Хоппер",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-dzhon-fon-neyman",
+      "title": "Джон фон Нейман",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-alan-tyuring",
+      "title": "Алан Тьюринг",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-klod-shennon",
+      "title": "Клод Шеннон",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-gordon-mur",
+      "title": "Гордон Мур",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-robert-noys",
+      "title": "Роберт Нойс",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-endi-grouv",
+      "title": "Энди Гроув",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-federiko-fadzhin",
+      "title": "Федерико Фаджин",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ted-hoff",
+      "title": "Тед Хофф",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-stenli-mazor",
+      "title": "Стэнли Мазор",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-chak-peddl",
+      "title": "Чак Педдл",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-dzhek-trambl",
+      "title": "Джек Трамбл",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-nolan-bushnell",
+      "title": "Нолан Бушнелл",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-ralf-ber",
+      "title": "Ральф Бер",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-sigeru-miyamoto",
+      "title": "Сигэру Миямото",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-gumpey-ekoi",
+      "title": "Гумпэй Ёкои",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-hirosi-yamauti",
+      "title": "Хироси Ямаути",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-trip-hokins",
+      "title": "Трип Хокинс",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-don-estridzh",
+      "title": "Дон Эстридж",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-rod-holt",
+      "title": "Род Холт",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-bill-mogridzh",
+      "title": "Билл Могридж",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-dzheff-raskin",
+      "title": "Джефф Раскин",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-bryus-horn",
+      "title": "Брюс Хорн",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-endi-hercfeld",
+      "title": "Энди Херцфельд",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-syuzan-ker",
+      "title": "Сьюзан Кэр",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-bill-atkinson",
+      "title": "Билл Аткинсон",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-larri-tesler",
+      "title": "Ларри Теслер",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-tim-berners-li",
+      "title": "Тим Бернерс-Ли",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-mark-andrissen",
+      "title": "Марк Андриссен",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-linus-torvalds",
+      "title": "Линус Торвальдс",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-richard-stollman",
+      "title": "Ричард Столлман",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-alan-koks",
+      "title": "Алан Кокс",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-migel-de-ikasa",
+      "title": "Мигель де Икаса",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-mitchell-beyker",
+      "title": "Митчелл Бейкер",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-dzhon-karmak",
+      "title": "Джон Кармак",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-dzhon-romero",
+      "title": "Джон Ромеро",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-geyb-nyuell",
+      "title": "Гейб Ньюэлл",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-uill-rayt",
+      "title": "Уилл Райт",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-markus-persson",
+      "title": "Маркус Перссон",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-dzhensen-huang",
+      "title": "Дженсен Хуанг",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-liza-su",
+      "title": "Лиза Су",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-stiv-balmer",
+      "title": "Стив Балмер",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-satya-nadella",
+      "title": "Сатья Наделла",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-kreyg-federigi",
+      "title": "Крейг Федериги",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-dzhoni-ayv",
+      "title": "Джони Айв",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-fil-shiller",
+      "title": "Фил Шиллер",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pc-stiv-sakoman",
+      "title": "Стив Сакоман",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    }
+  ]
+}

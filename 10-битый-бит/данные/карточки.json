@@ -1,0 +1,2857 @@
+{
+  "game": "stor",
+  "title": "Битый бит",
+  "version": 1,
+  "total": 331,
+  "filled": 10,
+  "cards": [
+    {
+      "id": "stor-perfokarta",
+      "title": "перфокарта",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "verified",
+      "what": "Картонный носитель с пробитыми отверстиями, первый массовый способ хранить данные.",
+      "who": "1890 (табулятор Холлерита), массово в вычислительной технике — с 1950-х.",
+      "hook": "Карта — это одна запись фиксированной длины: чтобы вставить строку в середину, приходилось физически пересортировывать весь колоды.",
+      "why": "Первый массовый носитель: последовательный, хрупкий, но понятный по устройству.",
+      "links": [
+        "табулятор",
+        "EBCDIC",
+        "сортировка."
+      ],
+      "sources": [
+        {
+          "text": "IBM, архив перфокарт",
+          "kind": "primary"
+        },
+        {
+          "text": "Computer History Museum",
+          "kind": "secondary"
+        }
+      ],
+      "words": 46
+    },
+    {
+      "id": "stor-perfolenta",
+      "title": "перфолента",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-magnitnaya-lenta-7-dorozhechnaya",
+      "title": "магнитная лента 7-дорожечная",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "verified",
+      "what": "Долговременный последовательный носитель на катушке.",
+      "who": "1952 (IBM 726), позже LTO-стандарт.",
+      "hook": "Лента жива до сих пор: современные картриджи LTO хранят десятки терабайт и служат десятилетия — потому что последовательный доступ оказался экономичнее случайного.",
+      "why": "Первый «архивный» носитель: дёшево, ёмко, но чтобы найти файл, нужно промотать всю ленту.",
+      "links": [
+        "LTO",
+        "стример",
+        "последовательный доступ."
+      ],
+      "sources": [
+        {
+          "text": "IBM, документация 726",
+          "kind": "primary"
+        },
+        {
+          "text": "LTO Consortium",
+          "kind": "secondary"
+        }
+      ],
+      "words": 45
+    },
+    {
+      "id": "stor-lenta-9-dorozhechnaya",
+      "title": "лента 9-дорожечная",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-lenta-lto-1",
+      "title": "лента LTO-1",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-lto-9",
+      "title": "LTO-9",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "verified",
+      "what": "Стандарт ленточных картриджей для архивов.",
+      "who": "2000, консорциум LTO; поколения до LTO-9.",
+      "hook": "Лента остаётся самым дешёвым способом хранить петабайты: у неё низкая цена за терабайт и десятилетия службы, но доступ к одному файлу занимает минуты.",
+      "why": "Холодный архив: максимум долговечности за минимум удобства.",
+      "links": [
+        "LTFS",
+        "ленточная библиотека",
+        "3-2-1."
+      ],
+      "sources": [
+        {
+          "text": "LTO Consortium, спецификации",
+          "kind": "primary"
+        },
+        {
+          "text": "SNIA",
+          "kind": "secondary"
+        }
+      ],
+      "words": 41
+    },
+    {
+      "id": "stor-dectape",
+      "title": "DECtape",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-smennyy-paket-diskov",
+      "title": "сменный пакет дисков",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-zhestkiy-disk-5-mb-st-506",
+      "title": "жёсткий диск 5 МБ (ST-506)",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "verified",
+      "what": "Накопитель на магнитных пластинах с произвольным доступом.",
+      "who": "1956, IBM RAMAC 305 — 5 МБ на 50 пластинах.",
+      "hook": "Первый диск весил около тонны и хранил столько, сколько сейчас занимает одна фотография.",
+      "why": "Первый быстрый носитель: скорость есть, но движущиеся части изнашиваются, и каждый сбой — потеря.",
+      "links": [
+        "RAID",
+        "SMART",
+        "bad blocks."
+      ],
+      "sources": [
+        {
+          "text": "IBM, архив RAMAC",
+          "kind": "primary"
+        },
+        {
+          "text": "Computer History Museum",
+          "kind": "secondary"
+        }
+      ],
+      "words": 44
+    },
+    {
+      "id": "stor-hdd-20-mb",
+      "title": "HDD 20 МБ",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-hdd-40-mb",
+      "title": "HDD 40 МБ",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-hdd-500-mb",
+      "title": "HDD 500 МБ",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-hdd-1-gb",
+      "title": "HDD 1 ГБ",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-hdd-4-gb",
+      "title": "HDD 4 ГБ",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-hdd-40-gb",
+      "title": "HDD 40 ГБ",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-hdd-500-gb",
+      "title": "HDD 500 ГБ",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-hdd-4-tb",
+      "title": "HDD 4 ТБ",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-hdd-helium",
+      "title": "HDD helium",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-sas-disk",
+      "title": "SAS-диск",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-sata-disk",
+      "title": "SATA-диск",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-scsi-disk",
+      "title": "SCSI-диск",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-disketa-8",
+      "title": "дискета 8″",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-5-25",
+      "title": "5,25″",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-3-5",
+      "title": "3,5″",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "verified",
+      "what": "Гибкий магнитный диск в жёстком корпусе.",
+      "who": "1982 (Sony), стандарт до 2000-х.",
+      "hook": "Её ёмкость почти не росла: 1,44 МБ оставались пределом двадцать лет, потому что важна была совместимость, а не объём.",
+      "why": "Массовый носитель: дешёвый и удобный, но с катастрофически малой ёмкостью.",
+      "links": [
+        "FAT12",
+        "флоппи-дисковод",
+        "«дискета с драйверами»."
+      ],
+      "sources": [
+        {
+          "text": "Sony, спецификация",
+          "kind": "primary"
+        },
+        {
+          "text": "ECMA-147",
+          "kind": "secondary"
+        }
+      ],
+      "words": 40
+    },
+    {
+      "id": "stor-3",
+      "title": "3″",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-2",
+      "title": "2″",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-zip",
+      "title": "Zip",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-jaz",
+      "title": "Jaz",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-ls-120",
+      "title": "LS-120",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-mo-disk",
+      "title": "MO-диск",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-bernoulli",
+      "title": "Bernoulli",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-syquest",
+      "title": "SyQuest",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-cd-rom",
+      "title": "CD-ROM",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-cd-r",
+      "title": "CD-R",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "estimate",
+      "what": "Оптический диск с однократной записью.",
+      "who": "1988 (стандарт Orange Book), массово — с середины 1990-х.",
+      "hook": "Заявленный срок жизни «до 100 лет» относился к идеальным условиям, а реальные диски часто деградировали за 10–15 лет из-за качества красителя и клея.",
+      "why": "Первый «свой» архив: записал один раз — и надеешься, что доживёт.",
+      "links": [
+        "ISO 9660",
+        "DVD-R",
+        "M-DISC."
+      ],
+      "sources": [
+        {
+          "text": "Philips/Sony, Orange Book",
+          "kind": "primary"
+        },
+        {
+          "text": "NIST, исследования долговечности",
+          "kind": "secondary"
+        }
+      ],
+      "words": 48
+    },
+    {
+      "id": "stor-cd-rw",
+      "title": "CD-RW",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-dvd-rom",
+      "title": "DVD-ROM",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-dvd-r",
+      "title": "DVD-R",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-dvd-ram",
+      "title": "DVD-RAM",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-blu-ray",
+      "title": "Blu-ray",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-bd-r",
+      "title": "BD-R",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-hd-dvd",
+      "title": "HD DVD",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-umd",
+      "title": "UMD",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-minidisc",
+      "title": "MiniDisc",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-dat",
+      "title": "DAT",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-dds",
+      "title": "DDS",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-dlt",
+      "title": "DLT",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-ait",
+      "title": "AIT",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-qic",
+      "title": "QIC",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-vhs-dannye",
+      "title": "VHS-данные",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-audiokasseta-s-dannymi",
+      "title": "аудиокассета с данными",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-rom-kartridzh",
+      "title": "ROM-картридж",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-flesh-karta-cf",
+      "title": "флеш-карта CF",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-sd",
+      "title": "SD",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-minisd",
+      "title": "miniSD",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-microsd",
+      "title": "microSD",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-memory-stick",
+      "title": "Memory Stick",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-xd-picture",
+      "title": "xD-Picture",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-mmc",
+      "title": "MMC",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-usb-fleshka",
+      "title": "USB-флешка",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-flesh-pamyat",
+      "title": "флеш-память",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "verified",
+      "what": "Твердотельный носитель без движущихся частей.",
+      "who": "1984 (основы, Фудзио Масуока), массово — с 2000-х.",
+      "hook": "У неё нет механики, зато есть предел циклов перезаписи: ячейка «изнашивается» и перестаёт держать заряд — то есть носитель стареет от использования, а не от времени.",
+      "why": "Меняет природу риска: ломается не механизм, а сама память.",
+      "links": [
+        "wear leveling",
+        "TRIM",
+        "NAND."
+      ],
+      "sources": [
+        {
+          "text": "Toshiba, история NAND",
+          "kind": "primary"
+        },
+        {
+          "text": "JEDEC, стандарты",
+          "kind": "secondary"
+        }
+      ],
+      "words": 48
+    },
+    {
+      "id": "stor-ssd-sata",
+      "title": "SSD SATA",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-ssd-nvme",
+      "title": "SSD NVMe",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-m-2",
+      "title": "M.2",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-u-2",
+      "title": "U.2",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-optane",
+      "title": "Optane",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-nand-slc",
+      "title": "NAND SLC",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-mlc",
+      "title": "MLC",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-tlc",
+      "title": "TLC",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-qlc",
+      "title": "QLC",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-3d-nand",
+      "title": "3D NAND",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-mram",
+      "title": "MRAM",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-reram",
+      "title": "ReRAM",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-fram",
+      "title": "FRAM",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-pcram",
+      "title": "PCRAM",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-golograficheskiy-disk",
+      "title": "голографический диск",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-m-disc",
+      "title": "M-DISC",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "estimate",
+      "what": "Оптический диск с неорганическим слоем записи, рассчитанный на столетия.",
+      "who": "2009, Millenniata.",
+      "hook": "Идея проста: обычный краситель разлагается, а неорганический слой — нет; но прочитать такой диск через сто лет можно только если сохранится привод.",
+      "why": "Предельный случай архива: носитель рассчитан на столетия и переживёт формат диска, что превращает долговечность в новую проблему хранения.",
+      "links": [
+        "DVD-R",
+        "архив",
+        "миграция формата."
+      ],
+      "sources": [
+        {
+          "text": "Millenniata, документация",
+          "kind": "primary"
+        },
+        {
+          "text": "ISO/IEC 10995 (тесты долговечности)",
+          "kind": "secondary"
+        }
+      ],
+      "words": 51
+    },
+    {
+      "id": "stor-kvarcevoe-steklo",
+      "title": "кварцевое стекло",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-dnk-hranilische",
+      "title": "ДНК-хранилище",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-kinoplenka-dannye",
+      "title": "киноплёнка (данные)",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-mikrofilm",
+      "title": "микрофильм",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-bumazhnaya-raspechatka",
+      "title": "бумажная распечатка",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-glinyanaya-tablichka",
+      "title": "глиняная табличка",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-oblachnyy-baket",
+      "title": "облачный бакет",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-holodnyy-arhiv",
+      "title": "холодный архив",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-lentochnaya-biblioteka",
+      "title": "ленточная библиотека",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-opticheskaya-biblioteka",
+      "title": "оптическая библиотека",
+      "category": "Носители",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-ascii",
+      "title": "ASCII",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-ebcdic",
+      "title": "EBCDIC",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-baudot",
+      "title": "Baudot",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-bcd",
+      "title": "BCD",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-fat12",
+      "title": "FAT12",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-fat16",
+      "title": "FAT16",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-fat32",
+      "title": "FAT32",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-exfat",
+      "title": "exFAT",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-ntfs",
+      "title": "NTFS",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-hfs",
+      "title": "HFS",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-hfs-2",
+      "title": "HFS+",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-apfs",
+      "title": "APFS",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-ext2",
+      "title": "ext2",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-ext3",
+      "title": "ext3",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-ext4",
+      "title": "ext4",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-xfs",
+      "title": "XFS",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-zfs",
+      "title": "ZFS",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "verified",
+      "what": "Механизм, при котором каждая запись проверяется по хешу, а не только читается.",
+      "who": "2005, Sun Microsystems, проект ZFS.",
+      "hook": "Система может обнаружить «тихую порчу» данных, о которой диск сообщает, что всё в порядке, — и восстановить блок из реплики.",
+      "why": "Вводит самовосстановление данных: ошибка обнаруживается и исправляется при наличии избыточности.",
+      "links": [
+        "checksum",
+        "scrubbing",
+        "RAID-Z."
+      ],
+      "sources": [
+        {
+          "text": "Sun, документация ZFS",
+          "kind": "primary"
+        },
+        {
+          "text": "OpenZFS, документация",
+          "kind": "secondary"
+        }
+      ],
+      "words": 47
+    },
+    {
+      "id": "stor-btrfs",
+      "title": "Btrfs",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-reiserfs",
+      "title": "ReiserFS",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-jfs",
+      "title": "JFS",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-iso-9660",
+      "title": "ISO 9660",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-udf",
+      "title": "UDF",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-joliet",
+      "title": "Joliet",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-rock-ridge",
+      "title": "Rock Ridge",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-tar",
+      "title": "tar",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-cpio",
+      "title": "cpio",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-zip-2",
+      "title": "ZIP",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-rar",
+      "title": "RAR",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-7z",
+      "title": "7z",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-gzip",
+      "title": "gzip",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-bzip2",
+      "title": "bzip2",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-xz",
+      "title": "xz",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-zstd",
+      "title": "zstd",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-lzma",
+      "title": "LZMA",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-jpeg",
+      "title": "JPEG",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-png",
+      "title": "PNG",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-gif",
+      "title": "GIF",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-tiff",
+      "title": "TIFF",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-bmp",
+      "title": "BMP",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-raw",
+      "title": "RAW",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-psd",
+      "title": "PSD",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-mp3",
+      "title": "MP3",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-aac",
+      "title": "AAC",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-flac",
+      "title": "FLAC",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-wav",
+      "title": "WAV",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-ogg",
+      "title": "OGG",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-mpeg-2",
+      "title": "MPEG-2",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-h-264",
+      "title": "H.264",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-h-265",
+      "title": "H.265",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-av1",
+      "title": "AV1",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-avi",
+      "title": "AVI",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-mov",
+      "title": "MOV",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-mkv",
+      "title": "MKV",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-pdf",
+      "title": "PDF",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-postscript",
+      "title": "PostScript",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-doc",
+      "title": "DOC",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-rtf",
+      "title": "RTF",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-odf",
+      "title": "ODF",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-ooxml",
+      "title": "OOXML",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-csv",
+      "title": "CSV",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-json",
+      "title": "JSON",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-xml",
+      "title": "XML",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-parquet",
+      "title": "Parquet",
+      "category": "Форматы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-kontrolnaya-summa",
+      "title": "контрольная сумма",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-crc32",
+      "title": "CRC32",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-md5",
+      "title": "MD5",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-sha-1",
+      "title": "SHA-1",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-sha-256",
+      "title": "SHA-256",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-chetnost",
+      "title": "чётность",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-ecc",
+      "title": "ECC",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-hamming-kod",
+      "title": "Hamming-код",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-reed-solomon",
+      "title": "Reed–Solomon",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-ldpc",
+      "title": "LDPC",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-raid-0",
+      "title": "RAID 0",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "verified",
+      "what": "Массив дисков с избыточностью.",
+      "who": "1988, статья «A Case for Redundant Arrays of Inexpensive Disks» (Паттерсон, Гибсон, Кац).",
+      "hook": "Аббревиатура расшифровывалась как « inexpensive» — дешёвые диски вместо одного дорогого; позже её переименовали в «independent», потому что слово плохо продавалось.",
+      "why": "Первая настоящая страховка: выживание при отказе ценой ёмкости.",
+      "links": [
+        "RAID 5",
+        "RAID-Z",
+        "«RAID — не бэкап»."
+      ],
+      "sources": [
+        {
+          "text": "Patterson, Gibson, Katz, 1988",
+          "kind": "primary"
+        },
+        {
+          "text": "SNIA, материалы",
+          "kind": "secondary"
+        }
+      ],
+      "words": 46
+    },
+    {
+      "id": "stor-raid-1",
+      "title": "RAID 1",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-raid-5",
+      "title": "RAID 5",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-raid-6",
+      "title": "RAID 6",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-raid-10",
+      "title": "RAID 10",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-raid-z",
+      "title": "RAID-Z",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-zerkalo",
+      "title": "зеркало",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-strayp",
+      "title": "страйп",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-izbytochnost",
+      "title": "избыточность",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-replikaciya",
+      "title": "репликация",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-snapshot",
+      "title": "снапшот",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-versionirovanie",
+      "title": "версионирование",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-zhurnalirovanie",
+      "title": "журналирование",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-copy-on-write",
+      "title": "copy-on-write",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-deduplikaciya",
+      "title": "дедупликация",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-szhatie-bez-poter",
+      "title": "сжатие без потерь",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-szhatie-s-poteryami",
+      "title": "сжатие с потерями",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-shifrovanie-diska",
+      "title": "шифрование диска",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-upravlenie-klyuchami",
+      "title": "управление ключами",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-kms",
+      "title": "KMS",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-hsm",
+      "title": "HSM",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-arhivnaya-politika",
+      "title": "архивная политика",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-retenshn",
+      "title": "ретеншн",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-3-2-1",
+      "title": "3-2-1",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-3-2-1-1-0",
+      "title": "3-2-1-1-0",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-rotaciya",
+      "title": "ротация",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-proverka-vosstanovleniya",
+      "title": "проверка восстановления",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-skrabbing",
+      "title": "скраббинг",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-smart",
+      "title": "SMART",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-bad-blocks",
+      "title": "bad blocks",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-remap",
+      "title": "remap",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-vyravnivanie",
+      "title": "выравнивание",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-trim",
+      "title": "TRIM",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-wear-leveling",
+      "title": "wear leveling",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-over-provisioning",
+      "title": "over-provisioning",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-write-amplification",
+      "title": "write amplification",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-kesh-zapisi",
+      "title": "кэш записи",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-barer",
+      "title": "барьер",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-fsync",
+      "title": "fsync",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-zhurnal-tranzakciy",
+      "title": "журнал транзакций",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-migraciya-nositelya",
+      "title": "миграция носителя",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-verifikaciya-migracii",
+      "title": "верификация миграции",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-katalogizaciya",
+      "title": "каталогизация",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-inventarizaciya",
+      "title": "инвентаризация",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-kontrol-formata",
+      "title": "контроль формата",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-emulyaciya",
+      "title": "эмуляция",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-virtualnaya-mashina-formata",
+      "title": "виртуальная машина формата",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-konverter",
+      "title": "конвертер",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-migraciya-formata",
+      "title": "миграция формата",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-lossy-konvertaciya",
+      "title": "lossy-конвертация",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-kontrol-celostnosti",
+      "title": "контроль целостности",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-erm",
+      "title": "ERM",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-cifrovaya-arheologiya",
+      "title": "цифровая археология",
+      "category": "Механизмы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-iso-9660-2",
+      "title": "ISO 9660",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-udf-2",
+      "title": "UDF",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-ecma-119",
+      "title": "ECMA-119",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-ecma-167",
+      "title": "ECMA-167",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-scsi",
+      "title": "SCSI",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-ata",
+      "title": "ATA",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-sata",
+      "title": "SATA",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-nvme",
+      "title": "NVMe",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-sas",
+      "title": "SAS",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-usb-mass-storage",
+      "title": "USB Mass Storage",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-mmc-2",
+      "title": "MMC",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-sd-specification",
+      "title": "SD Specification",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-jedec",
+      "title": "JEDEC",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-onfi",
+      "title": "ONFI",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-t10-dif",
+      "title": "T10 DIF",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-snia",
+      "title": "SNIA",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-smi-s",
+      "title": "SMI-S",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-ltfs",
+      "title": "LTFS",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-tar-2",
+      "title": "TAR",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-posix",
+      "title": "POSIX",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-iso-8601",
+      "title": "ISO 8601",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-rfc-4180-csv",
+      "title": "RFC 4180 (CSV)",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-pdf-a",
+      "title": "PDF/A",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-pdf-ua",
+      "title": "PDF/UA",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-tiff-ep",
+      "title": "TIFF/EP",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-jpeg-2000",
+      "title": "JPEG 2000",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-mpeg-4",
+      "title": "MPEG-4",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-h-264-2",
+      "title": "H.264",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-oais",
+      "title": "OAIS",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-premis",
+      "title": "PREMIS",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-mets",
+      "title": "METS",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-bagit",
+      "title": "BagIt",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-dublin-core",
+      "title": "Dublin Core",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-fair",
+      "title": "FAIR",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-nist-sp-800-88",
+      "title": "NIST SP 800-88",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-iso-27040",
+      "title": "ISO 27040",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-iso-15489",
+      "title": "ISO 15489",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-gdpr-hranenie",
+      "title": "GDPR (хранение)",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-worm",
+      "title": "WORM",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-m-disc-specifikaciya",
+      "title": "M-DISC спецификация",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-poterya-dannyh-apollo-11-lenty",
+      "title": "потеря данных Apollo 11 (ленты)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-poterya-zapisey-1960-h",
+      "title": "потеря записей 1960-х",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-lenta-zalipla",
+      "title": "«лента залипла»",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-magnitnoe-pole-i-lenty",
+      "title": "магнитное поле и ленты",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-carapina-na-diske",
+      "title": "царапина на диске",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-virus-sevshiy-fat",
+      "title": "вирус, съевший FAT",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-sboy-kontrollera-raid",
+      "title": "сбой контроллера RAID",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-raid-ne-bekap",
+      "title": "«RAID — не бэкап»",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-otkaz-dvuh-diskov",
+      "title": "отказ двух дисков",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-tihaya-porcha-dannyh",
+      "title": "тихая порча данных",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-poterya-klyucha-shifrovaniya",
+      "title": "потеря ключа шифрования",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-sboy-oblaka-2011",
+      "title": "сбой облака 2011",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-sboy-s3-2017",
+      "title": "сбой S3 2017",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-sboy-gitlab-2017",
+      "title": "сбой GitLab 2017",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-poterya-bekapov-v-bolnice",
+      "title": "потеря бэкапов в больнице",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-sgorevshaya-servernaya",
+      "title": "сгоревшая серверная",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-poterya-arhiva-kinostudii",
+      "title": "потеря архива киностудии",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-ustarevshiy-format-wordperfect",
+      "title": "устаревший формат WordPerfect",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-fayl-est-programmy-net",
+      "title": "«файл есть, программы нет»",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-uteryannaya-disketa-s-ishodnikami",
+      "title": "утерянная дискета с исходниками",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-poterya-magisterskoy-na-floppi",
+      "title": "потеря магистерской на флоппи",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-arhiv-na-cd-r-cherez-10-let",
+      "title": "архив на CD-R через 10 лет",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-oblachnyy-provayder-zakrylsya",
+      "title": "облачный провайдер закрылся",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-oshibka-migracii",
+      "title": "ошибка миграции",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-deduplikaciya-sela-dannye",
+      "title": "дедупликация съела данные",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-snapshot-poverh-dannyh",
+      "title": "снапшот поверх данных",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-perezapisali-ne-tu-lentu",
+      "title": "«перезаписали не ту ленту»",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-bityy-pdf",
+      "title": "битый PDF",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-poterya-metadannyh",
+      "title": "потеря метаданных",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-zabytyy-parol-arhiva",
+      "title": "забытый пароль архива",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-poterya-klyucha-pgp",
+      "title": "потеря ключа PGP",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-nesovmestimost-ltfs",
+      "title": "несовместимость LTFS",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-otkaz-lentochnoy-biblioteki",
+      "title": "отказ ленточной библиотеки",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-tihaya-degradaciya-ssd",
+      "title": "тихая деградация SSD",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-iznos-nand",
+      "title": "износ NAND",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-oshibka-proshivki-ssd",
+      "title": "ошибка прошивки SSD",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-otzyv-partii-diskov",
+      "title": "отзыв партии дисков",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-pozhar-v-datacentre-ovh-2021",
+      "title": "пожар в датацентре OVH (2021)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-navodnenie-v-servernoy",
+      "title": "наводнение в серверной",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-gans-peter-lun",
+      "title": "Ганс-Петер Лун",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-dzhordzh-smit",
+      "title": "Джордж Смит",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-uillard-boyl",
+      "title": "Уиллард Бойл",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-robert-dennard",
+      "title": "Роберт Дэннард",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-devid-nobl",
+      "title": "Дэвид Нобл",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-reynhard-furrer",
+      "title": "Рейнхард Фуррер",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-fudzio-masuoka",
+      "title": "Фудзио Масуока",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-endryu-grouv",
+      "title": "Эндрю Гроув",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-alan-shugart",
+      "title": "Алан Шугарт",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-rey-holt",
+      "title": "Рей Холт",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-dzhim-porter",
+      "title": "Джим Портер",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-kolin-kempbell",
+      "title": "Колин Кэмпбелл",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-bryus-artvik",
+      "title": "Брюс Артвик",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-dzhon-kok",
+      "title": "Джон Кок",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-dzhin-amdal",
+      "title": "Джин Амдал",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-seymur-krey",
+      "title": "Сеймур Крэй",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-ken-olsen",
+      "title": "Кен Олсен",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-bill-atkinson",
+      "title": "Билл Аткинсон",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-dzheff-raskin",
+      "title": "Джефф Раскин",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-tim-berners-li-arhiv",
+      "title": "Тим Бернерс-Ли (архив)",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-bryus-shnayer-shifrovanie",
+      "title": "Брюс Шнайер (шифрование)",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-fil-cimmermann",
+      "title": "Фил Циммерманн",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-devid-chaum",
+      "title": "Дэвид Чаум",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-ralf-merkl",
+      "title": "Ральф Меркл",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-martin-hellman",
+      "title": "Мартин Хеллман",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-uitfild-diffi",
+      "title": "Уитфилд Диффи",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-lesli-lemport",
+      "title": "Лесли Лэмпорт",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-barbara-liskov-celostnost",
+      "title": "Барбара Лисков (целостность)",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-dzhim-grey-nadezhnost",
+      "title": "Джим Грей (надёжность)",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-piter-chen",
+      "title": "Питер Чен",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-rendi-kac",
+      "title": "Рэнди Кац",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-erik-bryuer-cap-i-hranenie",
+      "title": "Эрик Брюэр (CAP и хранение)",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-govard-marks",
+      "title": "Говард Маркс",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-dzhon-shtuder",
+      "title": "Джон Штудер",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-devid-rosental",
+      "title": "Дэвид Росенталь",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-margaret-hedstrom",
+      "title": "Маргарет Хедстром",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-viktoriya-leme",
+      "title": "Виктория Лемье",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-dzhon-uilyams",
+      "title": "Джон Уильямс",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-endi-pattison",
+      "title": "Энди Паттисон",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "stor-kris-mellor",
+      "title": "Крис Меллор",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    }
+  ]
+}

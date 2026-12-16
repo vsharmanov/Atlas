@@ -1,0 +1,3241 @@
+{
+  "game": "db",
+  "title": "Транзакция",
+  "version": 1,
+  "total": 379,
+  "filled": 10,
+  "cards": [
+    {
+      "id": "db-ims",
+      "title": "IMS",
+      "category": "СУБД",
+      "group": "Иерархические и сетевые",
+      "priority": "P2",
+      "status": "verified",
+      "what": "Иерархическая СУБД IBM, созданная для программы Apollo.",
+      "who": "1966–1968, IBM, при участии сотрудников North American Aviation.",
+      "hook": "Данные в ней были деревом, а не таблицей: чтобы добраться до записи, нужно было знать весь путь от корня — зато это работало быстрее любых таблиц.",
+      "why": "Ранняя крупная СУБД: жёсткая древовидная структура давала высокую скорость, но не допускала гибких запросов. Контраст с табличными моделями показывает, какой ценой достигалась производительность.",
+      "links": [
+        "Apollo",
+        "иерархическая модель",
+        "DL/I."
+      ],
+      "sources": [
+        {
+          "text": "IBM, документация IMS",
+          "kind": "primary"
+        },
+        {
+          "text": "Computer History Museum",
+          "kind": "secondary"
+        }
+      ],
+      "words": 64
+    },
+    {
+      "id": "db-ids",
+      "title": "IDS",
+      "category": "СУБД",
+      "group": "Иерархические и сетевые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-idms",
+      "title": "IDMS",
+      "category": "СУБД",
+      "group": "Иерархические и сетевые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-total",
+      "title": "TOTAL",
+      "category": "СУБД",
+      "group": "Иерархические и сетевые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-codasyl-dbms",
+      "title": "CODASYL DBMS",
+      "category": "СУБД",
+      "group": "Иерархические и сетевые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-adabas",
+      "title": "ADABAS",
+      "category": "СУБД",
+      "group": "Иерархические и сетевые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-system-2000",
+      "title": "System 2000",
+      "category": "СУБД",
+      "group": "Иерархические и сетевые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-rdm",
+      "title": "RDM",
+      "category": "СУБД",
+      "group": "Иерархические и сетевые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-image",
+      "title": "IMAGE",
+      "category": "СУБД",
+      "group": "Иерархические и сетевые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-datacom-db",
+      "title": "Datacom/DB",
+      "category": "СУБД",
+      "group": "Иерархические и сетевые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-supra",
+      "title": "SUPRA",
+      "category": "СУБД",
+      "group": "Иерархические и сетевые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-mdbs",
+      "title": "MDBS",
+      "category": "СУБД",
+      "group": "Иерархические и сетевые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-system-r",
+      "title": "System R",
+      "category": "СУБД",
+      "group": "Реляционные",
+      "priority": "P2",
+      "status": "verified",
+      "what": "Исследовательский прототип реляционной СУБД, где появился SQL.",
+      "who": "1974–1979, IBM San Jose; SQL предложили Дон Чемберлин и Рэй Бойс.",
+      "hook": "Именно здесь придумали оптимизатор запросов: система сама решала, как выполнять запрос, а не следовала указаниям программиста.",
+      "why": "Здесь впервые появился оптимизатор запросов, который сам выбирает способ выполнения. Его появление показало, что заботу о производительности можно переложить с программиста на систему.",
+      "links": [
+        "SQL",
+        "Oracle",
+        "планировщик запросов."
+      ],
+      "sources": [
+        {
+          "text": "IBM Research, отчёты System R",
+          "kind": "primary"
+        },
+        {
+          "text": "ACM, статьи 1970-х",
+          "kind": "secondary"
+        }
+      ],
+      "words": 57
+    },
+    {
+      "id": "db-ingres",
+      "title": "Ingres",
+      "category": "СУБД",
+      "group": "Реляционные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-oracle-v2",
+      "title": "Oracle v2",
+      "category": "СУБД",
+      "group": "Реляционные",
+      "priority": "P2",
+      "status": "verified",
+      "what": "Первая коммерчески успешная реляционная СУБД.",
+      "who": "1979, Relational Software (позже Oracle), Ларри Эллисон.",
+      "hook": "Версию назвали «2», потому что «1» никогда не существовала: клиенты не купили бы первый продукт неизвестной компании.",
+      "why": "Реляционная модель доказала коммерческую состоятельность: она приносит прибыль, а не только упоминания в научных статьях. С Oracle технология вышла из лабораторий в индустрию.",
+      "links": [
+        "System R",
+        "SQL",
+        "Oracle."
+      ],
+      "sources": [
+        {
+          "text": "Oracle, история компании",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia «Oracle Database»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 52
+    },
+    {
+      "id": "db-oracle-7",
+      "title": "Oracle 7",
+      "category": "СУБД",
+      "group": "Реляционные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-db2",
+      "title": "DB2",
+      "category": "СУБД",
+      "group": "Реляционные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-sql-ds",
+      "title": "SQL/DS",
+      "category": "СУБД",
+      "group": "Реляционные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-informix",
+      "title": "Informix",
+      "category": "СУБД",
+      "group": "Реляционные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-sybase-ase",
+      "title": "Sybase ASE",
+      "category": "СУБД",
+      "group": "Реляционные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-microsoft-sql-server",
+      "title": "Microsoft SQL Server",
+      "category": "СУБД",
+      "group": "Реляционные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-postgresql",
+      "title": "PostgreSQL",
+      "category": "СУБД",
+      "group": "Реляционные",
+      "priority": "P2",
+      "status": "verified",
+      "what": "Объектно-реляционная СУБД с открытым кодом.",
+      "who": "1996 (как Postgres95), проект восходит к Berkeley POSTGRES 1986 года.",
+      "hook": "Она единственная из массовых СУБД выросла из академического проекта, а не из продукта — и поэтому умеет почти всё, но требует настроек.",
+      "why": "Главная особенность — расширяемость: можно добавлять собственные типы и индексы, но за это приходится платить сложностью настройки. Академическое происхождение объясняет и широту возможностей, и требовательность к администратору.",
+      "links": [
+        "POSTGRES",
+        "MVCC",
+        "расширения."
+      ],
+      "sources": [
+        {
+          "text": "PostgreSQL, документация",
+          "kind": "primary"
+        },
+        {
+          "text": "Berkeley, история POSTGRES",
+          "kind": "secondary"
+        }
+      ],
+      "words": 64
+    },
+    {
+      "id": "db-mysql",
+      "title": "MySQL",
+      "category": "СУБД",
+      "group": "Реляционные",
+      "priority": "P2",
+      "status": "verified",
+      "what": "Массовая реляционная СУБД для веба.",
+      "who": "1995, MySQL AB, Михаэль Видениус и Дэвид Аксмарк.",
+      "hook": "Долгое время по умолчанию работала на хранилище без транзакций (MyISAM) — сайты были быстрее, но «тихо» теряли данные при сбое.",
+      "why": "На примере MySQL наглядно виден компромисс между скоростью и надёжностью на уровне хранилища. Выбор нетранзакционного MyISAM долго определял облик веб-приложений.",
+      "links": [
+        "MyISAM",
+        "InnoDB",
+        "LAMP."
+      ],
+      "sources": [
+        {
+          "text": "MySQL, документация",
+          "kind": "primary"
+        },
+        {
+          "text": "Oracle, история",
+          "kind": "secondary"
+        }
+      ],
+      "words": 53
+    },
+    {
+      "id": "db-mariadb",
+      "title": "MariaDB",
+      "category": "СУБД",
+      "group": "Реляционные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-firebird",
+      "title": "Firebird",
+      "category": "СУБД",
+      "group": "Реляционные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-interbase",
+      "title": "InterBase",
+      "category": "СУБД",
+      "group": "Реляционные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-sqlite",
+      "title": "SQLite",
+      "category": "СУБД",
+      "group": "Реляционные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-h2",
+      "title": "H2",
+      "category": "СУБД",
+      "group": "Реляционные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-hsqldb",
+      "title": "HSQLDB",
+      "category": "СУБД",
+      "group": "Реляционные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-derby",
+      "title": "Derby",
+      "category": "СУБД",
+      "group": "Реляционные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-teradata",
+      "title": "Teradata",
+      "category": "СУБД",
+      "group": "Реляционные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-netezza",
+      "title": "Netezza",
+      "category": "СУБД",
+      "group": "Реляционные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-greenplum",
+      "title": "Greenplum",
+      "category": "СУБД",
+      "group": "Реляционные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-vertica",
+      "title": "Vertica",
+      "category": "СУБД",
+      "group": "Реляционные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-redshift",
+      "title": "Redshift",
+      "category": "СУБД",
+      "group": "Реляционные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-snowflake",
+      "title": "Snowflake",
+      "category": "СУБД",
+      "group": "Реляционные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-bigquery",
+      "title": "BigQuery",
+      "category": "СУБД",
+      "group": "Реляционные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-bigtable",
+      "title": "BigTable",
+      "category": "СУБД",
+      "group": "NoSQL и распределённые",
+      "priority": "P2",
+      "status": "verified",
+      "what": "Распределённое хранилище Google для очень больших таблиц.",
+      "who": "2006 (статья), Google.",
+      "hook": "Это не реляционная база: строки, колонки и время, без join — зато масштаб на тысячи машин.",
+      "why": "BigTable показала путь горизонтального масштаба ценой отказа от реляционной строгости. Статья Google стала ориентиром для многих распределённых хранилищ.",
+      "links": [
+        "GFS",
+        "HBase",
+        "Dynamo."
+      ],
+      "sources": [
+        {
+          "text": "Google, статья «Bigtable», 2006",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia «Bigtable»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 44
+    },
+    {
+      "id": "db-dynamo",
+      "title": "Dynamo",
+      "category": "СУБД",
+      "group": "NoSQL и распределённые",
+      "priority": "P2",
+      "status": "verified",
+      "what": "Распределённое key-value хранилище Amazon, выбравшее доступность вместо согласованности.",
+      "who": "2007, Amazon; статья — 2007.",
+      "hook": "Клиент сам разбирается с конфликтами версий: система никогда не отказывает в записи, даже если две копии рассказывают разное.",
+      "why": "Архитектура стала эталонным примером выбора **A + P**: система отвечает всегда, но иногда показывает устаревшее. Разрешение конфликтов версий клиентом делает этот компромисс явным.",
+      "links": [
+        "Cassandra",
+        "Riak",
+        "eventual consistency."
+      ],
+      "sources": [
+        {
+          "text": "Amazon, статья «Dynamo», 2007",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia «Dynamo (storage system)»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 54
+    },
+    {
+      "id": "db-cassandra",
+      "title": "Cassandra",
+      "category": "СУБД",
+      "group": "NoSQL и распределённые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-hbase",
+      "title": "HBase",
+      "category": "СУБД",
+      "group": "NoSQL и распределённые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-mongodb",
+      "title": "MongoDB",
+      "category": "СУБД",
+      "group": "NoSQL и распределённые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-couchdb",
+      "title": "CouchDB",
+      "category": "СУБД",
+      "group": "NoSQL и распределённые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-couchbase",
+      "title": "Couchbase",
+      "category": "СУБД",
+      "group": "NoSQL и распределённые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-riak",
+      "title": "Riak",
+      "category": "СУБД",
+      "group": "NoSQL и распределённые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-redis",
+      "title": "Redis",
+      "category": "СУБД",
+      "group": "NoSQL и распределённые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-memcached",
+      "title": "Memcached",
+      "category": "СУБД",
+      "group": "NoSQL и распределённые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-neo4j",
+      "title": "Neo4j",
+      "category": "СУБД",
+      "group": "NoSQL и распределённые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-orientdb",
+      "title": "OrientDB",
+      "category": "СУБД",
+      "group": "NoSQL и распределённые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-arangodb",
+      "title": "ArangoDB",
+      "category": "СУБД",
+      "group": "NoSQL и распределённые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-redis-cluster",
+      "title": "Redis Cluster",
+      "category": "СУБД",
+      "group": "NoSQL и распределённые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-faunadb",
+      "title": "FaunaDB",
+      "category": "СУБД",
+      "group": "NoSQL и распределённые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-cockroachdb",
+      "title": "CockroachDB",
+      "category": "СУБД",
+      "group": "NoSQL и распределённые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-tidb",
+      "title": "TiDB",
+      "category": "СУБД",
+      "group": "NoSQL и распределённые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-yugabytedb",
+      "title": "YugabyteDB",
+      "category": "СУБД",
+      "group": "NoSQL и распределённые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-spanner",
+      "title": "Spanner",
+      "category": "СУБД",
+      "group": "NoSQL и распределённые",
+      "priority": "P2",
+      "status": "verified",
+      "what": "Глобально распределённая база Google с внешне согласованными транзакциями.",
+      "who": "2012 (статья), Google.",
+      "hook": "Согласованность в ней держится на физике: система ждёт, пока пройдёт время, и только потом подтверждает транзакцию — то есть платит задержкой за правду.",
+      "why": "Spanner — пример выбора **C + P**: согласованность здесь глобальная, но каждая запись обходится в сотни миллисекунд задержки. Система показывает, что распределённую согласованность можно купить физикой и временем.",
+      "links": [
+        "TrueTime",
+        "Paxos",
+        "NewSQL."
+      ],
+      "sources": [
+        {
+          "text": "Google, статья «Spanner», 2012",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia «Spanner (database)»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 62
+    },
+    {
+      "id": "db-foundationdb",
+      "title": "FoundationDB",
+      "category": "СУБД",
+      "group": "NoSQL и распределённые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-clickhouse",
+      "title": "ClickHouse",
+      "category": "СУБД",
+      "group": "Аналитические",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-druid",
+      "title": "Druid",
+      "category": "СУБД",
+      "group": "Аналитические",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-pinot",
+      "title": "Pinot",
+      "category": "СУБД",
+      "group": "Аналитические",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-duckdb",
+      "title": "DuckDB",
+      "category": "СУБД",
+      "group": "Аналитические",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-monetdb",
+      "title": "MonetDB",
+      "category": "СУБД",
+      "group": "Аналитические",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-sap-hana",
+      "title": "SAP HANA",
+      "category": "СУБД",
+      "group": "Аналитические",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-exasol",
+      "title": "Exasol",
+      "category": "СУБД",
+      "group": "Аналитические",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-kylin",
+      "title": "Kylin",
+      "category": "СУБД",
+      "group": "Аналитические",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-presto",
+      "title": "Presto",
+      "category": "СУБД",
+      "group": "Аналитические",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-trino",
+      "title": "Trino",
+      "category": "СУБД",
+      "group": "Аналитические",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-impala",
+      "title": "Impala",
+      "category": "СУБД",
+      "group": "Аналитические",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-spark-sql",
+      "title": "Spark SQL",
+      "category": "СУБД",
+      "group": "Аналитические",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-databricks",
+      "title": "Databricks",
+      "category": "СУБД",
+      "group": "Аналитические",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-amazon-athena",
+      "title": "Amazon Athena",
+      "category": "СУБД",
+      "group": "Аналитические",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-elasticsearch-kak-poisk",
+      "title": "Elasticsearch (как поиск)",
+      "category": "СУБД",
+      "group": "Аналитические",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-pinecone",
+      "title": "Pinecone",
+      "category": "СУБД",
+      "group": "Векторные и специализированные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-milvus",
+      "title": "Milvus",
+      "category": "СУБД",
+      "group": "Векторные и специализированные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-weaviate",
+      "title": "Weaviate",
+      "category": "СУБД",
+      "group": "Векторные и специализированные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-qdrant",
+      "title": "Qdrant",
+      "category": "СУБД",
+      "group": "Векторные и специализированные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-chroma",
+      "title": "Chroma",
+      "category": "СУБД",
+      "group": "Векторные и специализированные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-pgvector",
+      "title": "pgvector",
+      "category": "СУБД",
+      "group": "Векторные и специализированные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-faiss-biblioteka",
+      "title": "FAISS (библиотека)",
+      "category": "СУБД",
+      "group": "Векторные и специализированные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-vespa",
+      "title": "Vespa",
+      "category": "СУБД",
+      "group": "Векторные и специализированные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-solr",
+      "title": "Solr",
+      "category": "СУБД",
+      "group": "Векторные и специализированные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-sphinx",
+      "title": "Sphinx",
+      "category": "СУБД",
+      "group": "Векторные и специализированные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-lucene",
+      "title": "Lucene",
+      "category": "СУБД",
+      "group": "Векторные и специализированные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-opensearch",
+      "title": "OpenSearch",
+      "category": "СУБД",
+      "group": "Векторные и специализированные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-influxdb",
+      "title": "InfluxDB",
+      "category": "СУБД",
+      "group": "Векторные и специализированные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-timescaledb",
+      "title": "TimescaleDB",
+      "category": "СУБД",
+      "group": "Векторные и специализированные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-prometheus-tsdb",
+      "title": "Prometheus TSDB",
+      "category": "СУБД",
+      "group": "Векторные и специализированные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-graphql-dvizhki",
+      "title": "GraphQL-движки",
+      "category": "СУБД",
+      "group": "Векторные и специализированные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-dgraph",
+      "title": "Dgraph",
+      "category": "СУБД",
+      "group": "Векторные и специализированные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-janusgraph",
+      "title": "JanusGraph",
+      "category": "СУБД",
+      "group": "Векторные и специализированные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-ierarhicheskaya",
+      "title": "иерархическая",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-setevaya-codasyl",
+      "title": "сетевая CODASYL",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-relyacionnaya",
+      "title": "реляционная",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "verified",
+      "what": "Статья, предложившая хранить данные в таблицах с отношениями вместо деревьев и сетей.",
+      "who": "1970, IBM, Эдгар Кодд.",
+      "hook": "Кодд был математиком и описал базу данных через реляционную алгебру — то есть предложил не продукт, а язык описания, который потом реализовывали двадцать лет.",
+      "why": "Поворот в истории баз данных: таблицы, ключи и декларативные запросы стали основой последующих СУБД. Математический язык описания оказался долговечнее любого конкретного продукта.",
+      "links": [
+        "реляционная алгебра",
+        "System R",
+        "нормализация."
+      ],
+      "sources": [
+        {
+          "text": "Codd, «A Relational Model of Data for Large Shared Data Banks», 1970",
+          "kind": "primary"
+        },
+        {
+          "text": "ACM",
+          "kind": "secondary"
+        }
+      ],
+      "words": 62
+    },
+    {
+      "id": "db-domeny-i-atributy",
+      "title": "домены и атрибуты",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-normalizaciya-1nf",
+      "title": "нормализация 1НФ",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-2nf",
+      "title": "2НФ",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-3nf",
+      "title": "3НФ",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-bcnf",
+      "title": "BCNF",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-denormalizaciya",
+      "title": "денормализация",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-obektnaya",
+      "title": "объектная",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-obektno-relyacionnaya",
+      "title": "объектно-реляционная",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-dokumentnaya",
+      "title": "документная",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-klyuch-znachenie",
+      "title": "ключ-значение",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-kolonochnaya",
+      "title": "колоночная",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-grafovaya",
+      "title": "графовая",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-vremennaya-temporal",
+      "title": "временная (temporal)",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-potokovaya",
+      "title": "потоковая",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-vektornaya",
+      "title": "векторная",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-multimodelnaya",
+      "title": "мультимодельная",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-key-value-s-ttl",
+      "title": "key-value с TTL",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-wide-column",
+      "title": "wide-column",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-triplety-rdf",
+      "title": "триплеты RDF",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-property-graph",
+      "title": "property graph",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-star-schema",
+      "title": "star schema",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-snowflake-schema",
+      "title": "snowflake schema",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-data-vault",
+      "title": "data vault",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-oltp",
+      "title": "OLTP",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-olap",
+      "title": "OLAP",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-htap",
+      "title": "HTAP",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-lakehouse",
+      "title": "lakehouse",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-data-mesh",
+      "title": "data mesh",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-crdt",
+      "title": "CRDT",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-event-sourcing",
+      "title": "event sourcing",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-cqrs",
+      "title": "CQRS",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-mvcc-model",
+      "title": "MVCC-модель",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-append-only",
+      "title": "append-only",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-column-family",
+      "title": "column family",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-sharding",
+      "title": "sharding",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-replikaciya-master-slave",
+      "title": "репликация master-slave",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-multimaster",
+      "title": "мультимастер",
+      "category": "Модели данных",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-acid",
+      "title": "ACID",
+      "category": "Механизмы",
+      "group": "Транзакции",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-begin-commit",
+      "title": "BEGIN/COMMIT",
+      "category": "Механизмы",
+      "group": "Транзакции",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-rollback",
+      "title": "ROLLBACK",
+      "category": "Механизмы",
+      "group": "Транзакции",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-savepoint",
+      "title": "savepoint",
+      "category": "Механизмы",
+      "group": "Транзакции",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-izolyaciya-read-uncommitted",
+      "title": "изоляция READ UNCOMMITTED",
+      "category": "Механизмы",
+      "group": "Транзакции",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-read-committed",
+      "title": "READ COMMITTED",
+      "category": "Механизмы",
+      "group": "Транзакции",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-repeatable-read",
+      "title": "REPEATABLE READ",
+      "category": "Механизмы",
+      "group": "Транзакции",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-serializable",
+      "title": "SERIALIZABLE",
+      "category": "Механизмы",
+      "group": "Транзакции",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-mvcc",
+      "title": "MVCC",
+      "category": "Механизмы",
+      "group": "Транзакции",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-blokirovka-stroki",
+      "title": "блокировка строки",
+      "category": "Механизмы",
+      "group": "Транзакции",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-blokirovka-tablicy",
+      "title": "блокировка таблицы",
+      "category": "Механизмы",
+      "group": "Транзакции",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-deadlock-detection",
+      "title": "deadlock detection",
+      "category": "Механизмы",
+      "group": "Транзакции",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-dvuhfaznaya-fiksaciya",
+      "title": "двухфазная фиксация",
+      "category": "Механизмы",
+      "group": "Транзакции",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-trehfaznaya-fiksaciya",
+      "title": "трёхфазная фиксация",
+      "category": "Механизмы",
+      "group": "Транзакции",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-sagas",
+      "title": "sagas",
+      "category": "Механизмы",
+      "group": "Транзакции",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-kompensiruyuschaya-tranzakciya",
+      "title": "компенсирующая транзакция",
+      "category": "Механизмы",
+      "group": "Транзакции",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-optimistic-concurrency",
+      "title": "optimistic concurrency",
+      "category": "Механизмы",
+      "group": "Транзакции",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-pessimistic-concurrency",
+      "title": "pessimistic concurrency",
+      "category": "Механизмы",
+      "group": "Транзакции",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-write-ahead-log",
+      "title": "write-ahead log",
+      "category": "Механизмы",
+      "group": "Транзакции",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-checkpoint",
+      "title": "checkpoint",
+      "category": "Механизмы",
+      "group": "Транзакции",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-stranica",
+      "title": "страница",
+      "category": "Механизмы",
+      "group": "Хранение",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-b-tree",
+      "title": "B-tree",
+      "category": "Механизмы",
+      "group": "Хранение",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-b-tree-2",
+      "title": "B+tree",
+      "category": "Механизмы",
+      "group": "Хранение",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-lsm-tree",
+      "title": "LSM-tree",
+      "category": "Механизмы",
+      "group": "Хранение",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-heap",
+      "title": "heap",
+      "category": "Механизмы",
+      "group": "Хранение",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-clustered-index",
+      "title": "clustered index",
+      "category": "Механизмы",
+      "group": "Хранение",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-covering-index",
+      "title": "covering index",
+      "category": "Механизмы",
+      "group": "Хранение",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-bitmap-index",
+      "title": "bitmap index",
+      "category": "Механизмы",
+      "group": "Хранение",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-hash-index",
+      "title": "hash index",
+      "category": "Механизмы",
+      "group": "Хранение",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-gist",
+      "title": "GiST",
+      "category": "Механизмы",
+      "group": "Хранение",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-gin",
+      "title": "GIN",
+      "category": "Механизмы",
+      "group": "Хранение",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-bloom-filter",
+      "title": "bloom filter",
+      "category": "Механизмы",
+      "group": "Хранение",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-column-store",
+      "title": "column store",
+      "category": "Механизмы",
+      "group": "Хранение",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-dictionary-encoding",
+      "title": "dictionary encoding",
+      "category": "Механизмы",
+      "group": "Хранение",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-kompressiya",
+      "title": "компрессия",
+      "category": "Механизмы",
+      "group": "Хранение",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-replikaciya",
+      "title": "репликация",
+      "category": "Механизмы",
+      "group": "Распределение",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-kvorum",
+      "title": "кворум",
+      "category": "Механизмы",
+      "group": "Распределение",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-leader-election",
+      "title": "leader election",
+      "category": "Механизмы",
+      "group": "Распределение",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-split-brain",
+      "title": "split-brain",
+      "category": "Механизмы",
+      "group": "Распределение",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-anti-entropy",
+      "title": "anti-entropy",
+      "category": "Механизмы",
+      "group": "Распределение",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-hinted-handoff",
+      "title": "hinted handoff",
+      "category": "Механизмы",
+      "group": "Распределение",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-consistent-hashing",
+      "title": "consistent hashing",
+      "category": "Механизмы",
+      "group": "Распределение",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-virtual-nodes",
+      "title": "virtual nodes",
+      "category": "Механизмы",
+      "group": "Распределение",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-rebalancing",
+      "title": "rebalancing",
+      "category": "Механизмы",
+      "group": "Распределение",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-hot-partition",
+      "title": "hot partition",
+      "category": "Механизмы",
+      "group": "Распределение",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-multi-region",
+      "title": "multi-region",
+      "category": "Механизмы",
+      "group": "Распределение",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-read-replica",
+      "title": "read replica",
+      "category": "Механизмы",
+      "group": "Распределение",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-failover",
+      "title": "failover",
+      "category": "Механизмы",
+      "group": "Распределение",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-fencing-token",
+      "title": "fencing token",
+      "category": "Механизмы",
+      "group": "Распределение",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-clock-skew",
+      "title": "clock skew",
+      "category": "Механизмы",
+      "group": "Распределение",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-planirovschik",
+      "title": "планировщик",
+      "category": "Механизмы",
+      "group": "Запросы",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-cost-based-optimizer",
+      "title": "cost-based optimizer",
+      "category": "Механизмы",
+      "group": "Запросы",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-rule-based-optimizer",
+      "title": "rule-based optimizer",
+      "category": "Механизмы",
+      "group": "Запросы",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-statistika",
+      "title": "статистика",
+      "category": "Механизмы",
+      "group": "Запросы",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-cardinality-estimation",
+      "title": "cardinality estimation",
+      "category": "Механизмы",
+      "group": "Запросы",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-join-nested-loop-hash-merge",
+      "title": "join (nested loop / hash / merge)",
+      "category": "Механизмы",
+      "group": "Запросы",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-pushdown",
+      "title": "pushdown",
+      "category": "Механизмы",
+      "group": "Запросы",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-materialized-view",
+      "title": "materialized view",
+      "category": "Механизмы",
+      "group": "Запросы",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-kesh-planov",
+      "title": "кэш планов",
+      "category": "Механизмы",
+      "group": "Запросы",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-prepared-statement",
+      "title": "prepared statement",
+      "category": "Механизмы",
+      "group": "Запросы",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-cursor",
+      "title": "cursor",
+      "category": "Механизмы",
+      "group": "Запросы",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-window-function",
+      "title": "window function",
+      "category": "Механизмы",
+      "group": "Запросы",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-cte",
+      "title": "CTE",
+      "category": "Механизмы",
+      "group": "Запросы",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-trigger",
+      "title": "триггер",
+      "category": "Механизмы",
+      "group": "Запросы",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-hranimaya-procedura",
+      "title": "хранимая процедура",
+      "category": "Механизмы",
+      "group": "Запросы",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-vacuum",
+      "title": "vacuum",
+      "category": "Механизмы",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-autovacuum",
+      "title": "autovacuum",
+      "category": "Механизмы",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-bloat",
+      "title": "bloat",
+      "category": "Механизмы",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-sharding-key",
+      "title": "sharding key",
+      "category": "Механизмы",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-partition-pruning",
+      "title": "partition pruning",
+      "category": "Механизмы",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-backup",
+      "title": "backup",
+      "category": "Механизмы",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-point-in-time-recovery",
+      "title": "point-in-time recovery",
+      "category": "Механизмы",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-replikacionnyy-lag",
+      "title": "репликационный лаг",
+      "category": "Механизмы",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-read-your-writes",
+      "title": "read-your-writes",
+      "category": "Механизмы",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-monotonic-reads",
+      "title": "monotonic reads",
+      "category": "Механизмы",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-causal-consistency",
+      "title": "causal consistency",
+      "category": "Механизмы",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-eventual-consistency",
+      "title": "eventual consistency",
+      "category": "Механизмы",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-strong-consistency",
+      "title": "strong consistency",
+      "category": "Механизмы",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-linearizability",
+      "title": "linearizability",
+      "category": "Механизмы",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-serializability",
+      "title": "serializability",
+      "category": "Механизмы",
+      "group": "Прочее",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-sql",
+      "title": "SQL",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-sequel",
+      "title": "SEQUEL",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-quel",
+      "title": "QUEL",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-isbl",
+      "title": "ISBL",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-relyacionnaya-algebra",
+      "title": "реляционная алгебра",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-relyacionnoe-ischislenie",
+      "title": "реляционное исчисление",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-ddl",
+      "title": "DDL",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-dml",
+      "title": "DML",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-dcl",
+      "title": "DCL",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-tcl",
+      "title": "TCL",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-hranimye-procedury-pl-sql",
+      "title": "хранимые процедуры PL/SQL",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-t-sql",
+      "title": "T-SQL",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-pl-pgsql",
+      "title": "PL/pgSQL",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-psql",
+      "title": "psql",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-sql-psm",
+      "title": "SQL/PSM",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-okonnye-funkcii",
+      "title": "оконные функции",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-cte-2",
+      "title": "CTE",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-merge",
+      "title": "MERGE",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-upsert",
+      "title": "UPSERT",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-returning",
+      "title": "RETURNING",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-explain",
+      "title": "EXPLAIN",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-explain-analyze",
+      "title": "EXPLAIN ANALYZE",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-cypher",
+      "title": "Cypher",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-gremlin",
+      "title": "Gremlin",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-sparql",
+      "title": "SPARQL",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-graphql",
+      "title": "GraphQL",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-datalog",
+      "title": "Datalog",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-mdx",
+      "title": "MDX",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-dax",
+      "title": "DAX",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-kql",
+      "title": "KQL",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-flux",
+      "title": "Flux",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-promql",
+      "title": "PromQL",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-jsonpath",
+      "title": "JSONPath",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-jmespath",
+      "title": "JMESPath",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-xpath",
+      "title": "XPath",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-xquery",
+      "title": "XQuery",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-linq",
+      "title": "LINQ",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-mongo-query-language",
+      "title": "Mongo query language",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-aql",
+      "title": "AQL",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-partiql",
+      "title": "PartiQL",
+      "category": "Языки запросов",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-edgar-kodd",
+      "title": "Эдгар Кодд",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-don-chemberlin",
+      "title": "Дон Чемберлин",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-rey-boys",
+      "title": "Рэй Бойс",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-patrisiya-selindzher",
+      "title": "Патрисия Селинджер",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-dzhim-grey",
+      "title": "Джим Грей",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-maykl-stounbreyker",
+      "title": "Майкл Стоунбрейкер",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-yudzhin-vong",
+      "title": "Юджин Вонг",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-lourens-rou",
+      "title": "Лоуренс Роу",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-dzheffri-ulman",
+      "title": "Джеффри Ульман",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-dzhennifer-uaydom",
+      "title": "Дженнифер Уайдом",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-ramesh-agraval",
+      "title": "Рамеш Агравал",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-devid-devitt",
+      "title": "Дэвид Девитт",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-maykl-keri",
+      "title": "Майкл Кэри",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-gektor-garsia-molina",
+      "title": "Гектор Гарсиа-Молина",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-dzheff-din",
+      "title": "Джефф Дин",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-sanzhay-gemavat",
+      "title": "Санжай Гемават",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-avi-ben-dor",
+      "title": "Ави Бен-Дор",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-lesli-lemport",
+      "title": "Лесли Лэмпорт",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-barbara-liskov",
+      "title": "Барбара Лисков",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-moris-herlihi",
+      "title": "Морис Херлихи",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-nensi-linch",
+      "title": "Нэнси Линч",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-erik-bryuer",
+      "title": "Эрик Брюер",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-deniel-abadi",
+      "title": "Дэниел Абади",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-dzhim-lin",
+      "title": "Джим Лин",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-dzheff-hammerbaher",
+      "title": "Джефф Хаммербахер",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-bryus-lindsi",
+      "title": "Брюс Линдси",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-maykl-ris",
+      "title": "Майкл Рис",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-margerit-dyubua",
+      "title": "Маргерит Дюбуа",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-endi-pavlo",
+      "title": "Энди Павло",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-martin-kleppman",
+      "title": "Мартин Клеппман",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-ben-dadzh",
+      "title": "Бен Дадж",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-dzho-hellershteyn",
+      "title": "Джо Хеллерштейн",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-piter-beylis",
+      "title": "Питер Бейлис",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-petr-novikov",
+      "title": "Петр Новиков",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-aleksandr-sherb",
+      "title": "Александр Шерб",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-dmitriy-kovalskiy",
+      "title": "Дмитрий Ковальский",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-egor-rogov",
+      "title": "Егор Рогов",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-kevin-rayan",
+      "title": "Кевин Райан",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-von-pratt",
+      "title": "Вон Пратт",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-devid-patterson",
+      "title": "Дэвид Паттерсон",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-karlo-strucci",
+      "title": "Карло Струцци",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-den-suyyu",
+      "title": "Дэн Суйю",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-apurva-minale",
+      "title": "Апурва Минале",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-manuel-kichuber",
+      "title": "Мануэль Кицхубер",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-fernando-peres",
+      "title": "Фернандо Перес",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-kris-olson",
+      "title": "Крис Олсон",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-maykl-melnik",
+      "title": "Майкл Мелник",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-dzhim-stark",
+      "title": "Джим Старк",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-endi-palmer",
+      "title": "Энди Палмер",
+      "category": "Люди",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-sql-86",
+      "title": "SQL-86",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-sql-89",
+      "title": "SQL-89",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-sql-92",
+      "title": "SQL-92",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "verified",
+      "what": "Стандарт языка запросов, закрепивший SQL как общий язык баз данных.",
+      "who": "1992, ANSI/ISO.",
+      "hook": "Стандарт закрепил поведение, но не производительность: два сервера с одинаковым запросом могут отвечать за миллисекунду и за минуту.",
+      "why": "Единый стандарт языка удешевил создание новых СУБД, но не снял вопрос выбора между согласованностью и доступностью (CAP).",
+      "links": [
+        "SQL",
+        "ANSI",
+        "диалекты."
+      ],
+      "sources": [
+        {
+          "text": "ISO/IEC 9075:1992",
+          "kind": "primary"
+        },
+        {
+          "text": "документация ANSI",
+          "kind": "secondary"
+        }
+      ],
+      "words": 47
+    },
+    {
+      "id": "db-sql-1999",
+      "title": "SQL:1999",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-sql-2003",
+      "title": "SQL:2003",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-sql-2008",
+      "title": "SQL:2008",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-sql-2011",
+      "title": "SQL:2011",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-sql-2016",
+      "title": "SQL:2016",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-sql-2023",
+      "title": "SQL:2023",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-odbc",
+      "title": "ODBC",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-jdbc",
+      "title": "JDBC",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-ole-db",
+      "title": "OLE DB",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-ado-net",
+      "title": "ADO.NET",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-xa",
+      "title": "XA",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-jta",
+      "title": "JTA",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-tpc-a",
+      "title": "TPC-A",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-tpc-b",
+      "title": "TPC-B",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-tpc-c",
+      "title": "TPC-C",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-tpc-h",
+      "title": "TPC-H",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-tpc-ds",
+      "title": "TPC-DS",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-ycsb",
+      "title": "YCSB",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-jepsen",
+      "title": "Jepsen",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-acid-deklaraciya",
+      "title": "ACID-декларация",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-cap-teorema",
+      "title": "CAP-теорема",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-pacelc",
+      "title": "PACELC",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-base",
+      "title": "BASE",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-crdt-specifikaciya",
+      "title": "CRDT-спецификация",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-json",
+      "title": "JSON",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-bson",
+      "title": "BSON",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-xml",
+      "title": "XML",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-avro",
+      "title": "Avro",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-parquet",
+      "title": "Parquet",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-orc",
+      "title": "ORC",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-protobuf",
+      "title": "Protobuf",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-arrow",
+      "title": "Arrow",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-iceberg",
+      "title": "Iceberg",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-delta-lake",
+      "title": "Delta Lake",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-hudi",
+      "title": "Hudi",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-rdf",
+      "title": "RDF",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-owl",
+      "title": "OWL",
+      "category": "Стандарты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-poterya-tranzakciy-v-banke-1980-e",
+      "title": "потеря транзакций в банке (1980-е)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-sboy-birzhi-iz-za-blokirovki",
+      "title": "сбой биржи из-за блокировки",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-oracle-incidenty-1990-h",
+      "title": "Oracle-инциденты 1990-х",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-mysql-tihaya-poterya-dannyh",
+      "title": "MySQL «тихая» потеря данных",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-dedlok-v-prode",
+      "title": "дедлок в проде",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-split-brain-v-klastere",
+      "title": "split-brain в кластере",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-otkat-aws-s3-2017",
+      "title": "откат AWS S3 (2017)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-sboy-gitlab-2017",
+      "title": "сбой GitLab (2017)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-poterya-dannyh-v-mongodb",
+      "title": "потеря данных в MongoDB",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-cassandra-rassinhron",
+      "title": "Cassandra-рассинхрон",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-dynamodb-incident-2015",
+      "title": "DynamoDB-инцидент (2015)",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-azure-sql-sboy",
+      "title": "Azure SQL сбой",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-spanner-statya",
+      "title": "Spanner-статья",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-amazon-prime-day",
+      "title": "Amazon Prime Day",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-peregruzka-connection-pool",
+      "title": "перегрузка connection pool",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-slishkom-mnogo-soedineniy",
+      "title": "слишком много соединений",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-goryachaya-stroka-v-schetchike",
+      "title": "«горячая» строка в счётчике",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-oshibka-planirovschika",
+      "title": "ошибка планировщика",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-regressiya-postgres-9-0",
+      "title": "регрессия Postgres 9.0",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-neudachnyy-vacuum",
+      "title": "неудачный vacuum",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-bloat-i-degradaciya",
+      "title": "bloat и деградация",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-poterya-bekapa",
+      "title": "потеря бэкапа",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-shifrovanie-i-poterya-klyucha",
+      "title": "шифрование и потеря ключа",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-ransomware-na-bekapah",
+      "title": "ransomware на бэкапах",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-migraciya-bez-dauntayma",
+      "title": "миграция без даунтайма",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-dvoynaya-zapis",
+      "title": "двойная запись",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-fantomnoe-chtenie-v-prode",
+      "title": "фантомное чтение в проде",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-serializacionnye-oshibki",
+      "title": "сериализационные ошибки",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-otkat-shemy",
+      "title": "откат схемы",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-migraciya-teradata",
+      "title": "миграция Teradata",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-pereezd-v-oblako",
+      "title": "переезд в облако",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-otkaz-ot-oracle",
+      "title": "отказ от Oracle",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-licenzionnyy-audit",
+      "title": "лицензионный аудит",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-my-poteryali-3-dnya-dannyh",
+      "title": "«мы потеряли 3 дня данных»",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-failover-kotoryy-ne-srabotal",
+      "title": "failover, который не сработал",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-kvorum-bez-bolshinstva",
+      "title": "кворум без большинства",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-chasy-razehalis",
+      "title": "часы разъехались",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-replika-otstala-na-chas",
+      "title": "реплика отстала на час",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-goryachiy-shard",
+      "title": "горячий шард",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "db-vechnyy-lok",
+      "title": "вечный лок",
+      "category": "Инциденты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    }
+  ]
+}

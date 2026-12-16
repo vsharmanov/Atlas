@@ -1,0 +1,3999 @@
+{
+  "game": "pl",
+  "title": "Парадигма",
+  "version": 1,
+  "total": 473,
+  "filled": 10,
+  "cards": [
+    {
+      "id": "pl-plankalkyul",
+      "title": "Планкалкюль",
+      "category": "Языки",
+      "group": "До 1972",
+      "priority": "P0",
+      "status": "verified",
+      "what": "Первый спроектированный язык программирования высокого уровня.",
+      "who": "1942–1945, Конрад Цузе; полностью опубликован в 1972 году.",
+      "hook": "Язык опередил компьютеры, на которых мог бы работать: первый компилятор для него появился только в 2000 году, через 55 лет.",
+      "why": "Язык может существовать до машины: программа записывается на бумаге и не исполняется ни на чём.",
+      "links": [
+        "Z3",
+        "структуры данных",
+        "присваивание."
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Plankalkül»",
+          "kind": "primary"
+        },
+        {
+          "text": "публикация 1972 года",
+          "kind": "secondary"
+        }
+      ],
+      "words": 49
+    },
+    {
+      "id": "pl-short-code",
+      "title": "Short Code",
+      "category": "Языки",
+      "group": "До 1972",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pl-a-0",
+      "title": "A-0",
+      "category": "Языки",
+      "group": "До 1972",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pl-autocode",
+      "title": "Autocode",
+      "category": "Языки",
+      "group": "До 1972",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pl-fortran",
+      "title": "FORTRAN",
+      "category": "Языки",
+      "group": "До 1972",
+      "priority": "P0",
+      "status": "verified",
+      "what": "Первый коммерчески успешный язык высокого уровня с оптимизирующим компилятором.",
+      "who": "1957, IBM, Джон Бэкус.",
+      "hook": "Заказчики не верили, что сгенерированный код не уступит ручному ассемблеру, — и первым делом проверили именно это, а не удобство.",
+      "why": "С появлением компилятора написанное начинает исполняться уже без участия человека.",
+      "links": [
+        "IBM 704",
+        "формульная нотация",
+        "оптимизация."
+      ],
+      "sources": [
+        {
+          "text": "IBM, история FORTRAN",
+          "kind": "primary"
+        },
+        {
+          "text": "Computer History Museum",
+          "kind": "secondary"
+        }
+      ],
+      "words": 43
+    },
+    {
+      "id": "pl-flow-matic",
+      "title": "FLOW-MATIC",
+      "category": "Языки",
+      "group": "До 1972",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pl-comtran",
+      "title": "COMTRAN",
+      "category": "Языки",
+      "group": "До 1972",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pl-lisp",
+      "title": "LISP",
+      "category": "Языки",
+      "group": "До 1972",
+      "priority": "P0",
+      "status": "verified",
+      "what": "Язык символьных вычислений со списками, рекурсией и сборкой мусора.",
+      "who": "1958, MIT, Джон Маккарти.",
+      "hook": "Код и данные в нём записываются одинаково — поэтому программа может порождать программу, и это было заложено с самого начала.",
+      "why": "Показывает, что программа способна порождать программу: это метапрограммирование, одновременно самое мощное и самое рискованное.",
+      "links": [
+        "лямбда-исчисление",
+        "GC",
+        "Scheme",
+        "Clojure."
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Lisp»",
+          "kind": "primary"
+        },
+        {
+          "text": "статья Маккарти 1960 года",
+          "kind": "secondary"
+        }
+      ],
+      "words": 47
+    },
+    {
+      "id": "pl-algol-58",
+      "title": "ALGOL 58",
+      "category": "Языки",
+      "group": "До 1972",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pl-algol-60",
+      "title": "ALGOL 60",
+      "category": "Языки",
+      "group": "До 1972",
+      "priority": "P0",
+      "status": "verified",
+      "what": "Язык, задавший синтаксис почти всем последующим.",
+      "who": "1960, международный комитет (Бэкус, Наур и др.).",
+      "hook": "Он подарил миру BNF — формальную запись грамматики, — то есть язык, который описал сам себя математически.",
+      "why": "Язык описывает собственную грамматику математически, позволяя формально задавать синтаксис других языков.",
+      "links": [
+        "BNF",
+        "блочная структура",
+        "Pascal",
+        "C."
+      ],
+      "sources": [
+        {
+          "text": "Отчёт ALGOL 60 (CACM, 1960)",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia «ALGOL 60»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 41
+    },
+    {
+      "id": "pl-cobol",
+      "title": "COBOL",
+      "category": "Языки",
+      "group": "До 1972",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pl-mad",
+      "title": "MAD",
+      "category": "Языки",
+      "group": "До 1972",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pl-jovial",
+      "title": "JOVIAL",
+      "category": "Языки",
+      "group": "До 1972",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pl-snobol",
+      "title": "SNOBOL",
+      "category": "Языки",
+      "group": "До 1972",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pl-apl",
+      "title": "APL",
+      "category": "Языки",
+      "group": "До 1972",
+      "priority": "P0",
+      "status": "verified",
+      "what": "Язык массивов с предельно плотной нотацией.",
+      "who": "1962 (книга Айверсона), APL\\360 — 1966, IBM.",
+      "hook": "Один символ заменяет цикл, а программа часто состоит из одной строки — и её невозможно прочитать без специальной клавиатуры.",
+      "why": "Максимум выразительности при минимуме средств: одна короткая строка заменяет целый цикл.",
+      "links": [
+        "J",
+        "K",
+        "BQN",
+        "массивы."
+      ],
+      "sources": [
+        {
+          "text": "SIGAPL, хронология APL",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia «APL»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 43
+    },
+    {
+      "id": "pl-joss",
+      "title": "JOSS",
+      "category": "Языки",
+      "group": "До 1972",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pl-basic",
+      "title": "BASIC",
+      "category": "Языки",
+      "group": "До 1972",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pl-pl-i",
+      "title": "PL/I",
+      "category": "Языки",
+      "group": "До 1972",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pl-simula-i",
+      "title": "Simula I",
+      "category": "Языки",
+      "group": "До 1972",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pl-simula-67",
+      "title": "Simula 67",
+      "category": "Языки",
+      "group": "До 1972",
+      "priority": "P0",
+      "status": "verified",
+      "what": "Первый объектно-ориентированный язык.",
+      "who": "1967, Норвежский вычислительный центр, Оле-Йохан Даль и Кристен Нюгорд.",
+      "hook": "Классы придумали для симуляции кораблей и очередей — то есть ООП родилось как инструмент моделирования, а не «архитектуры».",
+      "why": "Классы привносят моделирование мира в программирование, делая такие модели дешевле в построении.",
+      "links": [
+        "ALGOL 60",
+        "Smalltalk",
+        "C++."
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Simula»",
+          "kind": "primary"
+        },
+        {
+          "text": "доклады авторов",
+          "kind": "secondary"
+        }
+      ],
+      "words": 42
+    },
+    {
+      "id": "pl-bcpl",
+      "title": "BCPL",
+      "category": "Языки",
+      "group": "До 1972",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pl-algol-68",
+      "title": "ALGOL 68",
+      "category": "Языки",
+      "group": "До 1972",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pl-b",
+      "title": "B",
+      "category": "Языки",
+      "group": "До 1972",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pl-pascal",
+      "title": "Pascal",
+      "category": "Языки",
+      "group": "До 1972",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pl-forth",
+      "title": "Forth",
+      "category": "Языки",
+      "group": "До 1972",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pl-c",
+      "title": "C",
+      "category": "Языки",
+      "group": "До 1972",
+      "priority": "P0",
+      "status": "verified",
+      "what": "Язык, на котором написана Unix, и прародитель большей части системного кода.",
+      "who": "1972, Bell Labs, Деннис Ритчи.",
+      "hook": "Он вырос из B — языка без типов, — и типы добавили, чтобы компилятор мог ругаться на ошибки, а не чтобы защищать память.",
+      "why": "Прямой доступ к памяти даёт максимум скорости ценой минимума надёжности — на долгие годы вперёд.",
+      "links": [
+        "BCPL",
+        "B",
+        "Unix",
+        "C++."
+      ],
+      "sources": [
+        {
+          "text": "K&R, предисловие",
+          "kind": "primary"
+        },
+        {
+          "text": "Bell Labs, история Unix",
+          "kind": "secondary"
+        }
+      ],
+      "words": 54
+    },
+    {
+      "id": "pl-smalltalk",
+      "title": "Smalltalk",
+      "category": "Языки",
+      "group": "До 1972",
+      "priority": "P0",
+      "status": "verified",
+      "what": "Язык и среда, где «всё есть объект».",
+      "who": "1972–1980, Xerox PARC, Алан Кэй и команда.",
+      "hook": "В Smalltalk не было файлов с кодом в привычном смысле: система жила как образ, который вы редактировали изнутри.",
+      "why": "Живая среда меняет подход к сохранению и отладке: код правится прямо внутри работающей системы.",
+      "links": [
+        "Simula",
+        "Self",
+        "Objective-C",
+        "Morphic."
+      ],
+      "sources": [
+        {
+          "text": "Xerox PARC, история Smalltalk",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia «Smalltalk»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 46
+    },
+    {
+      "id": "pl-prolog",
+      "title": "Prolog",
+      "category": "Языки",
+      "group": "До 1972",
+      "priority": "P0",
+      "status": "stub"
+    },
+    {
+      "id": "pl-ml",
+      "title": "ML",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-scheme",
+      "title": "Scheme",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-clu",
+      "title": "CLU",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-ada",
+      "title": "Ada",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-modula",
+      "title": "Modula",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-modula-2",
+      "title": "Modula-2",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-mesa",
+      "title": "Mesa",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-euclid",
+      "title": "Euclid",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-alphard",
+      "title": "Alphard",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-bliss",
+      "title": "BLISS",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-icon",
+      "title": "Icon",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-rexx",
+      "title": "Rexx",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-awk",
+      "title": "awk",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-sed",
+      "title": "sed",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-sh",
+      "title": "sh",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-c-shell",
+      "title": "C shell",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-korn-shell",
+      "title": "Korn shell",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-objective-c",
+      "title": "Objective-C",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-c-2",
+      "title": "C++",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-eiffel",
+      "title": "Eiffel",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-self",
+      "title": "Self",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-beta",
+      "title": "BETA",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-clos",
+      "title": "CLOS",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-common-lisp",
+      "title": "Common Lisp",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-standard-ml",
+      "title": "Standard ML",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-miranda",
+      "title": "Miranda",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-hope",
+      "title": "Hope",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-erlang",
+      "title": "Erlang",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-perl",
+      "title": "Perl",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-tcl",
+      "title": "Tcl",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-oberon",
+      "title": "Oberon",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-modula-3",
+      "title": "Modula-3",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-sather",
+      "title": "Sather",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-dylan",
+      "title": "Dylan",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-applescript",
+      "title": "AppleScript",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-hypertalk",
+      "title": "HyperTalk",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-postscript",
+      "title": "PostScript",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-sql",
+      "title": "SQL",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-turbo-pascal",
+      "title": "Turbo Pascal",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-object-pascal",
+      "title": "Object Pascal",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-visual-basic",
+      "title": "Visual Basic",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-matlab",
+      "title": "MATLAB",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-maple",
+      "title": "Maple",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-mathematica",
+      "title": "Mathematica",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-verilog",
+      "title": "Verilog",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-vhdl",
+      "title": "VHDL",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-prograph",
+      "title": "Prograph",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-labview",
+      "title": "LabVIEW",
+      "category": "Языки",
+      "group": "1973–1990",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-python",
+      "title": "Python",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-lua",
+      "title": "Lua",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-ruby",
+      "title": "Ruby",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-java",
+      "title": "Java",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-javascript",
+      "title": "JavaScript",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-php",
+      "title": "PHP",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-ocaml",
+      "title": "OCaml",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-haskell",
+      "title": "Haskell",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-delphi",
+      "title": "Delphi",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-c-3",
+      "title": "C#",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-visual-basic-net",
+      "title": "Visual Basic .NET",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-d",
+      "title": "D",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-scala",
+      "title": "Scala",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-groovy",
+      "title": "Groovy",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-clojure",
+      "title": "Clojure",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-f",
+      "title": "F#",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-nemerle",
+      "title": "Nemerle",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-boo",
+      "title": "Boo",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-actionscript",
+      "title": "ActionScript",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-coldfusion",
+      "title": "ColdFusion",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-jscript",
+      "title": "JScript",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-vbscript",
+      "title": "VBScript",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-raku",
+      "title": "Raku",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-factor",
+      "title": "Factor",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-joy",
+      "title": "Joy",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-rebol",
+      "title": "REBOL",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-io",
+      "title": "Io",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-simulink",
+      "title": "Simulink",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-systemverilog",
+      "title": "SystemVerilog",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-ada-95",
+      "title": "Ada 95",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-oberon-2",
+      "title": "Oberon-2",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-component-pascal",
+      "title": "Component Pascal",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-cyclone",
+      "title": "Cyclone",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-limbo",
+      "title": "Limbo",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-pike",
+      "title": "Pike",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-powershell",
+      "title": "PowerShell",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-bash",
+      "title": "Bash",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-zsh",
+      "title": "Zsh",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-tcl-tk",
+      "title": "Tcl/Tk",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-sql-pl",
+      "title": "SQL PL",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-pl-sql",
+      "title": "PL/SQL",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-t-sql",
+      "title": "T-SQL",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-abap",
+      "title": "ABAP",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-apex",
+      "title": "Apex",
+      "category": "Языки",
+      "group": "1991–2005",
+      "priority": "P1",
+      "status": "stub"
+    },
+    {
+      "id": "pl-go",
+      "title": "Go",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-rust",
+      "title": "Rust",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "verified",
+      "what": "Системный язык с владением и заимствованием вместо сборки мусора.",
+      "who": "2010 (первый релиз), 1.0 — 2015, Mozilla Research, Грейдон Хоар.",
+      "hook": "Компилятор отказывается собирать программу, которую вы считаете правильной, — и в этом весь смысл: ошибки ловятся до запуска, но ценой кривой обучения.",
+      "why": "Сочетает надёжность и скорость без сборщика мусора, но требует длительного освоения.",
+      "links": [
+        "C++",
+        "владение",
+        "borrow checker",
+        "Linux."
+      ],
+      "sources": [
+        {
+          "text": "rust-lang.org, история",
+          "kind": "primary"
+        },
+        {
+          "text": "Wikipedia «Rust»",
+          "kind": "secondary"
+        }
+      ],
+      "words": 52
+    },
+    {
+      "id": "pl-kotlin",
+      "title": "Kotlin",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-swift",
+      "title": "Swift",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-typescript",
+      "title": "TypeScript",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-julia",
+      "title": "Julia",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-dart",
+      "title": "Dart",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-elm",
+      "title": "Elm",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-purescript",
+      "title": "PureScript",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-idris",
+      "title": "Idris",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-agda",
+      "title": "Agda",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-rocq-coq",
+      "title": "Rocq (Coq)",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-lean-4",
+      "title": "Lean 4",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-f-2",
+      "title": "F*",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-ats",
+      "title": "ATS",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-dafny",
+      "title": "Dafny",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-crystal",
+      "title": "Crystal",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-nim",
+      "title": "Nim",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-zig",
+      "title": "Zig",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-v",
+      "title": "V",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-odin",
+      "title": "Odin",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-jai",
+      "title": "Jai",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-hare",
+      "title": "Hare",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-gleam",
+      "title": "Gleam",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-roc",
+      "title": "Roc",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-vale",
+      "title": "Vale",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-hylo",
+      "title": "Hylo",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-austral",
+      "title": "Austral",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-carbon",
+      "title": "Carbon",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-mojo",
+      "title": "Mojo",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-bend",
+      "title": "Bend",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-verse",
+      "title": "Verse",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-unison",
+      "title": "Unison",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-koka",
+      "title": "Koka",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-eff",
+      "title": "Eff",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-reasonml",
+      "title": "ReasonML",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-rescript",
+      "title": "ReScript",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-ballerina",
+      "title": "Ballerina",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-solidity",
+      "title": "Solidity",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-move",
+      "title": "Move",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-cairo",
+      "title": "Cairo",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-michelson",
+      "title": "Michelson",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-plutus",
+      "title": "Plutus",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-circom",
+      "title": "Circom",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-webassembly-wat",
+      "title": "WebAssembly (WAT)",
+      "category": "Языки",
+      "group": "2006–2026",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-intercal",
+      "title": "INTERCAL",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "verified",
+      "what": "Первый сознательно эзотерический язык, пародия на все существующие.",
+      "who": "1972, Принстон, Дон Вудс и Джеймс Лайон.",
+      "hook": "Оператор `COME FROM` — зеркальное отражение `GOTO` — и обязательное слово `PLEASE`, без которого программа не компилируется, если оно встречается слишком часто или слишком редко.",
+      "why": "Намеренно сопротивляющийся язык: результат достигается упорством, а не скоростью написания.",
+      "links": [
+        "Brainfuck",
+        "Malbolge",
+        "эзотерика."
+      ],
+      "sources": [
+        {
+          "text": "Спецификация INTERCAL",
+          "kind": "primary"
+        },
+        {
+          "text": "esolangs.org",
+          "kind": "secondary"
+        }
+      ],
+      "words": 50
+    },
+    {
+      "id": "pl-brainfuck",
+      "title": "Brainfuck",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-befunge",
+      "title": "Befunge",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-befunge-98",
+      "title": "Befunge-98",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-malbolge",
+      "title": "Malbolge",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-piet",
+      "title": "Piet",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-shakespeare",
+      "title": "Shakespeare",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-chef",
+      "title": "Chef",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-whitespace",
+      "title": "Whitespace",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-lolcode",
+      "title": "LOLCODE",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-ook",
+      "title": "Ook!",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-chicken",
+      "title": "Chicken",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-cow",
+      "title": "Cow",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-bitchanger",
+      "title": "BitChanger",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-smallfuck",
+      "title": "Smallfuck",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-fractran",
+      "title": "Fractran",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-unary",
+      "title": "Unary",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-slashes",
+      "title": "/// (slashes)",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-unlambda",
+      "title": "Unlambda",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-thue",
+      "title": "Thue",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-false",
+      "title": "FALSE",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-golfscript",
+      "title": "GolfScript",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-cjam",
+      "title": "CJam",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-pyth",
+      "title": "Pyth",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-jelly",
+      "title": "Jelly",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-05ab1e",
+      "title": "05AB1E",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-stax",
+      "title": "Stax",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-rockstar",
+      "title": "Rockstar",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-arnoldc",
+      "title": "ArnoldC",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-emojicode",
+      "title": "Emojicode",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-jsfuck",
+      "title": "JSFuck",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-velato",
+      "title": "Velato",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-taxi",
+      "title": "Taxi",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-blub",
+      "title": "Blub",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-zebra",
+      "title": "Zebra",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-befunge-variant",
+      "title": "Befunge (вариант)",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-malbolge-unshackled",
+      "title": "Malbolge Unshackled",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-brainfuck-proizvodnye",
+      "title": "Brainfuck-производные",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-whitespace-variant",
+      "title": "Whitespace (вариант)",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-piet-variant",
+      "title": "Piet (вариант)",
+      "category": "Языки",
+      "group": "Эзотерика",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-refal",
+      "title": "РЕФАЛ",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-analitik",
+      "title": "«Аналитик»",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-el-76",
+      "title": "Эль-76",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-drakon",
+      "title": "ДРАКОН",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-kumir",
+      "title": "КуМир",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-1s",
+      "title": "1С",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-cangjie",
+      "title": "Cangjie",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-moonbit",
+      "title": "MoonBit",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-rpg-ibm",
+      "title": "RPG (IBM)",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-mumps-m",
+      "title": "MUMPS/M",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-scratch",
+      "title": "Scratch",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-snap",
+      "title": "Snap!",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-html",
+      "title": "HTML",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-css",
+      "title": "CSS",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-xslt",
+      "title": "XSLT",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-graphql",
+      "title": "GraphQL",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-protobuf",
+      "title": "Protobuf",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-thrift",
+      "title": "Thrift",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-hcl-terraform",
+      "title": "HCL (Terraform)",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-nix",
+      "title": "Nix",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-dhall",
+      "title": "Dhall",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-jsonnet",
+      "title": "Jsonnet",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-cue",
+      "title": "CUE",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-starlark",
+      "title": "Starlark",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-make",
+      "title": "Make",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-cmake",
+      "title": "CMake",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-m4",
+      "title": "M4",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-tex",
+      "title": "TeX",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-latex",
+      "title": "LaTeX",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-regex",
+      "title": "RegEx",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-bnf",
+      "title": "BNF",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-excel-formuly",
+      "title": "Excel-формулы",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-lotus-formuly",
+      "title": "Lotus-формулы",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-snobol4",
+      "title": "SNOBOL4",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-icon-dialekt",
+      "title": "Icon (диалект)",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-rexx-dialekt",
+      "title": "REXX (диалект)",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-applescript-dialekt",
+      "title": "AppleScript (диалект)",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-hypertalk-dialekt",
+      "title": "HyperTalk (диалект)",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-coldfusion-dialekt",
+      "title": "ColdFusion (диалект)",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-jscript-dialekt",
+      "title": "JScript (диалект)",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-vbscript-dialekt",
+      "title": "VBScript (диалект)",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-perl-5",
+      "title": "Perl 5",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-perl-6",
+      "title": "Perl 6",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-r",
+      "title": "R",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-sas",
+      "title": "SAS",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-stata",
+      "title": "Stata",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-spss",
+      "title": "SPSS",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-gams",
+      "title": "GAMS",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-ampl",
+      "title": "AMPL",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-minizinc",
+      "title": "MiniZinc",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-datalog",
+      "title": "Datalog",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-clingo",
+      "title": "Clingo",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-alloy",
+      "title": "Alloy",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-tla",
+      "title": "TLA+",
+      "category": "Языки",
+      "group": "Региональные и DSL",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-peremennaya",
+      "title": "переменная",
+      "category": "Конструкции",
+      "group": "Базовые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-prisvaivanie",
+      "title": "присваивание",
+      "category": "Конструкции",
+      "group": "Базовые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-vetvlenie",
+      "title": "ветвление",
+      "category": "Конструкции",
+      "group": "Базовые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-cikl",
+      "title": "цикл",
+      "category": "Конструкции",
+      "group": "Базовые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-blok",
+      "title": "блок",
+      "category": "Конструкции",
+      "group": "Базовые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-funkciya",
+      "title": "функция",
+      "category": "Конструкции",
+      "group": "Базовые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-rekursiya",
+      "title": "рекурсия",
+      "category": "Конструкции",
+      "group": "Базовые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-vozvrat",
+      "title": "возврат",
+      "category": "Конструкции",
+      "group": "Базовые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-parametr",
+      "title": "параметр",
+      "category": "Конструкции",
+      "group": "Базовые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-oblast-vidimosti",
+      "title": "область видимости",
+      "category": "Конструкции",
+      "group": "Базовые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-vyrazhenie",
+      "title": "выражение",
+      "category": "Конструкции",
+      "group": "Базовые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-operator",
+      "title": "оператор",
+      "category": "Конструкции",
+      "group": "Базовые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-literal",
+      "title": "литерал",
+      "category": "Конструкции",
+      "group": "Базовые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-kommentariy",
+      "title": "комментарий",
+      "category": "Конструкции",
+      "group": "Базовые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-pustaya-instrukciya",
+      "title": "пустая инструкция",
+      "category": "Конструкции",
+      "group": "Базовые",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-massiv",
+      "title": "массив",
+      "category": "Конструкции",
+      "group": "Данные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-zapis",
+      "title": "запись",
+      "category": "Конструкции",
+      "group": "Данные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-kortezh",
+      "title": "кортеж",
+      "category": "Конструкции",
+      "group": "Данные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-summarnyy-tip",
+      "title": "суммарный тип",
+      "category": "Конструкции",
+      "group": "Данные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-ukazatel",
+      "title": "указатель",
+      "category": "Конструкции",
+      "group": "Данные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-ssylka",
+      "title": "ссылка",
+      "category": "Конструкции",
+      "group": "Данные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-stroka",
+      "title": "строка",
+      "category": "Конструкции",
+      "group": "Данные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-mnozhestvo",
+      "title": "множество",
+      "category": "Конструкции",
+      "group": "Данные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-slovar",
+      "title": "словарь",
+      "category": "Конструкции",
+      "group": "Данные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-perechislenie",
+      "title": "перечисление",
+      "category": "Конструкции",
+      "group": "Данные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-obedinenie",
+      "title": "объединение",
+      "category": "Конструкции",
+      "group": "Данные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-opcionalnyy-tip",
+      "title": "опциональный тип",
+      "category": "Конструкции",
+      "group": "Данные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-korutina",
+      "title": "корутина",
+      "category": "Конструкции",
+      "group": "Данные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-generator",
+      "title": "генератор",
+      "category": "Конструкции",
+      "group": "Данные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-iterator",
+      "title": "итератор",
+      "category": "Конструкции",
+      "group": "Данные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-klass",
+      "title": "класс",
+      "category": "Конструкции",
+      "group": "Абстракции",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-nasledovanie",
+      "title": "наследование",
+      "category": "Конструкции",
+      "group": "Абстракции",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-interfeys",
+      "title": "интерфейс",
+      "category": "Конструкции",
+      "group": "Абстракции",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-prototip",
+      "title": "прототип",
+      "category": "Конструкции",
+      "group": "Абстракции",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-treyt",
+      "title": "трейт",
+      "category": "Конструкции",
+      "group": "Абстракции",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-dzhenerik",
+      "title": "дженерик",
+      "category": "Конструкции",
+      "group": "Абстракции",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-shablon",
+      "title": "шаблон",
+      "category": "Конструкции",
+      "group": "Абстракции",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-makros",
+      "title": "макрос",
+      "category": "Конструкции",
+      "group": "Абстракции",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-modul",
+      "title": "модуль",
+      "category": "Конструкции",
+      "group": "Абстракции",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-paket",
+      "title": "пакет",
+      "category": "Конструкции",
+      "group": "Абстракции",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-neymspeys",
+      "title": "неймспейс",
+      "category": "Конструкции",
+      "group": "Абстракции",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-miksin",
+      "title": "миксин",
+      "category": "Конструкции",
+      "group": "Абстракции",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-delegirovanie",
+      "title": "делегирование",
+      "category": "Конструкции",
+      "group": "Абстракции",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-peregruzka",
+      "title": "перегрузка",
+      "category": "Конструкции",
+      "group": "Абстракции",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-polimorfizm",
+      "title": "полиморфизм",
+      "category": "Конструкции",
+      "group": "Абстракции",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-zamykanie",
+      "title": "замыкание",
+      "category": "Конструкции",
+      "group": "Современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-vyvod-tipov",
+      "title": "вывод типов",
+      "category": "Конструкции",
+      "group": "Современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-vyvod-vremeni-zhizni",
+      "title": "вывод времени жизни",
+      "category": "Конструкции",
+      "group": "Современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-vladenie",
+      "title": "владение",
+      "category": "Конструкции",
+      "group": "Современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-zaimstvovanie",
+      "title": "заимствование",
+      "category": "Конструкции",
+      "group": "Современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-algebraicheskiy-effekt",
+      "title": "алгебраический эффект",
+      "category": "Конструкции",
+      "group": "Современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-obrabotchik-effektov",
+      "title": "обработчик эффектов",
+      "category": "Конструкции",
+      "group": "Современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-zavisimyy-tip",
+      "title": "зависимый тип",
+      "category": "Конструкции",
+      "group": "Современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-linearnyy-tip",
+      "title": "линеарный тип",
+      "category": "Конструкции",
+      "group": "Современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-capability",
+      "title": "capability",
+      "category": "Конструкции",
+      "group": "Современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-async-await",
+      "title": "async/await",
+      "category": "Конструкции",
+      "group": "Современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-sopostavlenie-s-obrazcom",
+      "title": "сопоставление с образцом",
+      "category": "Конструкции",
+      "group": "Современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-destrukturizaciya",
+      "title": "деструктуризация",
+      "category": "Конструкции",
+      "group": "Современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-kontrakt",
+      "title": "контракт",
+      "category": "Конструкции",
+      "group": "Современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-annotaciya",
+      "title": "аннотация",
+      "category": "Конструкции",
+      "group": "Современные",
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-bnf-2",
+      "title": "BNF",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-ebnf",
+      "title": "EBNF",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-grammatika",
+      "title": "грамматика",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-lekser",
+      "title": "лексер",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-parser",
+      "title": "парсер",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-ast",
+      "title": "AST",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-kompilyator",
+      "title": "компилятор",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-interpretator",
+      "title": "интерпретатор",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-jit",
+      "title": "JIT",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-baytkod",
+      "title": "байткод",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-virtualnaya-mashina",
+      "title": "виртуальная машина",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-sborka-musora",
+      "title": "сборка мусора",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-podschet-ssylok",
+      "title": "подсчёт ссылок",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-regiony",
+      "title": "регионы",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-stek-vyzovov",
+      "title": "стек вызовов",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-kucha",
+      "title": "куча",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-abi",
+      "title": "ABI",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-linkovka",
+      "title": "линковка",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-staticheskaya-tipizaciya",
+      "title": "статическая типизация",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-dinamicheskaya-tipizaciya",
+      "title": "динамическая типизация",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-strukturnaya-tipizaciya",
+      "title": "структурная типизация",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-nominalnaya-tipizaciya",
+      "title": "номинальная типизация",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-utinaya-tipizaciya",
+      "title": "утиная типизация",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-hindli-milner",
+      "title": "Хиндли–Милнер",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-karri-hovard",
+      "title": "Карри–Ховард",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-lyambda-ischislenie",
+      "title": "лямбда-исчисление",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-kombinator",
+      "title": "комбинатор",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-monada",
+      "title": "монада",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-funktor",
+      "title": "функтор",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-chistota",
+      "title": "чистота",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-lenivost",
+      "title": "ленивость",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-energichnost",
+      "title": "энергичность",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-ssylochnaya-prozrachnost",
+      "title": "ссылочная прозрачность",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-pobochnyy-effekt",
+      "title": "побочный эффект",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-neopredelennoe-povedenie",
+      "title": "неопределённое поведение",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-nebezopasnyy-kod",
+      "title": "небезопасный код",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-sahar",
+      "title": "сахар",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-ortogonalnost",
+      "title": "ортогональность",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-vyrazitelnost",
+      "title": "выразительность",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-polnota-po-tyuringu",
+      "title": "полнота по Тьюрингу",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-tyuring-lovushka",
+      "title": "тюринг-ловушка",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-ezoterika",
+      "title": "эзотерика",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-kod-golf",
+      "title": "код-гольф",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-metaprogrammirovanie",
+      "title": "метапрограммирование",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-refleksiya",
+      "title": "рефлексия",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-samoopisanie",
+      "title": "самоописание",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-butstrap",
+      "title": "бутстрап",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-kompilyator-na-sebe",
+      "title": "компилятор на себе",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-predmetno-orientirovannyy-yazyk",
+      "title": "предметно-ориентированный язык",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-vstraivaemyy-yazyk",
+      "title": "встраиваемый язык",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-ffi",
+      "title": "FFI",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-transpilyaciya",
+      "title": "транспиляция",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-obratnaya-sovmestimost",
+      "title": "обратная совместимость",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-versionirovanie-yazyka",
+      "title": "версионирование языка",
+      "category": "Концепты",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-konrad-cuze",
+      "title": "Конрад Цузе",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-greys-hopper",
+      "title": "Грейс Хоппер",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-dzhon-bekus",
+      "title": "Джон Бэкус",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-piter-naur",
+      "title": "Питер Наур",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-dzhon-makkarti",
+      "title": "Джон Маккарти",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-kennet-ayverson",
+      "title": "Кеннет Айверсон",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-niklaus-virt",
+      "title": "Никлаус Вирт",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-edsger-deykstra",
+      "title": "Эдсгер Дейкстра",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-ole-yohan-dal",
+      "title": "Оле-Йохан Даль",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-kristen-nyugord",
+      "title": "Кристен Нюгорд",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-alan-key",
+      "title": "Алан Кэй",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-dennis-ritchi",
+      "title": "Деннис Ритчи",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-ken-tompson",
+      "title": "Кен Томпсон",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-bern-straustrup",
+      "title": "Бьёрн Страуструп",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-bred-koks",
+      "title": "Брэд Кокс",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-bertran-meyer",
+      "title": "Бертран Мейер",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-larri-uoll",
+      "title": "Ларри Уолл",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-rasmus-lerdorf",
+      "title": "Расмус Лердорф",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-yukihiro-macumoto",
+      "title": "Юкихиро Мацумото",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-gvido-van-rossum",
+      "title": "Гвидо ван Россум",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-dzheyms-gosling",
+      "title": "Джеймс Гослинг",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-anders-heylsberg",
+      "title": "Андерс Хейлсберг",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-brendan-ayk",
+      "title": "Брендан Айк",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-bill-dzhoy",
+      "title": "Билл Джой",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-rob-payk",
+      "title": "Роб Пайк",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-robin-milner",
+      "title": "Робин Милнер",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-piter-lendin",
+      "title": "Питер Лэндин",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-dzhon-reynolds",
+      "title": "Джон Рейнольдс",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-filip-uodler",
+      "title": "Филип Уодлер",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-saymon-peyton-dzhons",
+      "title": "Саймон Пейтон Джонс",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-pol-hyudak",
+      "title": "Пол Хьюдак",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-erik-meyer",
+      "title": "Эрик Мейер",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-devid-terner",
+      "title": "Дэвид Тёрнер",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-ksave-leroy",
+      "title": "Ксавье Лерой",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-martin-oderski",
+      "title": "Мартин Одерски",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-gi-lakenbi",
+      "title": "Ги Лакенби",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-brayan-getc",
+      "title": "Брайан Гётц",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-nil-gafter",
+      "title": "Нил Гафтер",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-dzhosh-bloh",
+      "title": "Джош Блох",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-rich-hikki",
+      "title": "Рич Хикки",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-yozef-shedlbauer",
+      "title": "Йозеф Шедльбауэр",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-devid-abrahams",
+      "title": "Дэвид Абрахамс",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-kris-lattner",
+      "title": "Крис Латтнер",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-greydon-hoar",
+      "title": "Грейдон Хоар",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-mats-heyman",
+      "title": "Матс Хейман",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-devid-hansson",
+      "title": "Дэвид Ханссон",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-tim-berners-li",
+      "title": "Тим Бернерс-Ли",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-barbara-liskov",
+      "title": "Барбара Лисков",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-gay-stil",
+      "title": "Гай Стил",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-dzherald-sasman",
+      "title": "Джеральд Сасман",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-mattias-fellyayzen",
+      "title": "Маттиас Фелляйзен",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-saymon-marlou",
+      "title": "Саймон Марлоу",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-fil-begvell",
+      "title": "Фил Бэгвелл",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-duglas-krokford",
+      "title": "Дуглас Крокфорд",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-dzhon-rezig",
+      "title": "Джон Резиг",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-hakon-vium-li",
+      "title": "Хакон Виум Ли",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-aleksey-pazhitnov",
+      "title": "Алексей Пажитнов",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-ralf-dzhonson",
+      "title": "Ральф Джонсон",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-alfred-aho",
+      "title": "Альфред Ахо",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-dzheffri-ulman",
+      "title": "Джеффри Ульман",
+      "category": "Персоналии",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-mariner-1",
+      "title": "Mariner 1",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-therac-25",
+      "title": "Therac-25",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-ariane-5",
+      "title": "Ariane 5",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-knight-capital",
+      "title": "Knight Capital",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-heartbleed",
+      "title": "Heartbleed",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-shellshock",
+      "title": "Shellshock",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-log4shell",
+      "title": "Log4Shell",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-crowdstrike-2024",
+      "title": "CrowdStrike 2024",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-y2k",
+      "title": "Y2K",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-debian-openssl",
+      "title": "Debian OpenSSL",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-solarwinds",
+      "title": "SolarWinds",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-codecov",
+      "title": "Codecov",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-event-stream",
+      "title": "event-stream",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-eslint-scope",
+      "title": "eslint-scope",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-ua-parser-js",
+      "title": "ua-parser-js",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-colors-js",
+      "title": "colors.js",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-node-ipc",
+      "title": "node-ipc",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-left-pad",
+      "title": "left-pad",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-npm-vzlom-2018",
+      "title": "npm-взлом 2018",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-pypi-vzlom",
+      "title": "PyPI-взлом",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-rubygems-vzlom",
+      "title": "RubyGems-взлом",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-proval-algol-68",
+      "title": "Провал ALGOL 68",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-proval-pl-i",
+      "title": "Провал PL/I",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-proval-ada-vnedreniya",
+      "title": "Провал Ada-внедрения",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-proval-multics",
+      "title": "Провал Multics",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-zakat-smalltalk",
+      "title": "Закат Smalltalk",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-zakat-perl",
+      "title": "Закат Perl",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-zakat-flash",
+      "title": "Закат Flash",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-zakat-silverlight",
+      "title": "Закат Silverlight",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-zakat-coffeescript",
+      "title": "Закат CoffeeScript",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-proval-harmony",
+      "title": "Провал Harmony",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-proval-websql",
+      "title": "Провал WebSQL",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-python-2-3",
+      "title": "Python 2→3",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-java-8-9",
+      "title": "Java 8→9",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-c-abi-razlom",
+      "title": "C++ ABI-разлом",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-mars-climate-orbiter",
+      "title": "Mars Climate Orbiter",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-patriot-1991",
+      "title": "Patriot (1991)",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-denver-baggage-1995",
+      "title": "Denver baggage (1995)",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-boeing-737-max-mcas",
+      "title": "Boeing 737 MAX MCAS",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    },
+    {
+      "id": "pl-ariane-4-kontrast",
+      "title": "Ariane 4 (контраст)",
+      "category": "Катастрофы",
+      "group": null,
+      "priority": "P2",
+      "status": "stub"
+    }
+  ]
+}
