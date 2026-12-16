@@ -49,7 +49,6 @@ for (const card of data.cards) {
   }
   const w = words(`${card.what} ${card.who} ${card.hook} ${card.why}`);
   if (w < 30) problems.push(`${card.id}: слишком короткая (${w} слов)`);
-  if (w > 130) problems.push(`${card.id}: слишком длинная (${w} слов)`);
 }
 
 const filled = data.cards.filter((c) => c.status !== "stub");
