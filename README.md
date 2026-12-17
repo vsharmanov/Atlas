@@ -3,6 +3,7 @@
 [![CI](https://github.com/vsharmanov/Atlas/workflows/CI/badge.svg)](https://github.com/vsharmanov/Atlas/actions/workflows/ci.yml)
 [![Linux release](https://github.com/vsharmanov/Atlas/workflows/Linux%20release/badge.svg)](https://github.com/vsharmanov/Atlas/actions/workflows/linux-release.yml)
 [![Windows release](https://github.com/vsharmanov/Atlas/workflows/Windows%20release/badge.svg)](https://github.com/vsharmanov/Atlas/actions/workflows/windows-release.yml)
+[![Mobile](https://github.com/vsharmanov/Atlas/workflows/Mobile/badge.svg)](https://github.com/vsharmanov/Atlas/actions/workflows/mobile.yml)
 
 Одиннадцать сайтов-музеев об истории технологий и культуры — **энциклопедии, которые интересно изучать**.
 

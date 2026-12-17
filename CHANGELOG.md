@@ -4,6 +4,7 @@
 
 ## [Unreleased]
 
+- Мобильные платформы проверены в GitHub Actions (2026-12-17): Mobile workflow run `50059633392` (коммит `9dc5cf3`, `workflow_dispatch`) завершён успешно — Android debug APK arm64 (`atlas-android-9dc5cf3…` 34 467 219 байт) и iOS simulator debug build arm64 (`atlas-ios-9dc5cf3…` 16 687 653 байт); сгенерированный iOS-проект (артефакт 217 969 байт, 32 файла) добавлен в `app/src-tauri/gen/apple`; добавлен отчёт `app/МОБИЛЬНЫЕ-ПЛАТФОРМЫ.md`, обновлены `.gitignore`, `README.md`, `app/README.md`, `app/GATE0-ОТЧЁТ.md`, `state.md`.
 - Мобильный CI (2026-12-17): исправлен путь к Tauri CLI в `app/src-tauri/gen/android/buildSrc/.../BuildTask.kt` (переносимые прямые слэши для Linux-раннера вместо Windows-пути), сбор iOS-артефактов сделан совместимым с bash 3.2 macOS, добавлена загрузка сгенерированного iOS-проекта артефактом при `workflow_dispatch`.
 - Начата платформа Android/iOS (2026-12-17): инициализирован Android-проект Tauri (`app/src-tauri/gen/android`, `minSdk = 29`, `targetSdk = 37`, `applicationId = ru.atlas.encyclopedia`); в `tauri.conf.json` заданы `bundle.android.minSdkVersion = 29` и `bundle.iOS.minimumSystemVersion = "16.0"`; добавлен `.github/workflows/mobile.yml` (Android debug APK arm64 на `ubuntu-latest` с Java 17 и Android SDK/NDK; iOS simulator debug build arm64 на `macos-latest` с XcodeGen по `workflow_dispatch` и тегам `v*`); добавлены npm-скрипты `android:init`, `android:build`, `ios:init`, `ios:build`; обновлены `app/README.md`, `state.md`.
 
