@@ -30,7 +30,7 @@ export default function ArticleCard(props: {
       <h4>{props.article.title}</h4>
       <Show
         when={!isStub()}
-        fallback={<p class="stub-note">{t(props.lang, 'stub')}: статья готовится, название уже в каталоге.</p>}
+        fallback={<p class="stub-note">{t(props.lang, 'stub')}: {t(props.lang, 'stubNote')}</p>}
       >
         <p>{props.article.hook || props.article.what}</p>
       </Show>

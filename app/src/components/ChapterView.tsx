@@ -35,13 +35,13 @@ export default function ChapterView(props: {
   return (
     <div class="volume-shell" style={themeStyle(props.volume, props.theme)}>
       <div class="wrap volume-wrap">
-        <nav class="crumbs" aria-label="Навигация">
+        <nav class="crumbs" aria-label={t(props.lang, 'navigation')}>
           <button type="button" class="link-btn" onClick={() => props.onBack()}>← {t(props.lang, 'backToVolume')}</button>
         </nav>
 
         <header class="chapter-hero">
           <div class="vol-hero-meta">
-            <span class="mono">ТОМ {props.volume.num}</span>
+            <span class="mono">{t(props.lang, 'volumeUpper')} {props.volume.num}</span>
             <span class="dot">·</span>
             <span>{t(props.lang, 'chapterOf')} {props.chapterIndex + 1} {t(props.lang, 'of')} {props.volume.chapters.length}</span>
           </div>
@@ -84,7 +84,7 @@ export default function ChapterView(props: {
           >
             <VirtualGrid
               items={cards()}
-              resetKey={String(props.chapterIndex)}
+              resetKey={`chapter:${props.volume.num}|${props.chapterIndex}`}
               ariaLabel={t(props.lang, 'catalog')}
               renderItem={(card) => (
                 <ArticleCard

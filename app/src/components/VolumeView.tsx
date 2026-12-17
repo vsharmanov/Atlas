@@ -21,6 +21,7 @@ export default function VolumeView(props: {
   const [category, setCategory] = createSignal('');
   const [query, setQuery] = createSignal('');
   const [onlyReady, setOnlyReady] = createSignal(false);
+  const [sortBy, setSortBy] = createSignal<'default' | 'title' | 'category' | 'ready'>('default');
 
   const categories = createMemo(() => {
     const seen = new Set<string>();
@@ -33,12 +34,20 @@ export default function VolumeView(props: {
 
   const filtered = createMemo(() => {
     const q = query().trim().toLowerCase();
-    return props.volume.cards.filter((card) => {
+    const list = props.volume.cards.filter((card) => {
       if (category() && card.category !== category()) return false;
       if (onlyReady() && card.status === 'stub') return false;
       if (q && !`${card.title} ${card.what} ${card.who} ${card.hook} ${card.why}`.toLowerCase().includes(q)) return false;
       return true;
     });
+    const sort = sortBy();
+    if (sort === 'default') return list;
+    const byTitle = (a: Article, b: Article) => a.title.localeCompare(b.title, props.lang);
+    if (sort === 'title') return [...list].sort(byTitle);
+    if (sort === 'category') {
+      return [...list].sort((a, b) => a.category.localeCompare(b.category, props.lang) || byTitle(a, b));
+    }
+    return [...list].sort((a, b) => Number(a.status === 'stub') - Number(b.status === 'stub') || byTitle(a, b));
   });
   const findCard = (id: string): Article | undefined => props.volume.cards.find((c) => c.id === id);
 
@@ -60,13 +69,13 @@ export default function VolumeView(props: {
   return (
     <div class="volume-shell" style={themeStyle(props.volume, props.theme)}>
       <div class="wrap volume-wrap">
-        <nav class="crumbs" aria-label="Навигация">
+        <nav class="crumbs" aria-label={t(props.lang, 'navigation')}>
           <button type="button" class="link-btn" onClick={() => props.onBack()}>← {t(props.lang, 'backToShelf')}</button>
         </nav>
 
         <header class="vol-hero">
           <div class="vol-hero-meta">
-            <span class="mono">ТОМ {props.volume.num}</span>
+            <span class="mono">{t(props.lang, 'volumeUpper')} {props.volume.num}</span>
             <span class="dot">·</span>
             <span>{props.volume.subtitle}</span>
           </div>
@@ -87,7 +96,7 @@ export default function VolumeView(props: {
             fallback={
               <div class="stand-card stand-placeholder">
                 <h3>{props.volume.stand}</h3>
-                <p><b>Метафора тома:</b> {props.volume.metaphor.toLowerCase()}.</p>
+                <p><b>{t(props.lang, 'metaphorLabel')}</b> {props.volume.metaphor.toLowerCase()}.</p>
                 <p>{t(props.lang, 'standNote')}</p>
               </div>
             }
@@ -193,9 +202,20 @@ export default function VolumeView(props: {
               <input type="checkbox" checked={onlyReady()} onChange={(e) => setOnlyReady(e.currentTarget.checked)} />
               <span>{t(props.lang, 'onlyReady')}</span>
             </label>
+            <select
+              class="filter-input sort-select"
+              aria-label={t(props.lang, 'sortLabel')}
+              value={sortBy()}
+              onChange={(e) => setSortBy(e.currentTarget.value as 'default' | 'title' | 'category' | 'ready')}
+            >
+              <option value="default">{t(props.lang, 'sortDefault')}</option>
+              <option value="title">{t(props.lang, 'sortTitle')}</option>
+              <option value="category">{t(props.lang, 'sortCategory')}</option>
+              <option value="ready">{t(props.lang, 'sortReadyFirst')}</option>
+            </select>
             <span class="count">{t(props.lang, 'found')}: {filtered().length} · {t(props.lang, 'ofTotal')}: {props.volume.cards.length}</span>
           </div>
-          <div class="cats" role="group" aria-label="Категории">
+          <div class="cats" role="group" aria-label={t(props.lang, 'categories')}>
             <button type="button" class="cat" classList={{ on: category() === '' }} aria-pressed={category() === ''} onClick={() => setCategory('')}>{t(props.lang, 'all')}</button>
             <For each={categories()}>
               {(cat) => (
@@ -209,7 +229,7 @@ export default function VolumeView(props: {
           >
             <VirtualGrid
               items={filtered()}
-              resetKey={`${category()}|${query()}|${onlyReady() ? '1' : '0'}`}
+              resetKey={`volume:${props.volume.num}|${category()}|${query().trim().toLowerCase()}|${onlyReady() ? '1' : '0'}|${sortBy()}`}
               ariaLabel={t(props.lang, 'catalog')}
               renderItem={(card) => (
                 <ArticleCard

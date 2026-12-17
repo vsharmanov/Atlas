@@ -1,6 +1,8 @@
 import { For, createEffect, createMemo, createSignal, onCleanup, onMount } from 'solid-js';
 import type { JSX } from 'solid-js';
 
+const scrollPositions = new Map<string, number>();
+
 export default function VirtualGrid<T>(props: {
   items: T[];
   renderItem: (item: T, index: number) => JSX.Element;
@@ -44,16 +46,34 @@ export default function VirtualGrid<T>(props: {
   createEffect(() => {
     const key = props.resetKey;
     if (key === lastKey) return;
+    if (lastKey && viewport) scrollPositions.set(lastKey, viewport.scrollTop);
     lastKey = key;
-    setScrollTop(0);
-    if (viewport) viewport.scrollTop = 0;
+    const saved = scrollPositions.get(key) ?? 0;
+    setScrollTop(saved);
+    if (viewport) {
+      viewport.scrollTop = saved;
+      if (saved > 0) {
+        queueMicrotask(() => {
+          if (viewport && lastKey === key) viewport.scrollTop = saved;
+        });
+      }
+    }
   });
 
   onMount(() => {
     syncSize();
+    const key = props.resetKey;
+    const saved = scrollPositions.get(key) ?? 0;
+    if (saved > 0) {
+      setScrollTop(saved);
+      queueMicrotask(() => { if (viewport) viewport.scrollTop = saved; });
+    }
     const observer = new ResizeObserver(syncSize);
     observer.observe(viewport);
-    onCleanup(() => observer.disconnect());
+    onCleanup(() => {
+      if (viewport && lastKey) scrollPositions.set(lastKey, viewport.scrollTop);
+      observer.disconnect();
+    });
   });
 
   return (
@@ -63,7 +83,11 @@ export default function VirtualGrid<T>(props: {
       role="region"
       aria-label={props.ariaLabel}
       tabindex="0"
-      onScroll={(e) => setScrollTop(e.currentTarget.scrollTop)}
+      onScroll={(e) => {
+        const top = e.currentTarget.scrollTop;
+        setScrollTop(top);
+        if (lastKey) scrollPositions.set(lastKey, top);
+      }}
     >
       <div aria-hidden="true" style={{ height: `${topPad()}px` }} />
       <div

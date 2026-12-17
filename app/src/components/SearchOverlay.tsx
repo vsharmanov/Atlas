@@ -236,7 +236,7 @@ export default function SearchOverlay(props: {
                     onClick={() => openResult(i())}
                   >
                     <span class="search-result-top">
-                      <span class="mono">Том {props.volumes[r.vi].num}</span>
+                      <span class="mono">{t(props.lang, 'volumeLabel')} {props.volumes[r.vi].num}</span>
                       <span>{r.card.category}</span>
                       <span class={statusClass(r.card.status)}>{statusText(r.card.status)}</span>
                     </span>

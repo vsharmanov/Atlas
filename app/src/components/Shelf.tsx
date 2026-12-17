@@ -13,6 +13,7 @@ export default function Shelf(props: {
 }) {
   const total = () => props.volumes.reduce((sum, v) => sum + v.cards.length, 0);
   const filled = () => props.volumes.reduce((sum, v) => sum + v.cards.filter((c) => c.status !== 'stub').length, 0);
+  const locale = () => (props.lang === 'ru' ? 'ru-RU' : 'en-US');
   const readCount = (v: Volume) => v.cards.filter((c) => c.status !== 'stub' && props.read.has(c.id)).length;
   return (
     <div class="home">
@@ -23,7 +24,7 @@ export default function Shelf(props: {
           <p class="hero-lead">{t(props.lang, 'shelfLead')}</p>
           <div class="stats" role="list">
             <div role="listitem"><b>{props.volumes.length}</b><span>{t(props.lang, 'volumes')}</span></div>
-            <div role="listitem"><b>{total().toLocaleString('ru-RU')}</b><span>{t(props.lang, 'catalogCount')}</span></div>
+            <div role="listitem"><b>{total().toLocaleString(locale())}</b><span>{t(props.lang, 'catalogCount')}</span></div>
             <div role="listitem"><b>{filled()}</b><span>{t(props.lang, 'readyCount')}</span></div>
             <div role="listitem"><b>2</b><span>{t(props.lang, 'languages')}</span></div>
           </div>
@@ -40,7 +41,7 @@ export default function Shelf(props: {
                 onClick={() => props.onOpen(i())}
                 aria-label={`${t(props.lang, 'open')}: ${v.title} — ${v.subtitle}`}
               >
-                <span class="cover-num">ТОМ {v.num}</span>
+                <span class="cover-num">{t(props.lang, 'volumeUpper')} {v.num}</span>
                 <span class="cover-body">
                   <span class="cover-title">{v.title}</span>
                   <span class="cover-sub">{v.subtitle}</span>
@@ -57,7 +58,7 @@ export default function Shelf(props: {
       </section>
       <footer class="home-footer">
         <div class="wrap">
-          Атлас · прототип этапа 0 · данные из каталогов 11 томов · {total().toLocaleString('ru-RU')} статей · {filled()} готовых образцов
+          {t(props.lang, 'brand')} · {t(props.lang, 'footerCatalog')} · {total().toLocaleString(locale())} {t(props.lang, 'articlesLabel')} · {filled()} {t(props.lang, 'footerSamples')}
         </div>
       </footer>
     </div>

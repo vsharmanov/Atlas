@@ -1,4 +1,4 @@
-import { For, Show, onMount } from 'solid-js';
+import { For, Show, createSignal, onCleanup, onMount } from 'solid-js';
 import type { Artifact, Article, ResolvedTheme, TableRow, Volume } from '../types';
 import type { Lang, UiKey } from '../i18n';
 import { t } from '../i18n';
@@ -39,13 +39,52 @@ export default function ArticleReader(props: {
   lang: Lang;
   theme: ResolvedTheme;
   bookmarked: boolean;
+  canGoBack: boolean;
+  onBack: () => void;
   onClose: () => void;
   onToggleBookmark: () => void;
   onOpenArticle: (articleId: string) => void;
 }) {
   let closeBtn: HTMLButtonElement | undefined;
   let readerRef: HTMLElement | undefined;
+  let copyTimer: number | undefined;
+  const [copyNotice, setCopyNotice] = createSignal('');
   onMount(() => closeBtn?.focus());
+  onCleanup(() => { if (copyTimer) window.clearTimeout(copyTimer); });
+
+  const citationText = () =>
+    `«${props.article.title}» — ${props.volume.title}, ${t(props.lang, 'volumeLabel').toLowerCase()} ${props.volume.num}. ${t(props.lang, 'brand')}.`;
+  const linkText = () => `atlas://article/${props.volume.num}/${encodeURIComponent(props.article.id)}`;
+
+  const copyText = async (text: string, okKey: UiKey) => {
+    let ok = false;
+    try {
+      if (navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(text);
+        ok = true;
+      }
+    } catch {
+      ok = false;
+    }
+    if (!ok) {
+      try {
+        const area = document.createElement('textarea');
+        area.value = text;
+        area.setAttribute('readonly', '');
+        area.style.position = 'fixed';
+        area.style.opacity = '0';
+        document.body.appendChild(area);
+        area.select();
+        ok = document.execCommand('copy');
+        area.remove();
+      } catch {
+        ok = false;
+      }
+    }
+    setCopyNotice(t(props.lang, ok ? okKey : 'copyFailed'));
+    if (copyTimer) window.clearTimeout(copyTimer);
+    copyTimer = window.setTimeout(() => setCopyNotice(''), 2500);
+  };
 
   const onKeyDown = (e: KeyboardEvent) => {
     if (e.key !== 'Tab' || !readerRef) return;
@@ -93,7 +132,10 @@ export default function ArticleReader(props: {
       <article ref={readerRef} class="reader" role="dialog" aria-modal="true" aria-labelledby="reader-title" style={themeStyle(props.volume, props.theme)} onKeyDown={onKeyDown}>
         <div class="reader-bar">
           <button ref={closeBtn} type="button" class="btn" onClick={() => props.onClose()}>← {t(props.lang, 'backToVolume')}</button>
-          <span class="reader-context">Том {props.volume.num} · {props.article.category}</span>
+          <Show when={props.canGoBack}>
+            <button type="button" class="btn" onClick={() => props.onBack()}>↩ {t(props.lang, 'backArticle')}</button>
+          </Show>
+          <span class="reader-context">{t(props.lang, 'volumeLabel')} {props.volume.num} · {props.article.category}</span>
           <div class="reader-actions">
             <button type="button" class="btn" aria-pressed={props.bookmarked} onClick={() => props.onToggleBookmark()}>
               {props.bookmarked ? `★ ${t(props.lang, 'bookmarked')}` : `☆ ${t(props.lang, 'bookmark')}`}
@@ -104,7 +146,7 @@ export default function ArticleReader(props: {
         <div class="reader-inner">
           <div class="reader-kicker">
             <span class={statusClass(props.article.status)}>{statusText()}</span>
-            <span>Том {props.volume.num} · {props.article.category}</span>
+            <span>{t(props.lang, 'volumeLabel')} {props.volume.num} · {props.article.category}</span>
             <Show when={props.article.type}>
               <span class="reader-type">{t(props.lang, 'typeLabel')}: {props.article.type}</span>
             </Show>
@@ -130,7 +172,7 @@ export default function ArticleReader(props: {
                         type="button"
                         class="chip"
                         disabled={!target || target.status === 'stub'}
-                        title={target ? target.title : 'карточка ещё не добавлена'}
+                        title={target ? target.title : t(props.lang, 'relatedMissing')}
                         onClick={() => { if (target && target.status !== 'stub') props.onOpenArticle(target.id); }}
                       >
                         {link}
@@ -222,7 +264,7 @@ export default function ArticleReader(props: {
                     <Show when={source.url} fallback={source.text}>
                       <a href={source.url} target="_blank" rel="noreferrer">{source.text}</a>
                     </Show>{' '}
-                    <small>({source.kind === 'primary' ? 'первичный' : 'вторичный'})</small>
+                    <small>({source.kind === 'primary' ? t(props.lang, 'sourcePrimary') : t(props.lang, 'sourceSecondary')})</small>
                   </li>
                 )}
               </For>
@@ -230,6 +272,11 @@ export default function ArticleReader(props: {
           </section>
 
           <div class="reader-footer">
+            <div class="reader-share-actions">
+              <button type="button" class="btn" onClick={() => copyText(citationText(), 'copiedCitation')}>{t(props.lang, 'copyCitation')}</button>
+              <button type="button" class="btn" onClick={() => copyText(linkText(), 'copiedLink')}>{t(props.lang, 'copyLink')}</button>
+              <span class="copy-status" role="status" aria-live="polite">{copyNotice()}</span>
+            </div>
             <button type="button" class="btn primary" onClick={() => props.onClose()}>← {t(props.lang, 'backToVolume')}</button>
           </div>
         </div>

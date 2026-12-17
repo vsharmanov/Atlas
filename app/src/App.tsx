@@ -61,6 +61,7 @@ type View =
 export default function App() {
   const [view, setView] = createSignal<View>({ name: 'home' });
   const [reader, setReader] = createSignal<{ vol: number; id: string } | null>(null);
+  const [readerHistory, setReaderHistory] = createSignal<Array<{ vol: number; id: string }>>([]);
   const [searchOpen, setSearchOpen] = createSignal(false);
   const [settingsOpen, setSettingsOpen] = createSignal(false);
   const [lang, setLang] = createSignal<Lang>(localStorage.getItem(STORAGE.lang) === 'en' ? 'en' : 'ru');
@@ -82,6 +83,7 @@ export default function App() {
 
   createEffect(() => {
     document.documentElement.lang = lang();
+    document.title = t(lang(), 'appTitle');
     localStorage.setItem(STORAGE.lang, lang());
   });
 
@@ -166,30 +168,55 @@ export default function App() {
 
   const openVolume = (index: number) => {
     setReader(null);
+    setReaderHistory([]);
     setView({ name: 'volume', vol: index });
     window.scrollTo(0, 0);
   };
 
   const goHome = () => {
     setReader(null);
+    setReaderHistory([]);
     setView({ name: 'home' });
     window.scrollTo(0, 0);
   };
 
-  const openArticle = (volIndex: number, articleId: string) => {
+  const openArticle = (volIndex: number, articleId: string, pushHistory = false) => {
     const volume = volumes[volIndex];
     const card = volume?.cards.find((c) => c.id === articleId);
     if (!card || card.status === 'stub') return;
-    if (!reader()) {
-      const active = document.activeElement;
-      readerOpener = active instanceof HTMLElement && active !== document.body ? active : null;
+    const current = reader();
+    if (current && current.vol === volIndex && current.id === articleId) return;
+    if (current && pushHistory) {
+      setReaderHistory((stack) => [...stack, current]);
+    } else {
+      setReaderHistory([]);
+      if (!current) {
+        const active = document.activeElement;
+        readerOpener = active instanceof HTMLElement && active !== document.body ? active : null;
+      }
     }
     markRead(articleId);
     setReader({ vol: volIndex, id: articleId });
   };
 
+  const backInReader = () => {
+    let history = readerHistory();
+    while (history.length > 0) {
+      const prev = history[history.length - 1];
+      history = history.slice(0, -1);
+      setReaderHistory(history);
+      const card = volumes[prev.vol]?.cards.find((c) => c.id === prev.id);
+      if (card && card.status !== 'stub') {
+        markRead(prev.id);
+        setReader(prev);
+        return;
+      }
+    }
+  };
+
   const closeReader = () => {
     setReader(null);
+    setReaderHistory([]);
     const opener = readerOpener;
     readerOpener = null;
     restoreFocus(opener);
@@ -267,6 +294,11 @@ export default function App() {
         openSearch();
         return;
       }
+      if (e.altKey && e.key === 'ArrowLeft' && reader() && readerHistory().length > 0) {
+        e.preventDefault();
+        backInReader();
+        return;
+      }
       if (e.key === 'Escape') {
         if (settingsOpen()) closeSettings();
         else if (searchOpen()) closeSearch();
@@ -279,9 +311,9 @@ export default function App() {
 
   return (
     <div class="app">
-      <a class="skip-link" href="#main">Перейти к содержанию</a>
+      <a class="skip-link" href="#main">{t(lang(), 'skipToContent')}</a>
       <header class="topbar">
-        <button type="button" class="brand" onClick={goHome} aria-label="Атлас — на главную">
+        <button type="button" class="brand" onClick={goHome} aria-label={t(lang(), 'homeAria')}>
           <b>{t(lang(), 'brand')}</b>
           <span class="brand-sub">· {t(lang(), 'brandSub')}</span>
         </button>
@@ -343,9 +375,14 @@ export default function App() {
             lang={lang()}
             theme={resolvedTheme()}
             bookmarked={bookmarkIds().has(ctx.article.id)}
+            canGoBack={readerHistory().length > 0}
+            onBack={() => backInReader()}
             onClose={() => closeReader()}
             onToggleBookmark={() => toggleBookmark(ctx.article.id)}
-            onOpenArticle={(id) => openArticle(reader()!.vol, id)}
+            onOpenArticle={(id) => {
+              const current = reader();
+              if (current) openArticle(current.vol, id, true);
+            }}
           />
         )}
       </Show>

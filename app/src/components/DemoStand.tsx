@@ -5,12 +5,6 @@ import type { StandEffect, StandMeta } from '../types';
 
 type Effect = 'plasma' | 'tunnel' | 'stars';
 
-const FALLBACK_EFFECTS: StandEffect[] = [
-  { id: 'plasma', title: 'Плазма', description: 'Интерференция синусоид в каждом пикселе.' },
-  { id: 'tunnel', title: 'Туннель', description: 'Псевдо-3D тоннель на полярных координатах.' },
-  { id: 'stars', title: 'Звёзды', description: 'Звёздное поле с перспективной проекцией.' }
-];
-
 const isEffectId = (id: string): id is Effect => id === 'plasma' || id === 'tunnel' || id === 'stars';
 
 export default function DemoStand(props: { lang: Lang; reduceMotion: boolean; meta?: StandMeta }) {
@@ -36,17 +30,30 @@ export default function DemoStand(props: { lang: Lang; reduceMotion: boolean; me
   let stars: { x: number; y: number; z: number }[] = [];
   let visible = true;
 
+  const fallbackEffects = (): StandEffect[] => [
+    { id: 'plasma', title: t(props.lang, 'demoPlasma'), description: t(props.lang, 'demoPlasmaDesc') },
+    { id: 'tunnel', title: t(props.lang, 'demoTunnel'), description: t(props.lang, 'demoTunnelDesc') },
+    { id: 'stars', title: t(props.lang, 'demoStars'), description: t(props.lang, 'demoStarsDesc') }
+  ];
   const supportedEffects = (): StandEffect[] => {
     const fromMeta = (props.meta?.effects || []).filter((e) => isEffectId(e.id));
-    return fromMeta.length ? fromMeta : FALLBACK_EFFECTS;
+    if (props.lang === 'en' || fromMeta.length === 0) return fallbackEffects();
+    return fromMeta;
   };
   const effectKey = (id: Effect): UiKey => (id === 'plasma' ? 'demoPlasma' : id === 'tunnel' ? 'demoTunnel' : 'demoStars');
+  const effectDescKey = (id: Effect): UiKey => (id === 'plasma' ? 'demoPlasmaDesc' : id === 'tunnel' ? 'demoTunnelDesc' : 'demoStarsDesc');
   const effectLabel = (id: Effect) => {
     const fallback = t(props.lang, effectKey(id));
     if (props.lang === 'en') return fallback;
     return supportedEffects().find((e) => e.id === id)?.title || fallback;
   };
-  const effectDescription = () => supportedEffects().find((e) => e.id === effect())?.description || '';
+  const effectDescription = () => {
+    const fallback = t(props.lang, effectDescKey(effect()));
+    if (props.lang === 'en') return fallback;
+    return supportedEffects().find((e) => e.id === effect())?.description || fallback;
+  };
+  const standTitle = () => (props.lang === 'en' ? t(props.lang, 'demoWindowTitle') : props.meta?.title || t(props.lang, 'demoWindowTitle'));
+  const standSummary = () => (props.lang === 'en' ? t(props.lang, 'demoStandDescription') : props.meta?.summary || t(props.lang, 'demoStandDescription'));
 
   const drawStatic = () => {
     if (!canvas) return;
@@ -60,10 +67,10 @@ export default function DemoStand(props: { lang: Lang; reduceMotion: boolean; me
     ctx.strokeRect(28, 28, W - 56, H - 56);
     ctx.fillStyle = 'rgba(232,251,255,.85)';
     ctx.font = '16px "JetBrains Mono Variable", Consolas, monospace';
-    ctx.fillText('Окно демо · нажмите «Запустить демо»', 56, H / 2 + 6);
+    ctx.fillText(t(props.lang, 'demoCanvasIdle'), 56, H / 2 + 6);
     ctx.fillStyle = 'rgba(0,240,255,.35)';
     ctx.font = '12px "JetBrains Mono Variable", Consolas, monospace';
-    ctx.fillText(`ЭФФЕКТ: ${effect().toUpperCase()} · СКОРОСТЬ: ${speed().toFixed(2)}×`, 56, H - 48);
+    ctx.fillText(`${t(props.lang, 'demoEffect').toUpperCase()}: ${effectLabel(effect()).toUpperCase()} · ${t(props.lang, 'demoSpeed').toUpperCase()}: ${speed().toFixed(2)}×`, 56, H - 48);
   };
 
   const drawFrame = () => {
@@ -202,9 +209,9 @@ export default function DemoStand(props: { lang: Lang; reduceMotion: boolean; me
           <span class="demo-badge">DEMO · {effect().toUpperCase()}</span>
         </div>
         <div class="stand-controls">
-          <h4>{props.meta?.title || 'Окно демо'}</h4>
+          <h4>{standTitle()}</h4>
           <p class="stand-desc">
-            {props.meta?.summary || 'Процедурное демо на Canvas: плазма, туннель и звёздное поле. Показывает, как эффект рождается из кода и ограничений экрана.'}
+            {standSummary()}
           </p>
           <div class="buttons" role="group" aria-label={t(props.lang, 'demoEffect')}>
             <For each={supportedEffects()}>
@@ -244,19 +251,19 @@ export default function DemoStand(props: { lang: Lang; reduceMotion: boolean; me
             {running() ? t(props.lang, 'demoPause') : t(props.lang, 'demoStart')}
           </button>
           <Show when={props.reduceMotion}>
-            <p class="hint">Движение уменьшено в настройках — анимация стенда остановлена.</p>
+            <p class="hint">{t(props.lang, 'reduceMotionHint')}</p>
           </Show>
           <p class="stand-alt">{t(props.lang, 'demoAlt')}</p>
           <table class="demo-table">
             <caption>{t(props.lang, 'demoTable')}</caption>
             <thead>
-              <tr><th>Параметр</th><th>Значение</th></tr>
+              <tr><th>{t(props.lang, 'demoParam')}</th><th>{t(props.lang, 'demoValue')}</th></tr>
             </thead>
             <tbody>
-              <tr><td>Эффект</td><td>{effectLabel(effect())}</td></tr>
-              <tr><td>Состояние</td><td>{running() ? 'запущено' : 'пауза'}</td></tr>
-              <tr><td>Скорость</td><td>{speed().toFixed(2)}×</td></tr>
-              <tr><td>Кадров</td><td>{frameCount()}</td></tr>
+              <tr><td>{t(props.lang, 'demoEffect')}</td><td>{effectLabel(effect())}</td></tr>
+              <tr><td>{t(props.lang, 'demoState')}</td><td>{running() ? t(props.lang, 'demoRunning') : t(props.lang, 'demoPaused')}</td></tr>
+              <tr><td>{t(props.lang, 'demoSpeed')}</td><td>{speed().toFixed(2)}×</td></tr>
+              <tr><td>{t(props.lang, 'demoFrames')}</td><td>{frameCount()}</td></tr>
               <tr><td>{t(props.lang, 'fps')}</td><td>{fps() || '—'}</td></tr>
             </tbody>
           </table>

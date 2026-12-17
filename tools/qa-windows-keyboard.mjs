@@ -269,6 +269,137 @@ async function run() {
       record('Enter stops demo', stopped.startBtn && stopped.rows.some((row) => row.includes('пауза')), JSON.stringify(stopped));
     }
   }
+
+  await reload();
+  await evalJs(`document.querySelector('.top-actions .icon-btn')?.click(); true`);
+  await delay(300);
+  const enState = await evalJs(`(() => {
+    const coverNum = document.querySelector('.cover .cover-num');
+    const settingsBtn = document.querySelectorAll('.top-actions .icon-btn')[1];
+    return {
+      lang: document.documentElement.lang,
+      title: document.title,
+      coverNum: (coverNum?.textContent || '').trim(),
+      settings: settingsBtn?.getAttribute('aria-label') || ''
+    };
+  })()`);
+  record(
+    'Language toggle switches UI to English',
+    enState.lang === 'en' && enState.title === 'Atlas · interactive encyclopedias' && enState.coverNum === 'VOLUME 01' && enState.settings === 'Settings',
+    JSON.stringify(enState)
+  );
+  await evalJs(`document.querySelector('.top-actions .icon-btn')?.click(); true`);
+  await delay(300);
+  const ruState = await evalJs(`(() => {
+    const coverNum = document.querySelector('.cover .cover-num');
+    const settingsBtn = document.querySelectorAll('.top-actions .icon-btn')[1];
+    return {
+      lang: document.documentElement.lang,
+      title: document.title,
+      coverNum: (coverNum?.textContent || '').trim(),
+      settings: settingsBtn?.getAttribute('aria-label') || ''
+    };
+  })()`);
+  record(
+    'Language toggle returns UI to Russian',
+    ruState.lang === 'ru' && ruState.title.startsWith('Атлас') && ruState.coverNum === 'ТОМ 01' && ruState.settings === 'Настройки',
+    JSON.stringify(ruState)
+  );
+
+  await evalJs(`document.querySelector('.cover.num-11')?.click(); true`);
+  await delay(500);
+  const sortBefore = await evalJs(`document.querySelector('.virtual-grid .article-card h4')?.textContent.trim() || ''`);
+  const sortApplied = await evalJs(`(() => {
+    const select = document.querySelector('.sort-select');
+    if (!select) return null;
+    const options = [...select.options].map((o) => (o.textContent || '').trim());
+    select.value = 'title';
+    select.dispatchEvent(new Event('change', { bubbles: true }));
+    return { value: select.value, options };
+  })()`);
+  await delay(350);
+  const sortAfter = await evalJs(`(() => ({
+    value: document.querySelector('.sort-select')?.value || '',
+    first: document.querySelector('.virtual-grid .article-card h4')?.textContent.trim() || ''
+  }))()`);
+  record(
+    'Catalog sort by title changes order and keeps 4 options',
+    !!sortApplied && sortApplied.value === 'title' && sortApplied.options.length === 4 && sortAfter.value === 'title' && sortAfter.first !== '' && sortAfter.first !== sortBefore,
+    JSON.stringify({ sortBefore, sortApplied, sortAfter })
+  );
+  await evalJs(`(() => {
+    const select = document.querySelector('.sort-select');
+    if (!select) return false;
+    select.value = 'default';
+    select.dispatchEvent(new Event('change', { bubbles: true }));
+    return true;
+  })()`);
+  await delay(350);
+  await evalJs(`(() => {
+    const grid = document.querySelector('.virtual-grid');
+    if (!grid) return false;
+    grid.scrollTop = 320;
+    grid.dispatchEvent(new Event('scroll', { bubbles: true }));
+    return true;
+  })()`);
+  await delay(200);
+  await evalJs(`document.querySelector('.chapter-card')?.click(); true`);
+  await delay(450);
+  await evalJs(`document.querySelector('.crumbs .link-btn')?.click(); true`);
+  await delay(600);
+  const restoredScroll = await evalJs(`document.querySelector('.virtual-grid')?.scrollTop || 0`);
+  record('Catalog scroll position is restored after chapter round-trip', Math.abs(restoredScroll - 320) <= 4, `scrollTop=${restoredScroll}`);
+
+  await reload();
+  await ctrlK();
+  await delay(350);
+  await send('Input.insertText', { text: 'Second Reality' });
+  await delay(400);
+  await enter();
+  await delay(450);
+  const articleFirst = await evalJs(`document.querySelector('.reader h2')?.textContent.trim() || ''`);
+  await evalJs(`(() => {
+    const chip = [...document.querySelectorAll('.reader .chip')].find((c) => (c.textContent || '').trim() === 'Future Crew');
+    chip?.click();
+    return !!chip;
+  })()`);
+  await delay(450);
+  const linkedState = await evalJs(`(() => ({
+    title: document.querySelector('.reader h2')?.textContent.trim() || '',
+    back: [...document.querySelectorAll('.reader-bar button')].some((b) => (b.textContent || '').includes('Предыдущая статья'))
+  }))()`);
+  record(
+    'Related article link opens target and shows back button',
+    articleFirst === 'Second Reality' && linkedState.title === 'Future Crew' && linkedState.back,
+    JSON.stringify({ articleFirst, linkedState })
+  );
+  await press('ArrowLeft', 'ArrowLeft', 37, 1);
+  await delay(450);
+  const backState = await evalJs(`(() => ({
+    title: document.querySelector('.reader h2')?.textContent.trim() || '',
+    back: [...document.querySelectorAll('.reader-bar button')].some((b) => (b.textContent || '').includes('Предыдущая статья'))
+  }))()`);
+  record(
+    'Alt+Left returns to previous article',
+    backState.title === 'Second Reality' && !backState.back,
+    JSON.stringify(backState)
+  );
+  await evalJs(`(() => {
+    const btn = [...document.querySelectorAll('.reader button')].find((b) => (b.textContent || '').includes('Копировать цитату'));
+    btn?.focus();
+    return !!btn;
+  })()`);
+  await enter();
+  await delay(450);
+  const copyState = await evalJs(`({
+    status: (document.querySelector('.copy-status')?.textContent || '').trim(),
+    hasStatus: !!document.querySelector('.copy-status[aria-live="polite"]')
+  })`);
+  record(
+    'Copy citation action gives aria-live feedback',
+    copyState.hasStatus && copyState.status === 'Цитата скопирована',
+    JSON.stringify(copyState)
+  );
 }
 
 let exitCode = 1;
