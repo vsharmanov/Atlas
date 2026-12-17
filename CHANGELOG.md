@@ -4,7 +4,7 @@
 
 ## [Unreleased]
 
-_Изменений после релиза v0.1.0 пока нет._
+- Начата платформа Android/iOS (2026-12-17): инициализирован Android-проект Tauri (`app/src-tauri/gen/android`, `minSdk = 29`, `targetSdk = 37`, `applicationId = ru.atlas.encyclopedia`); в `tauri.conf.json` заданы `bundle.android.minSdkVersion = 29` и `bundle.iOS.minimumSystemVersion = "16.0"`; добавлен `.github/workflows/mobile.yml` (Android debug APK arm64 на `ubuntu-latest` с Java 17 и Android SDK/NDK; iOS simulator debug build arm64 на `macos-latest` с XcodeGen по `workflow_dispatch` и тегам `v*`); добавлены npm-скрипты `android:init`, `android:build`, `ios:init`, `ios:build`; обновлены `app/README.md`, `state.md`.
 
 ## [0.1.0] — 2026-12-17
 

@@ -1,0 +1,172 @@
+name: Mobile
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    tags:
+      - 'v*'
+    paths:
+      - 'app/src/**'
+      - 'app/src-tauri/**'
+      - 'app/package.json'
+      - 'app/package-lock.json'
+      - 'app/tsconfig.json'
+      - 'app/vite.config.ts'
+      - 'app/index.html'
+      - '.github/workflows/mobile.yml'
+  pull_request:
+    paths:
+      - 'app/src/**'
+      - 'app/src-tauri/**'
+      - 'app/package.json'
+      - 'app/package-lock.json'
+      - 'app/tsconfig.json'
+      - 'app/vite.config.ts'
+      - 'app/index.html'
+      - '.github/workflows/mobile.yml'
+
+jobs:
+  android:
+    name: Android debug APK (arm64)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-linux-android
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: "app/src-tauri -> target"
+      - name: Configure Android SDK and NDK
+        shell: bash
+        run: |
+          set -euo pipefail
+          SDK="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
+          if [ ! -d "$SDK" ]; then
+            echo "Android SDK not found at $SDK" >&2
+            exit 1
+          fi
+          if [ -d "$SDK/ndk/29.0.14206865" ]; then
+            NDK="$SDK/ndk/29.0.14206865"
+          elif [ -n "${ANDROID_NDK_LATEST_HOME:-}" ] && [ -d "$ANDROID_NDK_LATEST_HOME" ]; then
+            NDK="$ANDROID_NDK_LATEST_HOME"
+          elif [ -n "${ANDROID_NDK_HOME:-}" ] && [ -d "$ANDROID_NDK_HOME" ]; then
+            NDK="$ANDROID_NDK_HOME"
+          else
+            NDK="$(find "$SDK/ndk" -mindepth 1 -maxdepth 1 -type d | sort -V | tail -n 1)"
+          fi
+          if [ -z "$NDK" ] || [ ! -d "$NDK" ]; then
+            echo "Android NDK not found under $SDK/ndk" >&2
+            exit 1
+          fi
+          echo "ANDROID_HOME=$SDK" >> "$GITHUB_ENV"
+          echo "ANDROID_SDK_ROOT=$SDK" >> "$GITHUB_ENV"
+          echo "NDK_HOME=$NDK" >> "$GITHUB_ENV"
+          echo "Android SDK: $SDK"
+          echo "Android NDK: $NDK"
+      - name: Install app dependencies
+        working-directory: app
+        run: npm ci
+      - name: Web data, contrast, typecheck and production build
+        working-directory: app
+        run: npm run check
+      - name: Build Android debug APK (arm64)
+        working-directory: app
+        env:
+          CI: "true"
+        run: npx tauri android build --ci --debug --apk --target aarch64
+      - name: Collect Android artifacts
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p dist/android
+          mapfile -t apks < <(find app/src-tauri -type f -name '*.apk')
+          if [ "${#apks[@]}" -eq 0 ]; then
+            echo "APK not found" >&2
+            exit 1
+          fi
+          for f in "${apks[@]}"; do
+            cp "$f" dist/android/
+          done
+          ls -l dist/android
+          (cd dist/android && sha256sum * > SHA256SUMS-android.txt)
+          cat dist/android/SHA256SUMS-android.txt
+      - name: Upload Android APK
+        uses: actions/upload-artifact@v7
+        with:
+          name: atlas-android-${{ github.sha }}
+          path: dist/android/*
+          if-no-files-found: error
+
+  ios:
+    name: iOS simulator debug build (arm64)
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.ref, 'refs/tags/v')
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - name: Install XcodeGen
+        run: brew install xcodegen
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-ios-sim
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: "app/src-tauri -> target"
+      - name: Install app dependencies
+        working-directory: app
+        run: npm ci
+      - name: Web data, contrast, typecheck and production build
+        working-directory: app
+        run: npm run check
+      - name: Initialize iOS project
+        working-directory: app
+        env:
+          CI: "true"
+        run: |
+          if [ ! -d src-tauri/gen/apple ]; then
+            npx tauri ios init --ci --skip-targets-install
+          fi
+      - name: Build iOS simulator app (arm64)
+        working-directory: app
+        env:
+          CI: "true"
+        run: npx tauri ios build --ci --debug --no-sign --target aarch64-sim
+      - name: Collect iOS artifacts
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p dist/ios
+          mapfile -t apps < <(find app/src-tauri -type d -name '*.app' -prune)
+          if [ "${#apps[@]}" -eq 0 ]; then
+            echo "iOS .app not found" >&2
+            find app/src-tauri -maxdepth 5 -type d | head -80
+            exit 1
+          fi
+          for d in "${apps[@]}"; do
+            name="$(basename "$d")"
+            ditto -c -k --sequesterRsrc --keepParent "$d" "dist/ios/${name}.zip"
+          done
+          ls -l dist/ios
+          (cd dist/ios && shasum -a 256 * > SHA256SUMS-ios.txt)
+          cat dist/ios/SHA256SUMS-ios.txt
+      - name: Upload iOS simulator app
+        uses: actions/upload-artifact@v7
+        with:
+          name: atlas-ios-${{ github.sha }}
+          path: dist/ios/*
+          if-no-files-found: error
