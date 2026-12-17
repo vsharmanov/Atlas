@@ -27,19 +27,30 @@ function ratio(a, b) {
 const val = (token) => token.$value;
 
 let failed = 0;
-console.log('Том | ink/bg | ink/surface | accent/bg | accent/surface');
+console.log('Том/тема | ink/bg | ink/surface | accent/bg | accent/surface');
 for (const [num, v] of Object.entries(tokens.volume)) {
-  const c = v.color;
-  const inkBg = ratio(val(c.ink), val(c.bg));
-  const inkSurf = ratio(val(c.ink), val(c.surface));
-  const accentBg = ratio(val(c.accent), val(c.bg));
-  const accentSurf = ratio(val(c.accent), val(c.surface));
-  const ok = inkBg >= 4.5 && inkSurf >= 4.5 && accentBg >= 3 && accentSurf >= 3;
-  if (!ok) failed++;
-  console.log(`${num} | ${inkBg.toFixed(2)} | ${inkSurf.toFixed(2)} | ${accentBg.toFixed(2)} | ${accentSurf.toFixed(2)} ${ok ? 'OK' : 'FAIL'}`);
+  const variants = [
+    ['base', v.color],
+    ['light', v.themes?.light],
+    ['dark', v.themes?.dark]
+  ];
+  for (const [mode, c] of variants) {
+    if (!c) {
+      failed++;
+      console.log(`${num} ${mode} | MISSING`);
+      continue;
+    }
+    const inkBg = ratio(val(c.ink), val(c.bg));
+    const inkSurf = ratio(val(c.ink), val(c.surface));
+    const accentBg = ratio(val(c.accent), val(c.bg));
+    const accentSurf = ratio(val(c.accent), val(c.surface));
+    const ok = inkBg >= 4.5 && inkSurf >= 4.5 && accentBg >= 3 && accentSurf >= 3;
+    if (!ok) failed++;
+    console.log(`${num} ${mode} | ${inkBg.toFixed(2)} | ${inkSurf.toFixed(2)} | ${accentBg.toFixed(2)} | ${accentSurf.toFixed(2)} ${ok ? 'OK' : 'FAIL'}`);
+  }
 }
 if (failed) {
-  console.error(`Провалено томов: ${failed}. Нужны пары ink/bg и ink/surface ≥ 4.5, accent/bg и accent/surface ≥ 3 (крупный текст/акценты).`);
+  console.error(`Провалено вариантов тем: ${failed}. Нужны пары ink/bg и ink/surface ≥ 4.5, accent/bg и accent/surface ≥ 3 (крупный текст/акценты).`);
   process.exit(1);
 }
-console.log('Контраст токенов: все 11 томов прошли проверку.');
+console.log(`Контраст токенов: все 11 томов (базовая, светлая и тёмная вариации) прошли проверку.`);

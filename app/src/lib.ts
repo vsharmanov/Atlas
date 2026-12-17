@@ -1,14 +1,15 @@
 import type { JSX } from 'solid-js';
-import type { Volume } from './types';
+import type { ResolvedTheme, Volume } from './types';
 
-export function themeStyle(v: Volume): JSX.CSSProperties {
+export function themeStyle(v: Volume, mode: ResolvedTheme = 'dark'): JSX.CSSProperties {
+  const theme = v.themes?.[mode] ?? v.theme;
   return {
-    '--bg': v.theme.bg,
-    '--surface': v.theme.surface,
-    '--ink': v.theme.ink,
-    '--accent': v.theme.accent,
-    '--accent2': v.theme.accent2,
-    '--display': v.theme.display
+    '--bg': theme.bg,
+    '--surface': theme.surface,
+    '--ink': theme.ink,
+    '--accent': theme.accent,
+    '--accent2': theme.accent2,
+    '--display': theme.display
   } as JSX.CSSProperties;
 }
 

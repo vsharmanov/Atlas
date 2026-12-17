@@ -1,5 +1,5 @@
 import { For, Show, onMount } from 'solid-js';
-import type { Artifact, Article, TableRow, Volume } from '../types';
+import type { Artifact, Article, ResolvedTheme, TableRow, Volume } from '../types';
 import type { Lang, UiKey } from '../i18n';
 import { t } from '../i18n';
 import { statusClass, themeStyle } from '../lib';
@@ -37,6 +37,7 @@ export default function ArticleReader(props: {
   article: Article;
   volume: Volume;
   lang: Lang;
+  theme: ResolvedTheme;
   bookmarked: boolean;
   onClose: () => void;
   onToggleBookmark: () => void;
@@ -89,7 +90,7 @@ export default function ArticleReader(props: {
 
   return (
     <div class="reader-backdrop" onClick={(e) => { if (e.target === e.currentTarget) props.onClose(); }}>
-      <article ref={readerRef} class="reader" role="dialog" aria-modal="true" aria-labelledby="reader-title" style={themeStyle(props.volume)} onKeyDown={onKeyDown}>
+      <article ref={readerRef} class="reader" role="dialog" aria-modal="true" aria-labelledby="reader-title" style={themeStyle(props.volume, props.theme)} onKeyDown={onKeyDown}>
         <div class="reader-bar">
           <button ref={closeBtn} type="button" class="btn" onClick={() => props.onClose()}>← {t(props.lang, 'backToVolume')}</button>
           <span class="reader-context">Том {props.volume.num} · {props.article.category}</span>

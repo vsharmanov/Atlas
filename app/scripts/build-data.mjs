@@ -155,6 +155,60 @@ function loadPilotMeta(volumeDir, cards) {
   return { chapters, routes, standMeta, version: pilot.version || 1, updated: pilot.updated || '' };
 }
 
+const hexToRgb = (hex) => {
+  const raw = hex.replace('#', '');
+  const normalized = raw.length === 3 ? raw.split('').map((x) => x + x).join('') : raw;
+  return [0, 2, 4].map((i) => parseInt(normalized.slice(i, i + 2), 16));
+};
+const rgbToHex = (rgb) => '#' + rgb.map((v) => Math.round(Math.max(0, Math.min(255, v))).toString(16).padStart(2, '0')).join('').toUpperCase();
+const mixHex = (a, b, t) => {
+  const A = hexToRgb(a);
+  const B = hexToRgb(b);
+  return rgbToHex(A.map((v, i) => v * (1 - t) + B[i] * t));
+};
+const luminance = (hex) => {
+  const [r, g, b] = hexToRgb(hex).map((v) => {
+    const s = v / 255;
+    return s <= 0.03928 ? s / 12.92 : ((s + 0.055) / 1.055) ** 2.4;
+  });
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+};
+const contrastRatio = (a, b) => {
+  const l1 = luminance(a);
+  const l2 = luminance(b);
+  return (Math.max(l1, l2) + 0.05) / (Math.min(l1, l2) + 0.05);
+};
+const adjustContrast = (color, backgrounds, minRatio, direction) => {
+  const target = direction === 'dark' ? '#000000' : '#ffffff';
+  for (let t = 0; t <= 1.0001; t += 0.02) {
+    const candidate = mixHex(color, target, t);
+    if (backgrounds.every((bg) => contrastRatio(candidate, bg) >= minRatio)) return candidate;
+  }
+  return target;
+};
+const deriveThemes = (theme) => {
+  const baseIsLight = luminance(theme.bg) > 0.4;
+  const makeVariant = (target) => {
+    if ((target === 'light') === baseIsLight) return { ...theme };
+    let bg;
+    let surface;
+    let ink;
+    if (target === 'light') {
+      bg = mixHex(theme.bg, '#ffffff', 0.93);
+      surface = mixHex(theme.surface, '#ffffff', 0.86);
+      ink = mixHex(theme.bg, '#000000', 0.25);
+    } else {
+      bg = mixHex(theme.bg, '#0a0d12', 0.88);
+      surface = mixHex(theme.surface, '#121821', 0.82);
+      ink = mixHex(theme.bg, '#ffffff', 0.90);
+    }
+    const accent = adjustContrast(theme.accent, [bg, surface], 4.5, target === 'light' ? 'dark' : 'light');
+    const accent2 = adjustContrast(theme.accent2, [bg, surface], 4.5, target === 'light' ? 'dark' : 'light');
+    return { ...theme, bg, surface, ink, accent, accent2 };
+  };
+  return { light: makeVariant('light'), dark: makeVariant('dark') };
+};
+
 const accentOverrides = {
   '01': '#15703F',
   '03': '#557D0B',
@@ -176,6 +230,8 @@ const volumes = rawVolumes.map((v) => {
   const [bg, surface, ink, rawAccent, accent2, rawDisplay] = v.theme;
   const accent = accentOverrides[v.num] || rawAccent;
   const display = displayFontStacks[rawDisplay] || defaultDisplayFont;
+  const baseTheme = { bg, surface, ink, accent, accent2, display };
+  const themes = deriveThemes(baseTheme);
   const catalog = loadCatalog(v.dir);
   const cards = v.cards.map((c) => {
     const extra = catalog.get(c.i) || {};
@@ -217,7 +273,8 @@ const volumes = rawVolumes.map((v) => {
     ...(pilot?.standMeta ? { standMeta: pilot.standMeta } : {}),
     ...(pilot ? { pilotMetaVersion: pilot.version, pilotMetaUpdated: pilot.updated } : {}),
     artifactHint: artifactHints[v.num] || '',
-    theme: { bg, surface, ink, accent, accent2, display },
+    theme: baseTheme,
+    themes,
     cards
   };
 });
@@ -245,6 +302,13 @@ const meta = {
 fs.writeFileSync(path.join(outDir, 'meta.json'), JSON.stringify(meta, null, 2) + '\n', 'utf8');
 
 // DTCG-подобные токены 11 томов
+const colorTokens = (palette) => ({
+  bg: { $type: 'color', $value: palette.bg },
+  surface: { $type: 'color', $value: palette.surface },
+  ink: { $type: 'color', $value: palette.ink },
+  accent: { $type: 'color', $value: palette.accent },
+  accent2: { $type: 'color', $value: palette.accent2 }
+});
 const tokens = {
   $description: 'Дизайн-токены томов «Атлас» (сгенерировано из энциклопедии-прототип.html)',
   volume: {}
@@ -252,12 +316,10 @@ const tokens = {
 for (const v of volumes) {
   tokens.volume[v.num] = {
     title: v.title,
-    color: {
-      bg: { $type: 'color', $value: v.theme.bg },
-      surface: { $type: 'color', $value: v.theme.surface },
-      ink: { $type: 'color', $value: v.theme.ink },
-      accent: { $type: 'color', $value: v.theme.accent },
-      accent2: { $type: 'color', $value: v.theme.accent2 }
+    color: colorTokens(v.theme),
+    themes: {
+      light: colorTokens(v.themes.light),
+      dark: colorTokens(v.themes.dark)
     },
     typography: {
       display: { $type: 'fontFamily', $value: v.theme.display }

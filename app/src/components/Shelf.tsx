@@ -1,5 +1,5 @@
 import { For } from 'solid-js';
-import type { Volume } from '../types';
+import type { ResolvedTheme, Volume } from '../types';
 import type { Lang } from '../i18n';
 import { t } from '../i18n';
 import { themeStyle } from '../lib';
@@ -8,6 +8,7 @@ export default function Shelf(props: {
   volumes: Volume[];
   read: Set<string>;
   lang: Lang;
+  theme: ResolvedTheme;
   onOpen: (index: number) => void;
 }) {
   const total = () => props.volumes.reduce((sum, v) => sum + v.cards.length, 0);
@@ -35,7 +36,7 @@ export default function Shelf(props: {
               <button
                 type="button"
                 class={`cover num-${v.num}`}
-                style={themeStyle(v)}
+                style={themeStyle(v, props.theme)}
                 onClick={() => props.onOpen(i())}
                 aria-label={`${t(props.lang, 'open')}: ${v.title} — ${v.subtitle}`}
               >

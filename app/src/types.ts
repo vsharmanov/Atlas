@@ -1,5 +1,7 @@
 export type Status = 'verified' | 'estimate' | 'disputed' | 'stub';
 export type TextScale = 100 | 115 | 130;
+export type ThemeMode = 'system' | 'light' | 'dark';
+export type ResolvedTheme = 'light' | 'dark';
 
 export interface Source {
   text: string;
@@ -110,5 +112,6 @@ export interface Volume {
   pilotMetaUpdated?: string;
   artifactHint: string;
   theme: Theme;
+  themes: { light: Theme; dark: Theme };
   cards: Article[];
 }

@@ -1,9 +1,10 @@
 import { For, onMount } from 'solid-js';
 import type { Lang } from '../i18n';
-import type { TextScale } from '../types';
+import type { TextScale, ThemeMode } from '../types';
 import { t } from '../i18n';
 
 const SCALE_OPTIONS: TextScale[] = [100, 115, 130];
+const THEME_OPTIONS: ThemeMode[] = ['system', 'light', 'dark'];
 
 export default function SettingsModal(props: {
   lang: Lang;
@@ -12,6 +13,8 @@ export default function SettingsModal(props: {
   setReduceMotion: (value: boolean) => void;
   textScale: TextScale;
   setTextScale: (value: TextScale) => void;
+  themeMode: ThemeMode;
+  setThemeMode: (value: ThemeMode) => void;
   contentVersion: string;
   appVersion: string;
   articleCount: number;
@@ -34,6 +37,9 @@ export default function SettingsModal(props: {
     if (value === 115) return t(props.lang, 'scale115');
     return t(props.lang, 'scale130');
   };
+
+  const themeLabel = (value: ThemeMode) =>
+    t(props.lang, value === 'system' ? 'themeSystem' : value === 'light' ? 'themeLight' : 'themeDark');
 
   const onKeyDown = (e: KeyboardEvent) => {
     if (e.key !== 'Tab' || !modalRef) return;
@@ -69,6 +75,26 @@ export default function SettingsModal(props: {
             <button type="button" class="btn" classList={{ on: props.lang === 'en' }} aria-pressed={props.lang === 'en'} onClick={() => props.setLang('en')}>EN</button>
           </div>
           <p class="hint">{t(props.lang, 'languageNote')}</p>
+        </div>
+
+        <div class="settings-group">
+          <h3>{t(props.lang, 'themeSetting')}</h3>
+          <div class="segmented" role="group" aria-label={t(props.lang, 'themeSetting')}>
+            <For each={THEME_OPTIONS}>
+              {(value) => (
+                <button
+                  type="button"
+                  class="btn"
+                  classList={{ on: props.themeMode === value }}
+                  aria-pressed={props.themeMode === value}
+                  onClick={() => props.setThemeMode(value)}
+                >
+                  {themeLabel(value)}
+                </button>
+              )}
+            </For>
+          </div>
+          <p class="hint">{t(props.lang, 'themeNote')}</p>
         </div>
 
         <div class="settings-group">

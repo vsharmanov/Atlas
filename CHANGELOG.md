@@ -45,6 +45,7 @@
 - Все 110 образцов карточек: источники переведены в markdown-ссылки с рабочими URL; `build-cards.mjs` разбирает `[Название](URL)` в `sources[].url`, `cards-check.mjs` требует минимум два источника и две разные корректные http(s)-ссылки; пересобраны `карточки.json` и `отчёт.md` во всех 11 томах (`cards-check` — 0 проблем).
 - `app/`: `ArticleReader` выводит источники кликабельными ссылками, `Source` дополнен `url`, `build-data.mjs` берёт источники из каталога тома; `npm run check` проходит, бандл — 198,49 kB gzip JS и 8,61 kB gzip CSS.
 - Уточнены проблемные ссылки источников в образцах: NeXT Cube — первичный документ CERN/W3C, Tetris — Britannica, World of Warcraft — отчётность Microsoft, No Man's Sky и LTO — Wikipedia, MYCIN — Internet Archive, Half-Life — Steam; в allowlist бот-защиты добавлены `www.w3.org`, `fidoalliance.org`, `www.britannica.com`, число попыток сетевой проверки увеличено до 3. Полный прогон `tools/check-source-links.mjs`: 205 уникальных URL — 175 OK, 30 предупреждений (бот-защита/лимиты), 0 ошибок.
+- `app/`: реализован переключатель темы оформления (системная/светлая/тёмная) в настройках; выбор сохраняется в `atlas-theme`, следует `prefers-color-scheme`, входит в экспорт/импорт JSON. `scripts/build-data.mjs` генерирует светлую и тёмную палитры для всех 11 томов, `scripts/contrast-check.mjs` проверяет контраст обеих вариаций; оболочка, модальные окна и страницы томов используют выбранную тему. `npm run check` проходит, бандл — 199,78 kB gzip JS и 8,68 kB gzip CSS.
 
 ## 2026-12-16 — Запуск серии интерактивных энциклопедий
 

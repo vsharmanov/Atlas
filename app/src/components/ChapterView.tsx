@@ -1,5 +1,5 @@
 import { For, Show, createMemo } from 'solid-js';
-import type { Article, Volume } from '../types';
+import type { Article, ResolvedTheme, Volume } from '../types';
 import type { Lang } from '../i18n';
 import { t } from '../i18n';
 import { themeStyle } from '../lib';
@@ -12,6 +12,7 @@ export default function ChapterView(props: {
   lang: Lang;
   read: Set<string>;
   bookmarks: Set<string>;
+  theme: ResolvedTheme;
   onBack: () => void;
   onOpenChapter: (chapterIndex: number) => void;
   onOpenArticle: (articleId: string) => void;
@@ -32,7 +33,7 @@ export default function ChapterView(props: {
   const chapterTitle = () => chapter()?.title || `${t(props.lang, 'chapter')} ${props.chapterIndex + 1}`;
 
   return (
-    <div class="volume-shell" style={themeStyle(props.volume)}>
+    <div class="volume-shell" style={themeStyle(props.volume, props.theme)}>
       <div class="wrap volume-wrap">
         <nav class="crumbs" aria-label="Навигация">
           <button type="button" class="link-btn" onClick={() => props.onBack()}>← {t(props.lang, 'backToVolume')}</button>

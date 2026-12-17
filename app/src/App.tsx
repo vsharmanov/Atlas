@@ -1,7 +1,7 @@
 import { Show, createEffect, createSignal, onCleanup, onMount } from 'solid-js';
 import volumesData from './data/volumes.json';
 import metaData from './data/meta.json';
-import type { TextScale, Volume } from './types';
+import type { ResolvedTheme, TextScale, ThemeMode, Volume } from './types';
 import type { Lang } from './i18n';
 import { t } from './i18n';
 import Shelf from './components/Shelf';
@@ -17,14 +17,27 @@ const STORAGE = {
   bookmarks: 'atlas-bookmarks',
   lang: 'atlas-lang',
   reduceMotion: 'atlas-reduce-motion',
-  textScale: 'atlas-text-scale'
+  textScale: 'atlas-text-scale',
+  theme: 'atlas-theme'
 };
 
 const isTextScale = (value: unknown): value is TextScale => value === 100 || value === 115 || value === 130;
+const isThemeMode = (value: unknown): value is ThemeMode => value === 'system' || value === 'light' || value === 'dark';
 
 function loadTextScale(): TextScale {
   const value = Number(localStorage.getItem(STORAGE.textScale));
   return isTextScale(value) ? value : 100;
+}
+
+function loadThemeMode(): ThemeMode {
+  const value = localStorage.getItem(STORAGE.theme);
+  return isThemeMode(value) ? value : 'system';
+}
+
+function prefersDark(): boolean {
+  return typeof window !== 'undefined' && typeof window.matchMedia === 'function'
+    ? window.matchMedia('(prefers-color-scheme: dark)').matches
+    : true;
 }
 
 function loadArray(key: string): string[] {
@@ -53,6 +66,12 @@ export default function App() {
   const [lang, setLang] = createSignal<Lang>(localStorage.getItem(STORAGE.lang) === 'en' ? 'en' : 'ru');
   const [reduceMotion, setReduceMotion] = createSignal(localStorage.getItem(STORAGE.reduceMotion) === '1');
   const [textScale, setTextScale] = createSignal<TextScale>(loadTextScale());
+  const [themeMode, setThemeMode] = createSignal<ThemeMode>(loadThemeMode());
+  const [systemDark, setSystemDark] = createSignal(prefersDark());
+  const resolvedTheme = (): ResolvedTheme => {
+    const mode = themeMode();
+    return mode === 'system' ? (systemDark() ? 'dark' : 'light') : mode;
+  };
   const [readIds, setReadIds] = createSignal<Set<string>>(new Set(loadArray(STORAGE.read)));
   const [bookmarkIds, setBookmarkIds] = createSignal<Set<string>>(new Set(loadArray(STORAGE.bookmarks)));
   let searchOpener: HTMLElement | null = null;
@@ -77,6 +96,14 @@ export default function App() {
     localStorage.setItem(STORAGE.textScale, String(value));
     if (value === 100) delete document.documentElement.dataset.textScale;
     else document.documentElement.dataset.textScale = String(value);
+  });
+
+  createEffect(() => {
+    const mode = themeMode();
+    localStorage.setItem(STORAGE.theme, mode);
+    const resolved = resolvedTheme();
+    document.documentElement.dataset.theme = resolved;
+    document.documentElement.style.colorScheme = resolved;
   });
 
   createEffect(() => {
@@ -198,7 +225,7 @@ export default function App() {
       exportedAt: new Date().toISOString(),
       read: [...readIds()],
       bookmarks: [...bookmarkIds()],
-      settings: { lang: lang(), reduceMotion: reduceMotion(), textScale: textScale() }
+      settings: { lang: lang(), reduceMotion: reduceMotion(), textScale: textScale(), theme: themeMode() }
     };
     const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
     const url = URL.createObjectURL(blob);
@@ -218,11 +245,20 @@ export default function App() {
         if (data.settings.lang === 'ru' || data.settings.lang === 'en') setLang(data.settings.lang);
         if (typeof data.settings.reduceMotion === 'boolean') setReduceMotion(data.settings.reduceMotion);
         if (isTextScale(data.settings.textScale)) setTextScale(data.settings.textScale);
+        if (isThemeMode(data.settings.theme)) setThemeMode(data.settings.theme);
       }
     } catch {
       /* ignore invalid file */
     }
   };
+
+  onMount(() => {
+    if (typeof window.matchMedia !== 'function') return;
+    const media = window.matchMedia('(prefers-color-scheme: dark)');
+    const onChange = (event: MediaQueryListEvent) => setSystemDark(event.matches);
+    media.addEventListener?.('change', onChange);
+    onCleanup(() => media.removeEventListener?.('change', onChange));
+  });
 
   onMount(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -265,7 +301,7 @@ export default function App() {
       </header>
 
       <main id="main">
-        <Show when={volumeCtx()} keyed fallback={<Shelf volumes={volumes} read={readIds()} lang={lang()} onOpen={openVolume} />}>
+        <Show when={volumeCtx()} keyed fallback={<Shelf volumes={volumes} read={readIds()} lang={lang()} theme={resolvedTheme()} onOpen={openVolume} />}>
           {(ctx) => (
             <Show
               when={ctx.chapter !== null}
@@ -276,6 +312,7 @@ export default function App() {
                   read={readIds()}
                   bookmarks={bookmarkIds()}
                   reduceMotion={reduceMotion()}
+                  theme={resolvedTheme()}
                   onBack={goHome}
                   onOpenChapter={(chapterIndex) => { setView({ name: 'chapter', vol: ctx.index, chapter: chapterIndex }); window.scrollTo(0, 0); }}
                   onOpenArticle={(id) => openArticle(ctx.index, id)}
@@ -288,6 +325,7 @@ export default function App() {
                 lang={lang()}
                 read={readIds()}
                 bookmarks={bookmarkIds()}
+                theme={resolvedTheme()}
                 onBack={() => { setView({ name: 'volume', vol: ctx.index }); window.scrollTo(0, 0); }}
                 onOpenChapter={(chapterIndex) => { setView({ name: 'chapter', vol: ctx.index, chapter: chapterIndex }); window.scrollTo(0, 0); }}
                 onOpenArticle={(id) => openArticle(ctx.index, id)}
@@ -303,6 +341,7 @@ export default function App() {
             article={ctx.article}
             volume={ctx.volume}
             lang={lang()}
+            theme={resolvedTheme()}
             bookmarked={bookmarkIds().has(ctx.article.id)}
             onClose={() => closeReader()}
             onToggleBookmark={() => toggleBookmark(ctx.article.id)}
@@ -328,6 +367,8 @@ export default function App() {
           setReduceMotion={setReduceMotion}
           textScale={textScale()}
           setTextScale={setTextScale}
+          themeMode={themeMode()}
+          setThemeMode={(value) => setThemeMode(value)}
           contentVersion={metaData.contentVersion}
           appVersion={metaData.appVersion}
           articleCount={metaData.articles}

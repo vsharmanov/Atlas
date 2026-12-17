@@ -1,5 +1,5 @@
 import { For, Show, createMemo, createSignal } from 'solid-js';
-import type { Article, Route, Volume } from '../types';
+import type { Article, ResolvedTheme, Route, Volume } from '../types';
 import type { Lang } from '../i18n';
 import { t } from '../i18n';
 import { themeStyle } from '../lib';
@@ -13,6 +13,7 @@ export default function VolumeView(props: {
   read: Set<string>;
   bookmarks: Set<string>;
   reduceMotion: boolean;
+  theme: ResolvedTheme;
   onBack: () => void;
   onOpenChapter: (chapterIndex: number) => void;
   onOpenArticle: (articleId: string) => void;
@@ -57,7 +58,7 @@ export default function VolumeView(props: {
   };
 
   return (
-    <div class="volume-shell" style={themeStyle(props.volume)}>
+    <div class="volume-shell" style={themeStyle(props.volume, props.theme)}>
       <div class="wrap volume-wrap">
         <nav class="crumbs" aria-label="Навигация">
           <button type="button" class="link-btn" onClick={() => props.onBack()}>← {t(props.lang, 'backToShelf')}</button>
