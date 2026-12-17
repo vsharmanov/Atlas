@@ -2,7 +2,7 @@
 name = "atlas"
 version = "0.1.0"
 description = "Atlas interactive encyclopedia"
-authors = ["svv"]
+authors = ["vsharmanov <v.v.sharmanov@gmail.com>"]
 edition = "2021"
 
 [lib]
