@@ -34,6 +34,38 @@ jobs:
             (cd "$dir" && node tools/cards-check.mjs)
           done
 
+  commit-author:
+    name: Commit author check
+    if: github.event_name == 'push' || github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Verify commit author and committer
+        shell: bash
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BEFORE_SHA: ${{ github.event.before }}
+          PR_BASE: ${{ github.base_ref }}
+        run: |
+          set -euo pipefail
+          if [ "$EVENT_NAME" = "pull_request" ]; then
+            git fetch --no-tags origin "$PR_BASE" || true
+            range="origin/$PR_BASE..HEAD"
+          elif [[ "$BEFORE_SHA" =~ ^0+$ ]] || [ -z "$BEFORE_SHA" ]; then
+            range="HEAD"
+          else
+            range="$BEFORE_SHA..HEAD"
+          fi
+          echo "Checking range: $range"
+          git log --format='%H%x09%an <%ae>%x09%cn <%ce>' "$range" | while IFS=$'\t' read -r sha author committer; do
+            if [ "$author" != "vsharmanov <v.v.sharmanov@gmail.com>" ] || [ "$committer" != "vsharmanov <v.v.sharmanov@gmail.com>" ]; then
+              echo "Invalid commit author/committer: $sha | $author | $committer" >&2
+              exit 1
+            fi
+          done
+
   source-links:
     name: Source URL availability (scheduled)
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'

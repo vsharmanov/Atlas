@@ -1,0 +1,118 @@
+name: Windows release
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  GIT_AUTHOR_NAME: vsharmanov
+  GIT_AUTHOR_EMAIL: v.v.sharmanov@gmail.com
+  GIT_COMMITTER_NAME: vsharmanov
+  GIT_COMMITTER_EMAIL: v.v.sharmanov@gmail.com
+
+jobs:
+  windows-bundle:
+    name: Windows installers (MSI + NSIS)
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Install app dependencies
+        working-directory: app
+        run: npm ci
+      - name: Web data, contrast, typecheck and production build
+        working-directory: app
+        run: npm run check
+      - name: Check cards in all volumes
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = "Stop"
+          Get-ChildItem -Directory | Where-Object { $_.Name -match '^\d{2}-' } | Sort-Object Name | ForEach-Object {
+            Write-Host "== $($_.Name) =="
+            Push-Location $_.FullName
+            try {
+              node tools/cards-check.mjs
+              if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+            } finally {
+              Pop-Location
+            }
+          }
+      - name: Build Windows installers
+        working-directory: app
+        env:
+          CI: "true"
+        run: npm run tauri -- build --ci --bundles msi nsis
+      - name: Prepare Windows artifacts and checksums
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = "Stop"
+          $dist = "dist/windows"
+          New-Item -ItemType Directory -Force -Path $dist | Out-Null
+          Get-ChildItem "app/src-tauri/target/release/bundle/msi/*.msi" | Copy-Item -Destination $dist -Force
+          Get-ChildItem "app/src-tauri/target/release/bundle/nsis/*-setup.exe" | Copy-Item -Destination $dist -Force
+          $msi = @(Get-ChildItem "$dist/*.msi")
+          $nsis = @(Get-ChildItem "$dist/*-setup.exe")
+          if ($msi.Count -eq 0) { throw "MSI installer not found" }
+          if ($nsis.Count -eq 0) { throw "NSIS installer not found" }
+          $files = @(Get-ChildItem $dist -File | Sort-Object Name)
+          foreach ($f in $files) {
+            if ($f.Length -le 0) { throw "Empty artifact: $($f.Name)" }
+            Write-Host "$($f.Name) | $($f.Length) bytes"
+          }
+          $sums = $files | ForEach-Object {
+            "{0}  {1}" -f (Get-FileHash -LiteralPath $_.FullName -Algorithm SHA256).Hash.ToLower(), $_.Name
+          }
+          $sums | Set-Content -LiteralPath (Join-Path $dist "SHA256SUMS.txt") -Encoding ascii
+          Get-Content (Join-Path $dist "SHA256SUMS.txt")
+      - name: Smoke-test NSIS installer
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = "Stop"
+          $installer = Get-ChildItem "dist/windows/*-setup.exe" | Select-Object -First 1
+          if (-not $installer) { throw "NSIS installer not found" }
+          $target = Join-Path $env:RUNNER_TEMP "atlas-ci-install"
+          if (Test-Path -LiteralPath $target) { Remove-Item -Recurse -Force -LiteralPath $target }
+          $p = Start-Process -FilePath $installer.FullName -ArgumentList @("/S", "/D=$target") -Wait -PassThru
+          if ($p.ExitCode -ne 0) { throw "NSIS install failed: exit $($p.ExitCode)" }
+          $exe = Join-Path $target "atlas.exe"
+          if (-not (Test-Path -LiteralPath $exe)) { throw "atlas.exe not found after NSIS install" }
+          Write-Host "Installed: $exe ($((Get-Item -LiteralPath $exe).Length) bytes)"
+          $uninstaller = Join-Path $target "uninstall.exe"
+          if (Test-Path -LiteralPath $uninstaller) {
+            $u = Start-Process -FilePath $uninstaller -ArgumentList "/S" -Wait -PassThru
+            if ($u.ExitCode -ne 0) { throw "NSIS uninstall failed: exit $($u.ExitCode)" }
+          }
+          if (Test-Path -LiteralPath $exe) { throw "atlas.exe still exists after NSIS uninstall" }
+      - name: Upload Windows installers
+        uses: actions/upload-artifact@v4
+        with:
+          name: atlas-windows-${{ github.sha }}
+          path: dist/windows/*
+          if-no-files-found: error
+      - name: Publish Windows release assets on tag
+        if: startsWith(github.ref, 'refs/tags/v')
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" dist/windows/* --clobber
+          else
+            gh release create "$GITHUB_REF_NAME" dist/windows/* --generate-notes
+          fi

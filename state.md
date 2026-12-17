@@ -2,6 +2,7 @@
 
 **Обновлено:** 2026-12-17
 **Статус:** 11 интерактивных энциклопедий; Windows-версия принята и закрыта 2026-12-17 (акт `app/АКТ-ПРИЁМКИ-WINDOWS.md`): 11 томов, 5032 статьи (140 заполнено), 11 стендов, RU/EN-интерфейс, контент-пакет и установщики MSI/NSIS. Linux-этап (2026-12-17): GitHub Actions workflow выполнен успешно — собраны AppImage/deb/rpm, smoke-тест под Xvfb нашёл окно, SHA-256 проверены; артефакты — в `release/linux/` и Actions, отчёт — `app/ПРИЁМКА-LINUX.md`. Linux-приёмка не закрыта: нужна визуальная проверка на живом Linux владельцем. Android/iOS и мобильные CI-джобы не начаты
+**Процесс (2026-12-17):** GitHub-репозиторий `vsharmanov/Atlas` — основное хранилище (локальная работа + push); Windows собирается локально (`npm run desktop:build`) и в GitHub Actions (`.github/workflows/windows-release.yml`, MSI/NSIS, SHA-256, NSIS smoke); Linux — `.github/workflows/linux-release.yml`; автор и коммиттер всех коммитов — `vsharmanov <v.v.sharmanov@gmail.com>` (локальный git config, `GIT_*` в workflow, проверка `commit-author` в `.github/workflows/ci.yml`).
 **Чекпоинт:** `..\checkpoints\2026-12-16_1720`
 
 ---
