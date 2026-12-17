@@ -1,0 +1,9 @@
+{
+  "id": "run-transaction",
+  "kind": "transaction",
+  "title": "Проведи транзакцию",
+  "summary": "Шаги begin → update → commit / rollback с журналом операций. Видно, что происходит с данными при откате до фиксации.",
+  "defaultEffect": "",
+  "defaultSpeed": 1,
+  "effects": []
+}

@@ -278,6 +278,27 @@ p { margin: 0; }
 .settings-stats { font-size: 14px; }
 .settings-about { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13px; color: var(--muted); }
 :root[data-theme='light'] .modal-backdrop, :root[data-theme='light'] .reader-backdrop { background: rgba(23, 33, 43, .45); }
+.signature-stand .field { display: grid; gap: 6px; margin-bottom: 12px; font-size: 13px; }
+.signature-stand select { width: 100%; padding: 8px 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); }
+.signature-stand .check-list { display: grid; gap: 8px; margin-bottom: 12px; }
+.metric-big { display: block; font-family: var(--display); font-size: clamp(32px, 5vw, 64px); line-height: 1; margin: 8px 0 12px; color: var(--accent); }
+.meter { height: 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); overflow: hidden; margin: 10px 0; }
+.meter > span { display: block; height: 100%; background: var(--accent); }
+.metric-row { display: grid; grid-template-columns: 1fr 120px 44px; gap: 8px; align-items: center; margin: 10px 0; font-size: 12px; }
+.stand-code { margin: 12px 0; padding: 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); font-family: var(--font-mono); font-size: 13px; line-height: 1.5; overflow: auto; }
+.timeline-strip, .compat-factors { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.timeline-cell { padding: 5px 8px; border-radius: 8px; border: 1px solid var(--line); font-family: var(--font-mono); font-size: 12px; }
+.promise-compare { display: flex; min-height: 180px; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+.promise-side { display: flex; flex-direction: column; justify-content: center; gap: 6px; padding: 16px; background: color-mix(in srgb, var(--accent) 22%, var(--surface)); min-width: 0; }
+.promise-side.delivery { background: color-mix(in srgb, var(--accent2) 22%, var(--surface)); }
+.promise-side b { font-size: 28px; }
+.route-line { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; }
+.route-node { padding: 6px 10px; border-radius: 999px; border: 1px solid var(--line); font-size: 12px; }
+.route-node.done { border-color: var(--accent); color: var(--accent); }
+.route-node.current { background: var(--accent); color: var(--bg); }
+.tx-accounts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 10px 0; }
+.tx-accounts div { padding: 14px; border-radius: 14px; border: 1px solid var(--line); background: var(--surface); display: grid; gap: 6px; }
+.tx-accounts b { font-size: 30px; font-family: var(--font-mono); }
 html[data-text-scale="115"] { zoom: 1.15; }
 html[data-text-scale="130"] { zoom: 1.3; }
 

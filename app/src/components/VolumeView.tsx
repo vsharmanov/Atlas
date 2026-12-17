@@ -5,6 +5,7 @@ import { t } from '../i18n';
 import { themeStyle } from '../lib';
 import ArticleCard from './ArticleCard';
 import DemoStand from './DemoStand';
+import SignatureStand from './SignatureStand';
 import VirtualGrid from './VirtualGrid';
 
 export default function VolumeView(props: {
@@ -101,7 +102,9 @@ export default function VolumeView(props: {
               </div>
             }
           >
-            {(meta) => <DemoStand lang={props.lang} reduceMotion={props.reduceMotion} meta={meta()} />}
+            {(meta) => (meta().kind === 'demo'
+              ? <DemoStand lang={props.lang} reduceMotion={props.reduceMotion} meta={meta()} />
+              : <SignatureStand lang={props.lang} meta={meta()} />)}
           </Show>
         </section>
 

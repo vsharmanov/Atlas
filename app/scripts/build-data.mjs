@@ -144,6 +144,7 @@ function loadPilotMeta(volumeDir, cards) {
     }
     standMeta = {
       id: pilot.stand.id || 'stand',
+      kind: pilot.stand.kind || 'demo',
       title: pilot.stand.title,
       summary: pilot.stand.summary || '',
       defaultEffect: pilot.stand.defaultEffect,
@@ -153,6 +154,26 @@ function loadPilotMeta(volumeDir, cards) {
     };
   }
   return { chapters, routes, standMeta, version: pilot.version || 1, updated: pilot.updated || '' };
+}
+
+function loadStandMeta(volumeDir) {
+  const standPath = path.join(projectRoot, volumeDir, 'данные', 'стенд.json');
+  if (!fs.existsSync(standPath)) return null;
+  const stand = JSON.parse(fs.readFileSync(standPath, 'utf8'));
+  const effects = stand.effects || [];
+  if (stand.defaultEffect && !effects.some((e) => e.id === stand.defaultEffect)) {
+    throw new Error(`${volumeDir}: defaultEffect «${stand.defaultEffect}» отсутствует в стенд.json`);
+  }
+  return {
+    id: stand.id || 'stand',
+    kind: stand.kind || 'generic',
+    title: stand.title || '',
+    summary: stand.summary || '',
+    defaultEffect: stand.defaultEffect || '',
+    defaultSpeed: stand.defaultSpeed ?? 1,
+    effects: effects.map((e) => ({ id: e.id, title: e.title, description: e.description || '' })),
+    conceptEffects: stand.conceptEffects || []
+  };
 }
 
 const hexToRgb = (hex) => {
@@ -255,6 +276,7 @@ const volumes = rawVolumes.map((v) => {
     };
   });
   const pilot = loadPilotMeta(v.dir, cards);
+  const standMeta = pilot?.standMeta || loadStandMeta(v.dir);
   const chapters = pilot ? pilot.chapters : fallbackChapters(v.chapters, cards);
   const routes = pilot ? pilot.routes : parseRoutes(v.dir, cards).map((r) => ({ ...r, summary: '' }));
   return {
@@ -270,7 +292,7 @@ const volumes = rawVolumes.map((v) => {
     filled: v.filled,
     chapters,
     routes,
-    ...(pilot?.standMeta ? { standMeta: pilot.standMeta } : {}),
+    ...(standMeta ? { standMeta } : {}),
     ...(pilot ? { pilotMetaVersion: pilot.version, pilotMetaUpdated: pilot.updated } : {}),
     artifactHint: artifactHints[v.num] || '',
     theme: baseTheme,

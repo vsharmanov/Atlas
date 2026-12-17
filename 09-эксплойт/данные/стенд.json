@@ -1,0 +1,15 @@
+{
+  "id": "attack-surface",
+  "kind": "attack",
+  "title": "Поверхность атаки",
+  "summary": "Схема сервисов с переключателями: чем больше открыто, тем шире периметр и позже обнаружение. Только идея защиты, без инструкций взлома.",
+  "defaultEffect": "web",
+  "defaultSpeed": 1,
+  "effects": [
+    { "id": "web", "title": "Веб-сервер", "description": "Публичный HTTP-сервис." },
+    { "id": "ssh", "title": "SSH", "description": "Удалённое администрирование." },
+    { "id": "db", "title": "База данных", "description": "Хранилище с данными." },
+    { "id": "mail", "title": "Почта", "description": "Почтовый сервис." },
+    { "id": "vpn", "title": "VPN", "description": "Удалённый доступ в сеть." }
+  ]
+}

@@ -77,6 +77,7 @@ export interface StandEffect {
 
 export interface StandMeta {
   id: string;
+  kind?: string;
   title: string;
   summary: string;
   defaultEffect: string;

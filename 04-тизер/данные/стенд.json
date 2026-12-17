@@ -1,0 +1,13 @@
+{
+  "id": "promise-vs-delivery",
+  "kind": "promise",
+  "title": "Обещание против доставки",
+  "summary": "Сравните две доли — что показывали и что вышло. Без оценок «провал/успех»: только доли и стадия сравнения.",
+  "defaultEffect": "trailer",
+  "defaultSpeed": 1,
+  "effects": [
+    { "id": "trailer", "title": "Трейлер", "description": "Рекламный ролик и обещание." },
+    { "id": "gameplay", "title": "Геймплей", "description": "Показанный игровой процесс." },
+    { "id": "release", "title": "Релиз", "description": "Итоговая сборка." }
+  ]
+}
