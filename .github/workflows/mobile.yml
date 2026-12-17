@@ -107,6 +107,18 @@ jobs:
           name: atlas-android-${{ github.sha }}
           path: dist/android/*
           if-no-files-found: error
+      - name: Enable KVM acceleration
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+          ls -l /dev/kvm
+      - name: Free disk space for Android emulator
+        run: |
+          df -h
+          sudo rm -rf /usr/local/lib/android/sdk/ndk /usr/share/dotnet /opt/hostedtoolcache/CodeQL /home/runner/.gradle /usr/local/lib/android/sdk/platforms /usr/local/lib/android/sdk/build-tools
+          rm -rf app/src-tauri/target app/src-tauri/gen/android/app/build
+          df -h
       - name: Smoke-test APK on Android emulator
         uses: reactivecircus/android-emulator-runner@v2.38.0
         with:
@@ -114,6 +126,7 @@ jobs:
           target: google_apis
           arch: x86_64
           profile: pixel_6
+          disk-size: 2048M
           emulator-boot-timeout: 900
           disable-animations: true
           emulator-options: -no-window -gpu swiftshader_indirect -no-boot-anim -no-snapshot -camera-back none -camera-front none
