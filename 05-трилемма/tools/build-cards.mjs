@@ -115,7 +115,7 @@ function parseCards(md) {
       aliases: [title, stripParens(title), ...title.split("/").map((s) => s.trim())].filter(Boolean),
       what: field("Что это"),
       who: field("Когда и кто"),
-      hook: field("Фишка"),
+      hook: field("Интересный факт"),
       why: field("Почему это интересно"),
       links: field("Связано с") ? field("Связано с").split(/[,;]/).map((s) => s.trim()).filter(Boolean) : [],
       sources,
