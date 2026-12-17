@@ -1,0 +1,604 @@
+{
+  "version": 1,
+  "updated": "2026-12-17",
+  "chapters": [
+    {
+      "id": "chapter-1",
+      "title": "До баз данных",
+      "summary": "Иерархические и сетевые СУБД.",
+      "keyArticles": [
+        "db-ims",
+        "db-relyacionnaya"
+      ],
+      "filters": [
+        {
+          "category": "СУБД",
+          "groups": [
+            "Иерархические и сетевые"
+          ]
+        },
+        {
+          "category": "Модели данных"
+        },
+        {
+          "category": "Механизмы",
+          "groups": [
+            "Хранение"
+          ]
+        }
+      ],
+      "articleIds": [
+        "db-ims",
+        "db-ids",
+        "db-idms",
+        "db-total",
+        "db-codasyl-dbms",
+        "db-adabas",
+        "db-system-2000",
+        "db-rdm",
+        "db-image",
+        "db-datacom-db",
+        "db-supra",
+        "db-mdbs",
+        "db-ierarhicheskaya",
+        "db-setevaya-codasyl",
+        "db-relyacionnaya",
+        "db-domeny-i-atributy",
+        "db-normalizaciya-1nf",
+        "db-2nf",
+        "db-3nf",
+        "db-bcnf",
+        "db-denormalizaciya",
+        "db-obektnaya",
+        "db-obektno-relyacionnaya",
+        "db-dokumentnaya",
+        "db-klyuch-znachenie",
+        "db-kolonochnaya",
+        "db-grafovaya",
+        "db-vremennaya-temporal",
+        "db-potokovaya",
+        "db-vektornaya",
+        "db-multimodelnaya",
+        "db-key-value-s-ttl",
+        "db-wide-column",
+        "db-triplety-rdf",
+        "db-property-graph",
+        "db-star-schema",
+        "db-snowflake-schema",
+        "db-data-vault",
+        "db-oltp",
+        "db-olap",
+        "db-htap",
+        "db-lakehouse",
+        "db-data-mesh",
+        "db-crdt",
+        "db-event-sourcing",
+        "db-cqrs",
+        "db-mvcc-model",
+        "db-append-only",
+        "db-column-family",
+        "db-sharding",
+        "db-replikaciya-master-slave",
+        "db-multimaster",
+        "db-stranica",
+        "db-b-tree",
+        "db-b-tree-2",
+        "db-lsm-tree",
+        "db-heap",
+        "db-clustered-index",
+        "db-covering-index",
+        "db-bitmap-index",
+        "db-hash-index",
+        "db-gist",
+        "db-gin",
+        "db-bloom-filter",
+        "db-column-store",
+        "db-dictionary-encoding",
+        "db-kompressiya"
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "title": "Реляционная модель",
+      "summary": "System R, Oracle и реляционная революция.",
+      "keyArticles": [
+        "db-system-r",
+        "db-oracle-v2",
+        "db-postgresql",
+        "db-mysql"
+      ],
+      "filters": [
+        {
+          "category": "СУБД",
+          "groups": [
+            "Реляционные"
+          ]
+        },
+        {
+          "category": "СУБД",
+          "groups": [
+            "Аналитические"
+          ]
+        }
+      ],
+      "articleIds": [
+        "db-system-r",
+        "db-ingres",
+        "db-oracle-v2",
+        "db-oracle-7",
+        "db-db2",
+        "db-sql-ds",
+        "db-informix",
+        "db-sybase-ase",
+        "db-microsoft-sql-server",
+        "db-postgresql",
+        "db-mysql",
+        "db-mariadb",
+        "db-firebird",
+        "db-interbase",
+        "db-sqlite",
+        "db-h2",
+        "db-hsqldb",
+        "db-derby",
+        "db-teradata",
+        "db-netezza",
+        "db-greenplum",
+        "db-vertica",
+        "db-redshift",
+        "db-snowflake",
+        "db-bigquery",
+        "db-clickhouse",
+        "db-druid",
+        "db-pinot",
+        "db-duckdb",
+        "db-monetdb",
+        "db-sap-hana",
+        "db-exasol",
+        "db-kylin",
+        "db-presto",
+        "db-trino",
+        "db-impala",
+        "db-spark-sql",
+        "db-databricks",
+        "db-amazon-athena",
+        "db-elasticsearch-kak-poisk"
+      ]
+    },
+    {
+      "id": "chapter-3",
+      "title": "Транзакции",
+      "summary": "ACID и журнал операций.",
+      "keyArticles": [],
+      "filters": [
+        {
+          "category": "Механизмы",
+          "groups": [
+            "Транзакции"
+          ]
+        }
+      ],
+      "articleIds": [
+        "db-acid",
+        "db-begin-commit",
+        "db-rollback",
+        "db-savepoint",
+        "db-izolyaciya-read-uncommitted",
+        "db-read-committed",
+        "db-repeatable-read",
+        "db-serializable",
+        "db-mvcc",
+        "db-blokirovka-stroki",
+        "db-blokirovka-tablicy",
+        "db-deadlock-detection",
+        "db-dvuhfaznaya-fiksaciya",
+        "db-trehfaznaya-fiksaciya",
+        "db-sagas",
+        "db-kompensiruyuschaya-tranzakciya",
+        "db-optimistic-concurrency",
+        "db-pessimistic-concurrency",
+        "db-write-ahead-log",
+        "db-checkpoint"
+      ]
+    },
+    {
+      "id": "chapter-4",
+      "title": "SQL и оптимизация",
+      "summary": "Языки запросов, стандарты и планы.",
+      "keyArticles": [
+        "db-sql-92"
+      ],
+      "filters": [
+        {
+          "category": "Языки запросов"
+        },
+        {
+          "category": "Механизмы",
+          "groups": [
+            "Запросы"
+          ]
+        },
+        {
+          "category": "Стандарты"
+        }
+      ],
+      "articleIds": [
+        "db-planirovschik",
+        "db-cost-based-optimizer",
+        "db-rule-based-optimizer",
+        "db-statistika",
+        "db-cardinality-estimation",
+        "db-join-nested-loop-hash-merge",
+        "db-pushdown",
+        "db-materialized-view",
+        "db-kesh-planov",
+        "db-prepared-statement",
+        "db-cursor",
+        "db-window-function",
+        "db-cte",
+        "db-trigger",
+        "db-hranimaya-procedura",
+        "db-sql",
+        "db-sequel",
+        "db-quel",
+        "db-isbl",
+        "db-relyacionnaya-algebra",
+        "db-relyacionnoe-ischislenie",
+        "db-ddl",
+        "db-dml",
+        "db-dcl",
+        "db-tcl",
+        "db-hranimye-procedury-pl-sql",
+        "db-t-sql",
+        "db-pl-pgsql",
+        "db-psql",
+        "db-sql-psm",
+        "db-okonnye-funkcii",
+        "db-cte-2",
+        "db-merge",
+        "db-upsert",
+        "db-returning",
+        "db-explain",
+        "db-explain-analyze",
+        "db-cypher",
+        "db-gremlin",
+        "db-sparql",
+        "db-graphql",
+        "db-datalog",
+        "db-mdx",
+        "db-dax",
+        "db-kql",
+        "db-flux",
+        "db-promql",
+        "db-jsonpath",
+        "db-jmespath",
+        "db-xpath",
+        "db-xquery",
+        "db-linq",
+        "db-mongo-query-language",
+        "db-aql",
+        "db-partiql",
+        "db-sql-86",
+        "db-sql-89",
+        "db-sql-92",
+        "db-sql-1999",
+        "db-sql-2003",
+        "db-sql-2008",
+        "db-sql-2011",
+        "db-sql-2016",
+        "db-sql-2023",
+        "db-odbc",
+        "db-jdbc",
+        "db-ole-db",
+        "db-ado-net",
+        "db-xa",
+        "db-jta",
+        "db-tpc-a",
+        "db-tpc-b",
+        "db-tpc-c",
+        "db-tpc-h",
+        "db-tpc-ds",
+        "db-ycsb",
+        "db-jepsen",
+        "db-acid-deklaraciya",
+        "db-cap-teorema",
+        "db-pacelc",
+        "db-base",
+        "db-crdt-specifikaciya",
+        "db-json",
+        "db-bson",
+        "db-xml",
+        "db-avro",
+        "db-parquet",
+        "db-orc",
+        "db-protobuf",
+        "db-arrow",
+        "db-iceberg",
+        "db-delta-lake",
+        "db-hudi",
+        "db-rdf",
+        "db-owl"
+      ]
+    },
+    {
+      "id": "chapter-5",
+      "title": "NoSQL",
+      "summary": "BigTable, Dynamo и специализированные СУБД.",
+      "keyArticles": [
+        "db-bigtable",
+        "db-dynamo",
+        "db-spanner"
+      ],
+      "filters": [
+        {
+          "category": "СУБД",
+          "groups": [
+            "NoSQL и распределённые"
+          ]
+        },
+        {
+          "category": "СУБД",
+          "groups": [
+            "Векторные и специализированные"
+          ]
+        }
+      ],
+      "articleIds": [
+        "db-bigtable",
+        "db-dynamo",
+        "db-cassandra",
+        "db-hbase",
+        "db-mongodb",
+        "db-couchdb",
+        "db-couchbase",
+        "db-riak",
+        "db-redis",
+        "db-memcached",
+        "db-neo4j",
+        "db-orientdb",
+        "db-arangodb",
+        "db-redis-cluster",
+        "db-faunadb",
+        "db-cockroachdb",
+        "db-tidb",
+        "db-yugabytedb",
+        "db-spanner",
+        "db-foundationdb",
+        "db-pinecone",
+        "db-milvus",
+        "db-weaviate",
+        "db-qdrant",
+        "db-chroma",
+        "db-pgvector",
+        "db-faiss-biblioteka",
+        "db-vespa",
+        "db-solr",
+        "db-sphinx",
+        "db-lucene",
+        "db-opensearch",
+        "db-influxdb",
+        "db-timescaledb",
+        "db-prometheus-tsdb",
+        "db-graphql-dvizhki",
+        "db-dgraph",
+        "db-janusgraph"
+      ]
+    },
+    {
+      "id": "chapter-6",
+      "title": "Распределённые системы",
+      "summary": "Репликация, шардирование и инциденты.",
+      "keyArticles": [],
+      "filters": [
+        {
+          "category": "Механизмы",
+          "groups": [
+            "Распределение"
+          ]
+        },
+        {
+          "category": "Инциденты"
+        }
+      ],
+      "articleIds": [
+        "db-replikaciya",
+        "db-kvorum",
+        "db-leader-election",
+        "db-split-brain",
+        "db-anti-entropy",
+        "db-hinted-handoff",
+        "db-consistent-hashing",
+        "db-virtual-nodes",
+        "db-rebalancing",
+        "db-hot-partition",
+        "db-multi-region",
+        "db-read-replica",
+        "db-failover",
+        "db-fencing-token",
+        "db-clock-skew",
+        "db-poterya-tranzakciy-v-banke-1980-e",
+        "db-sboy-birzhi-iz-za-blokirovki",
+        "db-oracle-incidenty-1990-h",
+        "db-mysql-tihaya-poterya-dannyh",
+        "db-dedlok-v-prode",
+        "db-split-brain-v-klastere",
+        "db-otkat-aws-s3-2017",
+        "db-sboy-gitlab-2017",
+        "db-poterya-dannyh-v-mongodb",
+        "db-cassandra-rassinhron",
+        "db-dynamodb-incident-2015",
+        "db-azure-sql-sboy",
+        "db-spanner-statya",
+        "db-amazon-prime-day",
+        "db-peregruzka-connection-pool",
+        "db-slishkom-mnogo-soedineniy",
+        "db-goryachaya-stroka-v-schetchike",
+        "db-oshibka-planirovschika",
+        "db-regressiya-postgres-9-0",
+        "db-neudachnyy-vacuum",
+        "db-bloat-i-degradaciya",
+        "db-poterya-bekapa",
+        "db-shifrovanie-i-poterya-klyucha",
+        "db-ransomware-na-bekapah",
+        "db-migraciya-bez-dauntayma",
+        "db-dvoynaya-zapis",
+        "db-fantomnoe-chtenie-v-prode",
+        "db-serializacionnye-oshibki",
+        "db-otkat-shemy",
+        "db-migraciya-teradata",
+        "db-pereezd-v-oblako",
+        "db-otkaz-ot-oracle",
+        "db-licenzionnyy-audit",
+        "db-my-poteryali-3-dnya-dannyh",
+        "db-failover-kotoryy-ne-srabotal",
+        "db-kvorum-bez-bolshinstva",
+        "db-chasy-razehalis",
+        "db-replika-otstala-na-chas",
+        "db-goryachiy-shard",
+        "db-vechnyy-lok"
+      ]
+    },
+    {
+      "id": "chapter-7",
+      "title": "Время и согласованность",
+      "summary": "Порядок событий и компромиссы.",
+      "keyArticles": [],
+      "filters": [
+        {
+          "category": "Механизмы",
+          "groups": [
+            "Прочее"
+          ]
+        }
+      ],
+      "articleIds": [
+        "db-vacuum",
+        "db-autovacuum",
+        "db-bloat",
+        "db-sharding-key",
+        "db-partition-pruning",
+        "db-backup",
+        "db-point-in-time-recovery",
+        "db-replikacionnyy-lag",
+        "db-read-your-writes",
+        "db-monotonic-reads",
+        "db-causal-consistency",
+        "db-eventual-consistency",
+        "db-strong-consistency",
+        "db-linearizability",
+        "db-serializability"
+      ]
+    },
+    {
+      "id": "chapter-8",
+      "title": "Облачные БД",
+      "summary": "Люди, команды и облачная эксплуатация.",
+      "keyArticles": [],
+      "filters": [
+        {
+          "category": "Люди"
+        }
+      ],
+      "articleIds": [
+        "db-edgar-kodd",
+        "db-don-chemberlin",
+        "db-rey-boys",
+        "db-patrisiya-selindzher",
+        "db-dzhim-grey",
+        "db-maykl-stounbreyker",
+        "db-yudzhin-vong",
+        "db-lourens-rou",
+        "db-dzheffri-ulman",
+        "db-dzhennifer-uaydom",
+        "db-ramesh-agraval",
+        "db-devid-devitt",
+        "db-maykl-keri",
+        "db-gektor-garsia-molina",
+        "db-dzheff-din",
+        "db-sanzhay-gemavat",
+        "db-avi-ben-dor",
+        "db-lesli-lemport",
+        "db-barbara-liskov",
+        "db-moris-herlihi",
+        "db-nensi-linch",
+        "db-erik-bryuer",
+        "db-deniel-abadi",
+        "db-dzhim-lin",
+        "db-dzheff-hammerbaher",
+        "db-bryus-lindsi",
+        "db-maykl-ris",
+        "db-margerit-dyubua",
+        "db-endi-pavlo",
+        "db-martin-kleppman",
+        "db-ben-dadzh",
+        "db-dzho-hellershteyn",
+        "db-piter-beylis",
+        "db-petr-novikov",
+        "db-aleksandr-sherb",
+        "db-dmitriy-kovalskiy",
+        "db-egor-rogov",
+        "db-kevin-rayan",
+        "db-von-pratt",
+        "db-devid-patterson",
+        "db-karlo-strucci",
+        "db-den-suyyu",
+        "db-apurva-minale",
+        "db-manuel-kichuber",
+        "db-fernando-peres",
+        "db-kris-olson",
+        "db-maykl-melnik",
+        "db-dzhim-stark",
+        "db-endi-palmer"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "bank-ne-teryaet",
+      "title": "Как банк не теряет деньги между счетами",
+      "summary": "Транзакции и журнал.",
+      "steps": [
+        "db-system-r",
+        "db-oracle-v2",
+        "db-sql-92",
+        "db-postgresql",
+        "db-ims"
+      ]
+    },
+    {
+      "id": "cap-dva-iz-treh",
+      "title": "Почему CAP — не про выбор из трёх, а про выбор из двух",
+      "summary": "Согласованность и распределённость.",
+      "steps": [
+        "db-bigtable",
+        "db-dynamo",
+        "db-spanner",
+        "db-postgresql",
+        "db-mysql"
+      ]
+    },
+    {
+      "id": "sql-za-15-minut",
+      "title": "SQL за 15 минут для тех, кто не писал запросов",
+      "summary": "Модель, язык и примеры.",
+      "steps": [
+        "db-relyacionnaya",
+        "db-sql-92",
+        "db-system-r",
+        "db-oracle-v2",
+        "db-postgresql"
+      ]
+    },
+    {
+      "id": "kuda-dvizhutsya-bd",
+      "title": "Куда движутся базы данных: облако и распределённость",
+      "summary": "NoSQL, Spanner и облако.",
+      "steps": [
+        "db-spanner",
+        "db-bigtable",
+        "db-dynamo",
+        "db-mysql",
+        "db-postgresql"
+      ]
+    }
+  ]
+}

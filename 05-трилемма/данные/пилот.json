@@ -1,0 +1,791 @@
+{
+  "version": 1,
+  "updated": "2026-12-17",
+  "chapters": [
+    {
+      "id": "chapter-1",
+      "title": "До консолей",
+      "summary": "От Magnavox Odyssey и Atari 2600 к рынку.",
+      "keyArticles": [
+        "cn-magnavox-odyssey",
+        "cn-atari-2600",
+        "cn-nintendo"
+      ],
+      "filters": [
+        {
+          "category": "Консоли",
+          "groups": [
+            "Поколение 1"
+          ]
+        },
+        {
+          "category": "Консоли",
+          "groups": [
+            "Поколение 2"
+          ]
+        },
+        {
+          "category": "Компании и люди",
+          "groups": [
+            ""
+          ]
+        }
+      ],
+      "articleIds": [
+        "cn-magnavox-odyssey",
+        "cn-odyssey-100",
+        "cn-odyssey-200",
+        "cn-coleco-telstar",
+        "cn-color-tv-game-nintendo",
+        "cn-atari-2600",
+        "cn-intellivision",
+        "cn-colecovision",
+        "cn-atari-5200",
+        "cn-vectrex",
+        "cn-fairchild-channel-f",
+        "cn-bally-astrocade",
+        "cn-magnavox-odyssey-2",
+        "cn-emerson-arcadia-2001",
+        "cn-atari-xegs",
+        "cn-nintendo",
+        "cn-sony-interactive-entertainment",
+        "cn-microsoft-gaming",
+        "cn-sega",
+        "cn-atari",
+        "cn-mattel",
+        "cn-coleco",
+        "cn-magnavox",
+        "cn-nec",
+        "cn-snk",
+        "cn-hudson-soft",
+        "cn-bandai",
+        "cn-namco",
+        "cn-konami",
+        "cn-capcom",
+        "cn-square",
+        "cn-enix",
+        "cn-electronic-arts",
+        "cn-activision",
+        "cn-ubisoft",
+        "cn-take-two",
+        "cn-valve",
+        "cn-epic-games",
+        "cn-krafton",
+        "cn-mihoyo",
+        "cn-google",
+        "cn-amazon",
+        "cn-ouya-inc",
+        "cn-analogue",
+        "cn-hyperkin"
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "title": "Восьмибитная эра",
+      "summary": "NES/Famicom и первые систем-селлеры.",
+      "keyArticles": [
+        "cn-nes-famicom"
+      ],
+      "filters": [
+        {
+          "category": "Консоли",
+          "groups": [
+            "Поколение 3"
+          ]
+        },
+        {
+          "category": "Чипы",
+          "groups": [
+            "8-бит"
+          ]
+        },
+        {
+          "category": "Эксклюзивы и систем-селлеры",
+          "groups": [
+            "Поколения 1–3"
+          ]
+        },
+        {
+          "category": "Провалы"
+        }
+      ],
+      "articleIds": [
+        "cn-nes-famicom",
+        "cn-sega-master-system",
+        "cn-atari-7800",
+        "cn-sg-1000",
+        "cn-famicom-disk-system",
+        "cn-pc-engine",
+        "cn-sharp-twin-famicom",
+        "cn-casio-pv-1000",
+        "cn-sega-mark-iii",
+        "cn-atari-xe",
+        "cn-mos-6507",
+        "cn-mos-6502",
+        "cn-mos-6510",
+        "cn-ricoh-2a03",
+        "cn-ricoh-5a22",
+        "cn-wdc-65816",
+        "cn-zilog-z80",
+        "cn-zilog-z80a",
+        "cn-sharp-lr35902",
+        "cn-gi-cp1610",
+        "cn-motorola-6809",
+        "cn-hudson-huc6280",
+        "cn-ricoh-2c02-ppu",
+        "cn-tia",
+        "cn-pokey",
+        "cn-antic",
+        "cn-gtia",
+        "cn-maria",
+        "cn-pong-home",
+        "cn-combat",
+        "cn-space-invaders-2600",
+        "cn-pac-man-2600",
+        "cn-pitfall",
+        "cn-river-raid",
+        "cn-adventure",
+        "cn-super-mario-bros",
+        "cn-duck-hunt",
+        "cn-excitebike",
+        "cn-the-legend-of-zelda",
+        "cn-metroid",
+        "cn-kid-icarus",
+        "cn-mega-man-2",
+        "cn-castlevania",
+        "cn-contra",
+        "cn-final-fantasy",
+        "cn-dragon-quest",
+        "cn-phantasy-star",
+        "cn-alex-kidd",
+        "cn-virtual-boy-2",
+        "cn-atari-jaguar-2",
+        "cn-atari-5200-2",
+        "cn-3do-2",
+        "cn-sega-32x-2",
+        "cn-sega-cd-2",
+        "cn-dreamcast-2",
+        "cn-wii-u-2",
+        "cn-ps-vita-2",
+        "cn-ouya-2",
+        "cn-stadia",
+        "cn-phantom",
+        "cn-nuon-2",
+        "cn-gizmondo",
+        "cn-n-gage-2",
+        "cn-hyperscan-2",
+        "cn-zeebo-2",
+        "cn-game-com-2",
+        "cn-casio-loopy-2",
+        "cn-playdia",
+        "cn-pippin",
+        "cn-cd-i-2",
+        "cn-amiga-cd32-2",
+        "cn-laseractive-2",
+        "cn-fm-towns-marty-2",
+        "cn-onlive",
+        "cn-gamestick-2",
+        "cn-steam-machine-2015-2",
+        "cn-concord-kak-platformennyy-urok",
+        "cn-xbox-one-start-s-kinect"
+      ]
+    },
+    {
+      "id": "chapter-3",
+      "title": "Шестнадцать бит",
+      "summary": "Super NES, Mega Drive и 16-битные чипы.",
+      "keyArticles": [],
+      "filters": [
+        {
+          "category": "Консоли",
+          "groups": [
+            "Поколение 4"
+          ]
+        },
+        {
+          "category": "Чипы",
+          "groups": [
+            "16/32-бит"
+          ]
+        },
+        {
+          "category": "Эксклюзивы и систем-селлеры",
+          "groups": [
+            "Поколение 4"
+          ]
+        }
+      ],
+      "articleIds": [
+        "cn-sega-genesis-mega-drive",
+        "cn-snes-super-famicom",
+        "cn-neo-geo-aes",
+        "cn-turbografx-16",
+        "cn-sega-cd",
+        "cn-sega-32x",
+        "cn-neo-geo-cd",
+        "cn-pc-engine-cd",
+        "cn-genesis-nomad",
+        "cn-laseractive",
+        "cn-cd-i",
+        "cn-super-grafx",
+        "cn-motorola-68000",
+        "cn-68010",
+        "cn-68020",
+        "cn-680ec20",
+        "cn-nec-v810",
+        "cn-hitachi-sh-1",
+        "cn-sh-2",
+        "cn-sh-4",
+        "cn-mips-r3000a",
+        "cn-r4000",
+        "cn-r4300i",
+        "cn-nec-vr4300",
+        "cn-arm60",
+        "cn-arm710",
+        "cn-superh-sh7604",
+        "cn-3do-custom-arm60",
+        "cn-jaguar-tom",
+        "cn-jaguar-jerry",
+        "cn-atari-panther-ne-vyshla",
+        "cn-sonic-the-hedgehog",
+        "cn-sonic-2",
+        "cn-streets-of-rage-2",
+        "cn-golden-axe",
+        "cn-super-mario-world",
+        "cn-super-mario-kart",
+        "cn-f-zero",
+        "cn-star-fox",
+        "cn-donkey-kong-country",
+        "cn-chrono-trigger",
+        "cn-secret-of-mana",
+        "cn-super-metroid",
+        "cn-zelda-a-link-to-the-past",
+        "cn-street-fighter-ii-snes",
+        "cn-mortal-kombat-snes-genesis",
+        "cn-nba-jam",
+        "cn-madden-nfl",
+        "cn-nhl-94",
+        "cn-samurai-shodown-neo-geo",
+        "cn-metal-slug"
+      ]
+    },
+    {
+      "id": "chapter-4",
+      "title": "Тридцать два и шестьдесят четыре",
+      "summary": "PlayStation, Nintendo 64 и 3D.",
+      "keyArticles": [
+        "cn-playstation"
+      ],
+      "filters": [
+        {
+          "category": "Консоли",
+          "groups": [
+            "Поколение 5"
+          ]
+        },
+        {
+          "category": "Эксклюзивы и систем-селлеры",
+          "groups": [
+            "Поколение 5"
+          ]
+        }
+      ],
+      "articleIds": [
+        "cn-sega-saturn",
+        "cn-playstation",
+        "cn-nintendo-64",
+        "cn-3do",
+        "cn-atari-jaguar",
+        "cn-amiga-cd32",
+        "cn-virtual-boy",
+        "cn-pc-fx",
+        "cn-jaguar-cd",
+        "cn-fm-towns-marty",
+        "cn-casio-loopy",
+        "cn-bandai-pippin",
+        "cn-super-mario-64",
+        "cn-mario-kart-64",
+        "cn-goldeneye-007",
+        "cn-zelda-ocarina-of-time",
+        "cn-perfect-dark",
+        "cn-final-fantasy-vii",
+        "cn-metal-gear-solid",
+        "cn-gran-turismo",
+        "cn-crash-bandicoot",
+        "cn-spyro",
+        "cn-tekken-3",
+        "cn-ridge-racer",
+        "cn-wipeout",
+        "cn-virtua-fighter-2",
+        "cn-nights-into-dreams",
+        "cn-panzer-dragoon",
+        "cn-mario-party",
+        "cn-pok-mon-stadium",
+        "cn-banjo-kazooie"
+      ]
+    },
+    {
+      "id": "chapter-5",
+      "title": "DVD и онлайн",
+      "summary": "PlayStation 2, Xbox и сетевая эпоха.",
+      "keyArticles": [
+        "cn-playstation-2"
+      ],
+      "filters": [
+        {
+          "category": "Консоли",
+          "groups": [
+            "Поколение 6"
+          ]
+        },
+        {
+          "category": "Чипы",
+          "groups": [
+            "Поколения 6–7"
+          ]
+        },
+        {
+          "category": "Эксклюзивы и систем-селлеры",
+          "groups": [
+            "Поколение 6"
+          ]
+        }
+      ],
+      "articleIds": [
+        "cn-dreamcast",
+        "cn-playstation-2",
+        "cn-gamecube",
+        "cn-xbox",
+        "cn-nuon",
+        "cn-xavix",
+        "cn-v-smile",
+        "cn-leapster",
+        "cn-tapwave-zodiac",
+        "cn-n-gage",
+        "cn-game-wave",
+        "cn-zodiac-2",
+        "cn-emotion-engine",
+        "cn-graphics-synthesizer",
+        "cn-gekko",
+        "cn-flipper",
+        "cn-pentium-iii-coppermine",
+        "cn-nv2a",
+        "cn-xenon",
+        "cn-xenos",
+        "cn-cell-ppe-spe",
+        "cn-rsx",
+        "cn-broadway",
+        "cn-hollywood",
+        "cn-espresso",
+        "cn-latte",
+        "cn-amd-jaguar-8-yader",
+        "cn-amd-gcn-ps4",
+        "cn-amd-durango",
+        "cn-arm-cortex-a57-switch",
+        "cn-tegra-x1",
+        "cn-tegra-x1-2",
+        "cn-halo",
+        "cn-halo-2",
+        "cn-grand-theft-auto-iii-taymingovyy",
+        "cn-gran-turismo-3",
+        "cn-metal-gear-solid-2",
+        "cn-final-fantasy-x",
+        "cn-kingdom-hearts",
+        "cn-devil-may-cry",
+        "cn-resident-evil-4-gamecube",
+        "cn-metroid-prime",
+        "cn-zelda-wind-waker",
+        "cn-super-smash-bros-melee",
+        "cn-pikmin",
+        "cn-animal-crossing",
+        "cn-shenmue",
+        "cn-sonic-adventure",
+        "cn-jet-set-radio",
+        "cn-phantasy-star-online",
+        "cn-dead-or-alive-3",
+        "cn-project-gotham-racing"
+      ]
+    },
+    {
+      "id": "chapter-6",
+      "title": "HD, движение и жесты",
+      "summary": "Xbox 360, PlayStation 3 и Wii.",
+      "keyArticles": [
+        "cn-xbox-360",
+        "cn-playstation-3",
+        "cn-wii"
+      ],
+      "filters": [
+        {
+          "category": "Консоли",
+          "groups": [
+            "Поколение 7"
+          ]
+        },
+        {
+          "category": "Эксклюзивы и систем-селлеры",
+          "groups": [
+            "Поколение 7"
+          ]
+        },
+        {
+          "category": "Аксессуары",
+          "groups": [
+            "Управление"
+          ]
+        }
+      ],
+      "articleIds": [
+        "cn-xbox-360",
+        "cn-playstation-3",
+        "cn-wii",
+        "cn-zeebo",
+        "cn-hyperscan",
+        "cn-evo-smart-console",
+        "cn-phantom-tak-i-ne-vyshla",
+        "cn-onlive-microconsole",
+        "cn-svetovoy-pistolet",
+        "cn-zapper",
+        "cn-super-scope",
+        "cn-menacer",
+        "cn-dzhoystik-atari",
+        "cn-geympad-nes",
+        "cn-geympad-snes",
+        "cn-geympad-n64",
+        "cn-dualshock",
+        "cn-dualsense",
+        "cn-wii-remote",
+        "cn-nunchuk",
+        "cn-classic-controller",
+        "cn-gamepad-wii-u",
+        "cn-kinect",
+        "cn-playstation-move",
+        "cn-playstation-vr",
+        "cn-vr2",
+        "cn-rul",
+        "cn-arkadnyy-stik",
+        "cn-halo-3",
+        "cn-gears-of-war",
+        "cn-forza-motorsport",
+        "cn-fable-ii",
+        "cn-uncharted",
+        "cn-uncharted-2",
+        "cn-the-last-of-us",
+        "cn-god-of-war-iii",
+        "cn-killzone-2",
+        "cn-littlebigplanet",
+        "cn-infamous",
+        "cn-gran-turismo-5",
+        "cn-wii-sports",
+        "cn-wii-fit",
+        "cn-mario-galaxy",
+        "cn-zelda-twilight-princess",
+        "cn-super-smash-bros-brawl",
+        "cn-metroid-prime-3",
+        "cn-xenoblade-chronicles",
+        "cn-monster-hunter-tri"
+      ]
+    },
+    {
+      "id": "chapter-7",
+      "title": "Гибриды и мобильные",
+      "summary": "Game Boy, Switch и поколения 8–9.",
+      "keyArticles": [
+        "cn-game-boy"
+      ],
+      "filters": [
+        {
+          "category": "Консоли",
+          "groups": [
+            "Портативные"
+          ]
+        },
+        {
+          "category": "Консоли",
+          "groups": [
+            "Поколение 8"
+          ]
+        },
+        {
+          "category": "Консоли",
+          "groups": [
+            "Поколение 9"
+          ]
+        },
+        {
+          "category": "Чипы",
+          "groups": [
+            "Поколения 8–9"
+          ]
+        },
+        {
+          "category": "Эксклюзивы и систем-селлеры",
+          "groups": [
+            "Поколения 8–9"
+          ]
+        }
+      ],
+      "articleIds": [
+        "cn-wii-u",
+        "cn-playstation-4",
+        "cn-xbox-one",
+        "cn-switch",
+        "cn-ouya",
+        "cn-shield-android-tv",
+        "cn-gamestick",
+        "cn-mad-catz-mojo",
+        "cn-steam-machine-2015",
+        "cn-shield-portable",
+        "cn-playstation-5",
+        "cn-xbox-series-x",
+        "cn-xbox-series-s",
+        "cn-switch-2",
+        "cn-steam-deck",
+        "cn-ps5-pro",
+        "cn-rog-ally",
+        "cn-legion-go",
+        "cn-steam-machine-2026",
+        "cn-analogue-pocket",
+        "cn-game-boy",
+        "cn-game-boy-pocket",
+        "cn-game-boy-color",
+        "cn-game-boy-advance",
+        "cn-gba-sp",
+        "cn-nintendo-ds",
+        "cn-ds-lite",
+        "cn-dsi",
+        "cn-3ds",
+        "cn-new-3ds",
+        "cn-psp",
+        "cn-psp-go",
+        "cn-ps-vita",
+        "cn-game-gear",
+        "cn-atari-lynx",
+        "cn-turboexpress",
+        "cn-neo-geo-pocket",
+        "cn-wonderswan",
+        "cn-game-com",
+        "cn-pok-mon-mini",
+        "cn-n-gage-qd",
+        "cn-amd-zen-2",
+        "cn-rdna-2",
+        "cn-rdna-3",
+        "cn-tegra-t239",
+        "cn-apple-m-seriya-dlya-sravneniya",
+        "cn-snapdragon-8-gen-2",
+        "cn-amd-van-gogh-steam-deck",
+        "cn-z1-extreme",
+        "cn-intel-core-ultra",
+        "cn-xclipse",
+        "cn-adreno",
+        "cn-mali",
+        "cn-nvme-kontroller",
+        "cn-gddr6",
+        "cn-gddr6x",
+        "cn-hbm2",
+        "cn-ssd-kontroller-ps5",
+        "cn-audio-chip-tempest",
+        "cn-zelda-breath-of-the-wild",
+        "cn-super-mario-odyssey",
+        "cn-animal-crossing-new-horizons",
+        "cn-splatoon-2",
+        "cn-mario-kart-8-deluxe",
+        "cn-super-smash-bros-ultimate",
+        "cn-pok-mon-sword-shield",
+        "cn-spider-man",
+        "cn-god-of-war-2018",
+        "cn-horizon-zero-dawn",
+        "cn-ghost-of-tsushima",
+        "cn-the-last-of-us-part-ii",
+        "cn-halo-infinite",
+        "cn-forza-horizon-5",
+        "cn-starfield",
+        "cn-demon-s-souls-remeyk",
+        "cn-ratchet-clank-rift-apart",
+        "cn-returnal",
+        "cn-zelda-tears-of-the-kingdom",
+        "cn-astro-bot"
+      ]
+    },
+    {
+      "id": "chapter-8",
+      "title": "Наследие и эмуляция",
+      "summary": "Ретро-возрождение, сервисы и люди.",
+      "keyArticles": [],
+      "filters": [
+        {
+          "category": "Консоли",
+          "groups": [
+            "Ретро-возрождения"
+          ]
+        },
+        {
+          "category": "Чипы",
+          "groups": [
+            "Служебные"
+          ]
+        },
+        {
+          "category": "Аксессуары",
+          "groups": [
+            "Память и носители"
+          ]
+        },
+        {
+          "category": "Аксессуары",
+          "groups": [
+            "Сеть и сервисы"
+          ]
+        },
+        {
+          "category": "Аксессуары",
+          "groups": [
+            "Прочее"
+          ]
+        },
+        {
+          "category": "Компании и люди",
+          "groups": [
+            "Люди"
+          ]
+        }
+      ],
+      "articleIds": [
+        "cn-nes-classic",
+        "cn-snes-classic",
+        "cn-genesis-mini",
+        "cn-turbografx-16-mini",
+        "cn-neo-geo-mini",
+        "cn-playstation-classic",
+        "cn-atari-2600-2",
+        "cn-intellivision-sprint",
+        "cn-amiga-500-mini",
+        "cn-c64-mini",
+        "cn-10nes",
+        "cn-cic-lok",
+        "cn-sega-tmss",
+        "cn-regionalnyy-chip-snes",
+        "cn-mmu",
+        "cn-dma-kontroller",
+        "cn-zvukovoy-dsp",
+        "cn-videoenkoder",
+        "cn-besprovodnoy-modul",
+        "cn-bluetooth-chip",
+        "cn-wi-fi-chip",
+        "cn-ik-priemnik",
+        "cn-kontroller-pitaniya",
+        "cn-ventilyator",
+        "cn-kartridzh",
+        "cn-famicom-disk-card",
+        "cn-memory-card-ps1",
+        "cn-memory-card-ps2",
+        "cn-karta-pamyati-vita",
+        "cn-hdd-xbox-360",
+        "cn-hdd-ps3",
+        "cn-expansion-pak-n64",
+        "cn-ram-pack",
+        "cn-gd-rom",
+        "cn-umd",
+        "cn-game-pak",
+        "cn-modem-famicom",
+        "cn-xbox-live",
+        "cn-playstation-network",
+        "cn-nintendo-wi-fi-connection",
+        "cn-seganet",
+        "cn-dreamcast-broadband-adapter",
+        "cn-gamecube-broadband-adapter",
+        "cn-switch-online",
+        "cn-game-pass",
+        "cn-ps-plus",
+        "cn-multitap",
+        "cn-game-genie",
+        "cn-action-replay",
+        "cn-gameshark",
+        "cn-rumble-pak",
+        "cn-transfer-pak",
+        "cn-e-reader",
+        "cn-gba-link-cable",
+        "cn-four-score",
+        "cn-advantage-arkadnyy-stik-nes",
+        "cn-power-glove",
+        "cn-super-fx",
+        "cn-sega-activator",
+        "cn-kinect-2-0",
+        "cn-hd-dvd-privod",
+        "cn-playstation-tv",
+        "cn-steam-link",
+        "cn-dock-dlya-switch",
+        "cn-ralf-ber",
+        "cn-nolan-bushnell",
+        "cn-hirosi-yamauti",
+        "cn-sigeru-miyamoto",
+        "cn-gumpey-ekoi",
+        "cn-ken-kutaragi",
+        "cn-keydzi-inatani",
+        "cn-satoru-ivata",
+        "cn-tacumi-kimura",
+        "cn-masayuki-ueda",
+        "cn-piter-mur",
+        "cn-fil-harrison",
+        "cn-don-mettrik",
+        "cn-robbi-bah",
+        "cn-fil-spenser",
+        "cn-dzhim-rayan",
+        "cn-dug-bouzer",
+        "cn-hirosi-macuda",
+        "cn-esiaki-kodzima",
+        "cn-maykl-kacuragi"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "nintendo-pobedila",
+      "title": "Почему Nintendo победила, не будучи самой мощной",
+      "summary": "NES, Game Boy, Wii и Nintendo.",
+      "steps": [
+        "cn-nes-famicom",
+        "cn-game-boy",
+        "cn-wii",
+        "cn-nintendo",
+        "cn-atari-2600"
+      ]
+    },
+    {
+      "id": "cena-odnoj-oshibki",
+      "title": "Цена одной ошибки: поколение 32/64",
+      "summary": "PlayStation, PS2 и PS3 на рынке.",
+      "steps": [
+        "cn-playstation",
+        "cn-playstation-2",
+        "cn-playstation-3",
+        "cn-xbox-360",
+        "cn-atari-2600"
+      ]
+    },
+    {
+      "id": "kartridzh-k-cifre",
+      "title": "От картриджа к цифре",
+      "summary": "Как менялись носители и доставка игр.",
+      "steps": [
+        "cn-atari-2600",
+        "cn-nes-famicom",
+        "cn-playstation",
+        "cn-playstation-2",
+        "cn-xbox-360"
+      ]
+    },
+    {
+      "id": "posle-konca-podderzhki",
+      "title": "Как живёт консоль после конца поддержки",
+      "summary": "Ретро, эмуляция и наследие.",
+      "steps": [
+        "cn-magnavox-odyssey",
+        "cn-atari-2600",
+        "cn-game-boy",
+        "cn-wii",
+        "cn-playstation-3"
+      ]
+    }
+  ]
+}

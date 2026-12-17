@@ -1,0 +1,688 @@
+{
+  "version": 1,
+  "updated": "2026-12-17",
+  "chapters": [
+    {
+      "id": "chapter-1",
+      "title": "Идея сети",
+      "summary": "Зачем соединять машины, если каждая самодостаточна.",
+      "keyArticles": [],
+      "filters": [
+        {
+          "category": "Технологии",
+          "groups": [
+            "Локальные сети"
+          ]
+        },
+        {
+          "category": "Сети и организации",
+          "groups": [
+            "Управление"
+          ]
+        },
+        {
+          "category": "Стандарты"
+        }
+      ],
+      "articleIds": [
+        "net-icann",
+        "net-iana",
+        "net-ietf",
+        "net-isoc",
+        "net-w3c",
+        "net-ieee",
+        "net-itu",
+        "net-ripe-ncc",
+        "net-arin",
+        "net-apnic",
+        "net-lacnic",
+        "net-afrinic",
+        "net-cert-cc",
+        "net-first",
+        "net-nanog",
+        "net-iab",
+        "net-irtf",
+        "net-icann-gac",
+        "net-root-servers",
+        "net-tld-reestry",
+        "net-10base5",
+        "net-10base2",
+        "net-10base-t",
+        "net-100base-tx",
+        "net-1000base-t",
+        "net-10gbase-t",
+        "net-wi-fi-802-11b",
+        "net-g",
+        "net-n",
+        "net-ac",
+        "net-ax",
+        "net-bluetooth",
+        "net-poe",
+        "net-sfp-modul",
+        "net-patch-panel",
+        "net-rfc-791-ip",
+        "net-rfc-793-tcp",
+        "net-rfc-768-udp",
+        "net-rfc-1034-1035-dns",
+        "net-rfc-2616-http-1-1",
+        "net-rfc-7540-http-2",
+        "net-rfc-9114-http-3",
+        "net-rfc-8446-tls-1-3",
+        "net-rfc-1918-chastnye-adresa",
+        "net-rfc-2460-ipv6",
+        "net-rfc-4291-adresaciya-ipv6",
+        "net-rfc-5321-smtp",
+        "net-rfc-5322-format-pisma",
+        "net-rfc-1939-pop3",
+        "net-rfc-2131-dhcp",
+        "net-rfc-826-arp",
+        "net-rfc-1058-rip",
+        "net-rfc-2328-ospf",
+        "net-rfc-4271-bgp-4",
+        "net-rfc-3031-mpls",
+        "net-rfc-2474-dscp",
+        "net-rfc-3168-ecn",
+        "net-rfc-6298-rto",
+        "net-rfc-2018-sack",
+        "net-rfc-9000-quic",
+        "net-rfc-9300-http-3",
+        "net-rfc-3986-uri",
+        "net-rfc-6265-cookies",
+        "net-rfc-6749-oauth",
+        "net-rfc-7519-jwt"
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "title": "ARPANET",
+      "summary": "Четыре узла, IMP, первые протоколы.",
+      "keyArticles": [
+        "net-arpanet-imp",
+        "net-ethernet"
+      ],
+      "filters": [
+        {
+          "category": "Протоколы",
+          "groups": [
+            "Канальный и сетевой"
+          ]
+        },
+        {
+          "category": "Сети и организации",
+          "groups": [
+            "Исторические сети"
+          ]
+        }
+      ],
+      "articleIds": [
+        "net-arpanet-imp",
+        "net-ncp",
+        "net-ip",
+        "net-ipv4",
+        "net-ipv6",
+        "net-icmp",
+        "net-igmp",
+        "net-arp",
+        "net-rarp",
+        "net-ndp",
+        "net-ethernet",
+        "net-token-ring",
+        "net-fddi",
+        "net-atm",
+        "net-x-25",
+        "net-frame-relay",
+        "net-ppp",
+        "net-slip",
+        "net-hdlc",
+        "net-vlan-802-1q",
+        "net-stp",
+        "net-rstp",
+        "net-lacp",
+        "net-lldp",
+        "net-cdp",
+        "net-mpls",
+        "net-gre",
+        "net-ipsec",
+        "net-nat",
+        "net-pat",
+        "net-arpanet",
+        "net-satnet",
+        "net-milnet",
+        "net-nsfnet",
+        "net-csnet",
+        "net-bitnet",
+        "net-fidonet",
+        "net-uucp-set",
+        "net-usenet-2",
+        "net-telenet",
+        "net-tymnet",
+        "net-compuserve",
+        "net-aol",
+        "net-prodigy",
+        "net-genie",
+        "net-minitel",
+        "net-relcom",
+        "net-glasnet"
+      ]
+    },
+    {
+      "id": "chapter-3",
+      "title": "TCP/IP",
+      "summary": "Пакетная коммутация, адресация, надёжность.",
+      "keyArticles": [
+        "net-tcp",
+        "net-quic",
+        "net-bgp"
+      ],
+      "filters": [
+        {
+          "category": "Протоколы",
+          "groups": [
+            "Транспорт"
+          ]
+        },
+        {
+          "category": "Протоколы",
+          "groups": [
+            "Маршрутизация"
+          ]
+        },
+        {
+          "category": "Технологии",
+          "groups": [
+            "Доступ"
+          ]
+        }
+      ],
+      "articleIds": [
+        "net-tcp",
+        "net-udp",
+        "net-sctp",
+        "net-dccp",
+        "net-quic",
+        "net-rtp",
+        "net-rtcp",
+        "net-sctp-multihoming",
+        "net-cubic",
+        "net-reno",
+        "net-tahoe",
+        "net-vegas",
+        "net-bbr",
+        "net-sack",
+        "net-ecn",
+        "net-nagle",
+        "net-slow-start",
+        "net-fast-retransmit",
+        "net-path-mtu-discovery",
+        "net-selective-ack",
+        "net-bgp",
+        "net-ospf",
+        "net-rip",
+        "net-is-is",
+        "net-eigrp",
+        "net-igrp",
+        "net-pim",
+        "net-msdp",
+        "net-bgp-atributy",
+        "net-route-reflector",
+        "net-communities",
+        "net-rpki",
+        "net-anycast-routing",
+        "net-traffic-engineering",
+        "net-mpls-te",
+        "net-vpls",
+        "net-sd-wan",
+        "net-segment-routing",
+        "net-bfd",
+        "net-graceful-restart",
+        "net-modem-300",
+        "net-1200",
+        "net-2400",
+        "net-9600",
+        "net-14-4k",
+        "net-28-8k",
+        "net-33-6k",
+        "net-56k",
+        "net-isdn",
+        "net-adsl",
+        "net-vdsl",
+        "net-kabelnyy-modem",
+        "net-t1",
+        "net-t3",
+        "net-oc-3",
+        "net-oc-48",
+        "net-dwdm",
+        "net-pon",
+        "net-optovolokno",
+        "net-vitaya-para"
+      ]
+    },
+    {
+      "id": "chapter-4",
+      "title": "DNS и веб",
+      "summary": "Имена, HTTP, браузер, URL.",
+      "keyArticles": [
+        "net-dns",
+        "net-http-1-1"
+      ],
+      "filters": [
+        {
+          "category": "Протоколы",
+          "groups": [
+            "Имена и адреса"
+          ]
+        },
+        {
+          "category": "Протоколы",
+          "groups": [
+            "Прикладные"
+          ]
+        }
+      ],
+      "articleIds": [
+        "net-dns",
+        "net-dhcp",
+        "net-bootp",
+        "net-mdns",
+        "net-dns-over-https",
+        "net-dns-over-tls",
+        "net-dnssec",
+        "net-edns",
+        "net-tsig",
+        "net-whois",
+        "net-rdap",
+        "net-anycast",
+        "net-cidr",
+        "net-nat64",
+        "net-cgnat",
+        "net-telnet",
+        "net-ftp",
+        "net-sftp",
+        "net-tftp",
+        "net-scp",
+        "net-smtp",
+        "net-pop3",
+        "net-imap",
+        "net-mime",
+        "net-nntp",
+        "net-gopher",
+        "net-finger",
+        "net-http-0-9",
+        "net-http-1-0",
+        "net-http-1-1",
+        "net-http-2",
+        "net-http-3",
+        "net-https",
+        "net-ssl",
+        "net-tls",
+        "net-websocket",
+        "net-webrtc",
+        "net-spdy",
+        "net-sip",
+        "net-xmpp",
+        "net-irc",
+        "net-ldap",
+        "net-kerberos",
+        "net-ntp",
+        "net-snmp",
+        "net-syslog",
+        "net-ssh",
+        "net-nfs",
+        "net-smb",
+        "net-netbios"
+      ]
+    },
+    {
+      "id": "chapter-5",
+      "title": "Почта и файлы",
+      "summary": "SMTP, FTP, P2P, мгновенные сообщения.",
+      "keyArticles": [],
+      "filters": [
+        {
+          "category": "Протоколы",
+          "groups": [
+            "Прикладные и распределённые"
+          ]
+        },
+        {
+          "category": "Технологии",
+          "groups": [
+            "Прочее"
+          ]
+        }
+      ],
+      "articleIds": [
+        "net-bittorrent",
+        "net-dht",
+        "net-gnutella",
+        "net-edonkey",
+        "net-napster",
+        "net-usenet",
+        "net-uucp",
+        "net-grpc",
+        "net-soap",
+        "net-xml-rpc",
+        "net-rest",
+        "net-graphql",
+        "net-mqtt",
+        "net-amqp",
+        "net-stomp",
+        "net-coap",
+        "net-oauth-2-0",
+        "net-openid-connect",
+        "net-saml",
+        "net-wireguard",
+        "net-setevoy-ekran",
+        "net-ids-ips",
+        "net-waf",
+        "net-ddos-mitigaciya",
+        "net-setevoy-analizator",
+        "net-trassirovka",
+        "net-ping",
+        "net-netflow",
+        "net-sflow",
+        "net-sinteticheskiy-monitoring",
+        "net-rum",
+        "net-apm",
+        "net-service-mesh",
+        "net-overleynaya-set",
+        "net-tunnel"
+      ]
+    },
+    {
+      "id": "chapter-6",
+      "title": "Роутеры и оптика",
+      "summary": "Магистрали, BGP, дата-центры, подводные кабели.",
+      "keyArticles": [],
+      "filters": [
+        {
+          "category": "Сети и организации",
+          "groups": [
+            "Операторы и обмены"
+          ]
+        },
+        {
+          "category": "Технологии",
+          "groups": [
+            "Инфраструктура"
+          ]
+        }
+      ],
+      "articleIds": [
+        "net-uunet",
+        "net-psinet",
+        "net-bbn",
+        "net-level-3",
+        "net-cogent",
+        "net-ntt",
+        "net-tata-communications",
+        "net-hurricane-electric",
+        "net-telia",
+        "net-kddi",
+        "net-china-telecom",
+        "net-china-unicom",
+        "net-rostelecom",
+        "net-mts",
+        "net-beeline",
+        "net-megafon",
+        "net-de-cix",
+        "net-ams-ix",
+        "net-linx",
+        "net-mae-east",
+        "net-kommutaciya-paketov",
+        "net-kommutaciya-kanalov",
+        "net-kommutator-l2",
+        "net-marshrutizator-l3",
+        "net-balansirovschik",
+        "net-obratnyy-proksi",
+        "net-vpn-koncentrator",
+        "net-cdn-uzel",
+        "net-kesh",
+        "net-dns-rezolver",
+        "net-kornevoy-server",
+        "net-pop",
+        "net-datacentr",
+        "net-kross-konnekt",
+        "net-sla"
+      ]
+    },
+    {
+      "id": "chapter-7",
+      "title": "Мобильный интернет",
+      "summary": "Wi-Fi, сотовые поколения, приложения.",
+      "keyArticles": [
+        "net-akamai"
+      ],
+      "filters": [
+        {
+          "category": "Технологии",
+          "groups": [
+            "Мобильные"
+          ]
+        },
+        {
+          "category": "Сети и организации",
+          "groups": [
+            "Компании"
+          ]
+        }
+      ],
+      "articleIds": [
+        "net-cisco",
+        "net-juniper",
+        "net-3com",
+        "net-dec",
+        "net-ibm",
+        "net-sun",
+        "net-novell",
+        "net-netscape",
+        "net-akamai",
+        "net-cloudflare",
+        "net-fastly",
+        "net-limelight",
+        "net-aws",
+        "net-azure",
+        "net-gcp",
+        "net-digitalocean",
+        "net-hetzner",
+        "net-ovh",
+        "net-equinix",
+        "net-digital-realty",
+        "net-arista",
+        "net-broadcom",
+        "net-gsm",
+        "net-cdma",
+        "net-2g",
+        "net-gprs",
+        "net-edge",
+        "net-3g",
+        "net-umts",
+        "net-hspa",
+        "net-4g",
+        "net-lte",
+        "net-5g",
+        "net-nr",
+        "net-sputnik-geo",
+        "net-leo",
+        "net-vsat"
+      ]
+    },
+    {
+      "id": "chapter-8",
+      "title": "Современная сеть",
+      "summary": "CDN, облако, IPv6, QUIC, безопасность транспорта.",
+      "keyArticles": [
+        "net-cherv-morrisa-1988",
+        "net-bgp-haydzhek-youtube-2008"
+      ],
+      "filters": [
+        {
+          "category": "События"
+        },
+        {
+          "category": "Люди"
+        }
+      ],
+      "articleIds": [
+        "net-pervoe-soobschenie-arpanet-1969",
+        "net-pervyy-e-mail-1971",
+        "net-tcp-ip-flag-day-1983",
+        "net-dns-1984",
+        "net-cherv-morrisa-1988",
+        "net-www-1989",
+        "net-mosaic-1993",
+        "net-netscape-ipo-1995",
+        "net-puzyr-dotkomov-2000",
+        "net-krah-2001",
+        "net-wikipedia-2001",
+        "net-aws-2006",
+        "net-iphone-2007",
+        "net-bgp-haydzhek-youtube-2008",
+        "net-otklyucheniya-v-egipte-2011",
+        "net-sopa-2012",
+        "net-snowden-2013",
+        "net-ddos-na-dyn-2016",
+        "net-wannacry-2017",
+        "net-sboy-cloudflare-2019",
+        "net-dns-flag-day-2019",
+        "net-sboy-aws-2020",
+        "net-starlink-2020",
+        "net-sboy-facebook-2021",
+        "net-kaseya-2021",
+        "net-ipv6-launch-2012",
+        "net-http-3-rfc-2022",
+        "net-otklyuchenie-kazahstana-2022",
+        "net-sboy-azure-2023",
+        "net-crowdstrike-2024",
+        "net-let-s-encrypt-2015",
+        "net-github-2008",
+        "net-netflix-open-connect-2011",
+        "net-quic-rfc-2021",
+        "net-tls-1-3-2018",
+        "net-dnssec-root-2010",
+        "net-rpki-rollout",
+        "net-5g-zapusk",
+        "net-pervaya-veb-kamera",
+        "net-pervyy-poiskovik",
+        "net-archie-1990",
+        "net-veronica",
+        "net-gopher-katalog",
+        "net-yahoo-1994",
+        "net-google-1998",
+        "net-bittorrent-2001",
+        "net-wikileaks-kabeli-2010",
+        "net-arab-spring-2011",
+        "net-stuxnet-2010",
+        "net-mirai-2016",
+        "net-log4shell-2021",
+        "net-pol-beran",
+        "net-donald-devis",
+        "net-leonard-kleynrok",
+        "net-lourens-roberts",
+        "net-bob-kan",
+        "net-vint-serf",
+        "net-dzhon-postel",
+        "net-stiv-kroker",
+        "net-rey-tomlinson",
+        "net-dug-engelbart",
+        "net-tim-berners-li",
+        "net-mark-andrissen",
+        "net-robert-metkalf",
+        "net-devid-klark",
+        "net-dzhon-kristian",
+        "net-dzhon-cho",
+        "net-skott-bredner",
+        "net-den-kaminskiy",
+        "net-pol-viksi",
+        "net-dzheff-hyuston",
+        "net-tim-brey",
+        "net-brem-koen",
+        "net-dzhastin-frankel",
+        "net-shon-fenning",
+        "net-van-dzheykobson",
+        "net-salli-floyd",
+        "net-larri-peterson",
+        "net-devid-uezeroll",
+        "net-dzhen-reksford",
+        "net-redkliff",
+        "net-stiv-dis",
+        "net-erik-ollman",
+        "net-marshall-rouz",
+        "net-dzhon-meyhill",
+        "net-dzhon-gilmor",
+        "net-mitch-keypor",
+        "net-dzhon-kens",
+        "net-kreyg-partridzh",
+        "net-pol-mokapetris",
+        "net-radia-perlman",
+        "net-donald-istleyk",
+        "net-bryus-shnayer",
+        "net-ross-anderson",
+        "net-den-giri",
+        "net-toni-beyts",
+        "net-gordon-bell",
+        "net-uesli-klark",
+        "net-charlz-klayn",
+        "net-leonard-bosak",
+        "net-stiv-voznyak-set",
+        "net-bill-dzhoy",
+        "net-endryu-tanenbaum-seti",
+        "net-dzhim-grey",
+        "net-lesli-lemport",
+        "net-barbara-liskov-raspredelennye",
+        "net-fernando-korbato-set",
+        "net-tom-liton"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "otkryvayu-sajt",
+      "title": "Что происходит, когда вы открываете сайт",
+      "summary": "DNS, TCP, HTTP и маршрут пакета.",
+      "steps": [
+        "net-dns",
+        "net-http-1-1",
+        "net-tcp",
+        "net-quic",
+        "net-ethernet"
+      ]
+    },
+    {
+      "id": "internet-ne-padaet",
+      "title": "Почему интернет не падает целиком",
+      "summary": "Маршрутизация, CDN и распределённость.",
+      "steps": [
+        "net-bgp",
+        "net-akamai",
+        "net-tcp",
+        "net-dns",
+        "net-ethernet"
+      ]
+    },
+    {
+      "id": "ot-kommutiruemogo-k-optike",
+      "title": "От коммутируемого доступа к оптоволокну",
+      "summary": "Как менялась инфраструктура.",
+      "steps": [
+        "net-arpanet-imp",
+        "net-ethernet",
+        "net-tcp",
+        "net-quic",
+        "net-akamai"
+      ]
+    },
+    {
+      "id": "kto-upravlyaet-internetom",
+      "title": "Кто управляет интернетом (и почему не один человек)",
+      "summary": "Стандарты, организации и люди.",
+      "steps": [
+        "net-bgp-haydzhek-youtube-2008",
+        "net-bgp",
+        "net-dns",
+        "net-http-1-1",
+        "net-akamai"
+      ]
+    }
+  ]
+}

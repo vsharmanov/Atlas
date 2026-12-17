@@ -1,0 +1,796 @@
+{
+  "version": 1,
+  "updated": "2026-12-17",
+  "chapters": [
+    {
+      "id": "chapter-1",
+      "title": "Загрузка",
+      "summary": "От переключателей и загрузчиков до UEFI.",
+      "keyArticles": [
+        "os-gm-naa-i-o",
+        "os-ctss",
+        "os-its",
+        "os-vm-370",
+        "os-multics"
+      ],
+      "filters": [
+        {
+          "category": "Операционные системы",
+          "groups": [
+            "Мейнфреймы"
+          ]
+        },
+        {
+          "category": "Архитектуры",
+          "groups": [
+            "Мейнфрейм"
+          ]
+        },
+        {
+          "category": "Архитектуры",
+          "groups": [
+            "Мини"
+          ]
+        }
+      ],
+      "articleIds": [
+        "os-gm-naa-i-o",
+        "os-fms",
+        "os-ibsys",
+        "os-exec-i",
+        "os-exec-ii",
+        "os-exec-8",
+        "os-scope",
+        "os-kronos",
+        "os-nos",
+        "os-nos-be",
+        "os-cos",
+        "os-ctss",
+        "os-os-360",
+        "os-dos-360",
+        "os-its",
+        "os-bos-360",
+        "os-os-vs1",
+        "os-os-vs2",
+        "os-mvs",
+        "os-mvs-xa",
+        "os-os-390",
+        "os-z-os",
+        "os-cp-67",
+        "os-cp-cms",
+        "os-vm-370",
+        "os-vm-sp",
+        "os-vm-xa",
+        "os-vm-esa",
+        "os-z-vm",
+        "os-tss-360",
+        "os-mts",
+        "os-music-sp",
+        "os-gcos",
+        "os-gcos-7",
+        "os-gcos-8",
+        "os-multics",
+        "os-os-400-i",
+        "os-vse-esa",
+        "os-ibm-704",
+        "os-7090",
+        "os-system-360",
+        "os-system-370",
+        "os-ge-645",
+        "os-univac-1107",
+        "os-cdc-6000",
+        "os-burroughs-b5000",
+        "os-pdp-1",
+        "os-pdp-8",
+        "os-pdp-10",
+        "os-pdp-11",
+        "os-vax",
+        "os-prime-50",
+        "os-hp-3000",
+        "os-dg-nova"
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "title": "Многозадачность",
+      "summary": "Процессы, потоки, планировщики, прерывания.",
+      "keyArticles": [],
+      "filters": [
+        {
+          "category": "Механизмы",
+          "groups": [
+            "Память"
+          ]
+        },
+        {
+          "category": "Механизмы",
+          "groups": [
+            "Защита"
+          ]
+        },
+        {
+          "category": "Механизмы",
+          "groups": [
+            "Связь"
+          ]
+        },
+        {
+          "category": "Легендарные сбои"
+        }
+      ],
+      "articleIds": [
+        "os-lineynaya-adresaciya",
+        "os-overlei",
+        "os-svopping",
+        "os-stranichnaya-pamyat",
+        "os-segmentaciya",
+        "os-segmentno-stranichnaya",
+        "os-tlb",
+        "os-copy-on-write",
+        "os-demand-paging",
+        "os-razdelyaemaya-pamyat",
+        "os-numa-pamyat",
+        "os-huge-pages",
+        "os-memory-ballooning",
+        "os-ksm",
+        "os-oom-killer",
+        "os-kolca-zaschity",
+        "os-rezhim-supervizora",
+        "os-capability",
+        "os-acl",
+        "os-selinux",
+        "os-seccomp",
+        "os-pesochnica",
+        "os-aslr",
+        "os-dep",
+        "os-stack-canary",
+        "os-cheri",
+        "os-verifikaciya-yadra",
+        "os-pipes",
+        "os-sokety",
+        "os-rpc",
+        "os-soobscheniya",
+        "os-razdelyaemaya-pamyat-ipc",
+        "os-signaly",
+        "os-semafory",
+        "os-myuteksy",
+        "os-ocheredi-soobscheniy",
+        "os-d-bus",
+        "os-com-corba",
+        "os-grpc",
+        "os-tss-360-2",
+        "os-os-360-sryv-srokov",
+        "os-multics-kommercheskiy-proval",
+        "os-ariane-5",
+        "os-therac-25",
+        "os-cherv-morrisa",
+        "os-y2k",
+        "os-cih",
+        "os-iloveyou",
+        "os-code-red",
+        "os-sql-slammer",
+        "os-blaster",
+        "os-sasser",
+        "os-conficker",
+        "os-stuxnet",
+        "os-heartbleed",
+        "os-shellshock",
+        "os-wannacry",
+        "os-notpetya",
+        "os-meltdown-spectre",
+        "os-log4shell",
+        "os-crowdstrike-2024",
+        "os-knight-capital",
+        "os-stadia",
+        "os-windows-phone",
+        "os-symbian-poterya-rynka",
+        "os-palm-webos",
+        "os-blackberry-10-2",
+        "os-maemo-meego",
+        "os-firefox-os-2",
+        "os-ubuntu-touch-2",
+        "os-bada-2",
+        "os-tizen-smartfony",
+        "os-harmonyos-pervaya-versiya",
+        "os-aurora-os-vnedrenie"
+      ]
+    },
+    {
+      "id": "chapter-3",
+      "title": "Ветвь Unix",
+      "summary": "От Multics и Unix до Linux и BSD.",
+      "keyArticles": [],
+      "filters": [
+        {
+          "category": "Операционные системы",
+          "groups": [
+            "Unix-линия"
+          ]
+        },
+        {
+          "category": "Механизмы",
+          "groups": [
+            "Файлы и хранилище"
+          ]
+        }
+      ],
+      "articleIds": [
+        "os-unix-v1",
+        "os-v6",
+        "os-v7",
+        "os-bsd",
+        "os-4-2bsd",
+        "os-4-3bsd",
+        "os-386bsd",
+        "os-freebsd",
+        "os-netbsd",
+        "os-openbsd",
+        "os-dragonfly-bsd",
+        "os-sunos",
+        "os-solaris",
+        "os-illumos",
+        "os-openindiana",
+        "os-irix",
+        "os-hp-ux",
+        "os-aix",
+        "os-ultrix",
+        "os-tru64",
+        "os-osf-1",
+        "os-xenix",
+        "os-coherent",
+        "os-minix",
+        "os-linux-1-0",
+        "os-slackware",
+        "os-debian",
+        "os-red-hat",
+        "os-fedora",
+        "os-suse",
+        "os-ubuntu",
+        "os-arch",
+        "os-gentoo",
+        "os-alpine",
+        "os-android",
+        "os-chromeos",
+        "os-plan-9",
+        "os-inferno",
+        "os-qnx",
+        "os-nextstep",
+        "os-openstep",
+        "os-macos",
+        "os-darwin",
+        "os-ios",
+        "os-tvos",
+        "os-fat",
+        "os-ntfs",
+        "os-ext2",
+        "os-ext4",
+        "os-xfs",
+        "os-zfs",
+        "os-btrfs",
+        "os-hfs",
+        "os-apfs",
+        "os-bfs",
+        "os-9p",
+        "os-vfs"
+      ]
+    },
+    {
+      "id": "chapter-4",
+      "title": "Персональные ОС",
+      "summary": "CP/M, MS-DOS, Windows, Mac OS, OS/2.",
+      "keyArticles": [
+        "os-cp-m",
+        "os-amigaos-1-x"
+      ],
+      "filters": [
+        {
+          "category": "Операционные системы",
+          "groups": [
+            "Микро и ПК"
+          ]
+        },
+        {
+          "category": "Операционные системы",
+          "groups": [
+            "Windows и серверные"
+          ]
+        },
+        {
+          "category": "Операционные системы",
+          "groups": [
+            "Региональные"
+          ]
+        },
+        {
+          "category": "Архитектуры",
+          "groups": [
+            "Микро"
+          ]
+        }
+      ],
+      "articleIds": [
+        "os-cp-m",
+        "os-mp-m",
+        "os-cp-m-86",
+        "os-concurrent-cp-m",
+        "os-ms-dos-1-0",
+        "os-3-3",
+        "os-5-0",
+        "os-6-22",
+        "os-pc-dos",
+        "os-dr-dos",
+        "os-freedos",
+        "os-apple-dos-3-3",
+        "os-prodos",
+        "os-gs-os",
+        "os-system-1",
+        "os-system-7",
+        "os-mac-os-8",
+        "os-mac-os-9",
+        "os-amigaos-1-x",
+        "os-2-x",
+        "os-3-x",
+        "os-4-1",
+        "os-atari-tos",
+        "os-risc-os",
+        "os-geos",
+        "os-windows-1-0",
+        "os-2-0",
+        "os-3-0",
+        "os-3-11",
+        "os-95",
+        "os-98",
+        "os-me",
+        "os-nt-3-51",
+        "os-nt-4-0",
+        "os-windows-2000",
+        "os-windows-xp",
+        "os-vista",
+        "os-7",
+        "os-8",
+        "os-10",
+        "os-11",
+        "os-windows-server-2003",
+        "os-2008",
+        "os-2012",
+        "os-2016",
+        "os-2019",
+        "os-2022",
+        "os-os-2-1-x",
+        "os-os-2-warp",
+        "os-beos",
+        "os-astra-linux",
+        "os-alt-linux",
+        "os-red-os",
+        "os-rosa-linux",
+        "os-kylin",
+        "os-neokylin",
+        "os-openkylin",
+        "os-deepin",
+        "os-uos",
+        "os-openharmony",
+        "os-red-star-os",
+        "os-tron",
+        "os-itron",
+        "os-btron",
+        "os-boss-gnu-linux",
+        "os-bharos",
+        "os-elbrus-os",
+        "os-msvs",
+        "os-avrora",
+        "os-openeuler",
+        "os-anolis-os",
+        "os-loongnix",
+        "os-ubuntu-kylin",
+        "os-startos",
+        "os-magic-linux",
+        "os-intel-8080",
+        "os-8086",
+        "os-80286",
+        "os-386",
+        "os-486",
+        "os-pentium",
+        "os-mos-6502",
+        "os-z80",
+        "os-68000",
+        "os-68030",
+        "os-68040",
+        "os-powerpc",
+        "os-alpha",
+        "os-sparc"
+      ]
+    },
+    {
+      "id": "chapter-5",
+      "title": "Графические оболочки",
+      "summary": "Окна, мышь, рабочий стол, оконные менеджеры.",
+      "keyArticles": [
+        "os-templeos",
+        "os-menuetos"
+      ],
+      "filters": [
+        {
+          "category": "Механизмы",
+          "groups": [
+            "Интерфейс"
+          ]
+        },
+        {
+          "category": "Операционные системы",
+          "groups": [
+            "Hobby и арт"
+          ]
+        }
+      ],
+      "articleIds": [
+        "os-templeos",
+        "os-collapse-os",
+        "os-menuetos",
+        "os-menuet64",
+        "os-kolibrios",
+        "os-serenityos",
+        "os-haiku",
+        "os-aros",
+        "os-morphos",
+        "os-skyos",
+        "os-syllable",
+        "os-syllable-server",
+        "os-reactos",
+        "os-atheos",
+        "os-visopsys",
+        "os-phantom-os",
+        "os-oberon-system",
+        "os-linfinity",
+        "os-freevms",
+        "os-zeta",
+        "os-komandnaya-stroka",
+        "os-tui",
+        "os-gui",
+        "os-okonnyy-menedzher",
+        "os-kompozitor",
+        "os-drag-and-drop",
+        "os-uvedomleniya",
+        "os-golosovoy-vvod",
+        "os-touch-zhesty",
+        "os-accessibility-api",
+        "os-remote-desktop",
+        "os-web-ui"
+      ]
+    },
+    {
+      "id": "chapter-6",
+      "title": "Мобильные и встраиваемые",
+      "summary": "Android, iOS, RTOS, роутеры, микроконтроллеры.",
+      "keyArticles": [],
+      "filters": [
+        {
+          "category": "Операционные системы",
+          "groups": [
+            "Мобильные"
+          ]
+        },
+        {
+          "category": "Операционные системы",
+          "groups": [
+            "RTOS"
+          ]
+        },
+        {
+          "category": "Архитектуры",
+          "groups": [
+            "RISC и современные"
+          ]
+        }
+      ],
+      "articleIds": [
+        "os-symbian",
+        "os-epoc",
+        "os-palm-os",
+        "os-garnet-os",
+        "os-windows-ce",
+        "os-pocket-pc",
+        "os-windows-mobile",
+        "os-windows-phone-7",
+        "os-windows-phone-8",
+        "os-blackberry-os",
+        "os-blackberry-10",
+        "os-maemo",
+        "os-meego",
+        "os-webos",
+        "os-bada",
+        "os-tizen",
+        "os-firefox-os",
+        "os-ubuntu-touch",
+        "os-sailfish-os",
+        "os-kaios",
+        "os-harmonyos",
+        "os-harmonyos-next",
+        "os-aurora-os",
+        "os-postmarketos",
+        "os-symbian-3",
+        "os-series-40",
+        "os-vxworks",
+        "os-qnx-neutrino",
+        "os-freertos",
+        "os-zephyr",
+        "os-rtems",
+        "os-threadx",
+        "os-nuttx",
+        "os-chibios",
+        "os-contiki",
+        "os-contiki-ng",
+        "os-tinyos",
+        "os-riot",
+        "os-c-os",
+        "os-autosar",
+        "os-esp-idf",
+        "os-mbed-os",
+        "os-liteos",
+        "os-integrity",
+        "os-pikeos",
+        "os-safertos",
+        "os-mips",
+        "os-pa-risc",
+        "os-armv7",
+        "os-armv8",
+        "os-risc-v",
+        "os-itanium",
+        "os-x86-64",
+        "os-power",
+        "os-ultrasparc",
+        "os-cell",
+        "os-tegra",
+        "os-apple-silicon",
+        "os-loongarch",
+        "os-elbrus",
+        "os-snapdragon"
+      ]
+    },
+    {
+      "id": "chapter-7",
+      "title": "Экзотика",
+      "summary": "ОС для одного человека, доказанной корректности и после апокалипсиса.",
+      "keyArticles": [
+        "os-sel4"
+      ],
+      "filters": [
+        {
+          "category": "Операционные системы",
+          "groups": [
+            "Research"
+          ]
+        }
+      ],
+      "articleIds": [
+        "os-mach",
+        "os-gnu-hurd",
+        "os-amoeba",
+        "os-sprite",
+        "os-v-system",
+        "os-locus",
+        "os-chorus",
+        "os-spring",
+        "os-l4",
+        "os-fiasco",
+        "os-sel4",
+        "os-singularity",
+        "os-helios",
+        "os-barrelfish",
+        "os-eros",
+        "os-coyotos",
+        "os-keykos",
+        "os-genode",
+        "os-helenos",
+        "os-redox",
+        "os-theseus",
+        "os-managarm",
+        "os-toaruos",
+        "os-sortix",
+        "os-k42",
+        "os-sawmill",
+        "os-tornado",
+        "os-nemesis",
+        "os-scout",
+        "os-exokernel"
+      ]
+    },
+    {
+      "id": "chapter-8",
+      "title": "Ядро сегодня",
+      "summary": "Монолитные, микроядра, гибридные, контейнеры и виртуализация.",
+      "keyArticles": [],
+      "filters": [
+        {
+          "category": "Механизмы",
+          "groups": [
+            "Виртуализация"
+          ]
+        },
+        {
+          "category": "Стандарты"
+        },
+        {
+          "category": "Персоналии"
+        }
+      ],
+      "articleIds": [
+        "os-gipervizor-tipa-1",
+        "os-tipa-2",
+        "os-paravirtualizaciya",
+        "os-apparatnaya-virtualizaciya",
+        "os-konteynery",
+        "os-namespaces",
+        "os-cgroups",
+        "os-live-migration",
+        "os-snapshot",
+        "os-mikrovm",
+        "os-unikernel",
+        "os-wasm-rantaym",
+        "os-posix",
+        "os-system-v-abi",
+        "os-elf",
+        "os-fhs",
+        "os-lsb",
+        "os-ansi-c",
+        "os-iso-c",
+        "os-unicode",
+        "os-ascii",
+        "os-ebcdic",
+        "os-utf-8",
+        "os-ieee-754",
+        "os-pci",
+        "os-usb",
+        "os-sata",
+        "os-nvme",
+        "os-uefi",
+        "os-bios",
+        "os-acpi",
+        "os-apm",
+        "os-pnp",
+        "os-vesa",
+        "os-vga",
+        "os-hdmi",
+        "os-displayport",
+        "os-ethernet",
+        "os-tcp-ip",
+        "os-ipv4",
+        "os-ipv6",
+        "os-dns",
+        "os-http",
+        "os-smtp",
+        "os-ftp",
+        "os-ssh",
+        "os-tls",
+        "os-ldap",
+        "os-kerberos",
+        "os-nfs",
+        "os-smb",
+        "os-x11",
+        "os-wayland",
+        "os-opengl",
+        "os-vulkan",
+        "os-posix-threads",
+        "os-c-groups",
+        "os-systemd",
+        "os-oci",
+        "os-wasi",
+        "os-ecma-262",
+        "os-iso-8601",
+        "os-fred-bruks",
+        "os-fernando-korbato",
+        "os-edsger-deykstra",
+        "os-per-brinch-hansen",
+        "os-ken-tompson",
+        "os-dennis-ritchi",
+        "os-brayan-kernigan",
+        "os-rob-payk",
+        "os-linus-torvalds",
+        "os-endryu-tanenbaum",
+        "os-richard-stollman",
+        "os-teo-de-raadt",
+        "os-deyv-katler",
+        "os-gordon-bell",
+        "os-moris-uilks",
+        "os-dzhon-makkarti",
+        "os-alan-key",
+        "os-barbara-liskov",
+        "os-batler-lempson",
+        "os-chak-teker",
+        "os-robert-metkalf",
+        "os-dug-engelbart",
+        "os-adel-goldberg",
+        "os-devid-patterson",
+        "os-dzhon-hennessi",
+        "os-tim-berners-li",
+        "os-bill-dzhoy",
+        "os-mark-vayzer",
+        "os-skott-maknili",
+        "os-dzhon-geydzh",
+        "os-endi-behtolshaym",
+        "os-keydzi-kavahara",
+        "os-stiv-dzhobs",
+        "os-stiv-voznyak",
+        "os-bill-geyts",
+        "os-pol-allen",
+        "os-geri-kildoll",
+        "os-ted-nelson",
+        "os-duglas-makilroy",
+        "os-alan-tyuring",
+        "os-dzhon-fon-neyman",
+        "os-greys-hopper",
+        "os-dzhim-gettis",
+        "os-dzhon-osterhut",
+        "os-larri-uoll",
+        "os-gvido-van-rossum",
+        "os-dzheyms-gosling",
+        "os-anders-heylsberg",
+        "os-brendan-ayk",
+        "os-rass-koks",
+        "os-pol-makkaski",
+        "os-dzhordan-habbard",
+        "os-mett-dillon",
+        "os-hans-rayzer",
+        "os-kris-lattner",
+        "os-brayan-kantrell",
+        "os-dzhonatan-shapiro",
+        "os-bill-mogridzh",
+        "os-les-varda",
+        "os-seymur-krey",
+        "os-dzhin-amdal",
+        "os-martin-richards",
+        "os-niklaus-virt",
+        "os-dennis-ellison"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "knopka-pitaniya",
+      "title": "Что происходит при нажатии кнопки питания",
+      "summary": "Путь от загрузчика до оболочки.",
+      "steps": [
+        "os-gm-naa-i-o",
+        "os-cp-m",
+        "os-amigaos-1-x",
+        "os-multics",
+        "os-vm-370"
+      ]
+    },
+    {
+      "id": "unix-pobedil",
+      "title": "Почему Unix победил",
+      "summary": "Идеи, которые пережили машины.",
+      "steps": [
+        "os-multics",
+        "os-vm-370",
+        "os-ctss",
+        "os-cp-m",
+        "os-sel4"
+      ]
+    },
+    {
+      "id": "os-bez-grafiki",
+      "title": "ОС без графики: зачем они нужны",
+      "summary": "Серверы, встраиваемые системы и эксперименты.",
+      "steps": [
+        "os-gm-naa-i-o",
+        "os-ctss",
+        "os-vm-370",
+        "os-multics",
+        "os-templeos"
+      ]
+    },
+    {
+      "id": "pyat-ekzoticheskih",
+      "title": "Пять экзотических систем, о которых стоит знать",
+      "summary": "TempleOS, MenuetOS, seL4 и другие.",
+      "steps": [
+        "os-sel4",
+        "os-templeos",
+        "os-menuetos",
+        "os-amigaos-1-x",
+        "os-cp-m"
+      ]
+    }
+  ]
+}

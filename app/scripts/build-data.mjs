@@ -102,17 +102,31 @@ function loadPilotMeta(volumeDir, cards) {
 
   const assigned = new Map();
   const chapters = (pilot.chapters || []).map((ch, index) => {
-    const filters = ch.filters || [];
     const articleIds = [];
-    for (const card of cards) {
-      const matches = filters.some((f) => f.category === card.category && (!f.groups || f.groups.includes(card.group)));
-      if (!matches) continue;
-      if (assigned.has(card.id)) {
-        const owner = assigned.get(card.id);
-        throw new Error(`${volumeDir}: статья «${card.id}» попала в две главы (${owner} и ${ch.title})`);
+    const explicitIds = Array.isArray(ch.articleIds) && ch.articleIds.length
+      ? checkIdList(ch.articleIds, `Глава «${ch.title}»`)
+      : null;
+    if (explicitIds) {
+      for (const id of explicitIds) {
+        if (assigned.has(id)) {
+          const owner = assigned.get(id);
+          throw new Error(`${volumeDir}: статья «${id}» попала в две главы (${owner} и ${ch.title})`);
+        }
+        assigned.set(id, ch.title);
+        articleIds.push(id);
       }
-      assigned.set(card.id, ch.title);
-      articleIds.push(card.id);
+    } else {
+      const filters = ch.filters || [];
+      for (const card of cards) {
+        const matches = filters.some((f) => f.category === card.category && (!f.groups || f.groups.includes(card.group)));
+        if (!matches) continue;
+        if (assigned.has(card.id)) {
+          const owner = assigned.get(card.id);
+          throw new Error(`${volumeDir}: статья «${card.id}» попала в две главы (${owner} и ${ch.title})`);
+        }
+        assigned.set(card.id, ch.title);
+        articleIds.push(card.id);
+      }
     }
     return {
       id: ch.id || `chapter-${index + 1}`,
