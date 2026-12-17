@@ -1,45 +1,46 @@
-# Отчёт подготовки Linux-версии «Атлас»
+# Отчёт сборки и проверки Linux-версии «Атлас»
 
 **Дата:** 2026-12-17  
 **Основание:** ТЗ 1.0 `ТЗ-интерактивное-приложение.md`, `ПЛАН-РЕАЛИЗАЦИИ-ТЗ.md`, закрытие Windows-версии (`app/АКТ-ПРИЁМКИ-WINDOWS.md`).  
-**Статус:** **не закрыта**. Linux-бинарник и пакеты AppImage/deb/rpm не собраны и не запускались: на текущей машине нет Linux-среды, а у репозитория нет remote и доступа к CI. Подготовлены release-workflow, smoke-тест и статическая проверка; они ещё не исполнялись в Linux.
+**Статус:** **техническая сборка и CI-проверка пройдены; приёмка Linux не закрыта** — требуется визуальная проверка на живом Linux-хосте владельцем.
 
-## 1. Проверка окружения (2026-12-17)
+## 1. Выполненная сборка
 
-- ОС: Windows 11; WSL не установлен (`wsl.exe` сообщает, что Windows Subsystem for Linux не установлена); прав администратора в сессии нет (группа администраторов deny-only).
-- Нет Docker, Podman, QEMU, VirtualBox, VMware, Vagrant, Multipass; нет Linux-компиляторов (`x86_64-linux-gnu-gcc`, `zig`, `clang`).
-- Rust установлен только с таргетом `x86_64-pc-windows-msvc`; Linux-таргета и WebKitGTK нет. Tauri на Windows в `tauri build --help` предлагает только `msi`/`nsis`, то есть Linux-бандлы на этой машине не собираются.
-- `git remote -v` пуст; `gh` CLI и токены GitHub в окружении отсутствуют. GitHub API доступен (HTTP 200), но push/workflow/release без remote и прав невозможны.
-- Итог: локальная сборка Linux-артефактов и запуск Linux CI сейчас недоступны. Windows-артефакты (`exe`, MSI, NSIS) не являются Linux-артефактами.
+- Репозиторий: `https://github.com/vsharmanov/Atlas.git`, ветка `main`, коммит `626e14750cf6c077b1888d0dcf78cc7892463b9e` (`626e147`).
+- Workflow: `.github/workflows/linux-release.yml`, запуск `workflow_dispatch` через GitHub API.
+- Run: `50024853162` — **успешно** (`completed / success`), все обязательные шаги job «Linux bundle and smoke test» успешны; шаг публикации Release на теге пропущен (`skipped`), так как запуск ручной.
+- URL: https://github.com/vsharmanov/Atlas/actions/runs/50024853162
+- На `ubuntu-latest` выполнены: установка WebKitGTK/AppIndicator/rsvg/patchelf/Xvfb/xdotool/x11-utils, `npm ci`, `node tools/check-linux-readiness.mjs`, `npm run check`, `cards-check` по 11 томам, `npm run tauri -- build --ci --bundles appimage deb rpm`, формирование `SHA256SUMS.txt`, smoke-тест под Xvfb, загрузка artifacts.
 
-## 2. Что подготовлено в репозитории
+## 2. Артефакты Linux
 
-- `.github/workflows/linux-release.yml` — Linux release workflow (`workflow_dispatch` и теги `v*`) на `ubuntu-latest`: установка WebKitGTK/AppIndicator/rsvg/patchelf, `xvfb`, `xdotool`, `x11-utils`, `file`; `npm ci`, `npm run check`, `cards-check` по 11 томам; `tauri build --bundles appimage deb rpm --ci`; подготовка `dist/linux/` и `SHA256SUMS.txt`; smoke-тест под Xvfb; загрузка артефактов и публикация release на теге. **Workflow ещё не запускался.**
-- `tools/qa-linux-smoke.sh` — запуск собранного бинарника под `xvfb-run`, ожидание окна «Атлас» через `xdotool`/`xwininfo` до 60 с, проверка что процесс не упал, корректное закрытие; пишет `linux-smoke.log`. На Windows не запускался (нет `bash`/`xvfb-run`).
-- `tools/check-linux-readiness.mjs` — статическая проверка репозитория; **пройдена 2026-12-17**: Tauri-конфигурация (`Atlas 0.1.0`, `ru.atlas.encyclopedia`), наличие иконок, Cargo/npm lockfile, данных и контент-пакета; в 21 проверенном файле исходников нет Windows-путей; workflow содержит WebKitGTK, bundle-сборку, SHA-256 и artifacts; smoke-скрипт содержит Xvfb/xdotool/xwininfo. Проверка явно не доказывает сборку или запуск.
-- `app/src-tauri/tauri.conf.json` не менялся: `bundle.targets: "all"`, PNG-иконки для Linux присутствуют; в `app/src`, `app/scripts` и `app/src-tauri/src` Windows-специфичных путей не найдено.
+| Файл | Размер, байт | SHA-256 |
+|---|---:|---|
+| `Atlas_0.1.0_amd64.AppImage` | 87 230 968 | `bff7812ef5b4bb093a8713d97b0b3433a8f5572d6596b3822271e43985050ee3` |
+| `Atlas_0.1.0_amd64.deb` | 3 831 562 | `ddb9c40d8684d6ceb843eb68c0794465b1bafad8cb9598b4fc16870e17557217` |
+| `Atlas-0.1.0-1.x86_64.rpm` | 3 837 594 | `58035b90ef9c468ac71c3ed7571123b375698c0d4b0a4790ba19dfdbd6077bd5` |
 
-## 3. Как выполнить сборку и закрыть Linux-этап
+- Локальные копии и `SHA256SUMS.txt` находятся в `release/linux/` (каталог добавлен в `.gitignore`, в Git не коммитятся); SHA-256 локальных копий совпали с `SHA256SUMS.txt` пакета.
+- В GitHub Actions доступны artifacts: `atlas-linux-626e14750cf6c077b1888d0dcf78cc7892463b9e` (zip 94 210 938 байт) и `atlas-linux-smoke-626e14750cf6c077b1888d0dcf78cc7892463b9e` (`linux-smoke.log`).
+- Шаг публикации GitHub Release на теге пропущен (`skipped`): запуск был ручным (`workflow_dispatch`), тег не создавался.
 
-Нужен один из вариантов доступа:
+## 3. Smoke-тест под Xvfb
 
-1. **GitHub Actions (рекомендуется):** добавить remote с правами push/Actions, отправить ветку `main`, запустить workflow **Linux release** (`workflow_dispatch`) или создать тег `v*`. Ожидаемые артефакты: `Atlas_0.1.0_amd64.deb`, `atlas-0.1.0-1.x86_64.rpm`, `atlas_0.1.0_amd64.AppImage` (точные имена — по выводу Tauri), `SHA256SUMS.txt` и `linux-smoke.log`.
-2. **Linux-хост или Linux-среда (WSL/Docker/VM):** установить `libwebkit2gtk-4.1-dev libappindicator3-dev librsvg2-dev patchelf xvfb xdotool x11-utils file`, затем выполнить:
-   ```bash
-   node tools/check-linux-readiness.mjs
-   cd app && npm ci && npm run check
-   npm run tauri -- build --bundles appimage deb rpm --ci
-   cd .. && bash tools/qa-linux-smoke.sh app/src-tauri/target/release/atlas
-   ```
-   После сборки собрать `SHA256SUMS.txt` для файлов в `app/src-tauri/target/release/bundle/{appimage,deb,rpm}`.
+- `tools/qa-linux-smoke.sh` запустил собранный `app/src-tauri/target/release/atlas` под `xvfb-run`, дождался окна «Атлас» и закрыл приложение.
+- `linux-smoke.log`: `Окно приложения найдено: 4194308`; присутствует предупреждение AT-SPI `dbind-WARNING` об отсутствии accessibility bus в Xvfb (не ошибка запуска приложения).
+- Это подтверждает запуск процесса и создание окна в Linux CI, но **не заменяет** визуальную проверку и ручной сценарий на живом Linux.
 
-**Критерии закрытия Linux-этапа:** зелёный Linux release workflow (или эквивалентный лог Linux-хоста); наличие AppImage, deb и rpm ненулевого размера с совпадающими SHA-256; пройденный smoke-тест под Xvfb; `npm run check`, `cards-check` и `check-linux-readiness.mjs` на Linux; ручная визуальная проверка на живом Linux-хосте (окно, навигация, статья, стенд) — без неё этап не закрывать.
+## 4. Что не проверено и ограничения
 
-## 4. Ограничения и что не проверено
-
-- Фактическая сборка, установка и запуск на Linux не выполнены; Linux-артефактов в репозитории нет.
-- Визуальная проверка окна, клавиатурный сценарий, замеры старта/памяти/FPS, офлайн-режим и ручной screen reader на Linux не выполнены.
-- Smoke-тест под Xvfb доказывает запуск процесса и наличие окна, но не заменяет визуальную проверку человеком.
-- Flatpak (ТЗ P3-05) — отдельная задача: штатный `tauri-cli` не собирает Flatpak, манифест/сборка не добавлены и требуют отдельного решения по объёму.
-- Подпись пакетов, репозитории и автообновление для Linux в текущий объём не входят.
+- Визуальная проверка окна, навигации, каталога, статьи и интерактивного стенда на живом Linux-хосте человеком не выполнена.
+- Установка и запуск `.deb` / `.rpm` / AppImage на реальном дистрибутиве, клавиатурный сценарий, скриншоты, замеры старта/памяти/FPS, офлайн-режим и ручной screen reader на Linux не выполнены.
+- Flatpak (ТЗ P3-05) — отдельная задача: штатный `tauri-cli` не собирает Flatpak; манифест и сборка не добавлены, требуется отдельное решение по объёму.
+- Подпись Linux-пакетов, репозитории и автообновление в текущий объём не входят.
+- GitHub Actions artifacts имеют ограниченный срок хранения; для долгосрочной публикации нужен GitHub Release (например, по тегу `v*`) или иной канал.
 - Windows-версия остаётся закрытой и не изменялась.
+
+## 5. Что нужно для закрытия Linux-приёмки
+
+1. Владельцу открыть Linux-хост или виртуальную машину и проверить `Atlas_0.1.0_amd64.AppImage` (или установить `.deb` / `.rpm`): окно, навигация, открытие статьи и стенда, клавиатурный фокус, закрытие окна.
+2. При необходимости выполнить публикацию Linux-артефактов через тег `v*` (шаг workflow «Publish Linux release assets on tag») или отдельный GitHub Release.
+3. После визуальной проверки и решения владельца оформить итоговый акт приёмки Linux; до этого Linux-этап считается технически выполненным, но не принятым.
