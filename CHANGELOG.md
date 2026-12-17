@@ -1,11 +1,16 @@
 # CHANGELOG · «Атлас»
 
-Все значимые изменения проекта «Атлас». Формат вдохновлён [Keep a Changelog](https://keepachangelog.com/ru/1.0.0/). Проект ещё не выпускает версии: новые изменения записываются в раздел `[Unreleased]` по датам, а при выпуске версии секция получает номер и переносится в историю.
+Все значимые изменения проекта «Атлас». Формат вдохновлён [Keep a Changelog](https://keepachangelog.com/ru/1.0.0/). Проект выпускает версии по тегам `v*`: новые изменения записываются в раздел `[Unreleased]` по датам, а при выпуске версии секция получает номер и переносится в историю.
 
-## [Unreleased] — 2026-12-17
+## [Unreleased]
+
+_Изменений после релиза v0.1.0 пока нет._
+
+## [0.1.0] — 2026-12-17
 
 ### Добавлено
 
+- Релиз v0.1.0 опубликован (2026-12-17): тег `v0.1.0` → коммит `a49f1c8`, GitHub Release https://github.com/vsharmanov/Atlas/releases/tag/v0.1.0; Windows release run `50052574741` (https://github.com/vsharmanov/Atlas/actions/runs/50052574741) и Linux release run `50052574839` (https://github.com/vsharmanov/Atlas/actions/runs/50052574839) завершены успешно; в релизе Windows MSI/NSIS, Linux AppImage/deb/rpm и раздельные `SHA256SUMS-windows.txt` / `SHA256SUMS-linux.txt` (SHA-256 совпали с digest ассетов GitHub).
 - Подготовка релиза v0.1.0 (2026-12-17): контрольные суммы Windows и Linux переименованы в `SHA256SUMS-windows.txt` и `SHA256SUMS-linux.txt`, чтобы ассеты с одинаковым именем не перезаписывали друг друга в общем GitHub Release; публикация обоих workflow выполняется в один релиз по тегу `v*`.
 - Ускорение GitHub Actions (2026-12-17): добавлен кэш Rust `Swatinem/rust-cache@v2` (`workspaces: app/src-tauri -> target`) в CI desktop, Windows release и Linux release; в CI добавлен job `changes`: тяжёлая Tauri-сборка пропускается, если все изменённые файлы — `*.md` (web/content и commit-author проверяются всегда); Windows release не запускается на docs-only push в `main` (`paths-ignore: '**/*.md'`), теги `v*` и `workflow_dispatch` сохранены. Проверка на коммите `0e97a98`: CI run `50044064631` (https://github.com/vsharmanov/Atlas/actions/runs/50044064631) и Windows release run `50044064766` (https://github.com/vsharmanov/Atlas/actions/runs/50044064766) успешны, шаги `Swatinem/rust-cache@v2` выполнены; первый запуск с кэшем — без готового кэша (cache miss), кэш сохранён для следующих сборок.
 - В `README.md` добавлены GitHub badges статуса workflow: CI, Linux release и Windows release (`badge.svg` со ссылками на соответствующие workflows GitHub Actions).
