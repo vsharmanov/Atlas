@@ -23,12 +23,14 @@
       ],
       "sources": [
         {
-          "text": "IBM, документация IMS",
-          "kind": "primary"
+          "text": "IBM, документация IMS 15.5.0",
+          "kind": "primary",
+          "url": "https://www.ibm.com/docs/en/ims/15.5.0"
         },
         {
-          "text": "Computer History Museum",
-          "kind": "secondary"
+          "text": "Computer History Museum, каталог",
+          "kind": "secondary",
+          "url": "https://www.computerhistory.org/collections/catalog/?q=IMS"
         }
       ],
       "words": 64
@@ -139,12 +141,14 @@
       ],
       "sources": [
         {
-          "text": "IBM Research, отчёты System R",
-          "kind": "primary"
+          "text": "IBM History, реляционные базы данных",
+          "kind": "primary",
+          "url": "https://www.ibm.com/history/relational-database"
         },
         {
-          "text": "ACM, статьи 1970-х",
-          "kind": "secondary"
+          "text": "ACM, статьи о System R",
+          "kind": "secondary",
+          "url": "https://dl.acm.org/doi/10.1145/320455.320457"
         }
       ],
       "words": 57
@@ -175,12 +179,14 @@
       ],
       "sources": [
         {
-          "text": "Oracle, история компании",
-          "kind": "primary"
+          "text": "Oracle — компания и история",
+          "kind": "primary",
+          "url": "https://www.oracle.com/corporate/"
         },
         {
           "text": "Wikipedia «Oracle Database»",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Oracle_Database"
         }
       ],
       "words": 52
@@ -252,11 +258,13 @@
       "sources": [
         {
           "text": "PostgreSQL, документация",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://www.postgresql.org/docs/"
         },
         {
-          "text": "Berkeley, история POSTGRES",
-          "kind": "secondary"
+          "text": "PostgreSQL, история POSTGRES",
+          "kind": "secondary",
+          "url": "https://www.postgresql.org/docs/current/history.html"
         }
       ],
       "words": 64
@@ -280,11 +288,13 @@
       "sources": [
         {
           "text": "MySQL, документация",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://dev.mysql.com/doc/"
         },
         {
-          "text": "Oracle, история",
-          "kind": "secondary"
+          "text": "MySQL, история",
+          "kind": "secondary",
+          "url": "https://www.mysql.com/about/"
         }
       ],
       "words": 53
@@ -419,12 +429,14 @@
       ],
       "sources": [
         {
-          "text": "Google, статья «Bigtable», 2006",
-          "kind": "primary"
+          "text": "Google, статья «Bigtable» (2006)",
+          "kind": "primary",
+          "url": "https://research.google/pubs/pub27898/"
         },
         {
           "text": "Wikipedia «Bigtable»",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Bigtable"
         }
       ],
       "words": 44
@@ -447,12 +459,14 @@
       ],
       "sources": [
         {
-          "text": "Amazon, статья «Dynamo», 2007",
-          "kind": "primary"
+          "text": "Amazon, статья «Dynamo» (2007)",
+          "kind": "primary",
+          "url": "https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf"
         },
         {
           "text": "Wikipedia «Dynamo (storage system)»",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Dynamo_(storage_system)"
         }
       ],
       "words": 54
@@ -603,12 +617,14 @@
       ],
       "sources": [
         {
-          "text": "Google, статья «Spanner», 2012",
-          "kind": "primary"
+          "text": "Google, статья «Spanner» (2012)",
+          "kind": "primary",
+          "url": "https://research.google/pubs/spanner-googles-globally-distributed-database-2/"
         },
         {
           "text": "Wikipedia «Spanner (database)»",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Spanner_(database)"
         }
       ],
       "words": 62
@@ -919,12 +935,14 @@
       ],
       "sources": [
         {
-          "text": "Codd, «A Relational Model of Data for Large Shared Data Banks», 1970",
-          "kind": "primary"
+          "text": "Codd, «A Relational Model of Data…» (1970)",
+          "kind": "primary",
+          "url": "https://dl.acm.org/doi/10.1145/362384.362685"
         },
         {
-          "text": "ACM",
-          "kind": "secondary"
+          "text": "ACM Turing Award — Edgar F. Codd",
+          "kind": "secondary",
+          "url": "https://amturing.acm.org/award_winners/codd_1000892.cfm"
         }
       ],
       "words": 62
@@ -2612,11 +2630,13 @@
       "sources": [
         {
           "text": "ISO/IEC 9075:1992",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://www.iso.org/standard/16659.html"
         },
         {
-          "text": "документация ANSI",
-          "kind": "secondary"
+          "text": "ANSI Webstore — ISO/IEC 9075:1992",
+          "kind": "secondary",
+          "url": "https://webstore.ansi.org/standards/iso/isoiec90751992"
         }
       ],
       "words": 47

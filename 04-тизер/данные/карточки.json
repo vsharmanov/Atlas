@@ -23,12 +23,14 @@
       ],
       "sources": [
         {
-          "text": "Computer History Museum",
-          "kind": "primary"
+          "text": "Computer History Museum, каталог",
+          "kind": "primary",
+          "url": "https://www.computerhistory.org/collections/catalog/?q=Spacewar"
         },
         {
           "text": "Wikipedia «Spacewar!»",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Spacewar!"
         }
       ],
       "words": 71
@@ -59,12 +61,14 @@
       ],
       "sources": [
         {
-          "text": "Atari, история компании",
-          "kind": "primary"
+          "text": "Atari — официальный сайт",
+          "kind": "primary",
+          "url": "https://atari.com/"
         },
         {
           "text": "Wikipedia «Pong»",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Pong"
         }
       ],
       "words": 62
@@ -376,11 +380,13 @@
       "sources": [
         {
           "text": "Wikipedia «Atari video game burial»",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Atari_video_game_burial"
         },
         {
           "text": "The New Yorker, 2014",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://www.newyorker.com/business/currency/excavating-the-video-game-industrys-past"
         }
       ],
       "words": 73
@@ -467,12 +473,14 @@
       ],
       "sources": [
         {
-          "text": "BBC, история Tetris",
-          "kind": "primary"
+          "text": "BBC News, история Tetris",
+          "kind": "primary",
+          "url": "http://news.bbc.co.uk/2/hi/uk_news/magazine/3479989.stm"
         },
         {
-          "text": "Wikipedia",
-          "kind": "secondary"
+          "text": "Wikipedia «Tetris»",
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Tetris"
         }
       ],
       "words": 75
@@ -495,12 +503,14 @@
       ],
       "sources": [
         {
-          "text": "Nintendo, архив",
-          "kind": "primary"
+          "text": "Nintendo — официальный сайт",
+          "kind": "primary",
+          "url": "https://www.nintendo.com/"
         },
         {
           "text": "Wikipedia «Super Mario Bros.»",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros."
         }
       ],
       "words": 56
@@ -731,12 +741,14 @@
       ],
       "sources": [
         {
-          "text": "id Software, история",
-          "kind": "primary"
+          "text": "id Software — официальный сайт",
+          "kind": "primary",
+          "url": "https://www.idsoftware.com/"
         },
         {
           "text": "Wikipedia «Doom (1993)»",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Doom_(1993_video_game)"
         }
       ],
       "words": 71
@@ -1127,12 +1139,14 @@
       ],
       "sources": [
         {
-          "text": "Valve, архив",
-          "kind": "primary"
+          "text": "Valve — официальный сайт",
+          "kind": "primary",
+          "url": "https://www.valvesoftware.com/"
         },
         {
           "text": "Wikipedia «Half-Life»",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Half-Life_(video_game)"
         }
       ],
       "words": 63
@@ -1307,12 +1321,14 @@
       ],
       "sources": [
         {
-          "text": "Blizzard, отчёты Activision Blizzard",
-          "kind": "primary"
+          "text": "Activision Blizzard, отчёты инвесторам",
+          "kind": "primary",
+          "url": "https://investor.activision.com/"
         },
         {
-          "text": "Wikipedia",
-          "kind": "secondary"
+          "text": "Wikipedia «World of Warcraft»",
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/World_of_Warcraft"
         }
       ],
       "words": 61
@@ -1751,12 +1767,14 @@
       ],
       "sources": [
         {
-          "text": "Mojang, блог",
-          "kind": "primary"
+          "text": "Minecraft — статьи Mojang",
+          "kind": "primary",
+          "url": "https://www.minecraft.net/en-us/article"
         },
         {
           "text": "Wikipedia «Minecraft»",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Minecraft"
         }
       ],
       "words": 71
@@ -2283,12 +2301,14 @@
       ],
       "sources": [
         {
-          "text": "Hello Games, обновления",
-          "kind": "primary"
+          "text": "Hello Games — официальный сайт",
+          "kind": "primary",
+          "url": "https://www.hellogames.org/"
         },
         {
           "text": "Vice, разбор бэклэша",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://www.vice.com/en/article/inside-the-nasty-no-mans-sky-backlash"
         }
       ],
       "words": 68

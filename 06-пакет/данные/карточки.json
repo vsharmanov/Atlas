@@ -23,12 +23,14 @@
       ],
       "sources": [
         {
-          "text": "BBN, отчёты по ARPANET",
-          "kind": "primary"
+          "text": "BBN — официальный сайт",
+          "kind": "primary",
+          "url": "https://www.bbn.com/"
         },
         {
           "text": "Computer History Museum, «Internet History»",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://www.computerhistory.org/internethistory/"
         }
       ],
       "words": 77
@@ -124,11 +126,13 @@
       "sources": [
         {
           "text": "IEEE 802.3",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://www.ieee802.org/3/"
         },
         {
-          "text": "Xerox PARC, история Ethernet",
-          "kind": "secondary"
+          "text": "Xerox PARC — официальный сайт",
+          "kind": "secondary",
+          "url": "https://www.parc.com/"
         }
       ],
       "words": 74
@@ -304,11 +308,13 @@
       "sources": [
         {
           "text": "RFC 793",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://www.rfc-editor.org/rfc/rfc793"
         },
         {
-          "text": "статья «A Protocol for Packet Network Intercommunication», 1974",
-          "kind": "secondary"
+          "text": "«A Protocol for Packet Network Intercommunication» (1974)",
+          "kind": "secondary",
+          "url": "https://doi.org/10.1109/TCOM.1974.1092259"
         }
       ],
       "words": 71
@@ -356,11 +362,13 @@
       "sources": [
         {
           "text": "RFC 9000",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://www.rfc-editor.org/rfc/rfc9000"
         },
         {
-          "text": "Google, публикации о QUIC",
-          "kind": "secondary"
+          "text": "Google Research, публикации о QUIC",
+          "kind": "secondary",
+          "url": "https://research.google/pubs/?q=QUIC"
         }
       ],
       "words": 67
@@ -503,12 +511,14 @@
       ],
       "sources": [
         {
-          "text": "RFC 1034/1035",
-          "kind": "primary"
+          "text": "RFC 1034",
+          "kind": "primary",
+          "url": "https://www.rfc-editor.org/rfc/rfc1034"
         },
         {
-          "text": "ICANN, документация о корневых серверах",
-          "kind": "secondary"
+          "text": "ICANN, корневые серверы",
+          "kind": "secondary",
+          "url": "https://root-servers.org/"
         }
       ],
       "words": 66
@@ -756,11 +766,13 @@
       "sources": [
         {
           "text": "RFC 2616",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://www.rfc-editor.org/rfc/rfc2616"
         },
         {
           "text": "W3C, история HTTP",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://www.w3.org/Protocols/History.html"
         }
       ],
       "words": 58
@@ -944,11 +956,13 @@
       "sources": [
         {
           "text": "RFC 4271",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://www.rfc-editor.org/rfc/rfc4271"
         },
         {
-          "text": "NANOG, материалы по инцидентам",
-          "kind": "secondary"
+          "text": "NANOG — материалы",
+          "kind": "secondary",
+          "url": "https://www.nanog.org/"
         }
       ],
       "words": 74
@@ -1651,12 +1665,14 @@
       ],
       "sources": [
         {
-          "text": "Akamai, история компании",
-          "kind": "primary"
+          "text": "Akamai — история компании",
+          "kind": "primary",
+          "url": "https://www.akamai.com/company/company-history"
         },
         {
           "text": "MIT, публикации по CDN",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://dspace.mit.edu/"
         }
       ],
       "words": 77
@@ -2616,11 +2632,13 @@
       "sources": [
         {
           "text": "CERT/CC, отчёт 1988",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://www.cert.org/historical/advisories/CA-1988-01.cfm"
         },
         {
-          "text": "судебные документы",
-          "kind": "secondary"
+          "text": "United States v. Morris — судебные документы",
+          "kind": "secondary",
+          "url": "https://law.justia.com/cases/federal/appellate-courts/F2/928/504/"
         }
       ],
       "words": 60
@@ -2708,11 +2726,13 @@
       "sources": [
         {
           "text": "NANOG, разбор инцидента",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://www.nanog.org/"
         },
         {
-          "text": "публикации RIPE",
-          "kind": "secondary"
+          "text": "RIPE, публикации",
+          "kind": "secondary",
+          "url": "https://www.ripe.net/publications/"
         }
       ],
       "words": 71

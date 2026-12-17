@@ -46,6 +46,26 @@ for (const card of data.cards) {
   }
   if (!Array.isArray(card.sources) || card.sources.length < 2) {
     problems.push(`${card.id}: меньше двух источников`);
+  } else {
+    const urls = new Set();
+    card.sources.forEach((source, index) => {
+      const label = `${card.id}: источник ${index + 1}`;
+      if (!source || typeof source.text !== "string" || !source.text.trim()) {
+        problems.push(`${label}: пустое название`);
+      }
+      if (!source || typeof source.url !== "string" || !source.url.trim()) {
+        problems.push(`${label}: нет ссылки (url)`);
+      } else {
+        try {
+          const parsed = new URL(source.url);
+          if (!/^https?:$/.test(parsed.protocol)) problems.push(`${label}: ссылка не http(s)`);
+          else urls.add(parsed.href);
+        } catch {
+          problems.push(`${label}: некорректная ссылка (${source.url})`);
+        }
+      }
+    });
+    if (urls.size < 2) problems.push(`${card.id}: нужно минимум две разные рабочие ссылки`);
   }
   const w = words(`${card.what} ${card.who} ${card.hook} ${card.why}`);
   if (w < 30) problems.push(`${card.id}: слишком короткая (${w} слов)`);

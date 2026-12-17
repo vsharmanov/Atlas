@@ -191,7 +191,7 @@ const volumes = rawVolumes.map((v) => {
       hook: c.hook || '',
       why: c.why || '',
       links: c.links || [],
-      sources: c.sources || [],
+      sources: Array.isArray(extra.sources) && extra.sources.length ? extra.sources : c.sources || [],
       words: c.words || 0,
       ...(extra.type ? { type: extra.type } : {}),
       ...(Array.isArray(extra.blocks) && extra.blocks.length ? { blocks: extra.blocks } : {}),

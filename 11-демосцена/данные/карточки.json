@@ -49,11 +49,13 @@
       "sources": [
         {
           "text": "pouët.net, production 99",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://www.pouet.net/prod.php?which=99"
         },
         {
           "text": "Demozoo, production 2",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://demozoo.org/productions/2/"
         }
       ],
       "words": 73,
@@ -247,11 +249,13 @@
       "sources": [
         {
           "text": "Wikipedia «Second Reality»",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Second_Reality"
         },
         {
           "text": "Demozoo, production 108",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://demozoo.org/productions/108/"
         }
       ],
       "words": 81,
@@ -458,11 +462,13 @@
       "sources": [
         {
           "text": "Wikipedia «Farbrausch»",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Farbrausch"
         },
         {
           "text": "Demozoo, production 10103",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://demozoo.org/productions/10103/"
         }
       ],
       "words": 73,
@@ -812,11 +818,13 @@
       "sources": [
         {
           "text": "Wikipedia «.kkrieger»",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/.kkrieger"
         },
         {
-          "text": "scene.org, архив Breakpoint 2004 (kkrieger-beta.zip)",
-          "kind": "secondary"
+          "text": "scene.org, архив Breakpoint 2004",
+          "kind": "secondary",
+          "url": "https://archive.scene.org/pub/parties/2004/breakpoint04/demo/"
         }
       ],
       "words": 72,
@@ -907,11 +915,13 @@
       "sources": [
         {
           "text": "Wikipedia «Demoscene»",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Demoscene"
         },
         {
           "text": "Wikipedia «Future Crew»",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Future_Crew"
         }
       ],
       "words": 67,
@@ -1137,11 +1147,13 @@
       "sources": [
         {
           "text": "Wikipedia «Farbrausch»",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Farbrausch"
         },
         {
           "text": "Wikipedia «.kkrieger»",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/.kkrieger"
         }
       ],
       "words": 72,
@@ -1623,11 +1635,13 @@
       "sources": [
         {
           "text": "Wikipedia «Assembly (demoparty)»",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Assembly_(demoparty)"
         },
         {
-          "text": "официальный сайт assembly.org",
-          "kind": "secondary"
+          "text": "assembly.org — официальный сайт",
+          "kind": "secondary",
+          "url": "https://www.assembly.org/"
         }
       ],
       "words": 61,
@@ -1732,11 +1746,13 @@
       "sources": [
         {
           "text": "Wikipedia «Revision (demoparty)»",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Revision_(demoparty)"
         },
         {
-          "text": "официальный сайт revision-party.net",
-          "kind": "secondary"
+          "text": "revision-party.net — официальный сайт",
+          "kind": "secondary",
+          "url": "https://revision-party.net/"
         }
       ],
       "words": 67,
@@ -4082,11 +4098,13 @@
       "sources": [
         {
           "text": "Wikipedia «Demoscene»",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Demoscene"
         },
         {
           "text": "64k-scene.github.io, галерея 64k-интро",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://64k-scene.github.io/"
         }
       ],
       "words": 75,
@@ -4192,11 +4210,13 @@
       "sources": [
         {
           "text": "Wikipedia «Demoscene»",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Demoscene"
         },
         {
           "text": "Wikipedia «Crack intro»",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Crack_intro"
         }
       ],
       "words": 78,

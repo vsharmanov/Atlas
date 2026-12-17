@@ -24,11 +24,13 @@
       "sources": [
         {
           "text": "Wikipedia «Magnavox Odyssey»",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Magnavox_Odyssey"
         },
         {
-          "text": "Computer History Museum",
-          "kind": "secondary"
+          "text": "Computer History Museum, каталог",
+          "kind": "secondary",
+          "url": "https://www.computerhistory.org/collections/catalog/?q=Magnavox+Odyssey"
         }
       ],
       "words": 51
@@ -84,11 +86,13 @@
       "sources": [
         {
           "text": "Wikipedia «Atari 2600»",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Atari_2600"
         },
         {
           "text": "The New Yorker, 2014",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://www.newyorker.com/business/currency/excavating-the-video-game-industrys-past"
         }
       ],
       "words": 75
@@ -184,11 +188,13 @@
       "sources": [
         {
           "text": "Wikipedia «Nintendo Entertainment System»",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System"
         },
         {
-          "text": "документы суда Atari Games v. Nintendo",
-          "kind": "secondary"
+          "text": "Atari Games v. Nintendo — судебные документы",
+          "kind": "secondary",
+          "url": "https://law.justia.com/cases/federal/appellate-courts/F2/975/832/"
         }
       ],
       "words": 66
@@ -387,12 +393,14 @@
       ],
       "sources": [
         {
-          "text": "Интервью с японскими издателями (Ёсики Окамото)",
-          "kind": "primary"
+          "text": "Sony Interactive Entertainment, история",
+          "kind": "primary",
+          "url": "https://www.sie.com/en/corporate/history.html"
         },
         {
           "text": "Wikipedia «PlayStation»",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_(console)"
         }
       ],
       "words": 67
@@ -503,12 +511,14 @@
       ],
       "sources": [
         {
-          "text": "Sony, данные продаж",
-          "kind": "primary"
+          "text": "Sony — данные продаж PlayStation 2",
+          "kind": "primary",
+          "url": "https://www.sie.com/en/corporate/history.html"
         },
         {
           "text": "Wikipedia «PlayStation 2»",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2"
         }
       ],
       "words": 54
@@ -611,12 +621,14 @@
       ],
       "sources": [
         {
-          "text": "iSuppli, разбор себестоимости",
-          "kind": "primary"
+          "text": "Omdia (ранее iSuppli)",
+          "kind": "primary",
+          "url": "https://omdia.tech.informa.com/"
         },
         {
           "text": "Wikipedia «Xbox 360»",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Xbox_360"
         }
       ],
       "words": 68
@@ -640,11 +652,13 @@
       "sources": [
         {
           "text": "iSuppli, 2006",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://omdia.tech.informa.com/"
         },
         {
           "text": "Ars Technica, 2006",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://arstechnica.com/gaming/2006/11/8239"
         }
       ],
       "words": 72
@@ -667,12 +681,14 @@
       ],
       "sources": [
         {
-          "text": "Nintendo IR, продажи",
-          "kind": "primary"
+          "text": "Nintendo IR, продажи оборудования",
+          "kind": "primary",
+          "url": "https://www.nintendo.co.jp/ir/en/finance/hard_soft/"
         },
         {
           "text": "Wikipedia «Wii»",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Wii"
         }
       ],
       "words": 69
@@ -895,12 +911,14 @@
       ],
       "sources": [
         {
-          "text": "Nintendo IR, продажи",
-          "kind": "primary"
+          "text": "Nintendo IR, продажи оборудования",
+          "kind": "primary",
+          "url": "https://www.nintendo.co.jp/ir/en/finance/hard_soft/"
         },
         {
           "text": "Wikipedia «Game Boy»",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Game_Boy"
         }
       ],
       "words": 65
@@ -3307,12 +3325,14 @@
       ],
       "sources": [
         {
-          "text": "Nintendo IR, данные на 30.09.2026",
-          "kind": "primary"
+          "text": "Nintendo IR, данные о продажах",
+          "kind": "primary",
+          "url": "https://www.nintendo.co.jp/ir/en/finance/hard_soft/"
         },
         {
-          "text": "Gematsu",
-          "kind": "secondary"
+          "text": "Gematsu, данные на 30.09.2026",
+          "kind": "secondary",
+          "url": "https://www.gematsu.com/2026/11/switch-2-worldwide-sales-top-26-35-million-switch-tops-157-20-million"
         }
       ],
       "words": 63

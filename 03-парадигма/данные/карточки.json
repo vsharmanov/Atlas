@@ -24,11 +24,13 @@
       "sources": [
         {
           "text": "Wikipedia «Plankalkül»",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Plankalk%C3%BCl"
         },
         {
-          "text": "публикация 1972 года",
-          "kind": "secondary"
+          "text": "Konrad Zuse Internet Archive",
+          "kind": "secondary",
+          "url": "https://zuse.zib.de/"
         }
       ],
       "words": 49
@@ -76,11 +78,13 @@
       "sources": [
         {
           "text": "IBM, история FORTRAN",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://www.ibm.com/history/fortran"
         },
         {
-          "text": "Computer History Museum",
-          "kind": "secondary"
+          "text": "Computer History Museum, каталог",
+          "kind": "secondary",
+          "url": "https://www.computerhistory.org/collections/catalog/?q=FORTRAN"
         }
       ],
       "words": 43
@@ -121,11 +125,13 @@
       "sources": [
         {
           "text": "Wikipedia «Lisp»",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Lisp_(programming_language)"
         },
         {
-          "text": "статья Маккарти 1960 года",
-          "kind": "secondary"
+          "text": "McCarthy, «Recursive Functions of Symbolic Expressions…» (1960)",
+          "kind": "secondary",
+          "url": "https://dl.acm.org/doi/10.1145/367177.367199"
         }
       ],
       "words": 47
@@ -158,11 +164,13 @@
       "sources": [
         {
           "text": "Отчёт ALGOL 60 (CACM, 1960)",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://dl.acm.org/doi/10.1145/367236.367262"
         },
         {
           "text": "Wikipedia «ALGOL 60»",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/ALGOL_60"
         }
       ],
       "words": 41
@@ -219,11 +227,13 @@
       "sources": [
         {
           "text": "SIGAPL, хронология APL",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://www.sigapl.org/"
         },
         {
           "text": "Wikipedia «APL»",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/APL_(programming_language)"
         }
       ],
       "words": 43
@@ -279,11 +289,13 @@
       "sources": [
         {
           "text": "Wikipedia «Simula»",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Simula"
         },
         {
-          "text": "доклады авторов",
-          "kind": "secondary"
+          "text": "Simula Common Base Language (CHM, PDF)",
+          "kind": "secondary",
+          "url": "https://softwarepreservation.computerhistory.org/ALGOL/manual/Simula-CommonBaseLanguage.pdf"
         }
       ],
       "words": 42
@@ -348,11 +360,13 @@
       "sources": [
         {
           "text": "K&R, предисловие",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/The_C_Programming_Language"
         },
         {
-          "text": "Bell Labs, история Unix",
-          "kind": "secondary"
+          "text": "Bell Labs, история C и Unix",
+          "kind": "secondary",
+          "url": "https://www.nokia.com/bell-labs/about/dennis-m-ritchie/chist.html"
         }
       ],
       "words": 54
@@ -376,12 +390,14 @@
       ],
       "sources": [
         {
-          "text": "Xerox PARC, история Smalltalk",
-          "kind": "primary"
+          "text": "Xerox PARC — официальный сайт",
+          "kind": "primary",
+          "url": "https://www.parc.com/"
         },
         {
           "text": "Wikipedia «Smalltalk»",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Smalltalk"
         }
       ],
       "words": 46
@@ -1157,12 +1173,14 @@
       ],
       "sources": [
         {
-          "text": "rust-lang.org, история",
-          "kind": "primary"
+          "text": "rust-lang.org",
+          "kind": "primary",
+          "url": "https://www.rust-lang.org/"
         },
         {
           "text": "Wikipedia «Rust»",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
         }
       ],
       "words": 52
@@ -1530,11 +1548,13 @@
       "sources": [
         {
           "text": "Спецификация INTERCAL",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://www.muppetlabs.com/~breadbox/intercal-man/"
         },
         {
-          "text": "esolangs.org",
-          "kind": "secondary"
+          "text": "esolangs.org — INTERCAL",
+          "kind": "secondary",
+          "url": "https://esolangs.org/wiki/INTERCAL"
         }
       ],
       "words": 50

@@ -218,7 +218,10 @@ export default function ArticleReader(props: {
               <For each={props.article.sources}>
                 {(source) => (
                   <li>
-                    {source.text} <small>({source.kind === 'primary' ? 'первичный' : 'вторичный'})</small>
+                    <Show when={source.url} fallback={source.text}>
+                      <a href={source.url} target="_blank" rel="noreferrer">{source.text}</a>
+                    </Show>{' '}
+                    <small>({source.kind === 'primary' ? 'первичный' : 'вторичный'})</small>
                   </li>
                 )}
               </For>

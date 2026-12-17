@@ -504,11 +504,13 @@
       "sources": [
         {
           "text": "MIT, история CTSS",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://people.csail.mit.edu/saltzer/CTSS/CTSS-Documents/CTSS_50th_anniversary_web_03.pdf"
         },
         {
-          "text": "NIST SP 800-63",
-          "kind": "secondary"
+          "text": "NIST SP 800-63-4",
+          "kind": "secondary",
+          "url": "https://csrc.nist.gov/pubs/sp/800/63/4/final"
         }
       ],
       "words": 65
@@ -572,11 +574,13 @@
       "sources": [
         {
           "text": "W3C WebAuthn",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://www.w3.org/TR/webauthn-2/"
         },
         {
-          "text": "FIDO Alliance, спецификации",
-          "kind": "secondary"
+          "text": "FIDO Alliance — спецификации",
+          "kind": "secondary",
+          "url": "https://fidoalliance.org/specifications/"
         }
       ],
       "words": 52
@@ -735,12 +739,14 @@
       ],
       "sources": [
         {
-          "text": "NIST SP 800-41",
-          "kind": "primary"
+          "text": "NIST SP 800-41 Rev. 1",
+          "kind": "primary",
+          "url": "https://csrc.nist.gov/pubs/sp/800/41/r1/final"
         },
         {
-          "text": "IEEE, публикации 1990-х",
-          "kind": "secondary"
+          "text": "IEEE Xplore — публикации по сетевым экранам",
+          "kind": "secondary",
+          "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=firewall"
         }
       ],
       "words": 60
@@ -796,11 +802,13 @@
       "sources": [
         {
           "text": "NIST SP 800-207",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://csrc.nist.gov/pubs/sp/800/207/final"
         },
         {
-          "text": "публикации Forrester",
-          "kind": "secondary"
+          "text": "Forrester — Zero Trust",
+          "kind": "secondary",
+          "url": "https://www.forrester.com/zero-trust/"
         }
       ],
       "words": 67
@@ -951,12 +959,14 @@
       ],
       "sources": [
         {
-          "text": "NIST, материалы по vulnerability disclosure",
-          "kind": "primary"
+          "text": "NIST SP 800-216",
+          "kind": "primary",
+          "url": "https://csrc.nist.gov/pubs/sp/800/216/final"
         },
         {
-          "text": "HackerOne, отчёты",
-          "kind": "secondary"
+          "text": "HackerOne — официальный сайт",
+          "kind": "secondary",
+          "url": "https://www.hackerone.com/"
         }
       ],
       "words": 61
@@ -1291,16 +1301,19 @@
       ],
       "sources": [
         {
-          "text": "Diffie, Hellman, 1976",
-          "kind": "primary"
+          "text": "Diffie, Hellman (1976)",
+          "kind": "primary",
+          "url": "https://doi.org/10.1109/TIT.1976.1055638"
         },
         {
-          "text": "RSA, 1977",
-          "kind": "secondary"
+          "text": "RSA (1977)",
+          "kind": "secondary",
+          "url": "https://dl.acm.org/doi/10.1145/359340.359342"
         },
         {
-          "text": "NIST",
-          "kind": "secondary"
+          "text": "NIST, криптографические стандарты",
+          "kind": "secondary",
+          "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines"
         }
       ],
       "words": 67
@@ -1396,11 +1409,13 @@
       "sources": [
         {
           "text": "RFC 8446",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://www.rfc-editor.org/rfc/rfc8446"
         },
         {
-          "text": "IETF, история TLS",
-          "kind": "secondary"
+          "text": "IETF, рабочая группа TLS",
+          "kind": "secondary",
+          "url": "https://datatracker.ietf.org/wg/tls/about/"
         }
       ],
       "words": 58
@@ -1616,11 +1631,13 @@
       "sources": [
         {
           "text": "CERT/CC, отчёт 1988",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://www.cert.org/historical/advisories/CA-1988-01.cfm"
         },
         {
-          "text": "судебные документы",
-          "kind": "secondary"
+          "text": "United States v. Morris — судебные документы",
+          "kind": "secondary",
+          "url": "https://law.justia.com/cases/federal/appellate-courts/F2/928/504/"
         }
       ],
       "words": 71
@@ -1732,11 +1749,13 @@
       "sources": [
         {
           "text": "NVD, CVE-2014-0160",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2014-0160"
         },
         {
-          "text": "публичные отчёты 2014",
-          "kind": "secondary"
+          "text": "Heartbleed, публичный отчёт",
+          "kind": "secondary",
+          "url": "https://heartbleed.com/"
         }
       ],
       "words": 64
@@ -1792,11 +1811,13 @@
       "sources": [
         {
           "text": "NVD, CVE-2017-0144",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-0144"
         },
         {
-          "text": "отчёты CERT",
-          "kind": "secondary"
+          "text": "CISA, оповещение о WannaCry",
+          "kind": "secondary",
+          "url": "https://www.cisa.gov/news-events/alerts/2017/05/12/indicators-associated-wannacry-ransomware"
         }
       ],
       "words": 61

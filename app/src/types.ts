@@ -4,6 +4,7 @@ export type TextScale = 100 | 115 | 130;
 export interface Source {
   text: string;
   kind: 'primary' | 'secondary';
+  url: string;
 }
 
 export interface TableRow {

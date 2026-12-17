@@ -102,7 +102,13 @@ function parseCards(md) {
     const sourcesRaw = field("Источники");
     const sources = sourcesRaw
       ? sourcesRaw.split(";").map((s) => s.trim()).filter(Boolean)
-          .map((s, i) => ({ text: s.replace(/\.$/, ""), kind: i === 0 ? "primary" : "secondary" }))
+          .map((s, i) => {
+            const cleaned = s.replace(/\.$/, "").trim();
+            const link = cleaned.match(/^\[(.+)\]\((https?:\/\/\S+)\)$/);
+            return link
+              ? { text: link[1].trim(), kind: i === 0 ? "primary" : "secondary", url: link[2].trim() }
+              : { text: cleaned, kind: i === 0 ? "primary" : "secondary" };
+          })
       : [];
 
     const statusRaw = field("Статус").toLowerCase();

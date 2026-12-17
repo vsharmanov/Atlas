@@ -229,6 +229,7 @@ p { margin: 0; }
 .sources ul { margin: 0; padding-left: 18px; font-size: 14px; opacity: .85; }
 .sources li { margin: 4px 0; }
 .sources small { opacity: .65; }
+.sources a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 .reader-footer { margin-top: 30px; display: flex; justify-content: flex-start; }
 
 /* modals */

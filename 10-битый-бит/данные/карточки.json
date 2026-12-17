@@ -23,12 +23,14 @@
       ],
       "sources": [
         {
-          "text": "IBM, архив перфокарт",
-          "kind": "primary"
+          "text": "IBM History — перфокарты",
+          "kind": "primary",
+          "url": "https://www.ibm.com/history/punched-card"
         },
         {
-          "text": "Computer History Museum",
-          "kind": "secondary"
+          "text": "Computer History Museum, каталог",
+          "kind": "secondary",
+          "url": "https://www.computerhistory.org/collections/catalog/?q=punch+card"
         }
       ],
       "words": 46
@@ -59,12 +61,14 @@
       ],
       "sources": [
         {
-          "text": "IBM, документация 726",
-          "kind": "primary"
+          "text": "IBM History — магнитная лента",
+          "kind": "primary",
+          "url": "https://www.ibm.com/history/magnetic-tape"
         },
         {
           "text": "LTO Consortium",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://www.lto.org/"
         }
       ],
       "words": 45
@@ -103,12 +107,14 @@
       ],
       "sources": [
         {
-          "text": "LTO Consortium, спецификации",
-          "kind": "primary"
+          "text": "LTO Consortium — спецификации",
+          "kind": "primary",
+          "url": "https://www.lto.org/technology/"
         },
         {
-          "text": "SNIA",
-          "kind": "secondary"
+          "text": "SNIA — материалы",
+          "kind": "secondary",
+          "url": "https://www.snia.org/"
         }
       ],
       "words": 41
@@ -147,12 +153,14 @@
       ],
       "sources": [
         {
-          "text": "IBM, архив RAMAC",
-          "kind": "primary"
+          "text": "IBM History — RAMAC",
+          "kind": "primary",
+          "url": "https://www.ibm.com/history/ramac"
         },
         {
-          "text": "Computer History Museum",
-          "kind": "secondary"
+          "text": "Computer History Museum, каталог",
+          "kind": "secondary",
+          "url": "https://www.computerhistory.org/collections/catalog/?q=RAMAC"
         }
       ],
       "words": 44
@@ -287,12 +295,14 @@
       ],
       "sources": [
         {
-          "text": "Sony, спецификация",
-          "kind": "primary"
+          "text": "Sony — корпоративная история",
+          "kind": "primary",
+          "url": "https://www.sony.com/en/SonyInfo/CorporateInfo/History/"
         },
         {
           "text": "ECMA-147",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://ecma-international.org/publications-and-standards/standards/ecma-147/"
         }
       ],
       "words": 40
@@ -387,12 +397,14 @@
       ],
       "sources": [
         {
-          "text": "Philips/Sony, Orange Book",
-          "kind": "primary"
+          "text": "Philips — официальный сайт",
+          "kind": "primary",
+          "url": "https://www.philips.com/"
         },
         {
-          "text": "NIST, исследования долговечности",
-          "kind": "secondary"
+          "text": "Library of Congress, долговечность CD-R",
+          "kind": "secondary",
+          "url": "https://www.loc.gov/preservation/scientists/projects/cd-r_dvd-r_rw_longevity.html"
         }
       ],
       "words": 48
@@ -615,12 +627,14 @@
       ],
       "sources": [
         {
-          "text": "Toshiba, история NAND",
-          "kind": "primary"
+          "text": "Toshiba — история продуктов хранения",
+          "kind": "primary",
+          "url": "https://toshiba.semicon-storage.com/ap-en/storage/about-our-storage-products/milestones.html"
         },
         {
-          "text": "JEDEC, стандарты",
-          "kind": "secondary"
+          "text": "JEDEC — стандарты",
+          "kind": "secondary",
+          "url": "https://www.jedec.org/standards-documents"
         }
       ],
       "words": 48
@@ -763,12 +777,14 @@
       ],
       "sources": [
         {
-          "text": "Millenniata, документация",
-          "kind": "primary"
+          "text": "M-DISC — официальный сайт",
+          "kind": "primary",
+          "url": "https://www.mdisc.com/"
         },
         {
-          "text": "ISO/IEC 10995 (тесты долговечности)",
-          "kind": "secondary"
+          "text": "ISO/IEC 10995",
+          "kind": "secondary",
+          "url": "https://www.iso.org/standard/46182.html"
         }
       ],
       "words": 51
@@ -999,12 +1015,14 @@
       ],
       "sources": [
         {
-          "text": "Sun, документация ZFS",
-          "kind": "primary"
+          "text": "Oracle Solaris ZFS Administration Guide",
+          "kind": "primary",
+          "url": "https://docs.oracle.com/cd/E19253-01/819-5461/index.html"
         },
         {
-          "text": "OpenZFS, документация",
-          "kind": "secondary"
+          "text": "OpenZFS — документация",
+          "kind": "secondary",
+          "url": "https://openzfs.github.io/openzfs-docs/"
         }
       ],
       "words": 47
@@ -1475,12 +1493,14 @@
       ],
       "sources": [
         {
-          "text": "Patterson, Gibson, Katz, 1988",
-          "kind": "primary"
+          "text": "Patterson, Gibson, Katz (1988)",
+          "kind": "primary",
+          "url": "https://dl.acm.org/doi/10.1145/50202.50214"
         },
         {
-          "text": "SNIA, материалы",
-          "kind": "secondary"
+          "text": "SNIA — материалы",
+          "kind": "secondary",
+          "url": "https://www.snia.org/"
         }
       ],
       "words": 46

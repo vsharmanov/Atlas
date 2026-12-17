@@ -23,12 +23,14 @@
       ],
       "sources": [
         {
-          "text": "Rosenblatt, «The Perceptron», 1958",
-          "kind": "primary"
+          "text": "Rosenblatt, «The Perceptron» (1958)",
+          "kind": "primary",
+          "url": "https://doi.org/10.1037/h0042519"
         },
         {
-          "text": "Cornell, архив",
-          "kind": "secondary"
+          "text": "Cornell eCommons — архив",
+          "kind": "secondary",
+          "url": "https://ecommons.cornell.edu/"
         }
       ],
       "words": 55
@@ -299,12 +301,14 @@
       ],
       "sources": [
         {
-          "text": "LeCun et al., «Gradient-Based Learning Applied to Document Recognition», 1998",
-          "kind": "primary"
+          "text": "LeCun et al., «Gradient-Based Learning Applied to Document Recognition» (1998)",
+          "kind": "primary",
+          "url": "https://doi.org/10.1109/5.726791"
         },
         {
           "text": "Wikipedia «LeNet»",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/LeNet"
         }
       ],
       "words": 60
@@ -327,12 +331,14 @@
       ],
       "sources": [
         {
-          "text": "Krizhevsky et al., «ImageNet Classification with Deep CNN», 2012",
-          "kind": "primary"
+          "text": "Krizhevsky et al., «ImageNet Classification with Deep CNN» (2012)",
+          "kind": "primary",
+          "url": "https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html"
         },
         {
           "text": "Wikipedia «AlexNet»",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/AlexNet"
         }
       ],
       "words": 61
@@ -460,12 +466,14 @@
       ],
       "sources": [
         {
-          "text": "Vaswani et al., 2017",
-          "kind": "primary"
+          "text": "Vaswani et al., «Attention Is All You Need» (2017)",
+          "kind": "primary",
+          "url": "https://arxiv.org/abs/1706.03762"
         },
         {
-          "text": "Google Research",
-          "kind": "secondary"
+          "text": "Google Research, публикация о трансформере",
+          "kind": "secondary",
+          "url": "https://research.google/pubs/pub46201/"
         }
       ],
       "words": 67
@@ -512,12 +520,14 @@
       ],
       "sources": [
         {
-          "text": "Brown et al., «Language Models are Few-Shot Learners», 2020",
-          "kind": "primary"
+          "text": "Brown et al., «Language Models are Few-Shot Learners» (2020)",
+          "kind": "primary",
+          "url": "https://arxiv.org/abs/2005.14165"
         },
         {
           "text": "Wikipedia «GPT-3»",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/GPT-3"
         }
       ],
       "words": 54
@@ -621,11 +631,13 @@
       "sources": [
         {
           "text": "DeepMind, публикации 2016",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://deepmind.google/blog/deepminds-work-in-2016-a-round-up/"
         },
         {
-          "text": "Nature, статья",
-          "kind": "secondary"
+          "text": "Nature, статья об AlphaGo",
+          "kind": "secondary",
+          "url": "https://doi.org/10.1038/nature16961"
         }
       ],
       "words": 64
@@ -688,12 +700,14 @@
       ],
       "sources": [
         {
-          "text": "Mikolov et al., «Efficient Estimation of Word Representations», 2013",
-          "kind": "primary"
+          "text": "Mikolov et al., «Efficient Estimation of Word Representations» (2013)",
+          "kind": "primary",
+          "url": "https://arxiv.org/abs/1301.3781"
         },
         {
           "text": "Wikipedia «Word2vec»",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Word2vec"
         }
       ],
       "words": 52
@@ -1252,12 +1266,14 @@
       ],
       "sources": [
         {
-          "text": "Rumelhart, Hinton, Williams, Nature, 1986",
-          "kind": "primary"
+          "text": "Rumelhart, Hinton, Williams, Nature (1986)",
+          "kind": "primary",
+          "url": "https://doi.org/10.1038/323533a0"
         },
         {
-          "text": "обзор Schmidhuber",
-          "kind": "secondary"
+          "text": "Wikipedia «Backpropagation»",
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Backpropagation"
         }
       ],
       "words": 65
@@ -2680,12 +2696,14 @@
       ],
       "sources": [
         {
-          "text": "Weizenbaum, «ELIZA», CACM, 1966",
-          "kind": "primary"
+          "text": "Weizenbaum, «ELIZA» (CACM, 1966)",
+          "kind": "primary",
+          "url": "https://dl.acm.org/doi/10.1145/365153.365168"
         },
         {
-          "text": "MIT, архив",
-          "kind": "secondary"
+          "text": "MIT ArchivesSpace — ELIZA",
+          "kind": "secondary",
+          "url": "https://archivesspace.mit.edu/repositories/2/archival_objects/94622"
         }
       ],
       "words": 50
@@ -2708,12 +2726,14 @@
       ],
       "sources": [
         {
-          "text": "Shortliffe, «MYCIN», 1976",
-          "kind": "primary"
+          "text": "Shortliffe, «MYCIN» (1976)",
+          "kind": "primary",
+          "url": "https://shortliffe.net/Shortliffe-1976/MYCIN%20thesis%20Book.htm"
         },
         {
-          "text": "Stanford, отчёты",
-          "kind": "secondary"
+          "text": "Wikipedia «MYCIN»",
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Mycin"
         }
       ],
       "words": 58

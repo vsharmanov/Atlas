@@ -24,11 +24,13 @@
       "sources": [
         {
           "text": "Computer History Museum, каталог",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://www.computerhistory.org/collections/catalog/"
         },
         {
           "text": "Wikipedia «Altair 8800»",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Altair_8800"
         }
       ],
       "words": 53
@@ -85,11 +87,13 @@
       "sources": [
         {
           "text": "Apple II History Project",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://www.apple2history.org/"
         },
         {
           "text": "Wikipedia «Apple II»",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Apple_II"
         }
       ],
       "words": 56
@@ -192,12 +196,14 @@
       ],
       "sources": [
         {
-          "text": "IBM Archives",
-          "kind": "primary"
+          "text": "IBM History «The IBM PC»",
+          "kind": "primary",
+          "url": "https://www.ibm.com/history/personal-computer"
         },
         {
-          "text": "Wikipedia «IBM PC»",
-          "kind": "secondary"
+          "text": "Wikipedia «IBM Personal Computer»",
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/IBM_Personal_Computer"
         }
       ],
       "words": 47
@@ -228,12 +234,14 @@
       ],
       "sources": [
         {
-          "text": "Commodore 64 — Wikipedia",
-          "kind": "primary"
+          "text": "Wikipedia «Commodore 64»",
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Commodore_64"
         },
         {
-          "text": "Computer History Museum",
-          "kind": "secondary"
+          "text": "Computer History Museum, каталог",
+          "kind": "secondary",
+          "url": "https://www.computerhistory.org/collections/catalog/?q=Commodore+64"
         }
       ],
       "words": 45
@@ -297,11 +305,13 @@
       "sources": [
         {
           "text": "Wikipedia «Compaq Portable»",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Compaq_Portable"
         },
         {
-          "text": "Computer History Museum",
-          "kind": "secondary"
+          "text": "Computer History Museum, каталог",
+          "kind": "secondary",
+          "url": "https://www.computerhistory.org/collections/catalog/?q=Compaq+Portable"
         }
       ],
       "words": 42
@@ -444,12 +454,14 @@
       ],
       "sources": [
         {
-          "text": "AmigaOS — официальная история",
-          "kind": "primary"
+          "text": "AmigaOS — официальный сайт",
+          "kind": "primary",
+          "url": "https://www.amigaos.net/"
         },
         {
           "text": "Wikipedia «Amiga 1000»",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Amiga_1000"
         }
       ],
       "words": 47
@@ -560,12 +572,14 @@
       ],
       "sources": [
         {
-          "text": "CERN, история WWW",
-          "kind": "primary"
+          "text": "CERN «The birth of the Web»",
+          "kind": "primary",
+          "url": "https://info.cern.ch/hypertext/WWW/TheProject.html"
         },
         {
           "text": "Wikipedia «NeXT Computer»",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/NeXT_Computer"
         }
       ],
       "words": 57
@@ -876,12 +890,14 @@
       ],
       "sources": [
         {
-          "text": "Apple, архив пресс-релизов 1998",
-          "kind": "primary"
+          "text": "Apple Newsroom, архив",
+          "kind": "primary",
+          "url": "https://www.apple.com/newsroom/archive/"
         },
         {
           "text": "Wikipedia «iMac G3»",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/IMac_G3"
         }
       ],
       "words": 49
@@ -1000,12 +1016,14 @@
       ],
       "sources": [
         {
-          "text": "IBM ThinkPad 701C — Wikipedia",
-          "kind": "primary"
+          "text": "Wikipedia «IBM ThinkPad 701C»",
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/IBM_ThinkPad_701C"
         },
         {
-          "text": "коллекция Музея компьютеров",
-          "kind": "secondary"
+          "text": "Computer History Museum, каталог",
+          "kind": "secondary",
+          "url": "https://www.computerhistory.org/collections/catalog/?q=ThinkPad+701C"
         }
       ],
       "words": 39
@@ -1588,12 +1606,14 @@
       ],
       "sources": [
         {
-          "text": "Apple, пресс-релиз ноября 2020",
-          "kind": "primary"
+          "text": "Apple Newsroom «Introducing the next generation of Mac»",
+          "kind": "primary",
+          "url": "https://www.apple.com/newsroom/2020/11/introducing-the-next-generation-of-mac/"
         },
         {
-          "text": "AnandTech, обзор M1",
-          "kind": "secondary"
+          "text": "AnandTech «Apple Announces The Apple Silicon M1»",
+          "kind": "secondary",
+          "url": "https://www.anandtech.com/show/16226/apple-silicon-m1-a14-deep-dive"
         }
       ],
       "words": 45

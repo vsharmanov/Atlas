@@ -24,11 +24,13 @@
       "sources": [
         {
           "text": "Wikipedia «GM-NAA I/O»",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/GM-NAA_I/O"
         },
         {
           "text": "Computer History Museum, таймлайн 1956",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://www.computerhistory.org/timeline/1956/"
         }
       ],
       "words": 54
@@ -132,11 +134,13 @@
       "sources": [
         {
           "text": "Wikipedia «Compatible Time-Sharing System»",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Compatible_Time-Sharing_System"
         },
         {
           "text": "MIT, история CTSS",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://people.csail.mit.edu/saltzer/CTSS/CTSS-Documents/CTSS_50th_anniversary_web_03.pdf"
         }
       ],
       "words": 54
@@ -176,11 +180,13 @@
       "sources": [
         {
           "text": "Wikipedia «Incompatible Timesharing System»",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Incompatible_Time-Sharing_System"
         },
         {
-          "text": "архивы MIT AI Lab",
-          "kind": "secondary"
+          "text": "Архив исходников ITS",
+          "kind": "secondary",
+          "url": "https://github.com/PDP-10/its"
         }
       ],
       "words": 46
@@ -276,11 +282,13 @@
       "sources": [
         {
           "text": "IBM, история VM/370",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://www.ibm.com/support/pages/zvm/history/50th/vm370ori.pdf"
         },
         {
           "text": "Wikipedia «VM (operating system)»",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/VM_(operating_system)"
         }
       ],
       "words": 46
@@ -384,11 +392,13 @@
       "sources": [
         {
           "text": "multicians.org, история Multics",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://multicians.org/"
         },
         {
           "text": "Wikipedia «Multics»",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Multics"
         }
       ],
       "words": 57
@@ -788,11 +798,13 @@
       "sources": [
         {
           "text": "Computer History Museum, исходники CP/M",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://computerhistory.org/blog/early-digital-research-cpm-source-code/"
         },
         {
           "text": "Wikipedia «CP/M»",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/CP/M"
         }
       ],
       "words": 47
@@ -951,12 +963,14 @@
       ],
       "sources": [
         {
-          "text": "AmigaOS, официальная история",
-          "kind": "primary"
+          "text": "AmigaOS — официальный сайт",
+          "kind": "primary",
+          "url": "https://www.amigaos.net/"
         },
         {
           "text": "Wikipedia «Exec (Amiga)»",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Exec_(Amiga)"
         }
       ],
       "words": 37
@@ -1516,11 +1530,13 @@
       "sources": [
         {
           "text": "sel4.systems",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://sel4.systems/"
         },
         {
           "text": "Wikipedia «seL4»",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/SeL4"
         }
       ],
       "words": 48
@@ -1696,11 +1712,13 @@
       "sources": [
         {
           "text": "Архив templeos.org",
-          "kind": "primary"
+          "kind": "primary",
+          "url": "https://templeos.org/"
         },
         {
           "text": "Wikipedia «TempleOS»",
-          "kind": "secondary"
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/TempleOS"
         }
       ],
       "words": 56
@@ -1732,12 +1750,19 @@
       ],
       "sources": [
         {
-          "text": "Официальные сайты MenuetOS и KolibriOS",
-          "kind": "primary"
+          "text": "MenuetOS — официальный сайт",
+          "kind": "primary",
+          "url": "https://menuetos.net/"
         },
         {
-          "text": "Wikipedia",
-          "kind": "secondary"
+          "text": "KolibriOS — официальный сайт",
+          "kind": "secondary",
+          "url": "https://kolibrios.org/en/"
+        },
+        {
+          "text": "Wikipedia «KolibriOS»",
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/KolibriOS"
         }
       ],
       "words": 52
