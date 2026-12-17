@@ -1,10 +1,37 @@
 import { For, Show, onMount } from 'solid-js';
-import type { Article, Volume } from '../types';
-import type { Lang } from '../i18n';
+import type { Artifact, Article, TableRow, Volume } from '../types';
+import type { Lang, UiKey } from '../i18n';
 import { t } from '../i18n';
 import { statusClass, themeStyle } from '../lib';
 
 const norm = (s: string) => s.toLowerCase().replace(/ё/g, 'е').replace(/[«»"'`.,:;!?()[\]{}—–-]/g, ' ').replace(/\s+/g, ' ').trim();
+
+const ARTIFACT_TYPES: Record<string, UiKey> = {
+  photo: 'artifactPhoto',
+  bios: 'artifactBios',
+  scheme: 'artifactScheme',
+  table: 'artifactTable',
+  code: 'artifactCode',
+  chart: 'artifactChart',
+  document: 'artifactDocument'
+};
+
+function DataTable(props: { rows: TableRow[] }) {
+  return (
+    <table class="data-table">
+      <tbody>
+        <For each={props.rows}>
+          {(row) => (
+            <tr>
+              <th scope="row">{row.label}</th>
+              <td>{row.value}</td>
+            </tr>
+          )}
+        </For>
+      </tbody>
+    </table>
+  );
+}
 
 export default function ArticleReader(props: {
   article: Article;
@@ -31,6 +58,15 @@ export default function ArticleReader(props: {
     return t(props.lang, s === 'verified' ? 'verified' : s === 'estimate' ? 'estimate' : s === 'disputed' ? 'disputed' : 'stub');
   };
 
+  const artifactTypeLabel = (artifact: Artifact) => {
+    const key = ARTIFACT_TYPES[artifact.type];
+    return key ? t(props.lang, key) : artifact.type;
+  };
+
+  const blocks = () => props.article.blocks || [];
+  const artifacts = () => props.article.artifacts || [];
+  const hasExtended = () => blocks().length > 0 || artifacts().length > 0;
+
   return (
     <div class="reader-backdrop" onClick={(e) => { if (e.target === e.currentTarget) props.onClose(); }}>
       <article class="reader" role="dialog" aria-modal="true" aria-labelledby="reader-title" style={themeStyle(props.volume)}>
@@ -48,6 +84,9 @@ export default function ArticleReader(props: {
           <div class="reader-kicker">
             <span class={statusClass(props.article.status)}>{statusText()}</span>
             <span>Том {props.volume.num} · {props.article.category}</span>
+            <Show when={props.article.type}>
+              <span class="reader-type">{t(props.lang, 'typeLabel')}: {props.article.type}</span>
+            </Show>
           </div>
           <h2 id="reader-title">{props.article.title}</h2>
           <p class="hook-label">{t(props.lang, 'hook')}</p>
@@ -82,11 +121,76 @@ export default function ArticleReader(props: {
             </section>
           </Show>
 
-          <section class="artifact-block" aria-labelledby="artifacts-heading">
-            <h3 id="artifacts-heading">{t(props.lang, 'artifacts')}</h3>
-            <p class="artifact-hint">{props.volume.artifactHint}</p>
-            <p class="artifact-note">{t(props.lang, 'artifactsNote')}</p>
-          </section>
+          <Show
+            when={hasExtended()}
+            fallback={
+              <section class="artifact-block" aria-labelledby="artifacts-heading">
+                <h3 id="artifacts-heading">{t(props.lang, 'artifacts')}</h3>
+                <p class="artifact-hint">{props.volume.artifactHint}</p>
+                <p class="artifact-note">{t(props.lang, 'artifactsNote')}</p>
+              </section>
+            }
+          >
+            <Show when={blocks().length > 0}>
+              <section class="reader-section profile-blocks" aria-labelledby="blocks-heading">
+                <h3 id="blocks-heading">{t(props.lang, 'profileBlocks')}</h3>
+                <For each={blocks()}>
+                  {(block) => (
+                    <article class="content-block">
+                      <h4>{block.title}</h4>
+                      <Show when={block.content}>
+                        <p class="block-content">{block.content}</p>
+                      </Show>
+                      <Show when={block.table && block.table.length > 0}>
+                        <DataTable rows={block.table!} />
+                      </Show>
+                    </article>
+                  )}
+                </For>
+              </section>
+            </Show>
+
+            <Show when={artifacts().length > 0}>
+              <section class="reader-section artifacts-section" aria-labelledby="artifacts-heading">
+                <h3 id="artifacts-heading">{t(props.lang, 'artifacts')}</h3>
+                <div class="artifact-list">
+                  <For each={artifacts()}>
+                    {(artifact) => (
+                      <figure class="artifact-item" classList={{ unverified: !artifact.allowed }}>
+                        <div class="artifact-head">
+                          <span class="artifact-type">{artifactTypeLabel(artifact)}</span>
+                          <Show when={!artifact.allowed}>
+                            <span class="status status-disputed">{t(props.lang, 'artifactUnverified')}</span>
+                          </Show>
+                        </div>
+                        <figcaption class="artifact-caption">{artifact.caption}</figcaption>
+                        <Show when={artifact.rows && artifact.rows.length > 0}>
+                          <DataTable rows={artifact.rows!} />
+                        </Show>
+                        <Show when={artifact.content}>
+                          <p class="artifact-content">{artifact.content}</p>
+                        </Show>
+                        <Show when={artifact.file}>
+                          <p class="artifact-file"><b>{t(props.lang, 'artifactFile')}:</b> {artifact.file}</p>
+                        </Show>
+                        <Show when={artifact.url}>
+                          <p class="artifact-file"><a href={artifact.url} target="_blank" rel="noreferrer">{artifact.url}</a></p>
+                        </Show>
+                        <dl class="artifact-meta">
+                          <div><dt>{t(props.lang, 'artifactSource')}</dt><dd>{artifact.source}</dd></div>
+                          <div><dt>{t(props.lang, 'artifactAuthor')}</dt><dd>{artifact.author}</dd></div>
+                          <div><dt>{t(props.lang, 'artifactLicense')}</dt><dd>{artifact.license}</dd></div>
+                          <Show when={artifact.obtained}>
+                            <div><dt>{t(props.lang, 'artifactObtained')}</dt><dd>{artifact.obtained}</dd></div>
+                          </Show>
+                        </dl>
+                      </figure>
+                    )}
+                  </For>
+                </div>
+              </section>
+            </Show>
+          </Show>
 
           <section class="reader-section sources">
             <h3>{t(props.lang, 'sources')}</h3>

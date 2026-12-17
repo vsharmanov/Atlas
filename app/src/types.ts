@@ -5,6 +5,32 @@ export interface Source {
   kind: 'primary' | 'secondary';
 }
 
+export interface TableRow {
+  label: string;
+  value: string;
+}
+
+export interface Block {
+  id?: string;
+  title: string;
+  content?: string;
+  table?: TableRow[];
+}
+
+export interface Artifact {
+  type: string;
+  caption: string;
+  file?: string;
+  url?: string;
+  source: string;
+  author: string;
+  license: string;
+  obtained?: string;
+  allowed: boolean;
+  rows?: TableRow[];
+  content?: string;
+}
+
 export interface Article {
   id: string;
   title: string;
@@ -19,6 +45,9 @@ export interface Article {
   links: string[];
   sources: Source[];
   words: number;
+  type?: string;
+  blocks?: Block[];
+  artifacts?: Artifact[];
 }
 
 export interface Chapter {

@@ -49,6 +49,40 @@ for (const card of data.cards) {
   }
   const w = words(`${card.what} ${card.who} ${card.hook} ${card.why}`);
   if (w < 30) problems.push(`${card.id}: слишком короткая (${w} слов)`);
+
+  const blocks = Array.isArray(card.blocks) ? card.blocks : [];
+  const artifacts = Array.isArray(card.artifacts) ? card.artifacts : [];
+  if (!blocks.length && !artifacts.length) {
+    problems.push(`${card.id}: нет профильных блоков или артефактов`);
+  }
+  for (const [bi, block] of blocks.entries()) {
+    if (!block.title) problems.push(`${card.id}: блок ${bi + 1} без заголовка`);
+    const hasContent = typeof block.content === "string" && block.content.trim().length > 0;
+    const hasTable = Array.isArray(block.table) && block.table.length > 0;
+    if (!hasContent && !hasTable) problems.push(`${card.id}: блок «${block.title || bi + 1}» пуст`);
+    if (Array.isArray(block.table)) {
+      for (const row of block.table) {
+        if (!row.label || !row.value) problems.push(`${card.id}: блок «${block.title}» содержит строку без label/value`);
+      }
+    }
+  }
+  for (const [ai, artifact] of artifacts.entries()) {
+    const label = `${card.id}: артефакт ${ai + 1}`;
+    for (const field of ["type", "caption", "source", "author", "license"]) {
+      if (!artifact[field]) problems.push(`${label} без поля ${field}`);
+    }
+    if (typeof artifact.allowed !== "boolean") problems.push(`${label} без флага allowed`);
+    if (artifact.allowed === false) problems.push(`${label}: лицензия не подтверждена`);
+    if (artifact.type === "table") {
+      if (!Array.isArray(artifact.rows) || artifact.rows.length === 0) {
+        problems.push(`${label}: таблица без строк`);
+      } else {
+        for (const row of artifact.rows) {
+          if (!row.label || !row.value) problems.push(`${label}: строка таблицы без label/value`);
+        }
+      }
+    }
+  }
 }
 
 const filled = data.cards.filter((c) => c.status !== "stub");

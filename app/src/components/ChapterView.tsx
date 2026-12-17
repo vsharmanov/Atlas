@@ -1,9 +1,10 @@
-import { For, Show, createMemo, createSignal } from 'solid-js';
+import { For, Show, createMemo } from 'solid-js';
 import type { Article, Volume } from '../types';
 import type { Lang } from '../i18n';
 import { t } from '../i18n';
 import { themeStyle } from '../lib';
 import ArticleCard from './ArticleCard';
+import VirtualGrid from './VirtualGrid';
 
 export default function ChapterView(props: {
   volume: Volume;
@@ -15,7 +16,6 @@ export default function ChapterView(props: {
   onOpenChapter: (chapterIndex: number) => void;
   onOpenArticle: (articleId: string) => void;
 }) {
-  const [limit, setLimit] = createSignal(60);
   const chapter = () => props.volume.chapters[props.chapterIndex];
   const cards = createMemo(() => {
     const current = chapter();
@@ -29,7 +29,6 @@ export default function ChapterView(props: {
     const byId = new Map(props.volume.cards.map((c) => [c.id, c]));
     return current.keyArticles.map((id) => byId.get(id)).filter((c): c is Article => Boolean(c));
   });
-  const shown = createMemo(() => cards().slice(0, limit()));
   const chapterTitle = () => chapter()?.title || `${t(props.lang, 'chapter')} ${props.chapterIndex + 1}`;
 
   return (
@@ -79,27 +78,23 @@ export default function ChapterView(props: {
         <section class="section" aria-labelledby="chapter-articles-heading">
           <h2 id="chapter-articles-heading" class="section-title">{t(props.lang, 'catalog')} · {cards().length} {t(props.lang, 'articlesLabel')}</h2>
           <Show
-            when={shown().length > 0}
+            when={cards().length > 0}
             fallback={<p class="empty">{t(props.lang, 'noResultsInVolume')}</p>}
           >
-            <div class="article-grid">
-              <For each={shown()}>
-                {(card) => (
-                  <ArticleCard
-                    article={card}
-                    lang={props.lang}
-                    read={props.read.has(card.id)}
-                    bookmarked={props.bookmarks.has(card.id)}
-                    onOpen={() => props.onOpenArticle(card.id)}
-                  />
-                )}
-              </For>
-            </div>
-          </Show>
-          <Show when={shown().length < cards().length}>
-            <div class="more-row">
-              <button type="button" class="btn" onClick={() => setLimit(limit() + 60)}>{t(props.lang, 'more')} ({cards().length - shown().length})</button>
-            </div>
+            <VirtualGrid
+              items={cards()}
+              resetKey={String(props.chapterIndex)}
+              ariaLabel={t(props.lang, 'catalog')}
+              renderItem={(card) => (
+                <ArticleCard
+                  article={card}
+                  lang={props.lang}
+                  read={props.read.has(card.id)}
+                  bookmarked={props.bookmarks.has(card.id)}
+                  onOpen={() => props.onOpenArticle(card.id)}
+                />
+              )}
+            />
           </Show>
         </section>
       </div>

@@ -180,7 +180,10 @@ const volumes = rawVolumes.map((v) => {
       why: c.why || '',
       links: c.links || [],
       sources: c.sources || [],
-      words: c.words || 0
+      words: c.words || 0,
+      ...(extra.type ? { type: extra.type } : {}),
+      ...(Array.isArray(extra.blocks) && extra.blocks.length ? { blocks: extra.blocks } : {}),
+      ...(Array.isArray(extra.artifacts) && extra.artifacts.length ? { artifacts: extra.artifacts } : {})
     };
   });
   const pilot = loadPilotMeta(v.dir, cards);

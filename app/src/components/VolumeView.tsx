@@ -5,6 +5,7 @@ import { t } from '../i18n';
 import { themeStyle } from '../lib';
 import ArticleCard from './ArticleCard';
 import DemoStand from './DemoStand';
+import VirtualGrid from './VirtualGrid';
 
 export default function VolumeView(props: {
   volume: Volume;
@@ -19,7 +20,6 @@ export default function VolumeView(props: {
   const [category, setCategory] = createSignal('');
   const [query, setQuery] = createSignal('');
   const [onlyReady, setOnlyReady] = createSignal(false);
-  const [limit, setLimit] = createSignal(60);
 
   const categories = createMemo(() => {
     const seen = new Set<string>();
@@ -39,7 +39,6 @@ export default function VolumeView(props: {
       return true;
     });
   });
-  const shown = createMemo(() => filtered().slice(0, limit()));
   const findCard = (id: string): Article | undefined => props.volume.cards.find((c) => c.id === id);
 
   const routeCards = (route: Route) =>
@@ -185,46 +184,42 @@ export default function VolumeView(props: {
               type="search"
               class="filter-input"
               value={query()}
-              onInput={(e) => { setQuery(e.currentTarget.value); setLimit(60); }}
+              onInput={(e) => setQuery(e.currentTarget.value)}
               placeholder={t(props.lang, 'filterPlaceholder')}
               aria-label={t(props.lang, 'filterPlaceholder')}
             />
             <label class="checkbox-label">
-              <input type="checkbox" checked={onlyReady()} onChange={(e) => { setOnlyReady(e.currentTarget.checked); setLimit(60); }} />
+              <input type="checkbox" checked={onlyReady()} onChange={(e) => setOnlyReady(e.currentTarget.checked)} />
               <span>{t(props.lang, 'onlyReady')}</span>
             </label>
-            <span class="count">Показано {shown().length} из {filtered().length} · всего {props.volume.cards.length}</span>
+            <span class="count">{t(props.lang, 'found')}: {filtered().length} · {t(props.lang, 'ofTotal')}: {props.volume.cards.length}</span>
           </div>
           <div class="cats" role="group" aria-label="Категории">
-            <button type="button" class="cat" classList={{ on: category() === '' }} aria-pressed={category() === ''} onClick={() => { setCategory(''); setLimit(60); }}>{t(props.lang, 'all')}</button>
+            <button type="button" class="cat" classList={{ on: category() === '' }} aria-pressed={category() === ''} onClick={() => setCategory('')}>{t(props.lang, 'all')}</button>
             <For each={categories()}>
               {(cat) => (
-                <button type="button" class="cat" classList={{ on: category() === cat }} aria-pressed={category() === cat} onClick={() => { setCategory(cat); setLimit(60); }}>{cat}</button>
+                <button type="button" class="cat" classList={{ on: category() === cat }} aria-pressed={category() === cat} onClick={() => setCategory(cat)}>{cat}</button>
               )}
             </For>
           </div>
           <Show
-            when={shown().length > 0}
+            when={filtered().length > 0}
             fallback={<p class="empty">{t(props.lang, 'noResultsInVolume')}</p>}
           >
-            <div class="article-grid">
-              <For each={shown()}>
-                {(card) => (
-                  <ArticleCard
-                    article={card}
-                    lang={props.lang}
-                    read={props.read.has(card.id)}
-                    bookmarked={props.bookmarks.has(card.id)}
-                    onOpen={() => props.onOpenArticle(card.id)}
-                  />
-                )}
-              </For>
-            </div>
-          </Show>
-          <Show when={shown().length < filtered().length}>
-            <div class="more-row">
-              <button type="button" class="btn" onClick={() => setLimit(limit() + 60)}>{t(props.lang, 'more')} ({filtered().length - shown().length})</button>
-            </div>
+            <VirtualGrid
+              items={filtered()}
+              resetKey={`${category()}|${query()}|${onlyReady() ? '1' : '0'}`}
+              ariaLabel={t(props.lang, 'catalog')}
+              renderItem={(card) => (
+                <ArticleCard
+                  article={card}
+                  lang={props.lang}
+                  read={props.read.has(card.id)}
+                  bookmarked={props.bookmarks.has(card.id)}
+                  onOpen={() => props.onOpenArticle(card.id)}
+                />
+              )}
+            />
           </Show>
         </section>
       </div>

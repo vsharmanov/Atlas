@@ -56,7 +56,48 @@
           "kind": "secondary"
         }
       ],
-      "words": 73
+      "words": 73,
+      "type": "demo",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Технический разбор",
+          "content": "Векторная анимация и эффекты идут в реальном времени под трекерную музыку на Amiga с процессором 7,16 МГц и 512 КБ памяти. Демо ценится как цельный клип, а не набор трюков, и задаёт стандарт синхронизации с музыкой для Amiga-эпохи."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт Amiga-демо, построенного как музыкальный клип.",
+          "rows": [
+            {
+              "label": "Платформа",
+              "value": "Amiga"
+            },
+            {
+              "label": "Группа",
+              "value": "Spaceballs (Норвегия)"
+            },
+            {
+              "label": "Премьера",
+              "value": "29 декабря 1992, The Party 1992, Дания"
+            },
+            {
+              "label": "Компо и место",
+              "value": "Amiga Demo — 1-е место"
+            },
+            {
+              "label": "Железо",
+              "value": "Motorola 68000, 7,16 МГц, 512 КБ ОЗУ"
+            }
+          ],
+          "source": "pouët.net, production 99; Demozoo, production 2",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-9-fingers",
@@ -213,7 +254,61 @@
           "kind": "secondary"
         }
       ],
-      "words": 81
+      "words": 81,
+      "type": "demo",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Технический разбор",
+          "content": "Демо для MS-DOS: набор двух- и трёхмерных эффектов, синхронизированных с трекерной музыкой. Работа шла на IBM PC с графикой VGA и звуковой картой Sound Blaster; в 1993 году это задало верхнюю планку PC-демо."
+        },
+        {
+          "id": "source-access",
+          "title": "Первоисточник и исходники",
+          "content": "Премьера состоялась на Assembly 1993. К 20-летию демо, в 2013 году, Future Crew выложили исходный код и данные на GitHub под лицензией Unlicense — работу можно собрать самостоятельно."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт работы: платформа, группа, премьера, компо и открытый исходный код.",
+          "rows": [
+            {
+              "label": "Платформа",
+              "value": "IBM PC / MS-DOS"
+            },
+            {
+              "label": "Формат",
+              "value": "PC Demo (без лимита размера)"
+            },
+            {
+              "label": "Группа",
+              "value": "Future Crew (Финляндия)"
+            },
+            {
+              "label": "Премьера",
+              "value": "30 июля 1993, Assembly 1993, Хельсинки"
+            },
+            {
+              "label": "Компо и место",
+              "value": "PC Demo — 1-е место"
+            },
+            {
+              "label": "Публичный релиз",
+              "value": "октябрь 1993"
+            },
+            {
+              "label": "Исходный код",
+              "value": "открыт в 2013 году под лицензией Unlicense"
+            }
+          ],
+          "source": "Wikipedia «Second Reality»; Demozoo, production 108",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-unreal",
@@ -370,7 +465,52 @@
           "kind": "secondary"
         }
       ],
-      "words": 73
+      "words": 73,
+      "type": "demo",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Технический разбор",
+          "content": "Трёхмерное шоу умещается в 64 КБ: текстуры строит процедурный генератор, музыку синтезирует собственный синтезатор V2, а исполняемый файл упакован модифицированным UPX. В этом классе решающим становится выбор между готовыми данными и процедурной генерацией."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт 64-килобайтного интро и его место в истории класса.",
+          "rows": [
+            {
+              "label": "Платформа",
+              "value": "IBM PC"
+            },
+            {
+              "label": "Лимит размера",
+              "value": "64 КБ (65 536 байт)"
+            },
+            {
+              "label": "Группа",
+              "value": "Farbrausch (Германия)"
+            },
+            {
+              "label": "Премьера",
+              "value": "декабрь 2000, The Party 2000, Орс, Дания"
+            },
+            {
+              "label": "Компо и место",
+              "value": "PC 64K Intro — 1-е место"
+            },
+            {
+              "label": "Хронометраж",
+              "value": "около 11 минут"
+            }
+          ],
+          "source": "Wikipedia «Farbrausch»; Demozoo, production 10103",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-masagin",
@@ -679,7 +819,57 @@
           "kind": "secondary"
         }
       ],
-      "words": 72
+      "words": 72,
+      "type": "procedural-game",
+      "blocks": [
+        {
+          "id": "procedural",
+          "title": "Процедурность",
+          "content": "В файле нет готовых текстур и моделей: геометрия, текстуры и уровни создаются процедурно при запуске. Игра стала высшей точкой процедурного направления и показала, что демо может быть полноценной играбельной игрой."
+        },
+        {
+          "id": "tools",
+          "title": "Инструменты",
+          "content": "Для .kkrieger и своих демо Farbrausch построила собственный инструмент Werkkzeug; исходники движка .werkkzeug3 открыли в 2012 году."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт процедурного шутера .kkrieger.",
+          "rows": [
+            {
+              "label": "Платформа",
+              "value": "IBM PC"
+            },
+            {
+              "label": "Размер",
+              "value": "96 КБ (98 304 байта)"
+            },
+            {
+              "label": "Группа",
+              "value": ".theprodukkt (подразделение Farbrausch)"
+            },
+            {
+              "label": "Премьера",
+              "value": "апрель 2004, Breakpoint 2004"
+            },
+            {
+              "label": "Компо и место",
+              "value": "96k game — 1-е место"
+            },
+            {
+              "label": "Статус релиза",
+              "value": "бета-версия"
+            }
+          ],
+          "source": "Wikipedia «.kkrieger»; scene.org, архив Breakpoint 2004 (kkrieger-beta.zip)",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-detuned",
@@ -724,7 +914,48 @@
           "kind": "secondary"
         }
       ],
-      "words": 67
+      "words": 67,
+      "type": "group",
+      "blocks": [
+        {
+          "id": "contribution",
+          "title": "Вклад и наследие",
+          "content": "Ключевая группа первого поколения: её участники стояли у истоков Assembly и ранних PC-пати. Из Future Crew выросла студия Remedy Entertainment — демосцена стала кадровым цехом игровой индустрии."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Карточка демогруппы Future Crew: годы, участники и наследие.",
+          "rows": [
+            {
+              "label": "Страна и город",
+              "value": "Финляндия, Хельсинки"
+            },
+            {
+              "label": "Годы активности",
+              "value": "основана в 1986 году; активна до середины 1990-х"
+            },
+            {
+              "label": "Участники",
+              "value": "Abyss, Psi, Purple, Skaven, Trug"
+            },
+            {
+              "label": "Ключевая работа",
+              "value": "Second Reality (1993)"
+            },
+            {
+              "label": "Наследие",
+              "value": "студия Remedy Entertainment (Max Payne, Control)"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Wikipedia «Future Crew»",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-spaceballs",
@@ -913,7 +1144,48 @@
           "kind": "secondary"
         }
       ],
-      "words": 72
+      "words": 72,
+      "type": "group",
+      "blocks": [
+        {
+          "id": "contribution",
+          "title": "Вклад",
+          "content": "При минимальном размере продуктов Farbrausch добивалась высокой выразительности, а открытые инструменты развивали смежные направления — упаковку, процедурную генерацию и синтез звука."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Карточка демогруппы Farbrausch: работы и инструменты.",
+          "rows": [
+            {
+              "label": "Страна",
+              "value": "Германия"
+            },
+            {
+              "label": "Годы активности",
+              "value": "конец 1990-х — 2000-е"
+            },
+            {
+              "label": "Ключевые работы",
+              "value": "fr-08: .the .product, fr-030: candytron, fr-041: debris, .kkrieger"
+            },
+            {
+              "label": "Инструменты",
+              "value": "Werkkzeug, .werkkzeug3 (исходники открыты в 2012 году)"
+            },
+            {
+              "label": "Направления",
+              "value": "64K intro, процедурная графика, упаковка и синтез звука"
+            }
+          ],
+          "source": "Wikipedia «Farbrausch»; Wikipedia «.kkrieger»",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-theprodukkt",
@@ -1358,7 +1630,48 @@
           "kind": "secondary"
         }
       ],
-      "words": 61
+      "words": 61,
+      "type": "demoparty",
+      "blocks": [
+        {
+          "id": "role",
+          "title": "Почему важна",
+          "content": "Одна из старейших и крупнейших демопати мира. Дедлайн задаёт ритм сцены, а победа здесь надолго закрепляет статус группы; именно на Assembly прошли премьеры Second Reality и многих других легендарных работ."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Ключевые факты о демопати Assembly.",
+          "rows": [
+            {
+              "label": "Место",
+              "value": "Хельсинки, Финляндия"
+            },
+            {
+              "label": "Годы",
+              "value": "с 1992 года"
+            },
+            {
+              "label": "Организаторы",
+              "value": "Future Crew, Complex, Rebels"
+            },
+            {
+              "label": "Формат",
+              "value": "ежегодная демопати"
+            },
+            {
+              "label": "Ключевые премьеры",
+              "value": "Second Reality (1993) и другие работы"
+            }
+          ],
+          "source": "Wikipedia «Assembly (demoparty)»; официальный сайт assembly.org",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-the-party",
@@ -1426,7 +1739,48 @@
           "kind": "secondary"
         }
       ],
-      "words": 67
+      "words": 67,
+      "type": "demoparty",
+      "blocks": [
+        {
+          "id": "history",
+          "title": "История и значение",
+          "content": "Когда Breakpoint закрылась после 2010 года, команда организаторов перенесла пати в Саарбрюккен и сохранила ежегодный ритм. Сегодня Revision — крупнейшая «чисто сценовая» пати: здесь проверяют зрелость групп и вручают премию Meteoriks."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Ключевые факты о демопати Revision.",
+          "rows": [
+            {
+              "label": "Место",
+              "value": "Саарбрюккен, Германия"
+            },
+            {
+              "label": "Годы",
+              "value": "с 2011 года"
+            },
+            {
+              "label": "Статус",
+              "value": "преемница Breakpoint"
+            },
+            {
+              "label": "Премия",
+              "value": "Meteoriks (вручается с 2014 года)"
+            },
+            {
+              "label": "Формат",
+              "value": "ежегодная «чисто сценовая» демопати"
+            }
+          ],
+          "source": "Wikipedia «Revision (demoparty)»; официальный сайт revision-party.net",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-the-ultimate-meeting",
@@ -3735,7 +4089,48 @@
           "kind": "secondary"
         }
       ],
-      "words": 75
+      "words": 75,
+      "type": "concept",
+      "blocks": [
+        {
+          "id": "how-it-works",
+          "title": "Как уложиться в лимит",
+          "content": "Чтобы уложиться в 64 КБ, группы сжимают исполняемый файл и генерируют текстуры, модели и звук процедурно. Поэтому 64K intro стало полигоном для алгоритмов, которые потом пришли в игры."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Параметры класса 64K intro.",
+          "rows": [
+            {
+              "label": "Лимит размера",
+              "value": "64 КБ (65 536 байт)"
+            },
+            {
+              "label": "Появление класса",
+              "value": "начало 1990-х"
+            },
+            {
+              "label": "Происхождение лимита",
+              "value": "максимальный размер COM-файла"
+            },
+            {
+              "label": "Основные приёмы",
+              "value": "сжатие исполняемого файла и процедурная генерация"
+            },
+            {
+              "label": "Пример",
+              "value": "fr-08: .the .product (2000)"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; 64k-scene.github.io, галерея 64k-интро",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-4k-intro",
@@ -3804,7 +4199,44 @@
           "kind": "secondary"
         }
       ],
-      "words": 78
+      "words": 78,
+      "type": "concept",
+      "blocks": [
+        {
+          "id": "history",
+          "title": "Историческая роль",
+          "content": "Крэктро — заставка, которую крэкеры добавляли в начало взломанной программы: имя группы, приветы и несколько эффектов. Соревнование за самую красивую заставку привело к появлению самостоятельных демо: в 1986 году 1001 Crew и The Judges выпустили демо, не привязанные к взломанному софту."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Историческая хронология жанра крэктро.",
+          "rows": [
+            {
+              "label": "Период",
+              "value": "с начала 1980-х"
+            },
+            {
+              "label": "Ранние примеры",
+              "value": "текстовые заставки на Apple II"
+            },
+            {
+              "label": "Оформление как жанр",
+              "value": "середина 1980-х: графика и музыка"
+            },
+            {
+              "label": "Поворотный год",
+              "value": "1986: 1001 Crew и The Judges выпустили самостоятельные демо"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Wikipedia «Crack intro»",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-krek",
