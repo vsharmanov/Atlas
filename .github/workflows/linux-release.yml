@@ -1,0 +1,92 @@
+name: Linux release
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  linux-bundle:
+    name: Linux bundle and smoke test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Install Linux system dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-dev libappindicator3-dev librsvg2-dev patchelf xvfb xdotool x11-utils file
+      - name: Install app dependencies
+        working-directory: app
+        run: npm ci
+      - name: Static Linux readiness check
+        run: node tools/check-linux-readiness.mjs
+      - name: Web data, contrast, typecheck and production build
+        working-directory: app
+        run: npm run check
+      - name: Check cards in all volumes
+        shell: bash
+        run: |
+          set -e
+          for dir in [0-9][0-9]-*/; do
+            echo "== $dir =="
+            (cd "$dir" && node tools/cards-check.mjs)
+          done
+      - name: Build Linux bundles
+        working-directory: app
+        env:
+          CI: "true"
+        run: npm run tauri -- build --ci --bundles appimage deb rpm
+      - name: Prepare release artifacts and checksums
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p dist/linux
+          cp app/src-tauri/target/release/bundle/appimage/*.AppImage dist/linux/
+          cp app/src-tauri/target/release/bundle/deb/*.deb dist/linux/
+          cp app/src-tauri/target/release/bundle/rpm/*.rpm dist/linux/
+          ls -l dist/linux
+          test -n "$(find dist/linux -maxdepth 1 -name '*.AppImage' -print -quit)"
+          test -n "$(find dist/linux -maxdepth 1 -name '*.deb' -print -quit)"
+          test -n "$(find dist/linux -maxdepth 1 -name '*.rpm' -print -quit)"
+          (cd dist/linux && sha256sum * > SHA256SUMS.txt)
+          cat dist/linux/SHA256SUMS.txt
+      - name: Linux smoke test under Xvfb
+        env:
+          SMOKE_LOG: linux-smoke.log
+        run: |
+          file app/src-tauri/target/release/atlas
+          bash tools/qa-linux-smoke.sh app/src-tauri/target/release/atlas
+      - name: Upload Linux bundles
+        uses: actions/upload-artifact@v4
+        with:
+          name: atlas-linux-${{ github.sha }}
+          path: dist/linux/*
+          if-no-files-found: error
+      - name: Upload Linux smoke log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: atlas-linux-smoke-${{ github.sha }}
+          path: linux-smoke.log
+          if-no-files-found: ignore
+      - name: Publish Linux release assets on tag
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" dist/linux/* --clobber
+          else
+            gh release create "$GITHUB_REF_NAME" dist/linux/* --generate-notes
+          fi
