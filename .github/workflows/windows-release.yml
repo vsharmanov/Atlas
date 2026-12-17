@@ -82,8 +82,8 @@ jobs:
           $sums = $files | ForEach-Object {
             "{0}  {1}" -f (Get-FileHash -LiteralPath $_.FullName -Algorithm SHA256).Hash.ToLower(), $_.Name
           }
-          $sums | Set-Content -LiteralPath (Join-Path $dist "SHA256SUMS.txt") -Encoding ascii
-          Get-Content (Join-Path $dist "SHA256SUMS.txt")
+          $sums | Set-Content -LiteralPath (Join-Path $dist "SHA256SUMS-windows.txt") -Encoding ascii
+          Get-Content (Join-Path $dist "SHA256SUMS-windows.txt")
       - name: Smoke-test NSIS installer
         shell: pwsh
         run: |

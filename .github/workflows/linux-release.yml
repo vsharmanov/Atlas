@@ -71,8 +71,8 @@ jobs:
           test -n "$(find dist/linux -maxdepth 1 -name '*.AppImage' -print -quit)"
           test -n "$(find dist/linux -maxdepth 1 -name '*.deb' -print -quit)"
           test -n "$(find dist/linux -maxdepth 1 -name '*.rpm' -print -quit)"
-          (cd dist/linux && sha256sum * > SHA256SUMS.txt)
-          cat dist/linux/SHA256SUMS.txt
+          (cd dist/linux && sha256sum * > SHA256SUMS-linux.txt)
+          cat dist/linux/SHA256SUMS-linux.txt
       - name: Linux smoke test under Xvfb
         env:
           SMOKE_LOG: linux-smoke.log

@@ -6,6 +6,7 @@
 
 ### Добавлено
 
+- Подготовка релиза v0.1.0 (2026-12-17): контрольные суммы Windows и Linux переименованы в `SHA256SUMS-windows.txt` и `SHA256SUMS-linux.txt`, чтобы ассеты с одинаковым именем не перезаписывали друг друга в общем GitHub Release; публикация обоих workflow выполняется в один релиз по тегу `v*`.
 - Ускорение GitHub Actions (2026-12-17): добавлен кэш Rust `Swatinem/rust-cache@v2` (`workspaces: app/src-tauri -> target`) в CI desktop, Windows release и Linux release; в CI добавлен job `changes`: тяжёлая Tauri-сборка пропускается, если все изменённые файлы — `*.md` (web/content и commit-author проверяются всегда); Windows release не запускается на docs-only push в `main` (`paths-ignore: '**/*.md'`), теги `v*` и `workflow_dispatch` сохранены. Проверка на коммите `0e97a98`: CI run `50044064631` (https://github.com/vsharmanov/Atlas/actions/runs/50044064631) и Windows release run `50044064766` (https://github.com/vsharmanov/Atlas/actions/runs/50044064766) успешны, шаги `Swatinem/rust-cache@v2` выполнены; первый запуск с кэшем — без готового кэша (cache miss), кэш сохранён для следующих сборок.
 - В `README.md` добавлены GitHub badges статуса workflow: CI, Linux release и Windows release (`badge.svg` со ссылками на соответствующие workflows GitHub Actions).
 - Actions обновлены до версий на Node.js 24 (2026-12-17): `actions/checkout@v7`, `actions/setup-node@v7`, `actions/upload-artifact@v7` во всех workflow; это убирает предупреждение GitHub Actions «Node.js 20 is deprecated» (действия `@v4` принудительно запускались на Node.js 24).
