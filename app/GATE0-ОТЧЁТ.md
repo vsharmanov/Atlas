@@ -81,8 +81,8 @@
 | Web / встроенный браузер (Chromium-ядро) | **Проверено** | Полный сценарий в браузере; консоль без ошибок после добавления favicon |
 | Windows — Tauri 2 native | **Проверено (debug, без бандла)** | `npx tauri build --debug --no-bundle` → `app/src-tauri/target/debug/atlas.exe`; окно «Атлас» запущено, WebView2 159 загружает локальные ассеты; MSI/NSIS-установщик и release-сборка не проверялись |
 | Linux — Tauri 2 | **Не проверено** | Нет Linux-хоста/среды сборки; нужны WebKitGTK и CI |
-| Android — Tauri 2 | **Проверено в CI (debug APK)** | GitHub Actions Mobile run `50059633392`, `minSdk 29`, arm64; на устройстве/эмуляторе не запускалось; см. `МОБИЛЬНЫЕ-ПЛАТФОРМЫ.md` |
-| iOS — Tauri 2 | **Проверено в CI (simulator debug)** | GitHub Actions Mobile run `50059633392`, macOS runner, `aarch64-sim`, `--no-sign`; на устройстве/с подписью не проверялось; см. `МОБИЛЬНЫЕ-ПЛАТФОРМЫ.md` |
+| Android — Tauri 2 | **Проверено в CI (debug APK + emulator smoke)** | GitHub Actions Mobile run `50083761122`, `minSdk 29`, arm64+x86_64, запуск на Android API 34 x86_64 эмуляторе; на реальном устройстве не проверялось; см. `МОБИЛЬНЫЕ-ПЛАТФОРМЫ.md` |
+| iOS — Tauri 2 | **Проверено в CI (simulator debug + smoke)** | GitHub Actions Mobile run `50076926346`, macOS runner, `aarch64-sim`, `--no-sign`, запуск в iPhone simulator; на устройстве/с подписью не проверялось; см. `МОБИЛЬНЫЕ-ПЛАТФОРМЫ.md` |
 
 **Пререквизиты для оставшихся платформ:** Linux-хост с WebKitGTK или CI-раннер; Rust targets `aarch64-linux-android`/`x86_64-linux-android` + Android SDK/NDK; Xcode + `aarch64-apple-ios` + CocoaPods (или иной актуальный iOS workflow Tauri 2). Для Windows-установщика — проверить release-сборку и бандлы MSI/NSIS (WiX/NSIS).
 
