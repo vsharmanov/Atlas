@@ -24,8 +24,8 @@ jobs:
     name: Linux bundle and smoke test
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm
@@ -77,14 +77,14 @@ jobs:
           file app/src-tauri/target/release/atlas
           bash tools/qa-linux-smoke.sh app/src-tauri/target/release/atlas
       - name: Upload Linux bundles
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: atlas-linux-${{ github.sha }}
           path: dist/linux/*
           if-no-files-found: error
       - name: Upload Linux smoke log
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: atlas-linux-smoke-${{ github.sha }}
           path: linux-smoke.log
