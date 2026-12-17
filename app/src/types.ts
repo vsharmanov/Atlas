@@ -1,4 +1,5 @@
 export type Status = 'verified' | 'estimate' | 'disputed' | 'stub';
+export type TextScale = 100 | 115 | 130;
 
 export interface Source {
   text: string;

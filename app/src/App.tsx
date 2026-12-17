@@ -1,6 +1,7 @@
 import { Show, createEffect, createSignal, onCleanup, onMount } from 'solid-js';
 import volumesData from './data/volumes.json';
-import type { Volume } from './types';
+import metaData from './data/meta.json';
+import type { TextScale, Volume } from './types';
 import type { Lang } from './i18n';
 import { t } from './i18n';
 import Shelf from './components/Shelf';
@@ -15,8 +16,16 @@ const STORAGE = {
   read: 'atlas-read',
   bookmarks: 'atlas-bookmarks',
   lang: 'atlas-lang',
-  reduceMotion: 'atlas-reduce-motion'
+  reduceMotion: 'atlas-reduce-motion',
+  textScale: 'atlas-text-scale'
 };
+
+const isTextScale = (value: unknown): value is TextScale => value === 100 || value === 115 || value === 130;
+
+function loadTextScale(): TextScale {
+  const value = Number(localStorage.getItem(STORAGE.textScale));
+  return isTextScale(value) ? value : 100;
+}
 
 function loadArray(key: string): string[] {
   try {
@@ -43,6 +52,7 @@ export default function App() {
   const [settingsOpen, setSettingsOpen] = createSignal(false);
   const [lang, setLang] = createSignal<Lang>(localStorage.getItem(STORAGE.lang) === 'en' ? 'en' : 'ru');
   const [reduceMotion, setReduceMotion] = createSignal(localStorage.getItem(STORAGE.reduceMotion) === '1');
+  const [textScale, setTextScale] = createSignal<TextScale>(loadTextScale());
   const [readIds, setReadIds] = createSignal<Set<string>>(new Set(loadArray(STORAGE.read)));
   const [bookmarkIds, setBookmarkIds] = createSignal<Set<string>>(new Set(loadArray(STORAGE.bookmarks)));
 
@@ -55,6 +65,13 @@ export default function App() {
     const value = reduceMotion();
     localStorage.setItem(STORAGE.reduceMotion, value ? '1' : '0');
     document.body.classList.toggle('reduce-motion', value);
+  });
+
+  createEffect(() => {
+    const value = textScale();
+    localStorage.setItem(STORAGE.textScale, String(value));
+    if (value === 100) delete document.documentElement.dataset.textScale;
+    else document.documentElement.dataset.textScale = String(value);
   });
 
   createEffect(() => {
@@ -132,7 +149,8 @@ export default function App() {
       version: 1,
       exportedAt: new Date().toISOString(),
       read: [...readIds()],
-      bookmarks: [...bookmarkIds()]
+      bookmarks: [...bookmarkIds()],
+      settings: { lang: lang(), reduceMotion: reduceMotion(), textScale: textScale() }
     };
     const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
     const url = URL.createObjectURL(blob);
@@ -148,6 +166,11 @@ export default function App() {
       const data = JSON.parse(await file.text());
       if (Array.isArray(data.read)) persistRead(new Set(data.read.filter((x: unknown): x is string => typeof x === 'string')));
       if (Array.isArray(data.bookmarks)) persistBookmarks(new Set(data.bookmarks.filter((x: unknown): x is string => typeof x === 'string')));
+      if (data.settings && typeof data.settings === 'object') {
+        if (data.settings.lang === 'ru' || data.settings.lang === 'en') setLang(data.settings.lang);
+        if (typeof data.settings.reduceMotion === 'boolean') setReduceMotion(data.settings.reduceMotion);
+        if (isTextScale(data.settings.textScale)) setTextScale(data.settings.textScale);
+      }
     } catch {
       /* ignore invalid file */
     }
@@ -255,6 +278,13 @@ export default function App() {
           setLang={setLang}
           reduceMotion={reduceMotion()}
           setReduceMotion={setReduceMotion}
+          textScale={textScale()}
+          setTextScale={setTextScale}
+          contentVersion={metaData.contentVersion}
+          appVersion={metaData.appVersion}
+          articleCount={metaData.articles}
+          filledCount={metaData.filled}
+          artifactCount={metaData.artifactCards}
           readCount={readIds().size}
           bookmarkCount={bookmarkIds().size}
           onReset={resetProgress}

@@ -232,6 +232,18 @@ const outDir = path.join(appRoot, 'src', 'data');
 fs.mkdirSync(outDir, { recursive: true });
 fs.writeFileSync(path.join(outDir, 'volumes.json'), JSON.stringify(volumes), 'utf8');
 
+const appPkg = JSON.parse(fs.readFileSync(path.join(appRoot, 'package.json'), 'utf8'));
+const artifactCards = volumes.reduce((sum, v) => sum + v.cards.filter((c) => Array.isArray(c.artifacts) && c.artifacts.length > 0).length, 0);
+const meta = {
+  appVersion: appPkg.version || '0.1.0',
+  contentVersion: '2026-12-17',
+  volumes: volumes.length,
+  articles: total,
+  filled,
+  artifactCards
+};
+fs.writeFileSync(path.join(outDir, 'meta.json'), JSON.stringify(meta, null, 2) + '\n', 'utf8');
+
 // DTCG-подобные токены 11 томов
 const tokens = {
   $description: 'Дизайн-токены томов «Атлас» (сгенерировано из энциклопедии-прототип.html)',
