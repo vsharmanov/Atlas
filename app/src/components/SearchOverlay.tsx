@@ -29,8 +29,28 @@ export default function SearchOverlay(props: {
   const [statusFilter, setStatusFilter] = createSignal('');
   const [activeIndex, setActiveIndex] = createSignal(0);
   let inputRef: HTMLInputElement | undefined;
+  let modalRef: HTMLElement | undefined;
   const itemRefs: (HTMLButtonElement | undefined)[] = [];
   onMount(() => inputRef?.focus());
+
+  const onKeyDown = (e: KeyboardEvent) => {
+    if (e.key !== 'Tab' || !modalRef) return;
+    const focusable = Array.from(
+      modalRef.querySelectorAll<HTMLElement>(
+        'button:not(:disabled), input:not(:disabled), select:not(:disabled), a[href], [tabindex]:not([tabindex="-1"])'
+      )
+    ).filter((el) => !el.hasAttribute('hidden') && el.getClientRects().length > 0);
+    if (!focusable.length) return;
+    const first = focusable[0];
+    const last = focusable[focusable.length - 1];
+    if (e.shiftKey && document.activeElement === first) {
+      e.preventDefault();
+      last.focus();
+    } else if (!e.shiftKey && document.activeElement === last) {
+      e.preventDefault();
+      first.focus();
+    }
+  };
 
   const index = createMemo<IndexEntry[]>(() => {
     const out: IndexEntry[] = [];
@@ -133,7 +153,7 @@ export default function SearchOverlay(props: {
 
   return (
     <div class="modal-backdrop" onClick={(e) => { if (e.target === e.currentTarget) props.onClose(); }}>
-      <section class="modal search-modal" role="dialog" aria-modal="true" aria-labelledby="search-modal-title">
+      <section ref={modalRef} class="modal search-modal" role="dialog" aria-modal="true" aria-labelledby="search-modal-title" onKeyDown={onKeyDown}>
         <div class="modal-head">
           <h2 id="search-modal-title">{t(props.lang, 'searchTitle')}</h2>
           <button type="button" class="btn" onClick={() => props.onClose()} aria-label={t(props.lang, 'close')}>✕</button>

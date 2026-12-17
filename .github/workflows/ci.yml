@@ -1,0 +1,63 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  web-and-content:
+    name: Web build and content checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - name: Install app dependencies
+        working-directory: app
+        run: npm ci
+      - name: Data, contrast, typecheck and build
+        working-directory: app
+        run: npm run check
+      - name: Check cards in all volumes
+        shell: bash
+        run: |
+          set -e
+          for dir in [0-9][0-9]-*/; do
+            echo "== $dir =="
+            (cd "$dir" && node tools/cards-check.mjs)
+          done
+
+  desktop:
+    name: Tauri debug build (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Install Linux system dependencies
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-dev libappindicator3-dev librsvg2-dev patchelf
+      - name: Install app dependencies
+        working-directory: app
+        run: npm ci
+      - name: Build and check web prototype
+        working-directory: app
+        run: npm run check
+      - name: Build Tauri debug binary (no installer)
+        working-directory: app
+        run: npx tauri build --debug --no-bundle

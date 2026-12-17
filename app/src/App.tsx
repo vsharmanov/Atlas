@@ -55,6 +55,10 @@ export default function App() {
   const [textScale, setTextScale] = createSignal<TextScale>(loadTextScale());
   const [readIds, setReadIds] = createSignal<Set<string>>(new Set(loadArray(STORAGE.read)));
   const [bookmarkIds, setBookmarkIds] = createSignal<Set<string>>(new Set(loadArray(STORAGE.bookmarks)));
+  let searchOpener: HTMLElement | null = null;
+  let settingsOpener: HTMLElement | null = null;
+  let searchButton: HTMLButtonElement | undefined;
+  let settingsButton: HTMLButtonElement | undefined;
 
   createEffect(() => {
     document.documentElement.lang = lang();
@@ -98,6 +102,38 @@ export default function App() {
     const next = new Set(bookmarkIds());
     if (next.has(id)) next.delete(id); else next.add(id);
     persistBookmarks(next);
+  };
+
+  const restoreFocus = (element: HTMLElement | null) => {
+    if (element && element.isConnected) queueMicrotask(() => element.focus());
+  };
+
+  const openSearch = () => {
+    if (searchOpen()) return;
+    const active = document.activeElement;
+    searchOpener = active instanceof HTMLElement && active !== document.body ? active : searchButton || null;
+    setSearchOpen(true);
+  };
+
+  const closeSearch = (restore = true) => {
+    setSearchOpen(false);
+    const opener = searchOpener;
+    searchOpener = null;
+    if (restore) restoreFocus(opener);
+  };
+
+  const openSettings = () => {
+    if (settingsOpen()) return;
+    const active = document.activeElement;
+    settingsOpener = active instanceof HTMLElement && active !== document.body ? active : settingsButton || null;
+    setSettingsOpen(true);
+  };
+
+  const closeSettings = (restore = true) => {
+    setSettingsOpen(false);
+    const opener = settingsOpener;
+    settingsOpener = null;
+    if (restore) restoreFocus(opener);
   };
 
   const openVolume = (index: number) => {
@@ -180,12 +216,12 @@ export default function App() {
     const onKey = (e: KeyboardEvent) => {
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
         e.preventDefault();
-        setSearchOpen(true);
+        openSearch();
         return;
       }
       if (e.key === 'Escape') {
-        if (settingsOpen()) setSettingsOpen(false);
-        else if (searchOpen()) setSearchOpen(false);
+        if (settingsOpen()) closeSettings();
+        else if (searchOpen()) closeSearch();
         else if (reader()) setReader(null);
       }
     };
@@ -201,7 +237,7 @@ export default function App() {
           <b>{t(lang(), 'brand')}</b>
           <span class="brand-sub">· {t(lang(), 'brandSub')}</span>
         </button>
-        <button type="button" class="topsearch-trigger" onClick={() => setSearchOpen(true)} aria-label={t(lang(), 'search')}>
+        <button ref={(el) => { searchButton = el; }} type="button" class="topsearch-trigger" onClick={openSearch} aria-label={t(lang(), 'search')}>
           <span class="search-icon" aria-hidden="true">⌕</span>
           <span>{t(lang(), 'searchPlaceholder')}</span>
           <kbd>Ctrl K</kbd>
@@ -210,7 +246,7 @@ export default function App() {
           <button type="button" class="icon-btn" onClick={() => setLang(lang() === 'ru' ? 'en' : 'ru')} aria-label={t(lang(), 'language')}>
             {lang().toUpperCase()}
           </button>
-          <button type="button" class="icon-btn" onClick={() => setSettingsOpen(true)} aria-label={t(lang(), 'settings')}>
+          <button ref={(el) => { settingsButton = el; }} type="button" class="icon-btn" onClick={openSettings} aria-label={t(lang(), 'settings')}>
             ⚙
           </button>
         </div>
@@ -267,8 +303,8 @@ export default function App() {
         <SearchOverlay
           volumes={volumes}
           lang={lang()}
-          onClose={() => setSearchOpen(false)}
-          onOpenArticle={(vi, id) => { setSearchOpen(false); setView({ name: 'volume', vol: vi }); openArticle(vi, id); }}
+          onClose={() => closeSearch()}
+          onOpenArticle={(vi, id) => { closeSearch(false); setView({ name: 'volume', vol: vi }); openArticle(vi, id); }}
         />
       </Show>
 
@@ -290,7 +326,7 @@ export default function App() {
           onReset={resetProgress}
           onExport={exportProgress}
           onImportFile={importProgress}
-          onClose={() => setSettingsOpen(false)}
+          onClose={() => closeSettings()}
         />
       </Show>
     </div>
