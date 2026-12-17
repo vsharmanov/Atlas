@@ -161,9 +161,21 @@ const accentOverrides = {
   '05': '#C62D3A'
 };
 
+const defaultDisplayFont = "'Inter Variable', 'Inter', 'Segoe UI', Arial, sans-serif";
+const displayFontStacks = {
+  "'Courier New',monospace": "'JetBrains Mono Variable', 'JetBrains Mono', Consolas, 'Courier New', monospace",
+  'Consolas,monospace': "'JetBrains Mono Variable', 'JetBrains Mono', Consolas, 'Courier New', monospace",
+  'Georgia,serif': "'PT Serif', Georgia, 'Times New Roman', serif",
+  "'Arial Narrow',Arial,sans-serif": defaultDisplayFont,
+  "'Arial Black',Impact,sans-serif": defaultDisplayFont,
+  'Verdana,sans-serif': defaultDisplayFont,
+  "'Segoe UI',Arial,sans-serif": defaultDisplayFont
+};
+
 const volumes = rawVolumes.map((v) => {
-  const [bg, surface, ink, rawAccent, accent2, display] = v.theme;
+  const [bg, surface, ink, rawAccent, accent2, rawDisplay] = v.theme;
   const accent = accentOverrides[v.num] || rawAccent;
+  const display = displayFontStacks[rawDisplay] || defaultDisplayFont;
   const catalog = loadCatalog(v.dir);
   const cards = v.cards.map((c) => {
     const extra = catalog.get(c.i) || {};

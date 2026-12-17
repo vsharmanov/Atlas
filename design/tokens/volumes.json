@@ -28,7 +28,7 @@
       "typography": {
         "display": {
           "$type": "fontFamily",
-          "$value": "Georgia,serif"
+          "$value": "'PT Serif', Georgia, 'Times New Roman', serif"
         }
       }
     },
@@ -59,7 +59,7 @@
       "typography": {
         "display": {
           "$type": "fontFamily",
-          "$value": "Consolas,monospace"
+          "$value": "'JetBrains Mono Variable', 'JetBrains Mono', Consolas, 'Courier New', monospace"
         }
       }
     },
@@ -90,7 +90,7 @@
       "typography": {
         "display": {
           "$type": "fontFamily",
-          "$value": "'Courier New',monospace"
+          "$value": "'JetBrains Mono Variable', 'JetBrains Mono', Consolas, 'Courier New', monospace"
         }
       }
     },
@@ -121,7 +121,7 @@
       "typography": {
         "display": {
           "$type": "fontFamily",
-          "$value": "'Arial Narrow',Arial,sans-serif"
+          "$value": "'Inter Variable', 'Inter', 'Segoe UI', Arial, sans-serif"
         }
       }
     },
@@ -152,7 +152,7 @@
       "typography": {
         "display": {
           "$type": "fontFamily",
-          "$value": "Georgia,serif"
+          "$value": "'PT Serif', Georgia, 'Times New Roman', serif"
         }
       }
     },
@@ -183,7 +183,7 @@
       "typography": {
         "display": {
           "$type": "fontFamily",
-          "$value": "'Arial Black',Impact,sans-serif"
+          "$value": "'Inter Variable', 'Inter', 'Segoe UI', Arial, sans-serif"
         }
       }
     },
@@ -214,7 +214,7 @@
       "typography": {
         "display": {
           "$type": "fontFamily",
-          "$value": "Verdana,sans-serif"
+          "$value": "'Inter Variable', 'Inter', 'Segoe UI', Arial, sans-serif"
         }
       }
     },
@@ -245,7 +245,7 @@
       "typography": {
         "display": {
           "$type": "fontFamily",
-          "$value": "'Segoe UI',Arial,sans-serif"
+          "$value": "'Inter Variable', 'Inter', 'Segoe UI', Arial, sans-serif"
         }
       }
     },
@@ -276,7 +276,7 @@
       "typography": {
         "display": {
           "$type": "fontFamily",
-          "$value": "Georgia,serif"
+          "$value": "'PT Serif', Georgia, 'Times New Roman', serif"
         }
       }
     },
@@ -307,7 +307,7 @@
       "typography": {
         "display": {
           "$type": "fontFamily",
-          "$value": "'Segoe UI',Arial,sans-serif"
+          "$value": "'Inter Variable', 'Inter', 'Segoe UI', Arial, sans-serif"
         }
       }
     },
@@ -338,7 +338,7 @@
       "typography": {
         "display": {
           "$type": "fontFamily",
-          "$value": "'Arial Narrow',Arial,sans-serif"
+          "$value": "'Inter Variable', 'Inter', 'Segoe UI', Arial, sans-serif"
         }
       }
     }

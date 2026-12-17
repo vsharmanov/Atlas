@@ -59,10 +59,10 @@ export default function DemoStand(props: { lang: Lang; reduceMotion: boolean; me
     ctx.lineWidth = 2;
     ctx.strokeRect(28, 28, W - 56, H - 56);
     ctx.fillStyle = 'rgba(232,251,255,.85)';
-    ctx.font = '16px Consolas, monospace';
+    ctx.font = '16px "JetBrains Mono Variable", Consolas, monospace';
     ctx.fillText('Окно демо · нажмите «Запустить демо»', 56, H / 2 + 6);
     ctx.fillStyle = 'rgba(0,240,255,.35)';
-    ctx.font = '12px Consolas, monospace';
+    ctx.font = '12px "JetBrains Mono Variable", Consolas, monospace';
     ctx.fillText(`ЭФФЕКТ: ${effect().toUpperCase()} · СКОРОСТЬ: ${speed().toFixed(2)}×`, 56, H - 48);
   };
 
