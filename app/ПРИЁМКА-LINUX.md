@@ -6,7 +6,7 @@
 
 ## 1. Выполненная сборка
 
-- Репозиторий: `https://github.com/vsharmanov/Atlas.git`, ветка `main`, коммит `626e14750cf6c077b1888d0dcf78cc7892463b9e` (`626e147`).
+- Репозиторий: `https://github.com/vsharmanov/Atlas.git`, ветка `main`, коммит `c8f419a3fb67328ed3e536a40fbfb4b431d89eda` (`c8f419a`; в истории до переписывания — `626e147`).
 - Workflow: `.github/workflows/linux-release.yml`, запуск `workflow_dispatch` через GitHub API.
 - Run: `50024853162` — **успешно** (`completed / success`), все обязательные шаги job «Linux bundle and smoke test» успешны; шаг публикации Release на теге пропущен (`skipped`), так как запуск ручной.
 - URL: https://github.com/vsharmanov/Atlas/actions/runs/50024853162
@@ -21,7 +21,7 @@
 | `Atlas-0.1.0-1.x86_64.rpm` | 3 837 594 | `58035b90ef9c468ac71c3ed7571123b375698c0d4b0a4790ba19dfdbd6077bd5` |
 
 - Локальные копии и `SHA256SUMS.txt` находятся в `release/linux/` (каталог добавлен в `.gitignore`, в Git не коммитятся); SHA-256 локальных копий совпали с `SHA256SUMS.txt` пакета.
-- В GitHub Actions доступны artifacts: `atlas-linux-626e14750cf6c077b1888d0dcf78cc7892463b9e` (zip 94 210 938 байт) и `atlas-linux-smoke-626e14750cf6c077b1888d0dcf78cc7892463b9e` (`linux-smoke.log`).
+- В GitHub Actions доступны artifacts: `atlas-linux-626e14750cf6c077b1888d0dcf78cc7892463b9e` (zip 94 210 938 байт) и `atlas-linux-smoke-626e14750cf6c077b1888d0dcf78cc7892463b9e` (`linux-smoke.log`); имена artifacts сохранили SHA прежней истории до переписывания.
 - Шаг публикации GitHub Release на теге пропущен (`skipped`): запуск был ручным (`workflow_dispatch`), тег не создавался.
 
 ## 3. Smoke-тест под Xvfb
