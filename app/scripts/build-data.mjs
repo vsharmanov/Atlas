@@ -60,6 +60,101 @@ function parseRoutes(volumeDir, cards) {
   });
 }
 
+function loadCatalog(volumeDir) {
+  try {
+    const data = JSON.parse(fs.readFileSync(path.join(projectRoot, volumeDir, 'данные', 'карточки.json'), 'utf8'));
+    const list = Array.isArray(data) ? data : data.cards || [];
+    return new Map(list.map((c) => [c.id, c]));
+  } catch {
+    return new Map();
+  }
+}
+
+function fallbackChapters(titles, cards) {
+  const list = Array.isArray(titles) && titles.length ? titles : ['Глава 1'];
+  return list.map((rawTitle, index) => {
+    const start = Math.floor((index * cards.length) / list.length);
+    const end = Math.floor(((index + 1) * cards.length) / list.length);
+    return {
+      id: `chapter-${index + 1}`,
+      title: String(rawTitle),
+      summary: '',
+      keyArticles: [],
+      articleIds: cards.slice(start, end).map((c) => c.id)
+    };
+  });
+}
+
+function loadPilotMeta(volumeDir, cards) {
+  const metaPath = path.join(projectRoot, volumeDir, 'данные', 'пилот.json');
+  if (!fs.existsSync(metaPath)) return null;
+  const pilot = JSON.parse(fs.readFileSync(metaPath, 'utf8'));
+  const byId = new Map(cards.map((c) => [c.id, c]));
+  const checkIdList = (ids, context) => {
+    const seen = new Set();
+    return (ids || []).filter((id) => {
+      if (!byId.has(id)) throw new Error(`${volumeDir}: ${context} — статья «${id}» не найдена в каталоге`);
+      if (seen.has(id)) return false;
+      seen.add(id);
+      return true;
+    });
+  };
+
+  const assigned = new Map();
+  const chapters = (pilot.chapters || []).map((ch, index) => {
+    const filters = ch.filters || [];
+    const articleIds = [];
+    for (const card of cards) {
+      const matches = filters.some((f) => f.category === card.category && (!f.groups || f.groups.includes(card.group)));
+      if (!matches) continue;
+      if (assigned.has(card.id)) {
+        const owner = assigned.get(card.id);
+        throw new Error(`${volumeDir}: статья «${card.id}» попала в две главы (${owner} и ${ch.title})`);
+      }
+      assigned.set(card.id, ch.title);
+      articleIds.push(card.id);
+    }
+    return {
+      id: ch.id || `chapter-${index + 1}`,
+      title: ch.title,
+      summary: ch.summary || '',
+      keyArticles: checkIdList(ch.keyArticles, `Глава «${ch.title}»`),
+      articleIds
+    };
+  });
+  if (!chapters.length) throw new Error(`${volumeDir}: в пилот.json нет глав`);
+  const unassigned = cards.filter((c) => !assigned.has(c.id));
+  if (unassigned.length) {
+    const sample = [...new Set(unassigned.map((c) => `${c.category}/${c.group || 'без группы'}`))].slice(0, 8).join(', ');
+    throw new Error(`${volumeDir}: не распределены по главам ${unassigned.length} статей (${sample})`);
+  }
+
+  const routes = (pilot.routes || []).map((route, index) => ({
+    id: route.id || `route-${index + 1}`,
+    title: route.title,
+    summary: route.summary || '',
+    steps: checkIdList(route.steps, `Маршрут «${route.title}»`)
+  }));
+  let standMeta = null;
+  if (pilot.stand) {
+    const effects = pilot.stand.effects || [];
+    if (!effects.length) throw new Error(`${volumeDir}: в пилот.json у стенда нет эффектов`);
+    if (!effects.some((e) => e.id === pilot.stand.defaultEffect)) {
+      throw new Error(`${volumeDir}: defaultEffect «${pilot.stand.defaultEffect}» отсутствует в списке эффектов`);
+    }
+    standMeta = {
+      id: pilot.stand.id || 'stand',
+      title: pilot.stand.title,
+      summary: pilot.stand.summary || '',
+      defaultEffect: pilot.stand.defaultEffect,
+      defaultSpeed: pilot.stand.defaultSpeed ?? 1,
+      effects: effects.map((e) => ({ id: e.id, title: e.title, description: e.description || '' })),
+      conceptEffects: pilot.stand.conceptEffects || []
+    };
+  }
+  return { chapters, routes, standMeta, version: pilot.version || 1, updated: pilot.updated || '' };
+}
+
 const accentOverrides = {
   '01': '#15703F',
   '03': '#557D0B',
@@ -69,19 +164,28 @@ const accentOverrides = {
 const volumes = rawVolumes.map((v) => {
   const [bg, surface, ink, rawAccent, accent2, display] = v.theme;
   const accent = accentOverrides[v.num] || rawAccent;
-  const cards = v.cards.map((c) => ({
-    id: c.i,
-    title: c.t,
-    category: c.cat,
-    status: c.st,
-    what: c.what || '',
-    who: c.who || '',
-    hook: c.hook || '',
-    why: c.why || '',
-    links: c.links || [],
-    sources: c.sources || [],
-    words: c.words || 0
-  }));
+  const catalog = loadCatalog(v.dir);
+  const cards = v.cards.map((c) => {
+    const extra = catalog.get(c.i) || {};
+    return {
+      id: c.i,
+      title: c.t,
+      category: c.cat,
+      group: extra.group || '',
+      priority: extra.priority || '',
+      status: c.st,
+      what: c.what || '',
+      who: c.who || '',
+      hook: c.hook || '',
+      why: c.why || '',
+      links: c.links || [],
+      sources: c.sources || [],
+      words: c.words || 0
+    };
+  });
+  const pilot = loadPilotMeta(v.dir, cards);
+  const chapters = pilot ? pilot.chapters : fallbackChapters(v.chapters, cards);
+  const routes = pilot ? pilot.routes : parseRoutes(v.dir, cards).map((r) => ({ ...r, summary: '' }));
   return {
     slug: v.slug,
     num: v.num,
@@ -93,8 +197,10 @@ const volumes = rawVolumes.map((v) => {
     stand: v.stand,
     total: v.total,
     filled: v.filled,
-    chapters: v.chapters,
-    routes: parseRoutes(v.dir, cards),
+    chapters,
+    routes,
+    ...(pilot?.standMeta ? { standMeta: pilot.standMeta } : {}),
+    ...(pilot ? { pilotMetaVersion: pilot.version, pilotMetaUpdated: pilot.updated } : {}),
     artifactHint: artifactHints[v.num] || '',
     theme: { bg, surface, ink, accent, accent2, display },
     cards

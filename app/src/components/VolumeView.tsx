@@ -1,5 +1,5 @@
 import { For, Show, createMemo, createSignal } from 'solid-js';
-import type { Volume } from '../types';
+import type { Article, Route, Volume } from '../types';
 import type { Lang } from '../i18n';
 import { t } from '../i18n';
 import { themeStyle } from '../lib';
@@ -40,13 +40,21 @@ export default function VolumeView(props: {
     });
   });
   const shown = createMemo(() => filtered().slice(0, limit()));
-  const findCard = (id: string) => props.volume.cards.find((c) => c.id === id);
+  const findCard = (id: string): Article | undefined => props.volume.cards.find((c) => c.id === id);
 
-  const startRoute = (steps: string[]) => {
-    for (const id of steps) {
-      const card = findCard(id);
-      if (card && card.status !== 'stub') { props.onOpenArticle(id); return; }
-    }
+  const routeCards = (route: Route) =>
+    route.steps.map(findCard).filter((c): c is Article => Boolean(c));
+  const routeReady = (route: Route) => routeCards(route).filter((c) => c.status !== 'stub');
+  const routeRead = (route: Route) => routeReady(route).filter((c) => props.read.has(c.id)).length;
+  const routeIsDone = (route: Route) => {
+    const ready = routeReady(route);
+    return ready.length > 0 && ready.every((c) => props.read.has(c.id));
+  };
+
+  const startRoute = (route: Route) => {
+    const ready = routeReady(route);
+    const next = ready.find((card) => !props.read.has(card.id)) || ready[0];
+    if (next) props.onOpenArticle(next.id);
   };
 
   return (
@@ -75,7 +83,7 @@ export default function VolumeView(props: {
         <section class="section" aria-labelledby="stand-heading">
           <h2 id="stand-heading" class="section-title">{t(props.lang, 'standSignature')}</h2>
           <Show
-            when={props.volume.num === '11'}
+            when={props.volume.standMeta}
             fallback={
               <div class="stand-card stand-placeholder">
                 <h3>{props.volume.stand}</h3>
@@ -84,7 +92,7 @@ export default function VolumeView(props: {
               </div>
             }
           >
-            <DemoStand lang={props.lang} reduceMotion={props.reduceMotion} />
+            {(meta) => <DemoStand lang={props.lang} reduceMotion={props.reduceMotion} meta={meta()} />}
           </Show>
         </section>
 
@@ -93,9 +101,17 @@ export default function VolumeView(props: {
           <div class="chapter-grid">
             <For each={props.volume.chapters}>
               {(chapter, i) => (
-                <button type="button" class="chapter-card" onClick={() => props.onOpenChapter(i())}>
+                <button
+                  type="button"
+                  class="chapter-card"
+                  onClick={() => props.onOpenChapter(i())}
+                  title={chapter.summary || undefined}
+                >
                   <span class="chapter-num">{String(i() + 1).padStart(2, '0')}</span>
-                  <span class="chapter-name">{chapter}</span>
+                  <span class="chapter-body">
+                    <span class="chapter-name">{chapter.title}</span>
+                    <span class="chapter-meta">{chapter.articleIds.length} {t(props.lang, 'articlesLabel')}</span>
+                  </span>
                   <span class="chapter-arrow" aria-hidden="true">→</span>
                 </button>
               )}
@@ -107,37 +123,57 @@ export default function VolumeView(props: {
           <h2 id="routes-heading" class="section-title">{t(props.lang, 'routes')}</h2>
           <div class="routes-grid">
             <For each={props.volume.routes}>
-              {(route) => (
-                <article class="route-card">
-                  <h3>{route.title}</h3>
-                  <p class="route-meta">{route.steps.length} {t(props.lang, 'routeSteps').toLowerCase()}</p>
-                  <div class="route-steps">
-                    <For each={route.steps}>
-                      {(stepId, i) => {
-                        const card = findCard(stepId);
-                        return (
-                          <Show when={card}>
-                            {(c) => (
-                              <button
-                                type="button"
-                                class="route-step"
-                                disabled={c().status === 'stub'}
-                                onClick={() => props.onOpenArticle(c().id)}
-                              >
-                                <span class="route-step-num">{i() + 1}</span>
-                                <span>{c().title}</span>
-                              </button>
-                            )}
-                          </Show>
-                        );
-                      }}
-                    </For>
-                  </div>
-                  <button type="button" class="btn primary" onClick={() => startRoute(route.steps)} disabled={!route.steps.some((id) => { const c = findCard(id); return c && c.status !== 'stub'; })}>
-                    {t(props.lang, 'startRoute')} →
-                  </button>
-                </article>
-              )}
+              {(route) => {
+                const ready = () => routeReady(route);
+                const read = () => routeRead(route);
+                const done = () => routeIsDone(route);
+                return (
+                  <article class="route-card" classList={{ done: done() }}>
+                    <h3>{route.title}</h3>
+                    <Show when={route.summary}>
+                      <p class="route-summary">{route.summary}</p>
+                    </Show>
+                    <p class="route-meta">
+                      {read()} / {ready().length} {t(props.lang, 'routeProgress')} · {route.steps.length} {t(props.lang, 'routeSteps').toLowerCase()}
+                    </p>
+                    <div class="route-steps">
+                      <For each={route.steps}>
+                        {(stepId, i) => {
+                          const card = findCard(stepId);
+                          return (
+                            <Show when={card}>
+                              {(c) => {
+                                const isRead = () => props.read.has(c().id) && c().status !== 'stub';
+                                return (
+                                  <button
+                                    type="button"
+                                    class="route-step"
+                                    classList={{ read: isRead(), stub: c().status === 'stub' }}
+                                    disabled={c().status === 'stub'}
+                                    onClick={() => props.onOpenArticle(c().id)}
+                                  >
+                                    <span class="route-step-num">{isRead() ? '✓' : i() + 1}</span>
+                                    <span class="route-step-title">{c().title}</span>
+                                  </button>
+                                );
+                              }}
+                            </Show>
+                          );
+                        }}
+                      </For>
+                    </div>
+                    <button
+                      type="button"
+                      class="btn primary"
+                      onClick={() => startRoute(route)}
+                      disabled={ready().length === 0}
+                    >
+                      {done() ? t(props.lang, 'routeDone') : read() > 0 ? t(props.lang, 'continueRoute') : t(props.lang, 'startRoute')}
+                      {!done() ? ' →' : ''}
+                    </button>
+                  </article>
+                );
+              }}
             </For>
           </div>
         </section>

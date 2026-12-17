@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "updated": "2026-12-17",
+  "stand": {
+    "id": "demo-window",
+    "title": "Окно демо",
+    "summary": "Настоящий рендер на Canvas: плазма, туннель и звёздное поле. Показывает, как эффект рождается из кода и ограничений экрана.",
+    "defaultEffect": "plasma",
+    "defaultSpeed": 1,
+    "effects": [
+      {
+        "id": "plasma",
+        "title": "Плазма",
+        "description": "Интерференция синусоид в каждом пикселе — классика демосцены и быстрый способ увидеть процедурную графику."
+      },
+      {
+        "id": "tunnel",
+        "title": "Туннель",
+        "description": "Псевдо-3D тоннель на полярных координатах: шахматная текстура и перспективное сжатие."
+      },
+      {
+        "id": "stars",
+        "title": "Звёзды",
+        "description": "Звёздное поле с перспективной проекцией: точки летят из центра экрана."
+      }
+    ],
+    "conceptEffects": ["плазма", "ротозум", "туннель", "звёзды", "shadebobs"]
+  },
+  "chapters": [
+    {
+      "id": "origins",
+      "title": "Крэктро и истоки (1980-е)",
+      "summary": "Заставки крэкеров, первые самостоятельные интро и группы 1980-х: как соревнование за красивую заставку стало отдельной сценой.",
+      "keyArticles": ["demo-cracktro", "demo-1001-crew", "demo-the-judges", "demo-future-crew"],
+      "filters": [
+        { "category": "Понятия и жанры", "groups": ["Исходные понятия"] },
+        { "category": "Группы", "groups": ["1980-е и Amiga"] }
+      ]
+    },
+    {
+      "id": "amiga-c64",
+      "title": "Amiga и C64",
+      "summary": "Spaceballs, Kefrens и State of the Art: мегадемо на 8–16-битных машинах и трюки с медным и растровым железом.",
+      "keyArticles": ["demo-state-of-the-art", "demo-spaceballs", "demo-kefrens", "demo-kefrens-bars"],
+      "filters": [
+        { "category": "Демо и интро", "groups": ["Amiga и C64"] },
+        { "category": "Платформы и железо", "groups": ["8–16 бит"] },
+        { "category": "Эффекты", "groups": ["Трюки железа"] }
+      ]
+    },
+    {
+      "id": "pc-era",
+      "title": "PC-эпоха",
+      "summary": "Future Crew, Second Reality, Assembly, VGA и Sound Blaster: персональный компьютер становится главной сценой демосцены.",
+      "keyArticles": ["demo-second-reality", "demo-future-crew", "demo-assembly", "demo-vga", "demo-sound-blaster", "demo-protracker"],
+      "filters": [
+        { "category": "Демо и интро", "groups": ["PC-эпоха"] },
+        { "category": "Платформы и железо", "groups": ["PC и консоли"] },
+        { "category": "Персоналии", "groups": ["Future Crew"] },
+        { "category": "Инструменты", "groups": ["Трекеры и музыка"] }
+      ]
+    },
+    {
+      "id": "64k-4k",
+      "title": "64k и 4k",
+      "summary": "Farbrausch, fr-08 и .kkrieger: как в 64 или 96 килобайтах помещается трёхмерное шоу, игра и целая стилистика.",
+      "keyArticles": ["demo-64k-intro", "demo-fr-08-the-product", "demo-kkrieger", "demo-farbrausch", "demo-upx"],
+      "filters": [
+        { "category": "Демо и интро", "groups": ["64k, 4k и мини-интро", "Процедурные игры и технодемо"] },
+        { "category": "Группы", "groups": ["PC и 64k"] },
+        { "category": "Инструменты", "groups": ["Упаковщики и генераторы"] },
+        { "category": "Персоналии", "groups": ["Farbrausch"] }
+      ]
+    },
+    {
+      "id": "effects",
+      "title": "Эффекты и техники",
+      "summary": "Плазма, туннель, rotozoomer, voxel space, raymarching и шейдеры: словарь визуальных приёмов и инструментов демосцены.",
+      "keyArticles": ["demo-plazma", "demo-tunnel", "demo-zvezdnoe-pole", "demo-rotozoomer", "demo-shadebobs", "demo-voxel-space", "demo-raymarching"],
+      "filters": [
+        { "category": "Эффекты", "groups": ["Классика", "3D и шейдеры"] },
+        { "category": "Платформы и железо", "groups": ["Графика и API"] },
+        { "category": "Инструменты", "groups": ["Ассемблеры и компиляторы", "Графика и звук"] },
+        { "category": "Понятия и жанры", "groups": ["Технические понятия"] },
+        { "category": "Музыка и форматы", "groups": ["Форматы"] }
+      ]
+    },
+    {
+      "id": "parties",
+      "title": "Демопати и культура",
+      "summary": "Assembly, The Party, Breakpoint, Revision и современная сцена: дедлайны, компо, votepack, приветы и профессиональные группы.",
+      "keyArticles": ["demo-assembly", "demo-revision", "demo-the-party", "demo-breakpoint", "demo-meteoriks", "demo-scene-org-awards"],
+      "filters": [
+        { "category": "Демопати", "groups": ["Классика", "Европа", "Мир"] },
+        { "category": "Группы", "groups": ["Современная сцена"] },
+        { "category": "Понятия и жанры", "groups": ["Компо и пати", "Сцена и культура"] },
+        { "category": "Персоналии", "groups": ["Conspiracy и другие", "Организаторы и исследователи"] }
+      ]
+    },
+    {
+      "id": "russia",
+      "title": "Россия и мир",
+      "summary": "Русскоязычная сцена, Chaos Constructions, DiHalt и имена групп, которые выросли вокруг домашних демопати.",
+      "keyArticles": ["demo-chaos-constructions", "demo-dihalt", "demo-cafeparty", "demo-the-sands", "demo-quite", "demo-brain-control"],
+      "filters": [
+        { "category": "Демопати", "groups": ["Россия и СНГ"] },
+        { "category": "Группы", "groups": ["Русскоязычная сцена"] }
+      ]
+    },
+    {
+      "id": "legacy",
+      "title": "Наследие",
+      "summary": "Игры и студии, музеи и признание, архивы Demozoo и scene.org: как демосцена повлияла на индустрию и сохраняет себя.",
+      "keyArticles": ["demo-remedy-entertainment", "demo-demozoo", "demo-scene-org", "demo-farbrausch-werkkzeug", "demo-future-crew"],
+      "filters": [
+        { "category": "Площадки, медиа и награды", "groups": ["Сайты и архивы", "Медиа"] },
+        { "category": "Наследие и влияние", "groups": ["Игры и индустрия", "Инструменты и практики"] },
+        { "category": "Понятия и жанры", "groups": ["Наследие"] },
+        { "category": "Платформы и железо", "groups": ["Современные"] },
+        { "category": "Инструменты", "groups": ["Эмуляторы"] }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "route-intro-10",
+      "title": "Что такое демо: 10 работ для первого знакомства",
+      "summary": "Десять проверенных статей-образцов: от Cracktro и 64K intro до Second Reality, .kkrieger и Revision.",
+      "steps": [
+        "demo-cracktro",
+        "demo-64k-intro",
+        "demo-state-of-the-art",
+        "demo-second-reality",
+        "demo-future-crew",
+        "demo-assembly",
+        "demo-fr-08-the-product",
+        "demo-kkrieger",
+        "demo-farbrausch",
+        "demo-revision"
+      ]
+    },
+    {
+      "id": "route-64k",
+      "title": "Как уложиться в 64 килобайта",
+      "summary": "Маршрут по лимитам размера: 64K intro, fr-08, .kkrieger, Farbrausch и инструменты упаковки.",
+      "steps": [
+        "demo-64k-intro",
+        "demo-fr-08-the-product",
+        "demo-kkrieger",
+        "demo-farbrausch",
+        "demo-upx",
+        "demo-procedurnaya-generaciya"
+      ]
+    },
+    {
+      "id": "route-parties",
+      "title": "Демопати: как попасть и чего ожидать",
+      "summary": "Ключевые пати и их место в календаре сцены: от Assembly и Revision до Breakpoint, The Party и Chaos Constructions.",
+      "steps": [
+        "demo-assembly",
+        "demo-revision",
+        "demo-breakpoint",
+        "demo-the-party",
+        "demo-meteoriks",
+        "demo-chaos-constructions"
+      ]
+    },
+    {
+      "id": "route-russia",
+      "title": "Русскоязычная сцена: имена и работы",
+      "summary": "Демопати и группы русскоязычной сцены: Chaos Constructions, DiHalt, CAFePARTY, The Sands, Quite и Brain Control.",
+      "steps": [
+        "demo-chaos-constructions",
+        "demo-dihalt",
+        "demo-cafeparty",
+        "demo-the-sands",
+        "demo-quite",
+        "demo-brain-control"
+      ]
+    }
+  ]
+}

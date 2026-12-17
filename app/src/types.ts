@@ -9,6 +9,8 @@ export interface Article {
   id: string;
   title: string;
   category: string;
+  group: string;
+  priority: string;
   status: Status;
   what: string;
   who: string;
@@ -19,10 +21,35 @@ export interface Article {
   words: number;
 }
 
+export interface Chapter {
+  id: string;
+  title: string;
+  summary: string;
+  keyArticles: string[];
+  articleIds: string[];
+}
+
 export interface Route {
   id: string;
   title: string;
+  summary?: string;
   steps: string[];
+}
+
+export interface StandEffect {
+  id: string;
+  title: string;
+  description: string;
+}
+
+export interface StandMeta {
+  id: string;
+  title: string;
+  summary: string;
+  defaultEffect: string;
+  defaultSpeed: number;
+  effects: StandEffect[];
+  conceptEffects?: string[];
 }
 
 export interface Theme {
@@ -45,8 +72,11 @@ export interface Volume {
   stand: string;
   total: number;
   filled: number;
-  chapters: string[];
+  chapters: Chapter[];
   routes: Route[];
+  standMeta?: StandMeta;
+  pilotMetaVersion?: number;
+  pilotMetaUpdated?: string;
   artifactHint: string;
   theme: Theme;
   cards: Article[];

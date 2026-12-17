@@ -1,22 +1,52 @@
-import { createSignal, onCleanup, onMount, Show } from 'solid-js';
-import type { Lang } from '../i18n';
+import { For, Show, createEffect, createSignal, onCleanup, onMount } from 'solid-js';
+import type { Lang, UiKey } from '../i18n';
 import { t } from '../i18n';
+import type { StandEffect, StandMeta } from '../types';
 
 type Effect = 'plasma' | 'tunnel' | 'stars';
 
-export default function DemoStand(props: { lang: Lang; reduceMotion: boolean }) {
-  const [effect, setEffect] = createSignal<Effect>('plasma');
+const FALLBACK_EFFECTS: StandEffect[] = [
+  { id: 'plasma', title: 'Плазма', description: 'Интерференция синусоид в каждом пикселе.' },
+  { id: 'tunnel', title: 'Туннель', description: 'Псевдо-3D тоннель на полярных координатах.' },
+  { id: 'stars', title: 'Звёзды', description: 'Звёздное поле с перспективной проекцией.' }
+];
+
+const isEffectId = (id: string): id is Effect => id === 'plasma' || id === 'tunnel' || id === 'stars';
+
+export default function DemoStand(props: { lang: Lang; reduceMotion: boolean; meta?: StandMeta }) {
+  const defaultSpeed = () => {
+    const value = props.meta?.defaultSpeed ?? 1;
+    return Math.min(2, Math.max(0.25, value));
+  };
+  const [effect, setEffect] = createSignal<Effect>(
+    isEffectId(props.meta?.defaultEffect || '') ? (props.meta!.defaultEffect as Effect) : 'plasma'
+  );
   const [running, setRunning] = createSignal(false);
-  const [speed, setSpeed] = createSignal(1);
+  const [speed, setSpeed] = createSignal(defaultSpeed());
   const [frameCount, setFrameCount] = createSignal(0);
+  const [fps, setFps] = createSignal(0);
   let canvas!: HTMLCanvasElement;
   let raf = 0;
   let time = 0;
   let frames = 0;
+  let fpsFrames = 0;
+  let fpsWindowStart = 0;
   let offscreen: HTMLCanvasElement | null = null;
   let offctx: CanvasRenderingContext2D | null = null;
   let stars: { x: number; y: number; z: number }[] = [];
   let visible = true;
+
+  const supportedEffects = (): StandEffect[] => {
+    const fromMeta = (props.meta?.effects || []).filter((e) => isEffectId(e.id));
+    return fromMeta.length ? fromMeta : FALLBACK_EFFECTS;
+  };
+  const effectKey = (id: Effect): UiKey => (id === 'plasma' ? 'demoPlasma' : id === 'tunnel' ? 'demoTunnel' : 'demoStars');
+  const effectLabel = (id: Effect) => {
+    const fallback = t(props.lang, effectKey(id));
+    if (props.lang === 'en') return fallback;
+    return supportedEffects().find((e) => e.id === id)?.title || fallback;
+  };
+  const effectDescription = () => supportedEffects().find((e) => e.id === effect())?.description || '';
 
   const drawStatic = () => {
     if (!canvas) return;
@@ -101,14 +131,25 @@ export default function DemoStand(props: { lang: Lang; reduceMotion: boolean }) 
     if (frames % 12 === 0) setFrameCount(frames);
   };
 
-  const loop = () => {
+  const loop = (now: number) => {
     if (!running()) return;
     drawFrame();
+    fpsFrames++;
+    if (!fpsWindowStart) fpsWindowStart = now;
+    const elapsed = now - fpsWindowStart;
+    if (elapsed >= 1000) {
+      setFps(Math.round((fpsFrames * 1000) / elapsed));
+      fpsFrames = 0;
+      fpsWindowStart = now;
+    }
     raf = requestAnimationFrame(loop);
   };
 
   const stopDemo = () => {
     setRunning(false);
+    setFps(0);
+    fpsFrames = 0;
+    fpsWindowStart = 0;
     if (raf) { cancelAnimationFrame(raf); raf = 0; }
   };
 
@@ -118,6 +159,10 @@ export default function DemoStand(props: { lang: Lang; reduceMotion: boolean }) 
     setRunning(true);
     raf = requestAnimationFrame(loop);
   };
+
+  createEffect(() => {
+    if (props.reduceMotion) stopDemo();
+  });
 
   onMount(() => {
     drawStatic();
@@ -135,9 +180,9 @@ export default function DemoStand(props: { lang: Lang; reduceMotion: boolean }) 
     });
   });
 
-  const chooseEffect = (next: Effect, btn?: HTMLButtonElement) => {
+  const chooseEffect = (next: Effect) => {
     setEffect(next);
-    if (!running()) drawStatic(); else if (btn) btn.focus();
+    if (!running()) drawStatic();
   };
 
   return (
@@ -157,15 +202,28 @@ export default function DemoStand(props: { lang: Lang; reduceMotion: boolean }) 
           <span class="demo-badge">DEMO · {effect().toUpperCase()}</span>
         </div>
         <div class="stand-controls">
-          <h4>«Окно демо»</h4>
+          <h4>{props.meta?.title || 'Окно демо'}</h4>
           <p class="stand-desc">
-            Процедурное демо на Canvas: плазма, туннель и звёздное поле. Показывает, как эффект рождается из кода и ограничений экрана.
+            {props.meta?.summary || 'Процедурное демо на Canvas: плазма, туннель и звёздное поле. Показывает, как эффект рождается из кода и ограничений экрана.'}
           </p>
           <div class="buttons" role="group" aria-label={t(props.lang, 'demoEffect')}>
-            <button type="button" class="btn" classList={{ on: effect() === 'plasma' }} aria-pressed={effect() === 'plasma'} onClick={() => chooseEffect('plasma')}>{t(props.lang, 'demoPlasma')}</button>
-            <button type="button" class="btn" classList={{ on: effect() === 'tunnel' }} aria-pressed={effect() === 'tunnel'} onClick={() => chooseEffect('tunnel')}>{t(props.lang, 'demoTunnel')}</button>
-            <button type="button" class="btn" classList={{ on: effect() === 'stars' }} aria-pressed={effect() === 'stars'} onClick={() => chooseEffect('stars')}>{t(props.lang, 'demoStars')}</button>
+            <For each={supportedEffects()}>
+              {(item) => (
+                <button
+                  type="button"
+                  class="btn"
+                  classList={{ on: effect() === item.id }}
+                  aria-pressed={effect() === item.id}
+                  onClick={() => chooseEffect(item.id as Effect)}
+                >
+                  {effectLabel(item.id as Effect)}
+                </button>
+              )}
+            </For>
           </div>
+          <Show when={effectDescription()}>
+            <p class="hint">{effectDescription()}</p>
+          </Show>
           <label class="slider-label">
             <span>{t(props.lang, 'demoSpeed')}: {speed().toFixed(2)}×</span>
             <input
@@ -195,13 +253,16 @@ export default function DemoStand(props: { lang: Lang; reduceMotion: boolean }) 
               <tr><th>Параметр</th><th>Значение</th></tr>
             </thead>
             <tbody>
-              <tr><td>Эффект</td><td>{effect()}</td></tr>
+              <tr><td>Эффект</td><td>{effectLabel(effect())}</td></tr>
               <tr><td>Состояние</td><td>{running() ? 'запущено' : 'пауза'}</td></tr>
               <tr><td>Скорость</td><td>{speed().toFixed(2)}×</td></tr>
               <tr><td>Кадров</td><td>{frameCount()}</td></tr>
+              <tr><td>{t(props.lang, 'fps')}</td><td>{fps() || '—'}</td></tr>
             </tbody>
           </table>
-          <p class="sr-only" aria-live="polite">{running() ? 'Демо запущено' : 'Демо остановлено'}; эффект: {effect()}.</p>
+          <p class="sr-only" aria-live="polite">
+            {running() ? t(props.lang, 'demoStarted') : t(props.lang, 'demoStopped')}; {t(props.lang, 'demoEffect')}: {effectLabel(effect())}.
+          </p>
         </div>
       </div>
     </section>
