@@ -43,7 +43,27 @@ export default function ArticleReader(props: {
   onOpenArticle: (articleId: string) => void;
 }) {
   let closeBtn: HTMLButtonElement | undefined;
+  let readerRef: HTMLElement | undefined;
   onMount(() => closeBtn?.focus());
+
+  const onKeyDown = (e: KeyboardEvent) => {
+    if (e.key !== 'Tab' || !readerRef) return;
+    const focusable = Array.from(
+      readerRef.querySelectorAll<HTMLElement>(
+        'button:not(:disabled), input:not(:disabled), select:not(:disabled), a[href], [tabindex]:not([tabindex="-1"])'
+      )
+    ).filter((el) => !el.hasAttribute('hidden') && el.getClientRects().length > 0);
+    if (!focusable.length) return;
+    const first = focusable[0];
+    const last = focusable[focusable.length - 1];
+    if (e.shiftKey && document.activeElement === first) {
+      e.preventDefault();
+      last.focus();
+    } else if (!e.shiftKey && document.activeElement === last) {
+      e.preventDefault();
+      first.focus();
+    }
+  };
 
   const resolveLink = (link: string) => {
     const target = norm(link);
@@ -69,7 +89,7 @@ export default function ArticleReader(props: {
 
   return (
     <div class="reader-backdrop" onClick={(e) => { if (e.target === e.currentTarget) props.onClose(); }}>
-      <article class="reader" role="dialog" aria-modal="true" aria-labelledby="reader-title" style={themeStyle(props.volume)}>
+      <article ref={readerRef} class="reader" role="dialog" aria-modal="true" aria-labelledby="reader-title" style={themeStyle(props.volume)} onKeyDown={onKeyDown}>
         <div class="reader-bar">
           <button ref={closeBtn} type="button" class="btn" onClick={() => props.onClose()}>← {t(props.lang, 'backToVolume')}</button>
           <span class="reader-context">Том {props.volume.num} · {props.article.category}</span>

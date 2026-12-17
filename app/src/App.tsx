@@ -57,6 +57,7 @@ export default function App() {
   const [bookmarkIds, setBookmarkIds] = createSignal<Set<string>>(new Set(loadArray(STORAGE.bookmarks)));
   let searchOpener: HTMLElement | null = null;
   let settingsOpener: HTMLElement | null = null;
+  let readerOpener: HTMLElement | null = null;
   let searchButton: HTMLButtonElement | undefined;
   let settingsButton: HTMLButtonElement | undefined;
 
@@ -152,8 +153,19 @@ export default function App() {
     const volume = volumes[volIndex];
     const card = volume?.cards.find((c) => c.id === articleId);
     if (!card || card.status === 'stub') return;
+    if (!reader()) {
+      const active = document.activeElement;
+      readerOpener = active instanceof HTMLElement && active !== document.body ? active : null;
+    }
     markRead(articleId);
     setReader({ vol: volIndex, id: articleId });
+  };
+
+  const closeReader = () => {
+    setReader(null);
+    const opener = readerOpener;
+    readerOpener = null;
+    restoreFocus(opener);
   };
 
   const volumeCtx = () => {
@@ -222,7 +234,7 @@ export default function App() {
       if (e.key === 'Escape') {
         if (settingsOpen()) closeSettings();
         else if (searchOpen()) closeSearch();
-        else if (reader()) setReader(null);
+        else if (reader()) closeReader();
       }
     };
     window.addEventListener('keydown', onKey);
@@ -292,7 +304,7 @@ export default function App() {
             volume={ctx.volume}
             lang={lang()}
             bookmarked={bookmarkIds().has(ctx.article.id)}
-            onClose={() => setReader(null)}
+            onClose={() => closeReader()}
             onToggleBookmark={() => toggleBookmark(ctx.article.id)}
             onOpenArticle={(id) => openArticle(reader()!.vol, id)}
           />
