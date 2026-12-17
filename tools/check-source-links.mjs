@@ -22,15 +22,18 @@ const BOT_PROTECTED_HOSTS = [
   'atari.com',
   'demozoo.org',
   'dl.acm.org',
+  'fidoalliance.org',
   'law.justia.com',
   'omdia.tech.informa.com',
   'webstore.ansi.org',
+  'www.britannica.com',
   'www.gematsu.com',
   'www.idsoftware.com',
   'www.iso.org',
   'www.jedec.org',
   'www.loc.gov',
   'www.nanog.org',
+  'www.w3.org',
   'zuse.zib.de'
 ];
 
@@ -75,7 +78,7 @@ function loadLinks() {
 
 async function checkOne(link) {
   const usedBy = link.usedBy;
-  for (let attempt = 1; attempt <= 2; attempt++) {
+  for (let attempt = 1; attempt <= 3; attempt++) {
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), TIMEOUT_MS);
     try {
@@ -104,15 +107,15 @@ async function checkOne(link) {
       if (status === 429) {
         return { url: link.url, usedBy, kind: 'rate', status, finalUrl };
       }
-      if (status >= 500 && attempt < 2) {
-        await sleep(800);
+      if (status >= 500 && attempt < 3) {
+        await sleep(1000 * attempt);
         continue;
       }
       return { url: link.url, usedBy, kind: 'fail', status, finalUrl };
     } catch (error) {
       clearTimeout(timer);
-      if (attempt < 2) {
-        await sleep(800);
+      if (attempt < 3) {
+        await sleep(1000 * attempt);
         continue;
       }
       const message = error && error.name === 'AbortError'

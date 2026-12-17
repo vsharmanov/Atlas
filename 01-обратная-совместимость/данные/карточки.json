@@ -572,9 +572,9 @@
       ],
       "sources": [
         {
-          "text": "CERN «The birth of the Web»",
+          "text": "Tim Berners-Lee, «Information Management: A Proposal» (CERN, 1989)",
           "kind": "primary",
-          "url": "https://info.cern.ch/hypertext/WWW/TheProject.html"
+          "url": "https://www.w3.org/History/1989/proposal.html"
         },
         {
           "text": "Wikipedia «NeXT Computer»",

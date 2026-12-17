@@ -66,9 +66,9 @@
           "url": "https://www.ibm.com/history/magnetic-tape"
         },
         {
-          "text": "LTO Consortium",
+          "text": "Wikipedia «Linear Tape-Open»",
           "kind": "secondary",
-          "url": "https://www.lto.org/"
+          "url": "https://en.wikipedia.org/wiki/Linear_Tape-Open"
         }
       ],
       "words": 45
@@ -107,9 +107,9 @@
       ],
       "sources": [
         {
-          "text": "LTO Consortium — спецификации",
+          "text": "Wikipedia «Linear Tape-Open»",
           "kind": "primary",
-          "url": "https://www.lto.org/technology/"
+          "url": "https://en.wikipedia.org/wiki/Linear_Tape-Open"
         },
         {
           "text": "SNIA — материалы",

@@ -473,9 +473,9 @@
       ],
       "sources": [
         {
-          "text": "BBC News, история Tetris",
+          "text": "Encyclopaedia Britannica «Tetris»",
           "kind": "primary",
-          "url": "http://news.bbc.co.uk/2/hi/uk_news/magazine/3479989.stm"
+          "url": "https://www.britannica.com/topic/Tetris"
         },
         {
           "text": "Wikipedia «Tetris»",
@@ -1139,9 +1139,9 @@
       ],
       "sources": [
         {
-          "text": "Valve — официальный сайт",
+          "text": "Steam — Half-Life",
           "kind": "primary",
-          "url": "https://www.valvesoftware.com/"
+          "url": "https://store.steampowered.com/app/70/Half-Life/"
         },
         {
           "text": "Wikipedia «Half-Life»",
@@ -1321,9 +1321,9 @@
       ],
       "sources": [
         {
-          "text": "Activision Blizzard, отчёты инвесторам",
+          "text": "Microsoft Investor Relations, отчёты",
           "kind": "primary",
-          "url": "https://investor.activision.com/"
+          "url": "https://www.microsoft.com/en-us/investor/investor-information"
         },
         {
           "text": "Wikipedia «World of Warcraft»",
@@ -2306,9 +2306,9 @@
           "url": "https://www.hellogames.org/"
         },
         {
-          "text": "Vice, разбор бэклэша",
+          "text": "Wikipedia «No Man's Sky»",
           "kind": "secondary",
-          "url": "https://www.vice.com/en/article/inside-the-nasty-no-mans-sky-backlash"
+          "url": "https://en.wikipedia.org/wiki/No_Man%27s_Sky"
         }
       ],
       "words": 68
