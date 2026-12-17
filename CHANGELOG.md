@@ -20,6 +20,7 @@
 - `app/`: локальные шрифты Inter Variable 5.3.2, JetBrains Mono Variable 5.3.1 и PT Serif 5.3.1 (Fontsource, SIL OFL 1.1); лицензии — в `app/public/licenses/`, темы и Canvas-стенд используют локальные семейства, шрифты собираются в бандл для офлайна.
 - `app/src/data/meta.json` — метаданные контента (appVersion, contentVersion, 11 томов, 5 032 статьи, 110 заполненных, 10 образцов с артефактами); используется в настройках.
 - `.github/workflows/ci.yml` — CI: web/content-проверка (`npm run check` и `cards-check` по 11 томам) и Tauri 2 debug-сборка (`--no-bundle`) на Windows, Linux и macOS; мобильные Android/iOS джобы — после инициализации мобильных проектов.
+- `tools/check-source-links.mjs` — проверка доступности URL источников по всем 110 образцам: параллельные GET-запросы с таймаутом и ретраем, отчёт об ошибках и предупреждениях; для известных сайтов с бот-защитой (403/405) и HTTP 429 выдаются предупреждения. В CI добавлен еженедельный job `source-links` (понедельник 06:00 UTC) и ручной запуск через `workflow_dispatch` с отчётом-артефактом; в `README.md`, `СТАНДАРТ-КАРТОЧКИ.md`, `ПЛАТФОРМА.md`, `state.md` и `app/README.md` описаны запуск и ограничения.
 
 ### Изменено
 

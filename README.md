@@ -53,6 +53,12 @@ node tools/build-cards.mjs
 node tools/cards-check.mjs
 ```
 
+Проверка доступности ссылок источников (запускается также в CI по понедельникам и вручную через `workflow_dispatch`):
+
+```powershell
+node tools/check-source-links.mjs --report link-check-report.md
+```
+
 ## Документация проекта
 
 | Документ | Что содержит | Когда обновлять |
