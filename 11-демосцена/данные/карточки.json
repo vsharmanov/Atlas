@@ -3,7 +3,7 @@
   "title": "Компо",
   "version": 1,
   "total": 555,
-  "filled": 10,
+  "filled": 40,
   "cards": [
     {
       "id": "demo-dutch-breeze",
@@ -2996,7 +2996,62 @@
       "category": "Платформы и железо",
       "group": "8–16 бит",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Домашний компьютер 1982 года с процессором 6510, звуковым чипом SID и видеоконтроллером VIC-II.",
+      "who": "Commodore Business Machines, 1982.",
+      "hook": "C64 стал одной из главных платформ демосцены и до сих пор остаётся объектом соревнований.",
+      "why": "Показывает, как ограниченное железо стимулирует виртуозные трюки.",
+      "links": [
+        "SID 6581",
+        "MOS 6502",
+        "Amiga 500"
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Commodore 64»",
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Commodore_64"
+        },
+        {
+          "text": "C64-Wiki",
+          "kind": "secondary",
+          "url": "https://www.c64-wiki.com/wiki/Commodore_64"
+        }
+      ],
+      "words": 38,
+      "type": "concept",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Культовое железо",
+          "content": "Ограниченная память и нестандартные видеочипы заставляли авторов писать программы вплотную к железу, что стало школой демосцены."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: Commodore 64",
+          "rows": [
+            {
+              "label": "Год",
+              "value": "1982"
+            },
+            {
+              "label": "Процессор",
+              "value": "MOS 6510"
+            },
+            {
+              "label": "Звук и графика",
+              "value": "SID 6581, VIC-II"
+            }
+          ],
+          "source": "Wikipedia «Commodore 64»; C64-Wiki",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-commodore-128",
@@ -3020,7 +3075,62 @@
       "category": "Платформы и железо",
       "group": "8–16 бит",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Популярная модель Amiga 1987 года с процессором Motorola 68000 и чипсетами OCS.",
+      "who": "Commodore, 1987.",
+      "hook": "Amiga 500 сделала демосцену массовой: её графика и звук превосходили многие ПК того времени.",
+      "why": "Икона Amiga-эпохи и одна из ключевых платформ демо.",
+      "links": [
+        "Amiga 1200",
+        "Amiga OCS/ECS",
+        "Motorola 68000"
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Amiga 500»",
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Amiga_500"
+        },
+        {
+          "text": "Wikipedia «Amiga»",
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Amiga"
+        }
+      ],
+      "words": 36,
+      "type": "concept",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Машина сцены",
+          "content": "Amiga 500 стала доступной платформой с продвинутой для своего времени графикой и звуком, а её ограничения подтолкнули авторов к нестандартным приёмам."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: Amiga 500",
+          "rows": [
+            {
+              "label": "Год",
+              "value": "1987"
+            },
+            {
+              "label": "Процессор",
+              "value": "Motorola 68000"
+            },
+            {
+              "label": "Чипсет",
+              "value": "OCS"
+            }
+          ],
+          "source": "Wikipedia «Amiga 500»; Wikipedia «Amiga»",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-amiga-1200",
@@ -3028,7 +3138,62 @@
       "category": "Платформы и железо",
       "group": "8–16 бит",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Модель Amiga 1992 года с процессором 68020 и чипсетом AGA.",
+      "who": "Commodore, 1992.",
+      "hook": "Amiga 1200 стала последней массовой Amiga-платформой с собственным набором графических улучшений AGA.",
+      "why": "Показывает позднюю эволюцию Amiga как игровой и демосценовой машины.",
+      "links": [
+        "Amiga 500",
+        "Amiga OCS/ECS",
+        "Motorola 68000"
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Amiga 1200»",
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Amiga_1200"
+        },
+        {
+          "text": "Wikipedia «Amiga»",
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Amiga"
+        }
+      ],
+      "words": 33,
+      "type": "concept",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Поздняя Amiga",
+          "content": "AGA расширила палитру и графические возможности, а 68020 добавил производительности, позволив Amiga-сцене продержаться дольше."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: Amiga 1200",
+          "rows": [
+            {
+              "label": "Год",
+              "value": "1992"
+            },
+            {
+              "label": "Процессор",
+              "value": "Motorola 68020"
+            },
+            {
+              "label": "Чипсет",
+              "value": "AGA"
+            }
+          ],
+          "source": "Wikipedia «Amiga 1200»; Wikipedia «Amiga»",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-amiga-1000",
@@ -3060,7 +3225,62 @@
       "category": "Платформы и железо",
       "group": "8–16 бит",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Домашний компьютер 1985 года на процессоре Motorola 68000 с графикой и звуком, ориентированными на музыкантов.",
+      "who": "Atari Corporation, 1985.",
+      "hook": "Atari ST был особенно популярен у музыкантов благодаря встроенному MIDI.",
+      "why": "Показывает альтернативную ветвь 16-битной демосцены.",
+      "links": [
+        "Motorola 68000",
+        "Amiga 500",
+        "Commodore 64"
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Atari ST»",
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Atari_ST"
+        },
+        {
+          "text": "Wikipedia «Atari»",
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Atari"
+        }
+      ],
+      "words": 33,
+      "type": "concept",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Машина музыкантов",
+          "content": "Atari ST стал платформой для трекеров и студийного MIDI, а демогруппы использовали его графические и звуковые возможности по-своему."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: Atari ST",
+          "rows": [
+            {
+              "label": "Год",
+              "value": "1985"
+            },
+            {
+              "label": "Процессор",
+              "value": "Motorola 68000"
+            },
+            {
+              "label": "Особенность",
+              "value": "встроенный MIDI"
+            }
+          ],
+          "source": "Wikipedia «Atari ST»; Wikipedia «Atari»",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-atari-800",
@@ -3076,7 +3296,62 @@
       "category": "Платформы и железо",
       "group": "8–16 бит",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Британский домашний компьютер 1982 года на процессоре Z80, ставший массовым.",
+      "who": "Sinclair Research, 1982.",
+      "hook": "Spectrum заставил целое поколение программировать и стал одной из первых платформ домашней сцены.",
+      "why": "Классика 8-битной эпохи и важная платформа европейской демосцены.",
+      "links": [
+        "Commodore 64",
+        "MOS 6502",
+        "Sinclair Research"
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «ZX Spectrum»",
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/ZX_Spectrum"
+        },
+        {
+          "text": "Wikipedia «Sinclair Research»",
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Sinclair_Research"
+        }
+      ],
+      "words": 34,
+      "type": "concept",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Народный компьютер",
+          "content": "Доступная цена и простая архитектура сделали Spectrum массовым; демосцена использовала его экранные и звуковые ограничения как творческую задачу."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: ZX Spectrum",
+          "rows": [
+            {
+              "label": "Год",
+              "value": "1982"
+            },
+            {
+              "label": "Процессор",
+              "value": "Z80"
+            },
+            {
+              "label": "Производитель",
+              "value": "Sinclair Research"
+            }
+          ],
+          "source": "Wikipedia «ZX Spectrum»; Wikipedia «Sinclair Research»",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-amstrad-cpc",
@@ -3140,7 +3415,62 @@
       "category": "Платформы и железо",
       "group": "8–16 бит",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "8-битный микропроцессор, выпущенный MOS Technology в 1975 году; основа многих домашних компьютеров.",
+      "who": "MOS Technology, 1975; использовался в Apple II, Commodore 64 и NES.",
+      "hook": "Простой и дешёвый 6502 стал сердцем нескольких культовых компьютеров.",
+      "why": "Показывает, как один процессор сформировал целую эпоху.",
+      "links": [
+        "Commodore 64",
+        "Commodore 64",
+        "Commodore"
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «MOS Technology 6502»",
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/MOS_Technology_6502"
+        },
+        {
+          "text": "Wikipedia «Commodore 64»",
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Commodore_64"
+        }
+      ],
+      "words": 39,
+      "type": "concept",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Сердце 8-битной эпохи",
+          "content": "Благодаря низкой цене и понятной архитектуре 6502 оказался в десятках машин и стал базой для программирования вплотную к железу."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: MOS 6502",
+          "rows": [
+            {
+              "label": "Год",
+              "value": "1975"
+            },
+            {
+              "label": "Разрядность",
+              "value": "8 бит"
+            },
+            {
+              "label": "Где применялся",
+              "value": "Apple II, Commodore 64, NES"
+            }
+          ],
+          "source": "Wikipedia «MOS Technology 6502»; Wikipedia «Commodore 64»",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-motorola-68000",
@@ -3148,7 +3478,62 @@
       "category": "Платформы и железо",
       "group": "8–16 бит",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "16/32-битный микропроцессор, выпущенный в 1979 году; основа Amiga и Atari ST.",
+      "who": "Motorola, 1979; использовался в Macintosh, Amiga, Atari ST и игровых консолях.",
+      "hook": "68000 сочетал 32-битную архитектуру с доступной ценой и стал сердцем нескольких платформ.",
+      "why": "Ключевой процессор 1980-х и важная фигура для демосцены.",
+      "links": [
+        "Amiga 500",
+        "Atari ST",
+        "Motorola"
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Motorola 68000»",
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Motorola_68000"
+        },
+        {
+          "text": "Wikipedia «Amiga»",
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Amiga"
+        }
+      ],
+      "words": 42,
+      "type": "concept",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Основа 16-битной сцены",
+          "content": "68000 стал общим процессором для нескольких конкурирующих платформ, что облегчало перенос демо и обмен приёмами между сценами."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: Motorola 68000",
+          "rows": [
+            {
+              "label": "Год",
+              "value": "1979"
+            },
+            {
+              "label": "Архитектура",
+              "value": "68000, 16/32 бит"
+            },
+            {
+              "label": "Где применялся",
+              "value": "Amiga, Atari ST, Macintosh"
+            }
+          ],
+          "source": "Wikipedia «Motorola 68000»; Wikipedia «Amiga»",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-ibm-pc",
@@ -4060,7 +4445,64 @@
       "category": "Понятия и жанры",
       "group": "Исходные понятия",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Сообщество авторов, создающих демо и интро — программы, показывающие графику и звук в реальном времени.",
+      "who": "Сформировалась в 1980-е из крэкерских групп; сегодня объединяет фестивали, группы и онлайн-архивы.",
+      "hook": "Демосцена существует вне рынка: работы бесплатны, а главная награда — признание зрителей на демопати.",
+      "why": "Даёт альтернативную историю компьютерной графики: здесь раньше массовых игр отрабатывались процедурная генерация, сжатие и синхронизация.",
+      "links": [
+        "демо",
+        "интро",
+        "демопати",
+        "компо",
+        "64K intro"
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Demoscene»",
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Demoscene"
+        },
+        {
+          "text": "Pouët.net — архив демосцены",
+          "kind": "secondary",
+          "url": "https://www.pouet.net/"
+        }
+      ],
+      "words": 56,
+      "type": "concept",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Суть сообщества",
+          "content": "Демосцена — не жанр программ, а культурная практика: авторы соревнуются в выразительности на ограниченном железе, а работы распространяются бесплатно."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: Демосцена",
+          "rows": [
+            {
+              "label": "Формат",
+              "value": "демо, интро, компо"
+            },
+            {
+              "label": "Среда",
+              "value": "демопати и онлайн-архивы"
+            },
+            {
+              "label": "Ключевые площадки",
+              "value": "Assembly, Revision, Evoke"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Pouët.net — архив демосцены",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-demo",
@@ -4068,7 +4510,64 @@
       "category": "Понятия и жанры",
       "group": "Исходные понятия",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Программа, которая показывает процедурную графику и звук в реальном времени, часто синхронизированные с музыкой.",
+      "who": "Термин закрепился в 1980–1990-е; классические примеры — State of the Art (1992) и Second Reality (1993).",
+      "hook": "Демо не обязано быть игрой: его цель — произвести впечатление и показать навыки авторов.",
+      "why": "Показывает, что компьютер можно использовать как сцену, а ограничения железа превращать в художественный язык.",
+      "links": [
+        "демосцена",
+        "интро",
+        "мегадемо",
+        "State of the Art",
+        "Second Reality"
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Demoscene»",
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Demoscene"
+        },
+        {
+          "text": "Pouët.net — архив демосцены",
+          "kind": "secondary",
+          "url": "https://www.pouet.net/"
+        }
+      ],
+      "words": 58,
+      "type": "concept",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Как устроено демо",
+          "content": "Работа состоит из визуальных эффектов и музыки, которые исполняются в реальном времени. Авторы заранее задают композицию и синхронизацию, а зритель видит результат без монтажа."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: демо",
+          "rows": [
+            {
+              "label": "Формат",
+              "value": "неигровая программа"
+            },
+            {
+              "label": "Задача",
+              "value": "впечатление и демонстрация навыков"
+            },
+            {
+              "label": "Связи",
+              "value": "интро, мегадемо"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Pouët.net — архив демосцены",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-intro",
@@ -4076,7 +4575,63 @@
       "category": "Понятия и жанры",
       "group": "Исходные понятия",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Короткое демо или заставка; в современной сцене — самостоятельная работа, часто ограниченная размером файла.",
+      "who": "Возникли как заставки к взломанным программам в 1980-е; позже стали отдельным жанром.",
+      "hook": "Название осталось от крэкерских заставок, хотя сегодня интро не связано с взломом.",
+      "why": "Минимальный формат, где за секунды и килобайты нужно показать законченный визуальный образ.",
+      "links": [
+        "демо",
+        "Cracktro",
+        "64K intro",
+        "4K intro"
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Demoscene»",
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Demoscene"
+        },
+        {
+          "text": "Pouët.net — архив демосцены",
+          "kind": "secondary",
+          "url": "https://www.pouet.net/"
+        }
+      ],
+      "words": 50,
+      "type": "concept",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Короткий формат",
+          "content": "Интро может длиться секунды или минуты; в ограниченных классах размер файла задаёт и композицию, и технические приёмы."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: интро",
+          "rows": [
+            {
+              "label": "Формат",
+              "value": "короткая программа"
+            },
+            {
+              "label": "Происхождение",
+              "value": "крэкерские заставки"
+            },
+            {
+              "label": "Связи",
+              "value": "Cracktro, 64K intro, 4K intro"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Pouët.net — архив демосцены",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-64k-intro",
@@ -4156,7 +4711,64 @@
       "category": "Понятия и жанры",
       "group": "Исходные понятия",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Интро, размер исполняемого файла которого не превышает 4 килобайта.",
+      "who": "Класс распространился с развитием size coding в 2000-е; лимит требует процедурной генерации.",
+      "hook": "В 4 КБ умещают не только картинку, но и синтезированную музыку, потому что данные генерируются кодом.",
+      "why": "Полигон экстремальной оптимизации: каждая таблица, шейдер и нота должны окупиться в лимите.",
+      "links": [
+        "64K intro",
+        "1K intro",
+        "256b intro",
+        "процедурная генерация",
+        "size coding"
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Demoscene»",
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Demoscene"
+        },
+        {
+          "text": "Pouët.net — архив демосцены",
+          "kind": "secondary",
+          "url": "https://www.pouet.net/"
+        }
+      ],
+      "words": 49,
+      "type": "concept",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Лимит как рамка",
+          "content": "В 4K intro авторы отказываются от готовых текстур и сэмплов: изображение и звук синтезируются кодом прямо во время запуска."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: 4K intro",
+          "rows": [
+            {
+              "label": "Лимит",
+              "value": "4096 байт"
+            },
+            {
+              "label": "Основной приём",
+              "value": "процедурная генерация"
+            },
+            {
+              "label": "Связи",
+              "value": "64K intro, 1K intro, 256b intro"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Pouët.net — архив демосцены",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-1k-intro",
@@ -4164,7 +4776,62 @@
       "category": "Понятия и жанры",
       "group": "Исходные понятия",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Интро, укладывающееся в 1024 байта исполняемого файла.",
+      "who": "Класс появился в 2000-е как продолжение гонки за минимальный размер.",
+      "hook": "В 1 КБ приходится отказываться почти от всех готовых данных: даже палитры и строки генерируются кодом.",
+      "why": "Демонстрирует предел выразительности минимальной программы и дисциплину size coding.",
+      "links": [
+        "4K intro",
+        "256b intro",
+        "size coding"
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Demoscene»",
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Demoscene"
+        },
+        {
+          "text": "Pouët.net — архив демосцены",
+          "kind": "secondary",
+          "url": "https://www.pouet.net/"
+        }
+      ],
+      "words": 42,
+      "type": "concept",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Минимальная программа",
+          "content": "В 1K intro на первый план выходит не количество эффектов, а плотность кода: каждая инструкция должна создавать видимую и слышимую деталь."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: 1K intro",
+          "rows": [
+            {
+              "label": "Лимит",
+              "value": "1024 байта"
+            },
+            {
+              "label": "Приёмы",
+              "value": "генерация данных, оптимизация кода"
+            },
+            {
+              "label": "Связи",
+              "value": "4K intro, 256b intro"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Pouët.net — архив демосцены",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-256b-intro",
@@ -4172,7 +4839,62 @@
       "category": "Понятия и жанры",
       "group": "Исходные понятия",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Интро размером 256 байт — один из самых жёстких лимитов демосцены.",
+      "who": "Появилось в 2000-е; часто использует хитрости загрузчика и генерацию изображения и звука.",
+      "hook": "Программа в 256 байт обычно не содержит ни текста, ни готовых изображений — только код, который создаёт картинку.",
+      "why": "Крайняя точка философии size coding: размер важнее привычных инструментов.",
+      "links": [
+        "1K intro",
+        "4K intro",
+        "size coding"
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Demoscene»",
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Demoscene"
+        },
+        {
+          "text": "Pouët.net — архив демосцены",
+          "kind": "secondary",
+          "url": "https://www.pouet.net/"
+        }
+      ],
+      "words": 50,
+      "type": "concept",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Предел размера",
+          "content": "Такие работы показывают, что впечатляющая анимация может родиться из нескольких десятков инструкций без внешних ресурсов."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: 256b intro",
+          "rows": [
+            {
+              "label": "Лимит",
+              "value": "256 байт"
+            },
+            {
+              "label": "Содержимое",
+              "value": "только код и минимальные данные"
+            },
+            {
+              "label": "Связи",
+              "value": "1K intro, 4K intro"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Pouët.net — архив демосцены",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-8k-intro",
@@ -4180,7 +4902,62 @@
       "category": "Понятия и жанры",
       "group": "Исходные понятия",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Интро с лимитом 8 КБ — промежуточный класс между 4K и 64K.",
+      "who": "Используется в компо на демопати в 2000–2020-е.",
+      "hook": "8 КБ — удобная граница: уже можно хранить небольшие данные, но лимит всё ещё остаётся жёстким.",
+      "why": "Показывает компромисс между процедурностью и готовыми ресурсами.",
+      "links": [
+        "4K intro",
+        "64K intro",
+        "size coding"
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Demoscene»",
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Demoscene"
+        },
+        {
+          "text": "Pouët.net — архив демосцены",
+          "kind": "secondary",
+          "url": "https://www.pouet.net/"
+        }
+      ],
+      "words": 42,
+      "type": "concept",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Промежуточный класс",
+          "content": "В 8K intro можно позволить себе чуть больше готовых таблиц, но по-прежнему приходится тщательно упаковывать код и ресурсы."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: 8K intro",
+          "rows": [
+            {
+              "label": "Лимит",
+              "value": "8192 байта"
+            },
+            {
+              "label": "Компромисс",
+              "value": "процедурность и сжатые данные"
+            },
+            {
+              "label": "Связи",
+              "value": "4K intro, 64K intro"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Pouët.net — архив демосцены",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-megademo",
@@ -4188,7 +4965,62 @@
       "category": "Понятия и жанры",
       "group": "Исходные понятия",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Крупное демо, обычно не ограниченное жёстким лимитом размера и идущее несколько минут.",
+      "who": "Термин закрепился в 1990-е; пример — Second Reality (1993).",
+      "hook": "Мегадемо противопоставляют мини-интро: здесь важен размах шоу, а не размер файла.",
+      "why": "Показывает полную форму демосцены: длинная композиция, синхронизация музыки и десятки эффектов.",
+      "links": [
+        "демо",
+        "Second Reality",
+        "интро"
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Demoscene»",
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Demoscene"
+        },
+        {
+          "text": "Pouët.net — архив демосцены",
+          "kind": "secondary",
+          "url": "https://www.pouet.net/"
+        }
+      ],
+      "words": 43,
+      "type": "concept",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Большая форма",
+          "content": "Мегадемо строится как клип: сцены сменяют друг друга под музыку, а авторы демонстрируют сразу множество эффектов и приёмов."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: мегадемо",
+          "rows": [
+            {
+              "label": "Формат",
+              "value": "крупное шоу"
+            },
+            {
+              "label": "Длительность",
+              "value": "несколько минут"
+            },
+            {
+              "label": "Связи",
+              "value": "демо, интро"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Pouët.net — архив демосцены",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-cracktro",
@@ -4264,7 +5096,62 @@
       "category": "Понятия и жанры",
       "group": "Исходные понятия",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Снятие технической защиты с программы; в истории демосцены — источник ранних Cracktro.",
+      "who": "Практика распространилась в 1980-е вместе с домашними компьютерами.",
+      "hook": "Именно конкуренция за красивые заставки к крэкам привела к появлению самостоятельных демо.",
+      "why": "Объясняет происхождение сцены, не оправдывая нарушение авторских прав.",
+      "links": [
+        "крэкер",
+        "Cracktro",
+        "демосцена"
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Software cracking»",
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Software_cracking"
+        },
+        {
+          "text": "Wikipedia «Demoscene»",
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Demoscene"
+        }
+      ],
+      "words": 40,
+      "type": "concept",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Историческая роль",
+          "content": "Крэкерские группы соревновались заставками, и эта конкуренция стала одной из отправных точек демосцены; при этом сама практика взлома остаётся нарушением прав."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: крэк",
+          "rows": [
+            {
+              "label": "Явление",
+              "value": "снятие защиты"
+            },
+            {
+              "label": "Место в истории",
+              "value": "источник Cracktro"
+            },
+            {
+              "label": "Связи",
+              "value": "крэкер, демосцена"
+            }
+          ],
+          "source": "Wikipedia «Software cracking»; Wikipedia «Demoscene»",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-kreker",
@@ -4272,7 +5159,62 @@
       "category": "Понятия и жанры",
       "group": "Исходные понятия",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Человек или группа, которые занимаются снятием защиты с программ и выпускают крэки.",
+      "who": "Фигура 1980-х; многие крэкеры стали авторами первых демо и Cracktro.",
+      "hook": "Часть крэкерских групп постепенно перешла от взлома к оригинальным демо и интро.",
+      "why": "Помогает понять социальную историю сцены и её переход к легальному творчеству.",
+      "links": [
+        "крэк",
+        "Cracktro",
+        "демосцена"
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Software cracking»",
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Software_cracking"
+        },
+        {
+          "text": "Wikipedia «Demoscene»",
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Demoscene"
+        }
+      ],
+      "words": 45,
+      "type": "concept",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "От взлома к сцене",
+          "content": "Многие участники ранних групп затем сосредоточились на оригинальной графике и программировании, а их заставки выросли в самостоятельный жанр."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: крэкер",
+          "rows": [
+            {
+              "label": "Роль",
+              "value": "автор крэков и заставок"
+            },
+            {
+              "label": "Эпоха",
+              "value": "1980-е"
+            },
+            {
+              "label": "Связи",
+              "value": "крэк, Cracktro"
+            }
+          ],
+          "source": "Wikipedia «Software cracking»; Wikipedia «Demoscene»",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-priglashenie",
@@ -4280,7 +5222,62 @@
       "category": "Понятия и жанры",
       "group": "Исходные понятия",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Работа-анонс демопати или компо; часто содержит дату, место и правила события.",
+      "who": "Традиция с 1990-х; приглашения показывают на пати и в сети.",
+      "hook": "Приглашение — отдельный жанр: его оценивают как мини-демо или графику, а не только как объявление.",
+      "why": "Связывает сообщество с календарём событий и служит самостоятельным творческим форматом.",
+      "links": [
+        "демопати",
+        "компо",
+        "интро"
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Demoscene»",
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Demoscene"
+        },
+        {
+          "text": "Pouët.net — архив демосцены",
+          "kind": "secondary",
+          "url": "https://www.pouet.net/"
+        }
+      ],
+      "words": 46,
+      "type": "concept",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Жанр-объявление",
+          "content": "Приглашения информируют о сроках и месте события, но нередко становятся самостоятельными работами, которые оценивают на конкурсах."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: приглашение",
+          "rows": [
+            {
+              "label": "Назначение",
+              "value": "анонс демопати или компо"
+            },
+            {
+              "label": "Форма",
+              "value": "демо, графика, интро"
+            },
+            {
+              "label": "Связи",
+              "value": "демопати, компо"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Pouët.net — архив демосцены",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-kompo",
@@ -4288,7 +5285,63 @@
       "category": "Понятия и жанры",
       "group": "Компо и пати",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Конкурсная категория на демопати: демо, интро, графика, музыка или другие работы.",
+      "who": "Формат сложился на демопати 1990-х и остаётся основой программы.",
+      "hook": "В одном компо могут встретиться работы для разных платформ, если они укладываются в правила категории.",
+      "why": "Создаёт дедлайн и публичную оценку, без которых сцена не имела бы ритма.",
+      "links": [
+        "демопати",
+        "wild compo",
+        "fast compo",
+        "голосование"
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Demoscene»",
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Demoscene"
+        },
+        {
+          "text": "Assembly — официальный сайт",
+          "kind": "secondary",
+          "url": "https://www.assembly.org/"
+        }
+      ],
+      "words": 47,
+      "type": "concept",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Как устроено компо",
+          "content": "Организаторы объявляют категорию и лимиты, принимают работы до дедлайна, показывают их зрителям и проводят голосование."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: компо",
+          "rows": [
+            {
+              "label": "Формат",
+              "value": "конкурсная категория"
+            },
+            {
+              "label": "Основа",
+              "value": "правила и дедлайн"
+            },
+            {
+              "label": "Связи",
+              "value": "демопати, голосование"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Assembly — официальный сайт",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-demopati",
@@ -4296,7 +5349,63 @@
       "category": "Понятия и жанры",
       "group": "Компо и пати",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Фестиваль демосцены с компо, лекциями и совместной работой участников.",
+      "who": "Первые пати прошли в конце 1980-х — начале 1990-х; ключевые события — Assembly, The Party, Breakpoint, Revision, Evoke.",
+      "hook": "Для многих групп демопати — единственный способ показать работу зрителям и обменяться опытом.",
+      "why": "Главная институция сцены: здесь рождаются дедлайны, стандарты и репутация.",
+      "links": [
+        "компо",
+        "дедлайн",
+        "Assembly",
+        "Revision"
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Demoscene»",
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Demoscene"
+        },
+        {
+          "text": "Demoparty.net — календарь и карта пати",
+          "kind": "secondary",
+          "url": "https://www.demoparty.net/"
+        }
+      ],
+      "words": 49,
+      "type": "concept",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Живая сцена",
+          "content": "Демопати собирают авторов вместе: за несколько дней участники показывают работы, слушают доклады, обмениваются кодом и инструментами."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: демопати",
+          "rows": [
+            {
+              "label": "Формат",
+              "value": "фестиваль"
+            },
+            {
+              "label": "Программа",
+              "value": "компо, лекции, общение"
+            },
+            {
+              "label": "Площадки",
+              "value": "Assembly, Revision, Evoke"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Demoparty.net — календарь и карта пати",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-wild-compo",
@@ -4304,7 +5413,62 @@
       "category": "Понятия и жанры",
       "group": "Компо и пати",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Конкурс демопати для нестандартных работ, не попадающих в обычные категории.",
+      "who": "Проводится на многих пати; правила задаёт организатор.",
+      "hook": "Wild compo легализует эксперимент: форма работы может быть интерактивной, аппаратной или необычной.",
+      "why": "Даёт место проектам, которые не являются классическим демо, но двигают сцену.",
+      "links": [
+        "компо",
+        "демопати",
+        "fast compo"
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Demoscene»",
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Demoscene"
+        },
+        {
+          "text": "Assembly — официальный сайт",
+          "kind": "secondary",
+          "url": "https://www.assembly.org/"
+        }
+      ],
+      "words": 40,
+      "type": "concept",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Свободная категория",
+          "content": "Wild compo принимает работы, которым тесно в привычных рамках: эксперименты с железом, интерактивом или необычной подачей."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: wild compo",
+          "rows": [
+            {
+              "label": "Формат",
+              "value": "нестандартный конкурс"
+            },
+            {
+              "label": "Ограничения",
+              "value": "по правилам пати"
+            },
+            {
+              "label": "Связи",
+              "value": "компо, демопати"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Assembly — официальный сайт",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-fast-compo",
@@ -4312,7 +5476,62 @@
       "category": "Понятия и жанры",
       "group": "Компо и пати",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Короткий конкурс на демопати, где работу нужно сделать за ограниченное время на месте.",
+      "who": "Распространён на европейских и российских пати; лимит обычно несколько часов.",
+      "hook": "Fast compo проверяет не только навык, но и умение работать в команде под таймером.",
+      "why": "Показывает сцену как живое соревнование, а не только парад заранее готовых работ.",
+      "links": [
+        "компо",
+        "демопати",
+        "дедлайн"
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Demoscene»",
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Demoscene"
+        },
+        {
+          "text": "Assembly — официальный сайт",
+          "kind": "secondary",
+          "url": "https://www.assembly.org/"
+        }
+      ],
+      "words": 49,
+      "type": "concept",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Быстрый конкурс",
+          "content": "Участники получают тему и время, а затем сдают готовую работу; ценится умение быстро принимать решения и доводить идею до результата."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: fast compo",
+          "rows": [
+            {
+              "label": "Формат",
+              "value": "конкурс с лимитом времени"
+            },
+            {
+              "label": "Условия",
+              "value": "работа создаётся на месте"
+            },
+            {
+              "label": "Связи",
+              "value": "компо, дедлайн"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Assembly — официальный сайт",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-golosovanie",
@@ -4320,7 +5539,62 @@
       "category": "Понятия и жанры",
       "group": "Компо и пати",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Процедура оценки работ участниками демопати; голоса обычно собирают в votepack.",
+      "who": "Проводится на большинстве пати; правила и число баллов зависят от события.",
+      "hook": "Голосование на сцене часто открытое и анонимное одновременно: зрители видят работы, но не всегда авторов до церемонии.",
+      "why": "Формирует репутацию и задаёт обратную связь авторам.",
+      "links": [
+        "votepack",
+        "компо",
+        "демопати"
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Demoscene»",
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Demoscene"
+        },
+        {
+          "text": "Assembly — официальный сайт",
+          "kind": "secondary",
+          "url": "https://www.assembly.org/"
+        }
+      ],
+      "words": 45,
+      "type": "concept",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Оценка зрителей",
+          "content": "После показов участники выставляют баллы в нескольких категориях; итоговый рейтинг определяет победителей компо."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: голосование",
+          "rows": [
+            {
+              "label": "Формат",
+              "value": "голосование участников"
+            },
+            {
+              "label": "Основа",
+              "value": "votepack и правила пати"
+            },
+            {
+              "label": "Связи",
+              "value": "компо, демопати"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Assembly — официальный сайт",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-votepack",
@@ -4328,7 +5602,62 @@
       "category": "Понятия и жанры",
       "group": "Компо и пати",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Архив всех работ компо, который организаторы раздают участникам для голосования.",
+      "who": "Практика с 1990-х; современные votepack — большие архивы с исполняемыми файлами и описаниями.",
+      "hook": "Votepack позволяет проголосовать за работы, которые не удалось увидеть вживую в зале.",
+      "why": "Связывает живое событие с архивом и делает голосование доступным.",
+      "links": [
+        "голосование",
+        "компо",
+        "демопати"
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Demoscene»",
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Demoscene"
+        },
+        {
+          "text": "Pouët.net — архив демосцены",
+          "kind": "secondary",
+          "url": "https://www.pouet.net/"
+        }
+      ],
+      "words": 44,
+      "type": "concept",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Архив для голосования",
+          "content": "Организаторы собирают сданные работы в один пакет, чтобы участники могли запустить их на своих машинах и выставить оценки."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: votepack",
+          "rows": [
+            {
+              "label": "Формат",
+              "value": "архив работ компо"
+            },
+            {
+              "label": "Назначение",
+              "value": "голосование участников"
+            },
+            {
+              "label": "Связи",
+              "value": "голосование, компо"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Pouët.net — архив демосцены",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-dedlayn",
@@ -4336,7 +5665,62 @@
       "category": "Понятия и жанры",
       "group": "Компо и пати",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Крайний срок сдачи работы в компо или на демопати.",
+      "who": "Обязательный элемент правил каждого компо.",
+      "hook": "Дедлайн — главный двигатель сцены: многие работы доделываются в последнюю ночь перед пати.",
+      "why": "Объясняет ритм демосцены и драматургию живых событий.",
+      "links": [
+        "компо",
+        "демопати",
+        "fast compo"
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia «Demoscene»",
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Demoscene"
+        },
+        {
+          "text": "Assembly — официальный сайт",
+          "kind": "secondary",
+          "url": "https://www.assembly.org/"
+        }
+      ],
+      "words": 34,
+      "type": "concept",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Ритм сцены",
+          "content": "Дедлайн превращает творчество в соревнование с общим финалом: работа должна быть закончена к конкретному часу, иначе не попадёт в показ."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: дедлайн",
+          "rows": [
+            {
+              "label": "Формат",
+              "value": "срок сдачи"
+            },
+            {
+              "label": "Роль",
+              "value": "задаёт ритм компо"
+            },
+            {
+              "label": "Связи",
+              "value": "компо, fast compo"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Assembly — официальный сайт",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-scena",
@@ -4600,7 +5984,61 @@
       "category": "Понятия и жанры",
       "group": "Наследие",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Инициатива по признанию демосцены нематериальным культурным наследием на национальном и международном уровне.",
+      "who": "Финляндия включила демосцену в национальный реестр живого наследия; проект Art of Coding продвигает признание ЮНЕСКО.",
+      "hook": "Демосцена попала в разряд наследия как живая практика, а не музейный экспонат.",
+      "why": "Меняет статус сцены: цифровое сообщество признаётся культурой.",
+      "links": [
+        "Art of Coding",
+        "демосцена"
+      ],
+      "sources": [
+        {
+          "text": "Art of Coding — инициатива сообщества",
+          "kind": "primary",
+          "url": "https://demoscene-the-art-of-coding.net/"
+        },
+        {
+          "text": "Wikipedia «Demoscene»",
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Demoscene"
+        }
+      ],
+      "words": 46,
+      "type": "concept",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Цифровое наследие",
+          "content": "Признание подчёркивает, что демосцена — живая культурная практика с собственными традициями, а не только набор старых программ."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: демосцена как наследие ЮНЕСКО",
+          "rows": [
+            {
+              "label": "Статус",
+              "value": "национальное живое наследие и инициатива ЮНЕСКО"
+            },
+            {
+              "label": "Драйвер",
+              "value": "Art of Coding"
+            },
+            {
+              "label": "Связи",
+              "value": "демосцена, Art of Coding"
+            }
+          ],
+          "source": "Art of Coding — инициатива сообщества; Wikipedia «Demoscene»",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-art-of-coding",
@@ -4608,7 +6046,62 @@
       "category": "Понятия и жанры",
       "group": "Наследие",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Международная инициатива сообщества за признание демосцены нематериальным культурным наследием ЮНЕСКО.",
+      "who": "Запущена демосценерами и исследователями; поддерживает образовательные и архивные проекты.",
+      "hook": "Название подчёркивает, что программирование может быть формой искусства и культурной практикой.",
+      "why": "Связывает сцену с институтами памяти и образования.",
+      "links": [
+        "демосцена как наследие ЮНЕСКО",
+        "демосцена",
+        "Scene.org Awards"
+      ],
+      "sources": [
+        {
+          "text": "Art of Coding — инициатива сообщества",
+          "kind": "primary",
+          "url": "https://demoscene-the-art-of-coding.net/"
+        },
+        {
+          "text": "Wikipedia «Demoscene»",
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Demoscene"
+        }
+      ],
+      "words": 37,
+      "type": "concept",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Зачем это сцене",
+          "content": "Инициатива помогает объяснять ценность демосцены музеям, школам и институтам культуры, сохраняя при этом её живую, неформальную природу."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: Art of Coding",
+          "rows": [
+            {
+              "label": "Тип",
+              "value": "инициатива сообщества"
+            },
+            {
+              "label": "Цель",
+              "value": "признание наследия"
+            },
+            {
+              "label": "Связи",
+              "value": "демосцена, ЮНЕСКО"
+            }
+          ],
+          "source": "Art of Coding — инициатива сообщества; Wikipedia «Demoscene»",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-meteoriks",
@@ -4616,7 +6109,62 @@
       "category": "Понятия и жанры",
       "group": "Наследие",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Ежегодная премия демосцены, вручаемая за лучшие работы и вклад в сообщество.",
+      "who": "Учреждена в 2010-е; церемония проходит на Revision в Саарбрюккене.",
+      "hook": "Премия отдельная от голосования на конкретном пати и отмечает работы в международном масштабе.",
+      "why": "Даёт сцене независимую оценку и международное признание.",
+      "links": [
+        "Revision",
+        "Scene.org Awards",
+        "демосцена"
+      ],
+      "sources": [
+        {
+          "text": "Meteoriks — официальный сайт",
+          "kind": "primary",
+          "url": "https://meteoriks.org/"
+        },
+        {
+          "text": "Wikipedia «Demoscene»",
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Demoscene"
+        }
+      ],
+      "words": 40,
+      "type": "concept",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Независимая награда",
+          "content": "Meteoriks продолжают традицию международных наград сцены и отмечают как отдельные работы, так и людей, влияющих на сообщество."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: Meteoriks",
+          "rows": [
+            {
+              "label": "Тип",
+              "value": "ежегодная премия"
+            },
+            {
+              "label": "Площадка",
+              "value": "Revision"
+            },
+            {
+              "label": "Связи",
+              "value": "Scene.org Awards, демосцена"
+            }
+          ],
+          "source": "Meteoriks — официальный сайт; Wikipedia «Demoscene»",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-scene-org-awards",
@@ -4624,7 +6172,62 @@
       "category": "Понятия и жанры",
       "group": "Наследие",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Премия за лучшие демо и вклад в демосцену, вручавшаяся порталом scene.org.",
+      "who": "Проводилась с 2003 по 2015 год; в 2010-е эстафету приняла премия Meteoriks.",
+      "hook": "Scene.org Awards были международной наградой до эпохи Meteoriks.",
+      "why": "Показывает институционализацию сцены и роль архивов.",
+      "links": [
+        "Meteoriks",
+        "Scene.org",
+        "демосцена"
+      ],
+      "sources": [
+        {
+          "text": "Scene.org Awards — архив премии",
+          "kind": "primary",
+          "url": "https://awards.scene.org/"
+        },
+        {
+          "text": "Wikipedia «Demoscene»",
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Demoscene"
+        }
+      ],
+      "words": 37,
+      "type": "concept",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Архивная премия",
+          "content": "Награда опиралась на архив scene.org и помогала фиксировать лучшие работы года, пока её место не заняли новые инициативы."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: Scene.org Awards",
+          "rows": [
+            {
+              "label": "Тип",
+              "value": "международная премия"
+            },
+            {
+              "label": "Период",
+              "value": "2003–2015"
+            },
+            {
+              "label": "Связи",
+              "value": "Meteoriks, Scene.org"
+            }
+          ],
+          "source": "Scene.org Awards — архив премии; Wikipedia «Demoscene»",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-otkrytyy-kod-second-reality",
@@ -4632,7 +6235,62 @@
       "category": "Понятия и жанры",
       "group": "Наследие",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Публикация исходного кода и данных демо Second Reality в 2013 году к его 20-летию.",
+      "who": "Future Crew выложили материалы на GitHub под лицензией Unlicense.",
+      "hook": "Легендарное демо 1993 года стало доступно для сборки и изучения спустя двадцать лет.",
+      "why": "Открывает наследие сцены для новых поколений и связывает её с культурой open source.",
+      "links": [
+        "Second Reality",
+        "Future Crew",
+        "открытый код"
+      ],
+      "sources": [
+        {
+          "text": "GitHub — SecondReality",
+          "kind": "primary",
+          "url": "https://github.com/mtuomi/SecondReality"
+        },
+        {
+          "text": "Wikipedia «Second Reality»",
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Second_Reality"
+        }
+      ],
+      "words": 49,
+      "type": "concept",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Наследие в коде",
+          "content": "Открытые исходники позволяют не только запустить легендарную работу, но и разобрать её приёмы, размер данных и организацию кода."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: открытый код Second Reality",
+          "rows": [
+            {
+              "label": "Событие",
+              "value": "публикация исходников"
+            },
+            {
+              "label": "Лицензия",
+              "value": "Unlicense"
+            },
+            {
+              "label": "Связи",
+              "value": "Second Reality, Future Crew"
+            }
+          ],
+          "source": "GitHub — SecondReality; Wikipedia «Second Reality»",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-pou-t-net",

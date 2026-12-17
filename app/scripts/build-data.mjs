@@ -270,20 +270,21 @@ const volumes = rawVolumes.map((v) => {
   const catalog = loadCatalog(v.dir);
   const cards = v.cards.map((c) => {
     const extra = catalog.get(c.i) || {};
+    const catalogReady = typeof extra.status === 'string' && extra.status !== 'stub';
     return {
       id: c.i,
       title: c.t,
       category: c.cat,
       group: extra.group || '',
       priority: extra.priority || '',
-      status: c.st,
-      what: c.what || '',
-      who: c.who || '',
-      hook: c.hook || '',
-      why: c.why || '',
-      links: c.links || [],
+      status: catalogReady ? extra.status : c.st,
+      what: (catalogReady && extra.what) || c.what || '',
+      who: (catalogReady && extra.who) || c.who || '',
+      hook: (catalogReady && extra.hook) || c.hook || '',
+      why: (catalogReady && extra.why) || c.why || '',
+      links: catalogReady && Array.isArray(extra.links) ? extra.links : c.links || [],
       sources: Array.isArray(extra.sources) && extra.sources.length ? extra.sources : c.sources || [],
-      words: c.words || 0,
+      words: (catalogReady && extra.words) || c.words || 0,
       ...(extra.type ? { type: extra.type } : {}),
       ...(Array.isArray(extra.blocks) && extra.blocks.length ? { blocks: extra.blocks } : {}),
       ...(Array.isArray(extra.artifacts) && extra.artifacts.length ? { artifacts: extra.artifacts } : {})
@@ -319,7 +320,7 @@ const total = volumes.reduce((sum, v) => sum + v.cards.length, 0);
 const filled = volumes.reduce((sum, v) => sum + v.cards.filter((c) => c.status !== 'stub').length, 0);
 if (volumes.length !== 11) throw new Error(`Ожидалось 11 томов, получено ${volumes.length}`);
 if (total !== 5032) throw new Error(`Ожидалось 5032 статьи, получено ${total}`);
-if (filled !== 110) throw new Error(`Ожидалось 110 заполненных статей, получено ${filled}`);
+if (filled !== 140) throw new Error(`Ожидалось 140 заполненных статей (110 образцов + 30 статей P0-транша тома 11), получено ${filled}`);
 
 const outDir = path.join(appRoot, 'src', 'data');
 fs.mkdirSync(outDir, { recursive: true });

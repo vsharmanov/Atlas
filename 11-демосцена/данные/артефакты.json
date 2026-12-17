@@ -10,13 +10,34 @@
           "type": "table",
           "caption": "Паспорт работы: платформа, группа, премьера, компо и открытый исходный код.",
           "rows": [
-            { "label": "Платформа", "value": "IBM PC / MS-DOS" },
-            { "label": "Формат", "value": "PC Demo (без лимита размера)" },
-            { "label": "Группа", "value": "Future Crew (Финляндия)" },
-            { "label": "Премьера", "value": "30 июля 1993, Assembly 1993, Хельсинки" },
-            { "label": "Компо и место", "value": "PC Demo — 1-е место" },
-            { "label": "Публичный релиз", "value": "октябрь 1993" },
-            { "label": "Исходный код", "value": "открыт в 2013 году под лицензией Unlicense" }
+            {
+              "label": "Платформа",
+              "value": "IBM PC / MS-DOS"
+            },
+            {
+              "label": "Формат",
+              "value": "PC Demo (без лимита размера)"
+            },
+            {
+              "label": "Группа",
+              "value": "Future Crew (Финляндия)"
+            },
+            {
+              "label": "Премьера",
+              "value": "30 июля 1993, Assembly 1993, Хельсинки"
+            },
+            {
+              "label": "Компо и место",
+              "value": "PC Demo — 1-е место"
+            },
+            {
+              "label": "Публичный релиз",
+              "value": "октябрь 1993"
+            },
+            {
+              "label": "Исходный код",
+              "value": "открыт в 2013 году под лицензией Unlicense"
+            }
           ],
           "source": "Wikipedia «Second Reality»; Demozoo, production 108",
           "author": "команда «Атлас»",
@@ -45,12 +66,30 @@
           "type": "table",
           "caption": "Паспорт 64-килобайтного интро и его место в истории класса.",
           "rows": [
-            { "label": "Платформа", "value": "IBM PC" },
-            { "label": "Лимит размера", "value": "64 КБ (65 536 байт)" },
-            { "label": "Группа", "value": "Farbrausch (Германия)" },
-            { "label": "Премьера", "value": "декабрь 2000, The Party 2000, Орс, Дания" },
-            { "label": "Компо и место", "value": "PC 64K Intro — 1-е место" },
-            { "label": "Хронометраж", "value": "около 11 минут" }
+            {
+              "label": "Платформа",
+              "value": "IBM PC"
+            },
+            {
+              "label": "Лимит размера",
+              "value": "64 КБ (65 536 байт)"
+            },
+            {
+              "label": "Группа",
+              "value": "Farbrausch (Германия)"
+            },
+            {
+              "label": "Премьера",
+              "value": "декабрь 2000, The Party 2000, Орс, Дания"
+            },
+            {
+              "label": "Компо и место",
+              "value": "PC 64K Intro — 1-е место"
+            },
+            {
+              "label": "Хронометраж",
+              "value": "около 11 минут"
+            }
           ],
           "source": "Wikipedia «Farbrausch»; Demozoo, production 10103",
           "author": "команда «Атлас»",
@@ -74,12 +113,30 @@
           "type": "table",
           "caption": "Паспорт процедурного шутера .kkrieger.",
           "rows": [
-            { "label": "Платформа", "value": "IBM PC" },
-            { "label": "Размер", "value": "96 КБ (98 304 байта)" },
-            { "label": "Группа", "value": ".theprodukkt (подразделение Farbrausch)" },
-            { "label": "Премьера", "value": "апрель 2004, Breakpoint 2004" },
-            { "label": "Компо и место", "value": "96k game — 1-е место" },
-            { "label": "Статус релиза", "value": "бета-версия" }
+            {
+              "label": "Платформа",
+              "value": "IBM PC"
+            },
+            {
+              "label": "Размер",
+              "value": "96 КБ (98 304 байта)"
+            },
+            {
+              "label": "Группа",
+              "value": ".theprodukkt (подразделение Farbrausch)"
+            },
+            {
+              "label": "Премьера",
+              "value": "апрель 2004, Breakpoint 2004"
+            },
+            {
+              "label": "Компо и место",
+              "value": "96k game — 1-е место"
+            },
+            {
+              "label": "Статус релиза",
+              "value": "бета-версия"
+            }
           ],
           "source": "Wikipedia «.kkrieger»; scene.org, архив Breakpoint 2004 (kkrieger-beta.zip)",
           "author": "команда «Атлас»",
@@ -108,11 +165,26 @@
           "type": "table",
           "caption": "Паспорт Amiga-демо, построенного как музыкальный клип.",
           "rows": [
-            { "label": "Платформа", "value": "Amiga" },
-            { "label": "Группа", "value": "Spaceballs (Норвегия)" },
-            { "label": "Премьера", "value": "29 декабря 1992, The Party 1992, Дания" },
-            { "label": "Компо и место", "value": "Amiga Demo — 1-е место" },
-            { "label": "Железо", "value": "Motorola 68000, 7,16 МГц, 512 КБ ОЗУ" }
+            {
+              "label": "Платформа",
+              "value": "Amiga"
+            },
+            {
+              "label": "Группа",
+              "value": "Spaceballs (Норвегия)"
+            },
+            {
+              "label": "Премьера",
+              "value": "29 декабря 1992, The Party 1992, Дания"
+            },
+            {
+              "label": "Компо и место",
+              "value": "Amiga Demo — 1-е место"
+            },
+            {
+              "label": "Железо",
+              "value": "Motorola 68000, 7,16 МГц, 512 КБ ОЗУ"
+            }
           ],
           "source": "pouët.net, production 99; Demozoo, production 2",
           "author": "команда «Атлас»",
@@ -136,11 +208,26 @@
           "type": "table",
           "caption": "Ключевые факты о демопати Assembly.",
           "rows": [
-            { "label": "Место", "value": "Хельсинки, Финляндия" },
-            { "label": "Годы", "value": "с 1992 года" },
-            { "label": "Организаторы", "value": "Future Crew, Complex, Rebels" },
-            { "label": "Формат", "value": "ежегодная демопати" },
-            { "label": "Ключевые премьеры", "value": "Second Reality (1993) и другие работы" }
+            {
+              "label": "Место",
+              "value": "Хельсинки, Финляндия"
+            },
+            {
+              "label": "Годы",
+              "value": "с 1992 года"
+            },
+            {
+              "label": "Организаторы",
+              "value": "Future Crew, Complex, Rebels"
+            },
+            {
+              "label": "Формат",
+              "value": "ежегодная демопати"
+            },
+            {
+              "label": "Ключевые премьеры",
+              "value": "Second Reality (1993) и другие работы"
+            }
           ],
           "source": "Wikipedia «Assembly (demoparty)»; официальный сайт assembly.org",
           "author": "команда «Атлас»",
@@ -164,11 +251,26 @@
           "type": "table",
           "caption": "Ключевые факты о демопати Revision.",
           "rows": [
-            { "label": "Место", "value": "Саарбрюккен, Германия" },
-            { "label": "Годы", "value": "с 2011 года" },
-            { "label": "Статус", "value": "преемница Breakpoint" },
-            { "label": "Премия", "value": "Meteoriks (вручается с 2014 года)" },
-            { "label": "Формат", "value": "ежегодная «чисто сценовая» демопати" }
+            {
+              "label": "Место",
+              "value": "Саарбрюккен, Германия"
+            },
+            {
+              "label": "Годы",
+              "value": "с 2011 года"
+            },
+            {
+              "label": "Статус",
+              "value": "преемница Breakpoint"
+            },
+            {
+              "label": "Премия",
+              "value": "Meteoriks (вручается с 2014 года)"
+            },
+            {
+              "label": "Формат",
+              "value": "ежегодная «чисто сценовая» демопати"
+            }
           ],
           "source": "Wikipedia «Revision (demoparty)»; официальный сайт revision-party.net",
           "author": "команда «Атлас»",
@@ -192,11 +294,26 @@
           "type": "table",
           "caption": "Карточка демогруппы Future Crew: годы, участники и наследие.",
           "rows": [
-            { "label": "Страна и город", "value": "Финляндия, Хельсинки" },
-            { "label": "Годы активности", "value": "основана в 1986 году; активна до середины 1990-х" },
-            { "label": "Участники", "value": "Abyss, Psi, Purple, Skaven, Trug" },
-            { "label": "Ключевая работа", "value": "Second Reality (1993)" },
-            { "label": "Наследие", "value": "студия Remedy Entertainment (Max Payne, Control)" }
+            {
+              "label": "Страна и город",
+              "value": "Финляндия, Хельсинки"
+            },
+            {
+              "label": "Годы активности",
+              "value": "основана в 1986 году; активна до середины 1990-х"
+            },
+            {
+              "label": "Участники",
+              "value": "Abyss, Psi, Purple, Skaven, Trug"
+            },
+            {
+              "label": "Ключевая работа",
+              "value": "Second Reality (1993)"
+            },
+            {
+              "label": "Наследие",
+              "value": "студия Remedy Entertainment (Max Payne, Control)"
+            }
           ],
           "source": "Wikipedia «Demoscene»; Wikipedia «Future Crew»",
           "author": "команда «Атлас»",
@@ -220,11 +337,26 @@
           "type": "table",
           "caption": "Карточка демогруппы Farbrausch: работы и инструменты.",
           "rows": [
-            { "label": "Страна", "value": "Германия" },
-            { "label": "Годы активности", "value": "конец 1990-х — 2000-е" },
-            { "label": "Ключевые работы", "value": "fr-08: .the .product, fr-030: candytron, fr-041: debris, .kkrieger" },
-            { "label": "Инструменты", "value": "Werkkzeug, .werkkzeug3 (исходники открыты в 2012 году)" },
-            { "label": "Направления", "value": "64K intro, процедурная графика, упаковка и синтез звука" }
+            {
+              "label": "Страна",
+              "value": "Германия"
+            },
+            {
+              "label": "Годы активности",
+              "value": "конец 1990-х — 2000-е"
+            },
+            {
+              "label": "Ключевые работы",
+              "value": "fr-08: .the .product, fr-030: candytron, fr-041: debris, .kkrieger"
+            },
+            {
+              "label": "Инструменты",
+              "value": "Werkkzeug, .werkkzeug3 (исходники открыты в 2012 году)"
+            },
+            {
+              "label": "Направления",
+              "value": "64K intro, процедурная графика, упаковка и синтез звука"
+            }
           ],
           "source": "Wikipedia «Farbrausch»; Wikipedia «.kkrieger»",
           "author": "команда «Атлас»",
@@ -248,10 +380,22 @@
           "type": "table",
           "caption": "Историческая хронология жанра крэктро.",
           "rows": [
-            { "label": "Период", "value": "с начала 1980-х" },
-            { "label": "Ранние примеры", "value": "текстовые заставки на Apple II" },
-            { "label": "Оформление как жанр", "value": "середина 1980-х: графика и музыка" },
-            { "label": "Поворотный год", "value": "1986: 1001 Crew и The Judges выпустили самостоятельные демо" }
+            {
+              "label": "Период",
+              "value": "с начала 1980-х"
+            },
+            {
+              "label": "Ранние примеры",
+              "value": "текстовые заставки на Apple II"
+            },
+            {
+              "label": "Оформление как жанр",
+              "value": "середина 1980-х: графика и музыка"
+            },
+            {
+              "label": "Поворотный год",
+              "value": "1986: 1001 Crew и The Judges выпустили самостоятельные демо"
+            }
           ],
           "source": "Wikipedia «Demoscene»; Wikipedia «Crack intro»",
           "author": "команда «Атлас»",
@@ -275,11 +419,26 @@
           "type": "table",
           "caption": "Параметры класса 64K intro.",
           "rows": [
-            { "label": "Лимит размера", "value": "64 КБ (65 536 байт)" },
-            { "label": "Появление класса", "value": "начало 1990-х" },
-            { "label": "Происхождение лимита", "value": "максимальный размер COM-файла" },
-            { "label": "Основные приёмы", "value": "сжатие исполняемого файла и процедурная генерация" },
-            { "label": "Пример", "value": "fr-08: .the .product (2000)" }
+            {
+              "label": "Лимит размера",
+              "value": "64 КБ (65 536 байт)"
+            },
+            {
+              "label": "Появление класса",
+              "value": "начало 1990-х"
+            },
+            {
+              "label": "Происхождение лимита",
+              "value": "максимальный размер COM-файла"
+            },
+            {
+              "label": "Основные приёмы",
+              "value": "сжатие исполняемого файла и процедурная генерация"
+            },
+            {
+              "label": "Пример",
+              "value": "fr-08: .the .product (2000)"
+            }
           ],
           "source": "Wikipedia «Demoscene»; 64k-scene.github.io, галерея 64k-интро",
           "author": "команда «Атлас»",
@@ -293,6 +452,1056 @@
           "id": "how-it-works",
           "title": "Как уложиться в лимит",
           "content": "Чтобы уложиться в 64 КБ, группы сжимают исполняемый файл и генерируют текстуры, модели и звук процедурно. Поэтому 64K intro стало полигоном для алгоритмов, которые потом пришли в игры."
+        }
+      ]
+    },
+    "demo-demoscena": {
+      "type": "concept",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: Демосцена",
+          "rows": [
+            {
+              "label": "Формат",
+              "value": "демо, интро, компо"
+            },
+            {
+              "label": "Среда",
+              "value": "демопати и онлайн-архивы"
+            },
+            {
+              "label": "Ключевые площадки",
+              "value": "Assembly, Revision, Evoke"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Pouët.net — архив демосцены",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Суть сообщества",
+          "content": "Демосцена — не жанр программ, а культурная практика: авторы соревнуются в выразительности на ограниченном железе, а работы распространяются бесплатно."
+        }
+      ]
+    },
+    "demo-demo": {
+      "type": "concept",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: демо",
+          "rows": [
+            {
+              "label": "Формат",
+              "value": "неигровая программа"
+            },
+            {
+              "label": "Задача",
+              "value": "впечатление и демонстрация навыков"
+            },
+            {
+              "label": "Связи",
+              "value": "интро, мегадемо"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Pouët.net — архив демосцены",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Как устроено демо",
+          "content": "Работа состоит из визуальных эффектов и музыки, которые исполняются в реальном времени. Авторы заранее задают композицию и синхронизацию, а зритель видит результат без монтажа."
+        }
+      ]
+    },
+    "demo-intro": {
+      "type": "concept",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: интро",
+          "rows": [
+            {
+              "label": "Формат",
+              "value": "короткая программа"
+            },
+            {
+              "label": "Происхождение",
+              "value": "крэкерские заставки"
+            },
+            {
+              "label": "Связи",
+              "value": "Cracktro, 64K intro, 4K intro"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Pouët.net — архив демосцены",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Короткий формат",
+          "content": "Интро может длиться секунды или минуты; в ограниченных классах размер файла задаёт и композицию, и технические приёмы."
+        }
+      ]
+    },
+    "demo-4k-intro": {
+      "type": "concept",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: 4K intro",
+          "rows": [
+            {
+              "label": "Лимит",
+              "value": "4096 байт"
+            },
+            {
+              "label": "Основной приём",
+              "value": "процедурная генерация"
+            },
+            {
+              "label": "Связи",
+              "value": "64K intro, 1K intro, 256b intro"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Pouët.net — архив демосцены",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Лимит как рамка",
+          "content": "В 4K intro авторы отказываются от готовых текстур и сэмплов: изображение и звук синтезируются кодом прямо во время запуска."
+        }
+      ]
+    },
+    "demo-1k-intro": {
+      "type": "concept",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: 1K intro",
+          "rows": [
+            {
+              "label": "Лимит",
+              "value": "1024 байта"
+            },
+            {
+              "label": "Приёмы",
+              "value": "генерация данных, оптимизация кода"
+            },
+            {
+              "label": "Связи",
+              "value": "4K intro, 256b intro"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Pouët.net — архив демосцены",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Минимальная программа",
+          "content": "В 1K intro на первый план выходит не количество эффектов, а плотность кода: каждая инструкция должна создавать видимую и слышимую деталь."
+        }
+      ]
+    },
+    "demo-256b-intro": {
+      "type": "concept",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: 256b intro",
+          "rows": [
+            {
+              "label": "Лимит",
+              "value": "256 байт"
+            },
+            {
+              "label": "Содержимое",
+              "value": "только код и минимальные данные"
+            },
+            {
+              "label": "Связи",
+              "value": "1K intro, 4K intro"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Pouët.net — архив демосцены",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Предел размера",
+          "content": "Такие работы показывают, что впечатляющая анимация может родиться из нескольких десятков инструкций без внешних ресурсов."
+        }
+      ]
+    },
+    "demo-8k-intro": {
+      "type": "concept",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: 8K intro",
+          "rows": [
+            {
+              "label": "Лимит",
+              "value": "8192 байта"
+            },
+            {
+              "label": "Компромисс",
+              "value": "процедурность и сжатые данные"
+            },
+            {
+              "label": "Связи",
+              "value": "4K intro, 64K intro"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Pouët.net — архив демосцены",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Промежуточный класс",
+          "content": "В 8K intro можно позволить себе чуть больше готовых таблиц, но по-прежнему приходится тщательно упаковывать код и ресурсы."
+        }
+      ]
+    },
+    "demo-megademo": {
+      "type": "concept",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: мегадемо",
+          "rows": [
+            {
+              "label": "Формат",
+              "value": "крупное шоу"
+            },
+            {
+              "label": "Длительность",
+              "value": "несколько минут"
+            },
+            {
+              "label": "Связи",
+              "value": "демо, интро"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Pouët.net — архив демосцены",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Большая форма",
+          "content": "Мегадемо строится как клип: сцены сменяют друг друга под музыку, а авторы демонстрируют сразу множество эффектов и приёмов."
+        }
+      ]
+    },
+    "demo-krek": {
+      "type": "concept",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: крэк",
+          "rows": [
+            {
+              "label": "Явление",
+              "value": "снятие защиты"
+            },
+            {
+              "label": "Место в истории",
+              "value": "источник Cracktro"
+            },
+            {
+              "label": "Связи",
+              "value": "крэкер, демосцена"
+            }
+          ],
+          "source": "Wikipedia «Software cracking»; Wikipedia «Demoscene»",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Историческая роль",
+          "content": "Крэкерские группы соревновались заставками, и эта конкуренция стала одной из отправных точек демосцены; при этом сама практика взлома остаётся нарушением прав."
+        }
+      ]
+    },
+    "demo-kreker": {
+      "type": "concept",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: крэкер",
+          "rows": [
+            {
+              "label": "Роль",
+              "value": "автор крэков и заставок"
+            },
+            {
+              "label": "Эпоха",
+              "value": "1980-е"
+            },
+            {
+              "label": "Связи",
+              "value": "крэк, Cracktro"
+            }
+          ],
+          "source": "Wikipedia «Software cracking»; Wikipedia «Demoscene»",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "От взлома к сцене",
+          "content": "Многие участники ранних групп затем сосредоточились на оригинальной графике и программировании, а их заставки выросли в самостоятельный жанр."
+        }
+      ]
+    },
+    "demo-priglashenie": {
+      "type": "concept",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: приглашение",
+          "rows": [
+            {
+              "label": "Назначение",
+              "value": "анонс демопати или компо"
+            },
+            {
+              "label": "Форма",
+              "value": "демо, графика, интро"
+            },
+            {
+              "label": "Связи",
+              "value": "демопати, компо"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Pouët.net — архив демосцены",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Жанр-объявление",
+          "content": "Приглашения информируют о сроках и месте события, но нередко становятся самостоятельными работами, которые оценивают на конкурсах."
+        }
+      ]
+    },
+    "demo-kompo": {
+      "type": "concept",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: компо",
+          "rows": [
+            {
+              "label": "Формат",
+              "value": "конкурсная категория"
+            },
+            {
+              "label": "Основа",
+              "value": "правила и дедлайн"
+            },
+            {
+              "label": "Связи",
+              "value": "демопати, голосование"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Assembly — официальный сайт",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Как устроено компо",
+          "content": "Организаторы объявляют категорию и лимиты, принимают работы до дедлайна, показывают их зрителям и проводят голосование."
+        }
+      ]
+    },
+    "demo-demopati": {
+      "type": "concept",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: демопати",
+          "rows": [
+            {
+              "label": "Формат",
+              "value": "фестиваль"
+            },
+            {
+              "label": "Программа",
+              "value": "компо, лекции, общение"
+            },
+            {
+              "label": "Площадки",
+              "value": "Assembly, Revision, Evoke"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Demoparty.net — календарь и карта пати",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Живая сцена",
+          "content": "Демопати собирают авторов вместе: за несколько дней участники показывают работы, слушают доклады, обмениваются кодом и инструментами."
+        }
+      ]
+    },
+    "demo-wild-compo": {
+      "type": "concept",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: wild compo",
+          "rows": [
+            {
+              "label": "Формат",
+              "value": "нестандартный конкурс"
+            },
+            {
+              "label": "Ограничения",
+              "value": "по правилам пати"
+            },
+            {
+              "label": "Связи",
+              "value": "компо, демопати"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Assembly — официальный сайт",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Свободная категория",
+          "content": "Wild compo принимает работы, которым тесно в привычных рамках: эксперименты с железом, интерактивом или необычной подачей."
+        }
+      ]
+    },
+    "demo-fast-compo": {
+      "type": "concept",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: fast compo",
+          "rows": [
+            {
+              "label": "Формат",
+              "value": "конкурс с лимитом времени"
+            },
+            {
+              "label": "Условия",
+              "value": "работа создаётся на месте"
+            },
+            {
+              "label": "Связи",
+              "value": "компо, дедлайн"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Assembly — официальный сайт",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Быстрый конкурс",
+          "content": "Участники получают тему и время, а затем сдают готовую работу; ценится умение быстро принимать решения и доводить идею до результата."
+        }
+      ]
+    },
+    "demo-golosovanie": {
+      "type": "concept",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: голосование",
+          "rows": [
+            {
+              "label": "Формат",
+              "value": "голосование участников"
+            },
+            {
+              "label": "Основа",
+              "value": "votepack и правила пати"
+            },
+            {
+              "label": "Связи",
+              "value": "компо, демопати"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Assembly — официальный сайт",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Оценка зрителей",
+          "content": "После показов участники выставляют баллы в нескольких категориях; итоговый рейтинг определяет победителей компо."
+        }
+      ]
+    },
+    "demo-votepack": {
+      "type": "concept",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: votepack",
+          "rows": [
+            {
+              "label": "Формат",
+              "value": "архив работ компо"
+            },
+            {
+              "label": "Назначение",
+              "value": "голосование участников"
+            },
+            {
+              "label": "Связи",
+              "value": "голосование, компо"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Pouët.net — архив демосцены",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Архив для голосования",
+          "content": "Организаторы собирают сданные работы в один пакет, чтобы участники могли запустить их на своих машинах и выставить оценки."
+        }
+      ]
+    },
+    "demo-dedlayn": {
+      "type": "concept",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: дедлайн",
+          "rows": [
+            {
+              "label": "Формат",
+              "value": "срок сдачи"
+            },
+            {
+              "label": "Роль",
+              "value": "задаёт ритм компо"
+            },
+            {
+              "label": "Связи",
+              "value": "компо, fast compo"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Assembly — официальный сайт",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Ритм сцены",
+          "content": "Дедлайн превращает творчество в соревнование с общим финалом: работа должна быть закончена к конкретному часу, иначе не попадёт в показ."
+        }
+      ]
+    },
+    "demo-demoscena-kak-nasledie-yunesko": {
+      "type": "concept",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: демосцена как наследие ЮНЕСКО",
+          "rows": [
+            {
+              "label": "Статус",
+              "value": "национальное живое наследие и инициатива ЮНЕСКО"
+            },
+            {
+              "label": "Драйвер",
+              "value": "Art of Coding"
+            },
+            {
+              "label": "Связи",
+              "value": "демосцена, Art of Coding"
+            }
+          ],
+          "source": "Art of Coding — инициатива сообщества; Wikipedia «Demoscene»",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Цифровое наследие",
+          "content": "Признание подчёркивает, что демосцена — живая культурная практика с собственными традициями, а не только набор старых программ."
+        }
+      ]
+    },
+    "demo-art-of-coding": {
+      "type": "concept",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: Art of Coding",
+          "rows": [
+            {
+              "label": "Тип",
+              "value": "инициатива сообщества"
+            },
+            {
+              "label": "Цель",
+              "value": "признание наследия"
+            },
+            {
+              "label": "Связи",
+              "value": "демосцена, ЮНЕСКО"
+            }
+          ],
+          "source": "Art of Coding — инициатива сообщества; Wikipedia «Demoscene»",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Зачем это сцене",
+          "content": "Инициатива помогает объяснять ценность демосцены музеям, школам и институтам культуры, сохраняя при этом её живую, неформальную природу."
+        }
+      ]
+    },
+    "demo-meteoriks": {
+      "type": "concept",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: Meteoriks",
+          "rows": [
+            {
+              "label": "Тип",
+              "value": "ежегодная премия"
+            },
+            {
+              "label": "Площадка",
+              "value": "Revision"
+            },
+            {
+              "label": "Связи",
+              "value": "Scene.org Awards, демосцена"
+            }
+          ],
+          "source": "Meteoriks — официальный сайт; Wikipedia «Demoscene»",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Независимая награда",
+          "content": "Meteoriks продолжают традицию международных наград сцены и отмечают как отдельные работы, так и людей, влияющих на сообщество."
+        }
+      ]
+    },
+    "demo-scene-org-awards": {
+      "type": "concept",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: Scene.org Awards",
+          "rows": [
+            {
+              "label": "Тип",
+              "value": "международная премия"
+            },
+            {
+              "label": "Период",
+              "value": "2003–2015"
+            },
+            {
+              "label": "Связи",
+              "value": "Meteoriks, Scene.org"
+            }
+          ],
+          "source": "Scene.org Awards — архив премии; Wikipedia «Demoscene»",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Архивная премия",
+          "content": "Награда опиралась на архив scene.org и помогала фиксировать лучшие работы года, пока её место не заняли новые инициативы."
+        }
+      ]
+    },
+    "demo-otkrytyy-kod-second-reality": {
+      "type": "concept",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: открытый код Second Reality",
+          "rows": [
+            {
+              "label": "Событие",
+              "value": "публикация исходников"
+            },
+            {
+              "label": "Лицензия",
+              "value": "Unlicense"
+            },
+            {
+              "label": "Связи",
+              "value": "Second Reality, Future Crew"
+            }
+          ],
+          "source": "GitHub — SecondReality; Wikipedia «Second Reality»",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Наследие в коде",
+          "content": "Открытые исходники позволяют не только запустить легендарную работу, но и разобрать её приёмы, размер данных и организацию кода."
+        }
+      ]
+    },
+    "demo-commodore-64": {
+      "type": "concept",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: Commodore 64",
+          "rows": [
+            {
+              "label": "Год",
+              "value": "1982"
+            },
+            {
+              "label": "Процессор",
+              "value": "MOS 6510"
+            },
+            {
+              "label": "Звук и графика",
+              "value": "SID 6581, VIC-II"
+            }
+          ],
+          "source": "Wikipedia «Commodore 64»; C64-Wiki",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Культовое железо",
+          "content": "Ограниченная память и нестандартные видеочипы заставляли авторов писать программы вплотную к железу, что стало школой демосцены."
+        }
+      ]
+    },
+    "demo-amiga-500": {
+      "type": "concept",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: Amiga 500",
+          "rows": [
+            {
+              "label": "Год",
+              "value": "1987"
+            },
+            {
+              "label": "Процессор",
+              "value": "Motorola 68000"
+            },
+            {
+              "label": "Чипсет",
+              "value": "OCS"
+            }
+          ],
+          "source": "Wikipedia «Amiga 500»; Wikipedia «Amiga»",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Машина сцены",
+          "content": "Amiga 500 стала доступной платформой с продвинутой для своего времени графикой и звуком, а её ограничения подтолкнули авторов к нестандартным приёмам."
+        }
+      ]
+    },
+    "demo-amiga-1200": {
+      "type": "concept",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: Amiga 1200",
+          "rows": [
+            {
+              "label": "Год",
+              "value": "1992"
+            },
+            {
+              "label": "Процессор",
+              "value": "Motorola 68020"
+            },
+            {
+              "label": "Чипсет",
+              "value": "AGA"
+            }
+          ],
+          "source": "Wikipedia «Amiga 1200»; Wikipedia «Amiga»",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Поздняя Amiga",
+          "content": "AGA расширила палитру и графические возможности, а 68020 добавил производительности, позволив Amiga-сцене продержаться дольше."
+        }
+      ]
+    },
+    "demo-atari-st": {
+      "type": "concept",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: Atari ST",
+          "rows": [
+            {
+              "label": "Год",
+              "value": "1985"
+            },
+            {
+              "label": "Процессор",
+              "value": "Motorola 68000"
+            },
+            {
+              "label": "Особенность",
+              "value": "встроенный MIDI"
+            }
+          ],
+          "source": "Wikipedia «Atari ST»; Wikipedia «Atari»",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Машина музыкантов",
+          "content": "Atari ST стал платформой для трекеров и студийного MIDI, а демогруппы использовали его графические и звуковые возможности по-своему."
+        }
+      ]
+    },
+    "demo-zx-spectrum": {
+      "type": "concept",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: ZX Spectrum",
+          "rows": [
+            {
+              "label": "Год",
+              "value": "1982"
+            },
+            {
+              "label": "Процессор",
+              "value": "Z80"
+            },
+            {
+              "label": "Производитель",
+              "value": "Sinclair Research"
+            }
+          ],
+          "source": "Wikipedia «ZX Spectrum»; Wikipedia «Sinclair Research»",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Народный компьютер",
+          "content": "Доступная цена и простая архитектура сделали Spectrum массовым; демосцена использовала его экранные и звуковые ограничения как творческую задачу."
+        }
+      ]
+    },
+    "demo-mos-6502": {
+      "type": "concept",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: MOS 6502",
+          "rows": [
+            {
+              "label": "Год",
+              "value": "1975"
+            },
+            {
+              "label": "Разрядность",
+              "value": "8 бит"
+            },
+            {
+              "label": "Где применялся",
+              "value": "Apple II, Commodore 64, NES"
+            }
+          ],
+          "source": "Wikipedia «MOS Technology 6502»; Wikipedia «Commodore 64»",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Сердце 8-битной эпохи",
+          "content": "Благодаря низкой цене и понятной архитектуре 6502 оказался в десятках машин и стал базой для программирования вплотную к железу."
+        }
+      ]
+    },
+    "demo-motorola-68000": {
+      "type": "concept",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: Motorola 68000",
+          "rows": [
+            {
+              "label": "Год",
+              "value": "1979"
+            },
+            {
+              "label": "Архитектура",
+              "value": "68000, 16/32 бит"
+            },
+            {
+              "label": "Где применялся",
+              "value": "Amiga, Atari ST, Macintosh"
+            }
+          ],
+          "source": "Wikipedia «Motorola 68000»; Wikipedia «Amiga»",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Основа 16-битной сцены",
+          "content": "68000 стал общим процессором для нескольких конкурирующих платформ, что облегчало перенос демо и обмен приёмами между сценами."
         }
       ]
     }
