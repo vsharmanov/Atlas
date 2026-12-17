@@ -80,11 +80,11 @@ jobs:
       - name: Web data, contrast, typecheck and production build
         working-directory: app
         run: npm run check
-      - name: Build Android debug APK (arm64)
+      - name: Build Android debug APK (arm64 + x86_64)
         working-directory: app
         env:
           CI: "true"
-        run: npx tauri android build --ci --debug --apk --target aarch64
+        run: npx tauri android build --ci --debug --apk --target aarch64 --target x86_64
       - name: Collect Android artifacts
         shell: bash
         run: |
@@ -107,6 +107,52 @@ jobs:
           name: atlas-android-${{ github.sha }}
           path: dist/android/*
           if-no-files-found: error
+      - name: Smoke-test APK on Android emulator
+        uses: reactivecircus/android-emulator-runner@v2.38.0
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          emulator-boot-timeout: 900
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -no-boot-anim -no-snapshot -camera-back none -camera-front none
+          script: |
+            set -euo pipefail
+            mkdir -p dist/android-emulator
+            apk="$(find dist/android -maxdepth 1 -name '*.apk' | head -n 1)"
+            if [ -z "$apk" ]; then echo "APK not found" >&2; exit 1; fi
+            echo "Installing $apk"
+            adb install -r "$apk"
+            adb shell am start -W -n ru.atlas.encyclopedia/.MainActivity
+            sleep 8
+            adb logcat -d -t 300 > dist/android-emulator/logcat.txt || true
+            adb shell dumpsys activity activities > dist/android-emulator/activities.txt || true
+            pid="$(adb shell pidof ru.atlas.encyclopedia | tr -d '\r' || true)"
+            if [ -z "$pid" ]; then
+              echo "App process not found after launch" >&2
+              cat dist/android-emulator/logcat.txt || true
+              exit 1
+            fi
+            echo "App PID: $pid"
+            if ! grep -q 'ru.atlas.encyclopedia' dist/android-emulator/activities.txt; then
+              echo "Atlas activity not resumed" >&2
+              exit 1
+            fi
+            adb exec-out screencap -p > dist/android-emulator/emulator-launch.png
+            if grep -qE 'FATAL EXCEPTION|AndroidRuntime' dist/android-emulator/logcat.txt; then
+              echo "Fatal exception in logcat" >&2
+              exit 1
+            fi
+            adb shell am force-stop ru.atlas.encyclopedia
+            echo "Android emulator smoke passed"
+      - name: Upload Android emulator smoke artifacts
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: atlas-android-smoke-${{ github.sha }}
+          path: dist/android-emulator/*
+          if-no-files-found: warn
 
   ios:
     name: iOS simulator debug build (arm64)
@@ -178,3 +224,39 @@ jobs:
           name: atlas-ios-${{ github.sha }}
           path: dist/ios/*
           if-no-files-found: error
+      - name: Smoke-test iOS simulator app
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p dist/ios-smoke
+          APP_PATH="$(find app/src-tauri -type d -name 'Atlas.app' -prune | head -n 1)"
+          if [ -z "$APP_PATH" ]; then echo "iOS .app not found" >&2; exit 1; fi
+          echo "App bundle: $APP_PATH"
+          UDID="$(xcrun simctl list devices available -j | python3 -c 'import json,sys; data=json.load(sys.stdin)["devices"]; devices=[]; [devices.extend(devs) for runtime,devs in data.items() if "iOS" in runtime]; cand=[x for x in devices if x.get("isAvailable") and "iPhone" in x.get("name","")]; cand.sort(key=lambda x: x.get("name","")); print(cand[0]["udid"] if cand else "")')"
+          if [ -z "$UDID" ]; then echo "No available iPhone simulator" >&2; exit 1; fi
+          echo "Simulator UDID: $UDID"
+          xcrun simctl boot "$UDID" 2>/dev/null || true
+          xcrun simctl bootstatus "$UDID" -b
+          xcrun simctl install "$UDID" "$APP_PATH"
+          LAUNCH_OUT="$(xcrun simctl launch "$UDID" ru.atlas.encyclopedia)"
+          echo "$LAUNCH_OUT"
+          PID="$(printf '%s\n' "$LAUNCH_OUT" | sed -E 's/^.*: ([0-9]+)$/\1/')"
+          sleep 6
+          xcrun simctl io "$UDID" screenshot dist/ios-smoke/simulator-launch.png
+          if ! ps -p "$PID" >/dev/null 2>&1; then
+            echo "App process not alive: $PID" >&2
+            xcrun simctl spawn "$UDID" log show --last 2m --style compact --predicate 'process == "Atlas"' > dist/ios-smoke/simulator.log || true
+            cat dist/ios-smoke/simulator.log || true
+            exit 1
+          fi
+          echo "App process alive: $PID"
+          xcrun simctl terminate "$UDID" ru.atlas.encyclopedia || true
+          xcrun simctl shutdown "$UDID" || true
+          echo "iOS simulator smoke passed"
+      - name: Upload iOS simulator smoke artifacts
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: atlas-ios-smoke-${{ github.sha }}
+          path: dist/ios-smoke/*
+          if-no-files-found: warn
