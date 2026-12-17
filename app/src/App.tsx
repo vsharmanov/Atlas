@@ -1,7 +1,7 @@
 import { Show, createEffect, createSignal, onCleanup, onMount } from 'solid-js';
 import volumesData from './data/volumes.json';
 import metaData from './data/meta.json';
-import type { ResolvedTheme, TextScale, ThemeMode, Volume } from './types';
+import type { ContentPack, ResolvedTheme, TextScale, ThemeMode, Volume } from './types';
 import type { Lang } from './i18n';
 import { t } from './i18n';
 import Shelf from './components/Shelf';
@@ -11,15 +11,58 @@ import ArticleReader from './components/ArticleReader';
 import SearchOverlay from './components/SearchOverlay';
 import SettingsModal from './components/SettingsModal';
 
-const volumes = volumesData as unknown as Volume[];
+const bundledVolumes = volumesData as unknown as Volume[];
 const STORAGE = {
   read: 'atlas-read',
   bookmarks: 'atlas-bookmarks',
   lang: 'atlas-lang',
   reduceMotion: 'atlas-reduce-motion',
   textScale: 'atlas-text-scale',
-  theme: 'atlas-theme'
+  theme: 'atlas-theme',
+  contentPack: 'atlas-content-pack'
 };
+
+function isVolumeList(value: unknown): value is Volume[] {
+  return Array.isArray(value) && value.length === 11 && value.every((v) => {
+    if (!v || typeof v !== 'object') return false;
+    const vol = v as Partial<Volume>;
+    return typeof vol.num === 'string' && typeof vol.title === 'string' && Array.isArray(vol.cards)
+      && vol.cards.every((c) => c && typeof c.id === 'string' && typeof c.title === 'string' && typeof c.status === 'string');
+  });
+}
+
+function isValidPack(data: unknown): data is ContentPack {
+  if (!data || typeof data !== 'object') return false;
+  const pack = data as Partial<ContentPack>;
+  return pack.schema === 1 && typeof pack.version === 'string' && typeof pack.checksum === 'string' && isVolumeList(pack.volumes);
+}
+
+const packDigestSource = (pack: { schema: number; version: string; volumes: Volume[] }) =>
+  JSON.stringify({ schema: pack.schema, version: pack.version, volumes: pack.volumes });
+
+async function sha256Hex(text: string): Promise<string> {
+  if (!globalThis.crypto?.subtle) throw new Error('SHA-256 недоступен');
+  const digest = await globalThis.crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
+  return [...new Uint8Array(digest)].map((byte) => byte.toString(16).padStart(2, '0')).join('');
+}
+
+const buildContentInfo = (vols: Volume[], version: string) => ({
+  version,
+  articleCount: vols.reduce((sum, v) => sum + v.cards.length, 0),
+  filledCount: vols.reduce((sum, v) => sum + v.cards.filter((c) => c.status !== 'stub').length, 0),
+  artifactCount: vols.reduce((sum, v) => sum + v.cards.filter((c) => Array.isArray(c.artifacts) && c.artifacts.length > 0).length, 0)
+});
+
+function readStoredPack(): ContentPack | null {
+  try {
+    const raw = localStorage.getItem(STORAGE.contentPack);
+    if (!raw) return null;
+    const data = JSON.parse(raw);
+    return isValidPack(data) ? data : null;
+  } catch {
+    return null;
+  }
+}
 
 const isTextScale = (value: unknown): value is TextScale => value === 100 || value === 115 || value === 130;
 const isThemeMode = (value: unknown): value is ThemeMode => value === 'system' || value === 'light' || value === 'dark';
@@ -60,6 +103,15 @@ type View =
 
 export default function App() {
   const [view, setView] = createSignal<View>({ name: 'home' });
+  const [volumes, setVolumes] = createSignal<Volume[]>(bundledVolumes);
+  const [contentInfo, setContentInfo] = createSignal({
+    version: metaData.contentVersion,
+    articleCount: metaData.articles,
+    filledCount: metaData.filled,
+    artifactCount: metaData.artifactCards
+  });
+  const [contentPackActive, setContentPackActive] = createSignal(false);
+  const [contentNotice, setContentNotice] = createSignal('');
   const [reader, setReader] = createSignal<{ vol: number; id: string } | null>(null);
   const [readerHistory, setReaderHistory] = createSignal<Array<{ vol: number; id: string }>>([]);
   const [searchOpen, setSearchOpen] = createSignal(false);
@@ -181,7 +233,7 @@ export default function App() {
   };
 
   const openArticle = (volIndex: number, articleId: string, pushHistory = false) => {
-    const volume = volumes[volIndex];
+    const volume = volumes()[volIndex];
     const card = volume?.cards.find((c) => c.id === articleId);
     if (!card || card.status === 'stub') return;
     const current = reader();
@@ -205,7 +257,7 @@ export default function App() {
       const prev = history[history.length - 1];
       history = history.slice(0, -1);
       setReaderHistory(history);
-      const card = volumes[prev.vol]?.cards.find((c) => c.id === prev.id);
+      const card = volumes()[prev.vol]?.cards.find((c) => c.id === prev.id);
       if (card && card.status !== 'stub') {
         markRead(prev.id);
         setReader(prev);
@@ -226,7 +278,7 @@ export default function App() {
     const v = view();
     if (v.name === 'home') return null;
     return {
-      volume: volumes[v.vol],
+      volume: volumes()[v.vol],
       index: v.vol,
       chapter: v.name === 'chapter' ? v.chapter : null
     };
@@ -235,7 +287,7 @@ export default function App() {
   const readerCtx = () => {
     const r = reader();
     if (!r) return null;
-    const volume = volumes[r.vol];
+    const volume = volumes()[r.vol];
     const article = volume?.cards.find((c) => c.id === r.id);
     return article ? { volume, article } : null;
   };
@@ -278,6 +330,66 @@ export default function App() {
       /* ignore invalid file */
     }
   };
+
+  const applyContentPack = (pack: ContentPack) => {
+    setVolumes(pack.volumes);
+    setContentInfo(buildContentInfo(pack.volumes, pack.version));
+    setContentPackActive(true);
+    setView({ name: 'home' });
+    setReader(null);
+    setReaderHistory([]);
+    window.scrollTo(0, 0);
+  };
+
+  const importContentPack = async (file: File) => {
+    try {
+      const data = JSON.parse(await file.text());
+      if (!isValidPack(data)) throw new Error('invalid pack');
+      const digest = await sha256Hex(packDigestSource(data));
+      if (digest !== data.checksum) throw new Error('checksum');
+      try { localStorage.setItem(STORAGE.contentPack, JSON.stringify(data)); } catch { /* storage quota */ }
+      applyContentPack(data);
+      setContentNotice(t(lang(), 'contentPackImported'));
+    } catch {
+      setContentNotice(t(lang(), 'contentPackInvalid'));
+    }
+  };
+
+  const rollbackContentPack = () => {
+    try { localStorage.removeItem(STORAGE.contentPack); } catch { /* ignore */ }
+    setVolumes(bundledVolumes);
+    setContentInfo({
+      version: metaData.contentVersion,
+      articleCount: metaData.articles,
+      filledCount: metaData.filled,
+      artifactCount: metaData.artifactCards
+    });
+    setContentPackActive(false);
+    setContentNotice(t(lang(), 'contentPackRolledBack'));
+    setView({ name: 'home' });
+    setReader(null);
+    setReaderHistory([]);
+    window.scrollTo(0, 0);
+  };
+
+  onMount(() => {
+    let cancelled = false;
+    (async () => {
+      const stored = readStoredPack();
+      if (!stored) return;
+      try {
+        const digest = await sha256Hex(packDigestSource(stored));
+        if (digest !== stored.checksum) {
+          localStorage.removeItem(STORAGE.contentPack);
+          return;
+        }
+        if (!cancelled) applyContentPack(stored);
+      } catch {
+        /* ignore corrupted stored pack */
+      }
+    })();
+    onCleanup(() => { cancelled = true; });
+  });
 
   onMount(() => {
     if (typeof window.matchMedia !== 'function') return;
@@ -333,7 +445,7 @@ export default function App() {
       </header>
 
       <main id="main">
-        <Show when={volumeCtx()} keyed fallback={<Shelf volumes={volumes} read={readIds()} lang={lang()} theme={resolvedTheme()} onOpen={openVolume} />}>
+        <Show when={volumeCtx()} keyed fallback={<Shelf volumes={volumes()} read={readIds()} lang={lang()} theme={resolvedTheme()} onOpen={openVolume} />}>
           {(ctx) => (
             <Show
               when={ctx.chapter !== null}
@@ -389,7 +501,7 @@ export default function App() {
 
       <Show when={searchOpen()}>
         <SearchOverlay
-          volumes={volumes}
+          volumes={volumes()}
           lang={lang()}
           onClose={() => closeSearch()}
           onOpenArticle={(vi, id) => { closeSearch(false); setView({ name: 'volume', vol: vi }); openArticle(vi, id); }}
@@ -406,11 +518,15 @@ export default function App() {
           setTextScale={setTextScale}
           themeMode={themeMode()}
           setThemeMode={(value) => setThemeMode(value)}
-          contentVersion={metaData.contentVersion}
+          contentVersion={contentInfo().version}
           appVersion={metaData.appVersion}
-          articleCount={metaData.articles}
-          filledCount={metaData.filled}
-          artifactCount={metaData.artifactCards}
+          articleCount={contentInfo().articleCount}
+          filledCount={contentInfo().filledCount}
+          artifactCount={contentInfo().artifactCount}
+          contentPackActive={contentPackActive()}
+          contentNotice={contentNotice()}
+          onImportContentPack={importContentPack}
+          onRollbackContent={rollbackContentPack}
           readCount={readIds().size}
           bookmarkCount={bookmarkIds().size}
           onReset={resetProgress}

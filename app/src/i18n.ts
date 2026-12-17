@@ -253,7 +253,16 @@ const dict = {
     mediaFlash: 'Флеш-память',
     mediaCloud: 'Облако',
     mediaDna: 'ДНК-хранилище',
-    yearsShort: 'лет'
+    yearsShort: 'лет',
+    contentUpdateTitle: 'Контент-пакет',
+    contentPackActive: 'Подключён внешний контент-пакет',
+    contentPackBundled: 'Используется встроенный контент',
+    importContentPack: 'Импортировать контент-пакет',
+    rollbackContentPack: 'Вернуть встроенный контент',
+    contentPackHint: 'JSON-пакет с проверкой версии и контрольной суммы; прогресс чтения и закладки сохраняются.',
+    contentPackImported: 'Контент-пакет подключён',
+    contentPackRolledBack: 'Возвращён встроенный контент',
+    contentPackInvalid: 'Пакет отклонён: неверная структура или контрольная сумма'
   },
   en: {
     brand: 'ATLAS',
@@ -507,7 +516,16 @@ const dict = {
     mediaFlash: 'Flash memory',
     mediaCloud: 'Cloud',
     mediaDna: 'DNA storage',
-    yearsShort: 'years'
+    yearsShort: 'years',
+    contentUpdateTitle: 'Content pack',
+    contentPackActive: 'External content pack is active',
+    contentPackBundled: 'Using bundled content',
+    importContentPack: 'Import content pack',
+    rollbackContentPack: 'Rollback to bundled content',
+    contentPackHint: 'JSON pack with version and checksum validation; reading progress and bookmarks are preserved.',
+    contentPackImported: 'Content pack loaded',
+    contentPackRolledBack: 'Bundled content restored',
+    contentPackInvalid: 'Pack rejected: invalid structure or checksum'
   }
 } as const;
 

@@ -1,4 +1,4 @@
-import { For, onMount } from 'solid-js';
+import { For, Show, onMount } from 'solid-js';
 import type { Lang } from '../i18n';
 import type { TextScale, ThemeMode } from '../types';
 import { t } from '../i18n';
@@ -22,6 +22,10 @@ export default function SettingsModal(props: {
   artifactCount: number;
   readCount: number;
   bookmarkCount: number;
+  contentPackActive: boolean;
+  contentNotice: string;
+  onImportContentPack: (file: File) => void;
+  onRollbackContent: () => void;
   onReset: () => void;
   onExport: () => void;
   onImportFile: (file: File) => void;
@@ -29,6 +33,7 @@ export default function SettingsModal(props: {
 }) {
   let closeBtn: HTMLButtonElement | undefined;
   let fileInput: HTMLInputElement | undefined;
+  let packInput: HTMLInputElement | undefined;
   let modalRef: HTMLElement | undefined;
   onMount(() => closeBtn?.focus());
 
@@ -145,10 +150,34 @@ export default function SettingsModal(props: {
           />
         </div>
 
+        <div class="settings-group">
+          <h3>{t(props.lang, 'contentUpdateTitle')}</h3>
+          <p class="settings-stats">{props.contentPackActive ? t(props.lang, 'contentPackActive') : t(props.lang, 'contentPackBundled')}</p>
+          <div class="buttons">
+            <button type="button" class="btn" onClick={() => packInput?.click()}>{t(props.lang, 'importContentPack')}</button>
+            <button type="button" class="btn" onClick={() => props.onRollbackContent()} disabled={!props.contentPackActive}>{t(props.lang, 'rollbackContentPack')}</button>
+          </div>
+          <p class="hint">{t(props.lang, 'contentPackHint')}</p>
+          <Show when={props.contentNotice}>
+            <p class="hint" role="status" aria-live="polite">{props.contentNotice}</p>
+          </Show>
+          <input
+            ref={packInput}
+            type="file"
+            accept="application/json,.json"
+            hidden
+            onChange={(e) => {
+              const file = e.currentTarget.files?.[0];
+              if (file) props.onImportContentPack(file);
+              e.currentTarget.value = '';
+            }}
+          />
+        </div>
+
         <div class="settings-about">
           <p><b>{t(props.lang, 'about')}</b> · v{props.appVersion}</p>
           <p class="hint">
-            {t(props.lang, 'contentVersion')}: {props.contentVersion} · {props.articleCount.toLocaleString('ru-RU')} {t(props.lang, 'articlesLabel')} · {props.filledCount} {t(props.lang, 'readyCount')} · {props.artifactCount} {t(props.lang, 'articlesWithArtifacts')}
+            {t(props.lang, 'contentVersion')}: {props.contentVersion} · {props.articleCount.toLocaleString(props.lang === 'ru' ? 'ru-RU' : 'en-US')} {t(props.lang, 'articlesLabel')} · {props.filledCount} {t(props.lang, 'readyCount')} · {props.artifactCount} {t(props.lang, 'articlesWithArtifacts')}
           </p>
         </div>
       </section>

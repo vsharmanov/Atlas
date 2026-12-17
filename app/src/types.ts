@@ -95,6 +95,14 @@ export interface Theme {
   display: string;
 }
 
+export interface ContentPack {
+  schema: 1;
+  version: string;
+  createdAt?: string;
+  checksum: string;
+  volumes: Volume[];
+}
+
 export interface Volume {
   slug: string;
   num: string;
