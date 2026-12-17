@@ -151,6 +151,9 @@ const words = (t) => (t ? t.split(/\s+/).filter(Boolean).length : 0);
 
 const registry = parseRegistry(fs.readFileSync(path.join(ROOT, "план-карточек.md"), "utf8"));
 const fullCards = parseCards(fs.readFileSync(path.join(ROOT, "карточки-образцы.md"), "utf8"));
+const extrasFile = path.join(ROOT, "данные", "артефакты.json");
+const extrasData = fs.existsSync(extrasFile) ? JSON.parse(fs.readFileSync(extrasFile, "utf8")) : { items: {} };
+const extras = extrasData.items ?? {};
 
 // Три прохода: сначала точные совпадения, потом частичные. Иначе короткие
 // названия вроде «CP/M» перехватывают «CP-67».
@@ -200,10 +203,22 @@ for (const item of registry) {
       links: best.links, sources: best.sources,
       words: words(`${best.what} ${best.who} ${best.hook} ${best.why}`)
     });
+    const extra = extras[id];
+    if (extra) {
+      if (extra.type) entry.type = extra.type;
+      if (Array.isArray(extra.blocks)) entry.blocks = extra.blocks;
+      if (Array.isArray(extra.artifacts)) entry.artifacts = extra.artifacts;
+    }
   }
   cards.push(entry);
 }
 
+const cardIds = new Set(cards.map((c) => c.id));
+const unknownExtras = Object.keys(extras).filter((id) => !cardIds.has(id));
+if (unknownExtras.length) {
+  console.error(`В артефакты.json есть неизвестные id: ${unknownExtras.join(", ")}`);
+  process.exit(1);
+}
 const orphans = fullCards.filter((c) => !used.has(c.title)).map((c) => c.title);
 const outDir = path.join(ROOT, "данные");
 fs.mkdirSync(outDir, { recursive: true });

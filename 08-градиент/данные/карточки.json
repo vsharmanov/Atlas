@@ -23,17 +23,66 @@
       ],
       "sources": [
         {
-          "text": "Rosenblatt, «The Perceptron» (1958)",
+          "text": "Rosenblatt, «The perceptron: A probabilistic model for information storage and organization in the brain» (1958)",
           "kind": "primary",
           "url": "https://doi.org/10.1037/h0042519"
         },
         {
-          "text": "Cornell eCommons — архив",
+          "text": "Wikipedia «Perceptron»",
           "kind": "secondary",
-          "url": "https://ecommons.cornell.edu/"
+          "url": "https://en.wikipedia.org/wiki/Perceptron"
         }
       ],
-      "words": 55
+      "words": 55,
+      "type": "model",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Возможности и ограничения",
+          "content": "Перцептрон настраивал веса по ошибке классификации и впервые показал обучение на данных. Однослойная модель не решает нелинейные задачи вроде XOR, поэтому её развитие уступило место многослойным сетям и обратному распространению."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт модели: автор, дата и архитектура.",
+          "rows": [
+            {
+              "label": "Автор",
+              "value": "Фрэнк Розенблатт"
+            },
+            {
+              "label": "Год",
+              "value": "1958, Cornell Aeronautical Laboratory"
+            },
+            {
+              "label": "Модель",
+              "value": "однослойный перцептрон"
+            },
+            {
+              "label": "Машина",
+              "value": "Mark I Perceptron (1960)"
+            },
+            {
+              "label": "Веса",
+              "value": "аналоговые потенциометры"
+            },
+            {
+              "label": "Ограничение",
+              "value": "линейно разделимые задачи; XOR не решает"
+            },
+            {
+              "label": "Критика",
+              "value": "Мински и Пейперт, 1969"
+            }
+          ],
+          "source": "Rosenblatt, «The perceptron: A probabilistic model for information storage and organization in the brain» (1958) — https://doi.org/10.1037/h0042519; Wikipedia «Perceptron» — https://en.wikipedia.org/wiki/Perceptron",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "ai-adalin",
@@ -301,7 +350,7 @@
       ],
       "sources": [
         {
-          "text": "LeCun et al., «Gradient-Based Learning Applied to Document Recognition» (1998)",
+          "text": "LeCun et al., «Gradient-based learning applied to document recognition» (1998)",
           "kind": "primary",
           "url": "https://doi.org/10.1109/5.726791"
         },
@@ -311,7 +360,56 @@
           "url": "https://en.wikipedia.org/wiki/LeNet"
         }
       ],
-      "words": 60
+      "words": 60,
+      "type": "model",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Возможности и ограничения",
+          "content": "LeNet-5 показала, что свёртки экономят параметры и сохраняют пространственную структуру изображения. Её приём — чередование свёрточных и субдискретизирующих слоёв — стал базой современных CNN."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт модели: архитектура, датасет и применение.",
+          "rows": [
+            {
+              "label": "Авторы",
+              "value": "Ян Лекун, Леон Ботту, Ян Бенджио, Патрик Хаффнер"
+            },
+            {
+              "label": "Год",
+              "value": "1998"
+            },
+            {
+              "label": "Организация",
+              "value": "AT&T Bell Labs"
+            },
+            {
+              "label": "Архитектура",
+              "value": "7 слоёв, свёртки и пулинг"
+            },
+            {
+              "label": "Параметры",
+              "value": "около 60 тыс. обучаемых параметров"
+            },
+            {
+              "label": "Датасет",
+              "value": "MNIST"
+            },
+            {
+              "label": "Применение",
+              "value": "распознавание цифр и банковских чеков"
+            }
+          ],
+          "source": "LeCun et al., «Gradient-based learning applied to document recognition» (1998) — https://doi.org/10.1109/5.726791; Wikipedia «LeNet» — https://en.wikipedia.org/wiki/LeNet",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "ai-alexnet",
@@ -331,7 +429,7 @@
       ],
       "sources": [
         {
-          "text": "Krizhevsky et al., «ImageNet Classification with Deep CNN» (2012)",
+          "text": "Krizhevsky, Sutskever, Hinton, «ImageNet Classification with Deep Convolutional Neural Networks» (2012)",
           "kind": "primary",
           "url": "https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html"
         },
@@ -341,7 +439,56 @@
           "url": "https://en.wikipedia.org/wiki/AlexNet"
         }
       ],
-      "words": 61
+      "words": 61,
+      "type": "model",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Возможности и ограничения",
+          "content": "AlexNet показала, что глубокая свёрточная сеть на GPU и большом наборе ImageNet резко превосходит классические методы. Прорыв был достигнут не только архитектурой, но и инженерными решениями: ReLU, dropout и аугментация данных."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт модели: турнир, архитектура и вычисления.",
+          "rows": [
+            {
+              "label": "Год",
+              "value": "2012"
+            },
+            {
+              "label": "Организация",
+              "value": "Университет Торонто"
+            },
+            {
+              "label": "Авторы",
+              "value": "Алекс Крижевский, Илья Суцкевер, Джеффри Хинтон"
+            },
+            {
+              "label": "Турнир",
+              "value": "ILSVRC-2012, 1-е место"
+            },
+            {
+              "label": "Архитектура",
+              "value": "8 слоёв, около 60 млн параметров"
+            },
+            {
+              "label": "Вычисления",
+              "value": "2×NVIDIA GTX 580 3 ГБ"
+            },
+            {
+              "label": "Top-5 ошибка",
+              "value": "15,3% против 26,2% у второго места"
+            }
+          ],
+          "source": "Krizhevsky, Sutskever, Hinton, «ImageNet Classification with Deep Convolutional Neural Networks» (2012) — https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html; Wikipedia «AlexNet» — https://en.wikipedia.org/wiki/AlexNet",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "ai-vgg",
@@ -471,12 +618,57 @@
           "url": "https://arxiv.org/abs/1706.03762"
         },
         {
-          "text": "Google Research, публикация о трансформере",
+          "text": "Google Research — Transformer",
           "kind": "secondary",
           "url": "https://research.google/pubs/pub46201/"
         }
       ],
-      "words": 67
+      "words": 67,
+      "type": "model",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Возможности и ограничения",
+          "content": "Трансформер заменяет последовательную рекуррентность вниманием ко всем токенам сразу, поэтому обучение хорошо распараллеливается на GPU. Основной минус — квадратичная сложность внимания по длине контекста, которую обходят разреженными и линейными вариантами."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт архитектуры: статья, внимание и параметры.",
+          "rows": [
+            {
+              "label": "Год",
+              "value": "2017"
+            },
+            {
+              "label": "Авторы",
+              "value": "Ашиш Васвани и др., Google"
+            },
+            {
+              "label": "Статья",
+              "value": "Attention Is All You Need (NeurIPS 2017)"
+            },
+            {
+              "label": "Основа",
+              "value": "self-attention, без рекуррентности"
+            },
+            {
+              "label": "Базовая модель",
+              "value": "6 слоёв энкодера и декодера, около 65 млн параметров"
+            },
+            {
+              "label": "Влияние",
+              "value": "BERT, GPT, Vision Transformer, современные мультимодальные модели"
+            }
+          ],
+          "source": "Vaswani et al., «Attention Is All You Need» (2017) — https://arxiv.org/abs/1706.03762; Google Research — Transformer — https://research.google/pubs/pub46201/",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "ai-bert",
@@ -530,7 +722,56 @@
           "url": "https://en.wikipedia.org/wiki/GPT-3"
         }
       ],
-      "words": 54
+      "words": 54,
+      "type": "model",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Возможности и ограничения",
+          "content": "GPT-3 показала, что достаточно большая авторегрессионная модель решает новые задачи по описанию в промпте, без изменения весов. При этом модель остаётся чувствительной к формулировке, может галлюцинировать и требует больших вычислительных ресурсов."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт модели: размер, обучение и режим few-shot.",
+          "rows": [
+            {
+              "label": "Год",
+              "value": "2020"
+            },
+            {
+              "label": "Разработчик",
+              "value": "OpenAI"
+            },
+            {
+              "label": "Параметры",
+              "value": "175 млрд"
+            },
+            {
+              "label": "Слои",
+              "value": "96, размерность 12 288"
+            },
+            {
+              "label": "Обучение",
+              "value": "текстовый корпус около 300 млрд токенов"
+            },
+            {
+              "label": "Режим",
+              "value": "few-shot и zero-shot без дообучения"
+            },
+            {
+              "label": "Статья",
+              "value": "arXiv:2005.14165"
+            }
+          ],
+          "source": "Brown et al., «Language Models are Few-Shot Learners» (2020) — https://arxiv.org/abs/2005.14165; Wikipedia «GPT-3» — https://en.wikipedia.org/wiki/GPT-3",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "ai-gpt-4",
@@ -630,17 +871,66 @@
       ],
       "sources": [
         {
-          "text": "DeepMind, публикации 2016",
+          "text": "Silver et al., «Mastering the game of Go with deep neural networks and tree search» (Nature, 2016)",
           "kind": "primary",
-          "url": "https://deepmind.google/blog/deepminds-work-in-2016-a-round-up/"
+          "url": "https://www.nature.com/articles/nature16961"
         },
         {
-          "text": "Nature, статья об AlphaGo",
+          "text": "Wikipedia «AlphaGo»",
           "kind": "secondary",
-          "url": "https://doi.org/10.1038/nature16961"
+          "url": "https://en.wikipedia.org/wiki/AlphaGo"
         }
       ],
-      "words": 64
+      "words": 64,
+      "type": "model",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Возможности и ограничения",
+          "content": "AlphaGo оценивала позиции нейросетью и направляла поиск по дереву Монте-Карло, не перебирая все ходы. Матч с Ли Седолем стал публичным доказательством силы обучения с подкреплением на огромном пространстве состояний."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт системы: матч, методы и результат.",
+          "rows": [
+            {
+              "label": "Год",
+              "value": "2016"
+            },
+            {
+              "label": "Разработчик",
+              "value": "DeepMind"
+            },
+            {
+              "label": "Матч",
+              "value": "Ли Седоль — AlphaGo, март 2016, 4:1"
+            },
+            {
+              "label": "Игра",
+              "value": "го, 19×19"
+            },
+            {
+              "label": "Методы",
+              "value": "MCTS, политика и оценка позиции, обучение с подкреплением"
+            },
+            {
+              "label": "Статья",
+              "value": "Nature 529, 2016"
+            },
+            {
+              "label": "Наследник",
+              "value": "AlphaGo Zero (2017)"
+            }
+          ],
+          "source": "Silver et al., «Mastering the game of Go with deep neural networks and tree search» (Nature, 2016) — https://www.nature.com/articles/nature16961; Wikipedia «AlphaGo» — https://en.wikipedia.org/wiki/AlphaGo",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "ai-alphazero",
@@ -700,17 +990,66 @@
       ],
       "sources": [
         {
-          "text": "Mikolov et al., «Efficient Estimation of Word Representations» (2013)",
+          "text": "Mikolov et al., «Efficient Estimation of Word Representations in Vector Space» (2013)",
           "kind": "primary",
           "url": "https://arxiv.org/abs/1301.3781"
         },
         {
-          "text": "Wikipedia «Word2vec»",
+          "text": "Wikipedia «word2vec»",
           "kind": "secondary",
           "url": "https://en.wikipedia.org/wiki/Word2vec"
         }
       ],
-      "words": 52
+      "words": 52,
+      "type": "model",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Возможности и ограничения",
+          "content": "word2vec превращает слова в плотные векторы, где близость отражает контекст употребления. Эмбеддинги ускорили поиск и стали основой языковых моделей, но вектор фиксирует лишь статистические связи и может воспроизводить предвзятость корпуса."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт метода: авторы, архитектуры и свойства.",
+          "rows": [
+            {
+              "label": "Год",
+              "value": "2013"
+            },
+            {
+              "label": "Авторы",
+              "value": "Томас Миколов и др., Google"
+            },
+            {
+              "label": "Архитектуры",
+              "value": "CBOW и skip-gram"
+            },
+            {
+              "label": "Оптимизация",
+              "value": "negative sampling, иерархический softmax"
+            },
+            {
+              "label": "Размерность",
+              "value": "обычно 100–300 измерений"
+            },
+            {
+              "label": "Пример",
+              "value": "король − мужчина + женщина ≈ королева"
+            },
+            {
+              "label": "Статья",
+              "value": "arXiv:1301.3781"
+            }
+          ],
+          "source": "Mikolov et al., «Efficient Estimation of Word Representations in Vector Space» (2013) — https://arxiv.org/abs/1301.3781; Wikipedia «word2vec» — https://en.wikipedia.org/wiki/Word2vec",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "ai-glove",
@@ -1266,7 +1605,7 @@
       ],
       "sources": [
         {
-          "text": "Rumelhart, Hinton, Williams, Nature (1986)",
+          "text": "Rumelhart, Hinton, Williams, «Learning representations by back-propagating errors» (1986)",
           "kind": "primary",
           "url": "https://doi.org/10.1038/323533a0"
         },
@@ -1276,7 +1615,52 @@
           "url": "https://en.wikipedia.org/wiki/Backpropagation"
         }
       ],
-      "words": 65
+      "words": 65,
+      "type": "concept",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Возможности и ограничения",
+          "content": "Обратное распространение вычисляет градиент ошибки по каждому весу за один обратный проход и делает обучение глубоких сетей вычислительно возможным. Метод требует гладких функций и больших данных; рост числа слоёв повышает качество, но снижает интерпретируемость."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт метода: дата, авторы и математическая основа.",
+          "rows": [
+            {
+              "label": "Публикация",
+              "value": "1986, Nature"
+            },
+            {
+              "label": "Авторы",
+              "value": "Дэвид Румельхарт, Джеффри Хинтон, Рональд Уильямс"
+            },
+            {
+              "label": "Идея",
+              "value": "цепное правило для градиента функции потерь"
+            },
+            {
+              "label": "Ранние работы",
+              "value": "Лииннаинмаа (1970), Вербос (1974)"
+            },
+            {
+              "label": "Применение",
+              "value": "обучение многослойных нейросетей"
+            },
+            {
+              "label": "Ограничение",
+              "value": "требует дифференцируемых активаций и большого числа вычислений"
+            }
+          ],
+          "source": "Rumelhart, Hinton, Williams, «Learning representations by back-propagating errors» (1986) — https://doi.org/10.1038/323533a0; Wikipedia «Backpropagation» — https://en.wikipedia.org/wiki/Backpropagation",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "ai-skorost-obucheniya",
@@ -2696,17 +3080,62 @@
       ],
       "sources": [
         {
-          "text": "Weizenbaum, «ELIZA» (CACM, 1966)",
+          "text": "Weizenbaum, «ELIZA—A Computer Program For the Study of Natural Language Communication Between Man and Machine» (1966)",
           "kind": "primary",
           "url": "https://dl.acm.org/doi/10.1145/365153.365168"
         },
         {
-          "text": "MIT ArchivesSpace — ELIZA",
+          "text": "MIT ArchivesSpace — Joseph Weizenbaum papers",
           "kind": "secondary",
           "url": "https://archivesspace.mit.edu/repositories/2/archival_objects/94622"
         }
       ],
-      "words": 50
+      "words": 50,
+      "type": "event",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Возможности и ограничения",
+          "content": "ELIZA не имела модели мира: она переписывала реплики пользователя по шаблонам, создавая иллюзию понимания. Вейценбаум описал, как люди приписывают программе интеллект и эмоции; этот эффект остаётся важным предупреждением для диалоговых систем."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт программы: автор, метод и эффект.",
+          "rows": [
+            {
+              "label": "Год",
+              "value": "1966"
+            },
+            {
+              "label": "Автор",
+              "value": "Джозеф Вейценбаум, MIT"
+            },
+            {
+              "label": "Статья",
+              "value": "Communications of the ACM"
+            },
+            {
+              "label": "Сценарий",
+              "value": "DOCTOR, имитация психотерапевта"
+            },
+            {
+              "label": "Метод",
+              "value": "сопоставление шаблонов и подстановка фраз"
+            },
+            {
+              "label": "Наследие",
+              "value": "«эффект ELIZA» и ранние чат-боты"
+            }
+          ],
+          "source": "Weizenbaum, «ELIZA—A Computer Program For the Study of Natural Language Communication Between Man and Machine» (1966) — https://dl.acm.org/doi/10.1145/365153.365168; MIT ArchivesSpace — Joseph Weizenbaum papers — https://archivesspace.mit.edu/repositories/2/archival_objects/94622",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "ai-mycin-1972",
@@ -2726,7 +3155,7 @@
       ],
       "sources": [
         {
-          "text": "Internet Archive — книга Shortliffe «MYCIN» (1976)",
+          "text": "Shortliffe, «Computer-Based Medical Consultations: MYCIN» (1976)",
           "kind": "primary",
           "url": "https://archive.org/details/computerbasedmed0000shor"
         },
@@ -2736,7 +3165,56 @@
           "url": "https://en.wikipedia.org/wiki/Mycin"
         }
       ],
-      "words": 58
+      "words": 58,
+      "type": "event",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Особенности и ограничения",
+          "content": "MYCIN показала, что система на правилах может ставить диагнозы на уровне врачей и объяснять цепочку вывода. Проект не внедрили из-за юридической ответственности, недоверия к необъяснимым заключениям и сложности интеграции в клиническую практику."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт экспертной системы: годы, домен и ограничения.",
+          "rows": [
+            {
+              "label": "Годы",
+              "value": "1972–1976"
+            },
+            {
+              "label": "Организация",
+              "value": "Stanford University"
+            },
+            {
+              "label": "Автор",
+              "value": "Эдвард Шортлифф"
+            },
+            {
+              "label": "Домен",
+              "value": "диагностика инфекций крови и выбор антибиотиков"
+            },
+            {
+              "label": "Механизм",
+              "value": "экспертные правила и коэффициенты уверенности"
+            },
+            {
+              "label": "Внедрение",
+              "value": "клиническое применение не состоялось"
+            },
+            {
+              "label": "Наследие",
+              "value": "экспертные системы и объяснения вывода"
+            }
+          ],
+          "source": "Shortliffe, «Computer-Based Medical Consultations: MYCIN» (1976) — https://archive.org/details/computerbasedmed0000shor; Wikipedia «MYCIN» — https://en.wikipedia.org/wiki/Mycin",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "ai-pervyy-bum-ekspertnyh-sistem",

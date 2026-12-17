@@ -1,0 +1,545 @@
+{
+  "version": 1,
+  "updated": "2026-12-17",
+  "description": "Профильные блоки и артефакты 10 базовых образцов тома «Обратная совместимость». Схема совместима с ПЛАТФОРМА.md §4 (type, blocks, artifacts).",
+  "items": {
+    "pc-altair-8800": {
+      "type": "computer",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт машины: процессор, память, интерфейс и цена.",
+          "rows": [
+            {
+              "label": "Процессор",
+              "value": "Intel 8080, 2 МГц"
+            },
+            {
+              "label": "ОЗУ",
+              "value": "256 байт в базовой комплектации, расширение платами S-100 до 64 КБ"
+            },
+            {
+              "label": "ПЗУ",
+              "value": "нет; программа вводится с передней панели"
+            },
+            {
+              "label": "Интерфейс",
+              "value": "шина S-100, слоты расширения"
+            },
+            {
+              "label": "Ввод-вывод",
+              "value": "тумблеры и светодиоды; клавиатура и дисплей — опционально"
+            },
+            {
+              "label": "Цена",
+              "value": "$397 набор, $621 собранный"
+            },
+            {
+              "label": "Год",
+              "value": "январь 1975, MITS"
+            }
+          ],
+          "source": "Computer History Museum, каталог — https://www.computerhistory.org/collections/catalog/; Wikipedia «Altair 8800» — https://en.wikipedia.org/wiki/Altair_8800",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Что умела",
+          "content": "В базовой версии машина выполняла программы, введённые тумблерами, и хранила их в 256 байтах ОЗУ. Платы расширения S-100 позволяли добавить память, последовательный порт, видеотерминал и накопитель; именно под Altair Билл Гейтс и Пол Аллен написали Altair BASIC в 1975 году."
+        }
+      ]
+    },
+    "pc-apple-ii": {
+      "type": "computer",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт машины: процессор, память, графика, слоты и цена.",
+          "rows": [
+            {
+              "label": "Процессор",
+              "value": "MOS 6502, 1,023 МГц"
+            },
+            {
+              "label": "ОЗУ",
+              "value": "4 КБ базовая, расширение до 48 КБ и выше"
+            },
+            {
+              "label": "Графика",
+              "value": "текст 40×24, цветная графика (hi-res 280×192)"
+            },
+            {
+              "label": "Расширение",
+              "value": "8 слотов расширения"
+            },
+            {
+              "label": "Носитель",
+              "value": "аудиокассета, позже дискета 5,25″"
+            },
+            {
+              "label": "Цена",
+              "value": "$1298 за версию с 4 КБ (1977)"
+            },
+            {
+              "label": "ОС",
+              "value": "Integer BASIC, Apple DOS (с 1978)"
+            }
+          ],
+          "source": "Apple II History Project — https://www.apple2history.org/; Wikipedia «Apple II» — https://en.wikipedia.org/wiki/Apple_II",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Что умела",
+          "content": "Открытые слоты и цветная графика сделали Apple II платформой для VisiCalc, игр и лабораторных плат. Машина продавалась с 1977 по 1993 год и стала одним из первых массовых персональных компьютеров с готовым ПО."
+        }
+      ]
+    },
+    "pc-ibm-pc-5150": {
+      "type": "computer",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт машины: процессор, память, шина и цена.",
+          "rows": [
+            {
+              "label": "Процессор",
+              "value": "Intel 8088, 4,77 МГц"
+            },
+            {
+              "label": "ОЗУ",
+              "value": "16 КБ базовая, до 640 КБ"
+            },
+            {
+              "label": "ПЗУ",
+              "value": "40 КБ с BASIC"
+            },
+            {
+              "label": "Носитель",
+              "value": "кассета или 5,25″ дискета 160 КБ"
+            },
+            {
+              "label": "Шина",
+              "value": "ISA (8-бит), открытая документация"
+            },
+            {
+              "label": "Цена",
+              "value": "$1565 в базовой конфигурации"
+            },
+            {
+              "label": "Дата",
+              "value": "12 августа 1981, IBM"
+            }
+          ],
+          "source": "IBM History «The IBM PC» — https://www.ibm.com/history/personal-computer; Wikipedia «IBM Personal Computer» — https://en.wikipedia.org/wiki/IBM_Personal_Computer",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Что умела",
+          "content": "IBM PC использовал готовые компоненты и опубликованные спецификации, поэтому другие компании смогли собирать совместимые машины. Клоны быстро обогнали IBM по объёму продаж и закрепили стандарт x86 и MS-DOS на десятилетия."
+        }
+      ]
+    },
+    "pc-commodore-64": {
+      "type": "computer",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт машины: процессор, память, видео, звук и цена.",
+          "rows": [
+            {
+              "label": "Процессор",
+              "value": "MOS 6510, 0,985 МГц (PAL) / 1,023 МГц (NTSC)"
+            },
+            {
+              "label": "ОЗУ",
+              "value": "64 КБ"
+            },
+            {
+              "label": "Видео",
+              "value": "VIC-II: 320×200, 16 цветов, спрайты"
+            },
+            {
+              "label": "Звук",
+              "value": "SID 6581: 3 голоса, фильтры"
+            },
+            {
+              "label": "Носитель",
+              "value": "картриджи, кассета, дискета 5,25″"
+            },
+            {
+              "label": "Цена",
+              "value": "$595 на старте (1982)"
+            },
+            {
+              "label": "Продажи",
+              "value": "около 12,5–17 млн (оценка)"
+            },
+            {
+              "label": "ОС",
+              "value": "Commodore BASIC 2.0 / KERNAL"
+            }
+          ],
+          "source": "Wikipedia «Commodore 64» — https://en.wikipedia.org/wiki/Commodore_64; Computer History Museum, каталог — https://www.computerhistory.org/collections/catalog/?q=Commodore+64",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Что умела",
+          "content": "C64 предлагал графику и трёхголосный синтезатор по цене дешевле многих конкурентов. Открытая архитектура и огромная библиотека игр сделали его одним из самых массовых домашних компьютеров 1980-х."
+        }
+      ]
+    },
+    "pc-compaq-portable": {
+      "type": "computer",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт машины: процессор, память, экран, масса и цена.",
+          "rows": [
+            {
+              "label": "Процессор",
+              "value": "Intel 8088, 4,77 МГц"
+            },
+            {
+              "label": "ОЗУ",
+              "value": "128 КБ (расширяемая)"
+            },
+            {
+              "label": "Экран",
+              "value": "встроенный 9″ CRT, монохромный"
+            },
+            {
+              "label": "Носитель",
+              "value": "дисковод 5,25″ 360 КБ"
+            },
+            {
+              "label": "Совместимость",
+              "value": "100% IBM PC, собственный BIOS"
+            },
+            {
+              "label": "Масса",
+              "value": "около 12,5 кг"
+            },
+            {
+              "label": "Цена",
+              "value": "$3590 (1983)"
+            },
+            {
+              "label": "ОС",
+              "value": "MS-DOS"
+            }
+          ],
+          "source": "Wikipedia «Compaq Portable» — https://en.wikipedia.org/wiki/Compaq_Portable; Computer History Museum, каталог — https://www.computerhistory.org/collections/catalog/?q=Compaq+Portable",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Что умела",
+          "content": "Compaq Portable перенёс IBM PC в дорожный корпус: он запускал те же программы и платы, что настольный PC, но весил около 12,5 кг. Успех Compaq доказал, что совместимый клон можно проектировать легально, не копируя код BIOS."
+        }
+      ]
+    },
+    "pc-amiga-1000": {
+      "type": "computer",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт машины: процессор, чипсеты, память и цена.",
+          "rows": [
+            {
+              "label": "Процессор",
+              "value": "Motorola 68000, 7,16 МГц"
+            },
+            {
+              "label": "ОЗУ",
+              "value": "256 КБ базовая, до 512 КБ внутри корпуса"
+            },
+            {
+              "label": "Чипсеты",
+              "value": "Agnus, Denise, Paula"
+            },
+            {
+              "label": "Графика",
+              "value": "OCS: до 4096 цветов (HAM), 320×200"
+            },
+            {
+              "label": "Звук",
+              "value": "4 канала 8-бит, стерео"
+            },
+            {
+              "label": "ОС",
+              "value": "AmigaOS 1.0: Exec, Intuition, AmigaDOS"
+            },
+            {
+              "label": "Цена",
+              "value": "$1295 (1985)"
+            },
+            {
+              "label": "Дата",
+              "value": "23 июля 1985, Commodore"
+            }
+          ],
+          "source": "AmigaOS — официальный сайт — https://www.amigaos.net/; Wikipedia «Amiga 1000» — https://en.wikipedia.org/wiki/Amiga_1000",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Что умела",
+          "content": "Amiga 1000 выполняла несколько задач одновременно с вытесняющей многозадачностью и аппаратно ускоряла графику и звук. Ядро Exec занимало около 13 КБ, что позволяло запускать многозадачную систему на 256 КБ памяти."
+        }
+      ]
+    },
+    "pc-next-cube": {
+      "type": "computer",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт машины: процессор, память, дисплей и ПО.",
+          "rows": [
+            {
+              "label": "Процессор",
+              "value": "Motorola 68030, 25 МГц"
+            },
+            {
+              "label": "ОЗУ",
+              "value": "8 МБ (расширяемая)"
+            },
+            {
+              "label": "Накопитель",
+              "value": "магнитооптический диск 256 МБ"
+            },
+            {
+              "label": "Дисплей",
+              "value": "17″ монохромный, 1120×832"
+            },
+            {
+              "label": "ОС",
+              "value": "NeXTSTEP"
+            },
+            {
+              "label": "Цена",
+              "value": "от $6500 (1988)"
+            },
+            {
+              "label": "Сеть",
+              "value": "Ethernet в стандарте"
+            },
+            {
+              "label": "Дата",
+              "value": "октябрь 1988, NeXT"
+            }
+          ],
+          "source": "Tim Berners-Lee, «Information Management: A Proposal» (CERN, 1989) — https://www.w3.org/History/1989/proposal.html; Wikipedia «NeXT Computer» — https://en.wikipedia.org/wiki/NeXT_Computer",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Что умела",
+          "content": "NeXT Cube был рабочей станцией с объектной средой разработки и операционной системой NeXTSTEP. На такой машине Тим Бернерс-Ли в 1990 году создал первый браузер WorldWideWeb и первый веб-сервер."
+        }
+      ]
+    },
+    "pc-imac-g3": {
+      "type": "computer",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт машины: процессор, память, экран и цена.",
+          "rows": [
+            {
+              "label": "Процессор",
+              "value": "PowerPC G3, 233 МГц"
+            },
+            {
+              "label": "ОЗУ",
+              "value": "32 МБ"
+            },
+            {
+              "label": "Накопитель",
+              "value": "жёсткий диск 4 ГБ"
+            },
+            {
+              "label": "Дисплей",
+              "value": "15″ CRT, встроенный"
+            },
+            {
+              "label": "Порты",
+              "value": "2×USB, Ethernet, CD-ROM"
+            },
+            {
+              "label": "Флоппи",
+              "value": "отсутствует"
+            },
+            {
+              "label": "Цена",
+              "value": "$1299 (1998)"
+            },
+            {
+              "label": "Дата",
+              "value": "15 августа 1998, Apple"
+            }
+          ],
+          "source": "Apple Newsroom, архив — https://www.apple.com/newsroom/archive/; Wikipedia «iMac G3» — https://en.wikipedia.org/wiki/IMac_G3",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Что умела",
+          "content": "iMac G3 объединил системный блок и монитор в одном корпусе и первым из массовых Mac отказался от дисковода гибких дисков, сделав ставку на USB и CD-ROM. Модель вернула Apple прибыльность после кризиса середины 1990-х."
+        }
+      ]
+    },
+    "pc-thinkpad-701c": {
+      "type": "computer",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт машины: процессор, экран, клавиатура и масса.",
+          "rows": [
+            {
+              "label": "Процессор",
+              "value": "Intel 486DX4, 75 МГц"
+            },
+            {
+              "label": "ОЗУ",
+              "value": "8 МБ"
+            },
+            {
+              "label": "Экран",
+              "value": "10,4″ TFT, 640×480"
+            },
+            {
+              "label": "Клавиатура",
+              "value": "«бабочка» Butterfly: раскладывается шире корпуса"
+            },
+            {
+              "label": "Накопитель",
+              "value": "HDD 340–540 МБ"
+            },
+            {
+              "label": "Масса",
+              "value": "около 2 кг"
+            },
+            {
+              "label": "Дата",
+              "value": "1995, IBM"
+            },
+            {
+              "label": "Указатель",
+              "value": "TrackPoint"
+            }
+          ],
+          "source": "Wikipedia «IBM ThinkPad 701C» — https://en.wikipedia.org/wiki/IBM_ThinkPad_701C; Computer History Museum, каталог — https://www.computerhistory.org/collections/catalog/?q=ThinkPad+701C",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Что умела",
+          "content": "Главная особенность ThinkPad 701C — раскладывающаяся клавиатура: в походном положении она помещалась в корпус, а при открытии становилась шире корпуса и давала полноразмерный набор. Сложный механизм сделал модель нишевой, но она вошла в коллекцию Museum of Modern Art."
+        }
+      ]
+    },
+    "pc-macbook-air-m1": {
+      "type": "computer",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт машины: процессор, память, экран и автономность.",
+          "rows": [
+            {
+              "label": "Процессор",
+              "value": "Apple M1: 8 ядер CPU, 7–8 ядер GPU"
+            },
+            {
+              "label": "Память",
+              "value": "8 или 16 ГБ unified memory"
+            },
+            {
+              "label": "Накопитель",
+              "value": "SSD 256 ГБ / 512 ГБ"
+            },
+            {
+              "label": "Дисплей",
+              "value": "13,3″ Retina, 2560×1600"
+            },
+            {
+              "label": "Охлаждение",
+              "value": "без вентилятора"
+            },
+            {
+              "label": "Порты",
+              "value": "2×Thunderbolt / USB4, 3,5 мм"
+            },
+            {
+              "label": "Цена",
+              "value": "$999 (ноябрь 2020)"
+            },
+            {
+              "label": "ОС",
+              "value": "macOS Big Sur"
+            }
+          ],
+          "source": "Apple Newsroom «Introducing the next generation of Mac» — https://www.apple.com/newsroom/2020/11/introducing-the-next-generation-of-mac/; AnandTech «Apple Announces The Apple Silicon M1» — https://www.anandtech.com/show/16226/apple-silicon-m1-a14-deep-dive",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Что умела",
+          "content": "MacBook Air M1 перевёл линейку Apple на собственную SoC с общей памятью: ноутбук оставался полностью бесшумным и работал до 18 часов без розетки, а приложения x86 запускались через Rosetta 2."
+        }
+      ]
+    }
+  }
+}

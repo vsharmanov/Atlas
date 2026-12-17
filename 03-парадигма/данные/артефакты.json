@@ -1,0 +1,541 @@
+{
+  "version": 1,
+  "updated": "2026-12-17",
+  "description": "Профильные блоки и артефакты 10 базовых образцов тома «Парадигма». Схема совместима с ПЛАТФОРМА.md §4 (type, blocks, artifacts).",
+  "items": {
+    "pl-plankalkyul": {
+      "type": "language",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт языка: автор, даты и особенности.",
+          "rows": [
+            {
+              "label": "Автор",
+              "value": "Конрад Цузе"
+            },
+            {
+              "label": "Даты",
+              "value": "1942–1945; публикация — 1972"
+            },
+            {
+              "label": "Парадигма",
+              "value": "императивная, высокоуровневая"
+            },
+            {
+              "label": "Структуры данных",
+              "value": "массивы, записи, списки"
+            },
+            {
+              "label": "Первый компилятор",
+              "value": "2000 год"
+            },
+            {
+              "label": "Наследие",
+              "value": "первый проект языка высокого уровня"
+            }
+          ],
+          "source": "Wikipedia «Plankalkül» — https://en.wikipedia.org/wiki/Plankalk%C3%BCl; Konrad Zuse Internet Archive — https://zuse.zib.de/",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Особенности и ограничения",
+          "content": "Планкалкюль опередил вычислительную технику: язык проектировался для будущих машин и был опубликован лишь в 1972 году. Первая реализация компилятора появилась только в 2000 году."
+        }
+      ]
+    },
+    "pl-fortran": {
+      "type": "language",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт языка: происхождение, версии и применение.",
+          "rows": [
+            {
+              "label": "Год",
+              "value": "1957"
+            },
+            {
+              "label": "Авторы",
+              "value": "IBM, Джон Бэкус и команда"
+            },
+            {
+              "label": "Платформа",
+              "value": "IBM 704"
+            },
+            {
+              "label": "Парадигма",
+              "value": "императивная, процедурная"
+            },
+            {
+              "label": "Стандарты",
+              "value": "FORTRAN 77, Fortran 90/95/2003/2008/2018/2023"
+            },
+            {
+              "label": "Применение",
+              "value": "научные расчёты и HPC"
+            }
+          ],
+          "source": "IBM, история FORTRAN — https://www.ibm.com/history/fortran; Computer History Museum, каталог — https://www.computerhistory.org/collections/catalog/?q=FORTRAN",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        },
+        {
+          "type": "code",
+          "caption": "Hello, world! на современном Fortran.",
+          "content": "program hello\n  print *, 'Hello, world!'\nend program hello",
+          "source": "IBM, история FORTRAN — https://www.ibm.com/history/fortran; Computer History Museum, каталог — https://www.computerhistory.org/collections/catalog/?q=FORTRAN",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Особенности и ограничения",
+          "content": "FORTRAN доказал, что оптимизирующий компилятор может генерировать код, сопоставимый с ручным ассемблером. Массивы и формулы сделали язык основным для численных расчётов на десятилетия."
+        }
+      ]
+    },
+    "pl-lisp": {
+      "type": "language",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт языка: происхождение, свойства и диалекты.",
+          "rows": [
+            {
+              "label": "Год",
+              "value": "1958"
+            },
+            {
+              "label": "Автор",
+              "value": "Джон Маккарти, MIT"
+            },
+            {
+              "label": "Парадигма",
+              "value": "функциональная, символьные вычисления"
+            },
+            {
+              "label": "Память",
+              "value": "автоматическая сборка мусора"
+            },
+            {
+              "label": "Код и данные",
+              "value": "одни и те же S-выражения"
+            },
+            {
+              "label": "Диалекты",
+              "value": "Common Lisp, Scheme, Clojure"
+            }
+          ],
+          "source": "Wikipedia «Lisp» — https://en.wikipedia.org/wiki/Lisp_(programming_language); McCarthy, «Recursive Functions of Symbolic Expressions…» (1960) — https://dl.acm.org/doi/10.1145/367177.367199",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        },
+        {
+          "type": "code",
+          "caption": "Факториал на LISP.",
+          "content": "(defun fact (n)\n  (if (<= n 1) 1 (* n (fact (- n 1)))))",
+          "source": "Wikipedia «Lisp» — https://en.wikipedia.org/wiki/Lisp_(programming_language); McCarthy, «Recursive Functions of Symbolic Expressions…» (1960) — https://dl.acm.org/doi/10.1145/367177.367199",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Особенности и ограничения",
+          "content": "LISP представляет код и данные списками, поэтому программа может порождать и перестраивать саму себя. Сборка мусора и рекурсия стали его визитными карточками; цена — необычный синтаксис и историческая фрагментация диалектов."
+        }
+      ]
+    },
+    "pl-algol-60": {
+      "type": "language",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт языка: стандарт, грамматика и влияние.",
+          "rows": [
+            {
+              "label": "Год",
+              "value": "1960"
+            },
+            {
+              "label": "Авторы",
+              "value": "международный комитет (Бэкус, Наур и др.)"
+            },
+            {
+              "label": "Грамматика",
+              "value": "BNF"
+            },
+            {
+              "label": "Парадигма",
+              "value": "императивная, блочная структура"
+            },
+            {
+              "label": "Передача параметров",
+              "value": "по значению и по имени"
+            },
+            {
+              "label": "Влияние",
+              "value": "Pascal, C, Modula"
+            }
+          ],
+          "source": "Отчёт ALGOL 60 (CACM, 1960) — https://dl.acm.org/doi/10.1145/367236.367262; Wikipedia «ALGOL 60» — https://en.wikipedia.org/wiki/ALGOL_60",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Особенности и ограничения",
+          "content": "ALGOL 60 ввела блочную структуру, рекурсию и формальное описание синтаксиса BNF. Язык не получил массового коммерческого успеха, но его конструкции стали образцом для Pascal, C и последующих языков."
+        }
+      ]
+    },
+    "pl-apl": {
+      "type": "language",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт языка: автор, нотация и реализация.",
+          "rows": [
+            {
+              "label": "Автор",
+              "value": "Кеннет Айверсон"
+            },
+            {
+              "label": "Книга",
+              "value": "A Programming Language (1962)"
+            },
+            {
+              "label": "APL\\360",
+              "value": "1966, IBM"
+            },
+            {
+              "label": "Парадигма",
+              "value": "массивная, функциональная"
+            },
+            {
+              "label": "Особенность",
+              "value": "плотная символьная нотация, один символ — операция над массивом"
+            },
+            {
+              "label": "Современники",
+              "value": "J, K, BQN"
+            }
+          ],
+          "source": "SIGAPL, хронология APL — https://www.sigapl.org/; Wikipedia «APL» — https://en.wikipedia.org/wiki/APL_(programming_language)",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        },
+        {
+          "type": "code",
+          "caption": "Hello, world! на APL.",
+          "content": "⎕←'Hello, world!'",
+          "source": "SIGAPL, хронология APL — https://www.sigapl.org/; Wikipedia «APL» — https://en.wikipedia.org/wiki/APL_(programming_language)",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Особенности и ограничения",
+          "content": "APL заменяет циклы операциями над массивами и позволяет записать алгоритм в несколько символов. Нотация требует специальной клавиатуры или раскладки, а плотность кода затрудняет чтение неподготовленному читателю."
+        }
+      ]
+    },
+    "pl-simula-67": {
+      "type": "language",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт языка: авторы, парадигма и наследие.",
+          "rows": [
+            {
+              "label": "Год",
+              "value": "1967"
+            },
+            {
+              "label": "Авторы",
+              "value": "Оле-Йохан Даль, Кристен Нюгорд"
+            },
+            {
+              "label": "Организация",
+              "value": "Норвежский вычислительный центр, Осло"
+            },
+            {
+              "label": "Парадигма",
+              "value": "объектно-ориентированная, моделирование"
+            },
+            {
+              "label": "Ключевые идеи",
+              "value": "классы, объекты, наследование, симуляция"
+            },
+            {
+              "label": "Влияние",
+              "value": "Smalltalk, C++, Simula"
+            }
+          ],
+          "source": "Wikipedia «Simula» — https://en.wikipedia.org/wiki/Simula; Simula Common Base Language (CHM, PDF) — https://softwarepreservation.computerhistory.org/ALGOL/manual/Simula-CommonBaseLanguage.pdf",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Особенности и ограничения",
+          "content": "Simula 67 ввела классы и объекты для моделирования очередей и кораблей, а не для абстрактной архитектуры. Идеи классов и наследования позже стали основой Smalltalk и C++."
+        }
+      ]
+    },
+    "pl-c": {
+      "type": "language",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт языка: происхождение, стандарты и особенности.",
+          "rows": [
+            {
+              "label": "Год",
+              "value": "1972"
+            },
+            {
+              "label": "Автор",
+              "value": "Деннис Ритчи, Bell Labs"
+            },
+            {
+              "label": "Предшественники",
+              "value": "B, BCPL"
+            },
+            {
+              "label": "Стандарты",
+              "value": "ANSI C (1989), C99, C11, C17, C23 (2024)"
+            },
+            {
+              "label": "Парадигма",
+              "value": "процедурная, статическая типизация"
+            },
+            {
+              "label": "Применение",
+              "value": "ОС, встраиваемые системы, компиляторы"
+            }
+          ],
+          "source": "Wikipedia «C (programming language)» — https://en.wikipedia.org/wiki/C_(programming_language); Dennis Ritchie, «The Development of the C Language» — https://www.nokia.com/bell-labs/about/dennis-m-ritchie/chist.html",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        },
+        {
+          "type": "code",
+          "caption": "Hello, world! на C.",
+          "content": "#include <stdio.h>\nint main(void) {\n  puts(\"Hello, world!\");\n  return 0;\n}",
+          "source": "Wikipedia «C (programming language)» — https://en.wikipedia.org/wiki/C_(programming_language); Dennis Ritchie, «The Development of the C Language» — https://www.nokia.com/bell-labs/about/dennis-m-ritchie/chist.html",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Особенности и ограничения",
+          "content": "C даёт прямой доступ к памяти и минимальную абстракцию над машиной, поэтому на нём написаны Unix и ядра ОС. Обратная сторона — ручное управление памятью и высокая цена ошибок."
+        }
+      ]
+    },
+    "pl-smalltalk": {
+      "type": "language",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт языка: среда, объектная модель и реализации.",
+          "rows": [
+            {
+              "label": "Годы",
+              "value": "1972–1980, Xerox PARC"
+            },
+            {
+              "label": "Автор",
+              "value": "Алан Кэй и команда"
+            },
+            {
+              "label": "Парадигма",
+              "value": "объектно-ориентированная"
+            },
+            {
+              "label": "Среда",
+              "value": "живой образ Smalltalk"
+            },
+            {
+              "label": "Публикация",
+              "value": "Smalltalk-80"
+            },
+            {
+              "label": "Современные реализации",
+              "value": "Squeak, Pharo, VisualWorks"
+            }
+          ],
+          "source": "Xerox PARC — официальный сайт — https://www.parc.com/; Wikipedia «Smalltalk» — https://en.wikipedia.org/wiki/Smalltalk",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        },
+        {
+          "type": "code",
+          "caption": "Вывод строки в Smalltalk.",
+          "content": "Transcript show: 'Hello, world!'; cr.",
+          "source": "Xerox PARC — официальный сайт — https://www.parc.com/; Wikipedia «Smalltalk» — https://en.wikipedia.org/wiki/Smalltalk",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Особенности и ограничения",
+          "content": "В Smalltalk всё является объектом, а разработка идёт внутри живой системы: код меняется в работающем образе. Это ускоряет прототипирование, но затрудняет версионирование и интеграцию с внешними инструментами."
+        }
+      ]
+    },
+    "pl-rust": {
+      "type": "language",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт языка: версии, модель памяти и особенности.",
+          "rows": [
+            {
+              "label": "Первый релиз",
+              "value": "2010"
+            },
+            {
+              "label": "Версия 1.0",
+              "value": "2015"
+            },
+            {
+              "label": "Организация",
+              "value": "Mozilla Research; Rust Foundation"
+            },
+            {
+              "label": "Автор",
+              "value": "Грейдон Хоар"
+            },
+            {
+              "label": "Модель памяти",
+              "value": "владение и заимствование, без сборки мусора"
+            },
+            {
+              "label": "Редакция",
+              "value": "Rust 2024 (с 2025 года)"
+            },
+            {
+              "label": "Актуальная версия",
+              "value": "1.100.0 (ноябрь 2026)"
+            }
+          ],
+          "source": "rust-lang.org — https://www.rust-lang.org/; Wikipedia «Rust» — https://en.wikipedia.org/wiki/Rust_(programming_language)",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        },
+        {
+          "type": "code",
+          "caption": "Hello, world! на Rust.",
+          "content": "fn main() {\n    println!(\"Hello, world!\");\n}",
+          "source": "rust-lang.org — https://www.rust-lang.org/; Wikipedia «Rust» — https://en.wikipedia.org/wiki/Rust_(programming_language)",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Особенности и ограничения",
+          "content": "Компилятор Rust проверяет владение и время жизни ссылок до запуска, поэтому программа не требует сборщика мусора и реже падает из-за гонок. Цена — крутая кривая обучения и ограничения при проектировании взаимосвязанных структур."
+        }
+      ]
+    },
+    "pl-intercal": {
+      "type": "language",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт языка: авторы, шутливые ограничения и реализация.",
+          "rows": [
+            {
+              "label": "Год",
+              "value": "1972"
+            },
+            {
+              "label": "Авторы",
+              "value": "Дон Вудс и Джеймс Лайон, Принстон"
+            },
+            {
+              "label": "Назначение",
+              "value": "сознательно эзотерическая пародия"
+            },
+            {
+              "label": "Ключевые операторы",
+              "value": "COME FROM, PLEASE"
+            },
+            {
+              "label": "Реализация",
+              "value": "C-INTERCAL"
+            },
+            {
+              "label": "Влияние",
+              "value": "эзотерические языки вроде Brainfuck и Malbolge"
+            }
+          ],
+          "source": "Спецификация INTERCAL — https://www.muppetlabs.com/~breadbox/intercal-man/; esolangs.org — INTERCAL — https://esolangs.org/wiki/INTERCAL",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Особенности и ограничения",
+          "content": "INTERCAL требует вежливое слово PLEASE и наказывает за его чрезмерное или недостаточное использование. Оператор COME FROM, зеркальный к GOTO, появился в C-INTERCAL 1990-х, а сама грамматика намеренно сопротивляется программисту."
+        }
+      ]
+    }
+  }
+}

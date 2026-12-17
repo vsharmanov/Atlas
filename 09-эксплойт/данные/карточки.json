@@ -513,7 +513,52 @@
           "url": "https://csrc.nist.gov/pubs/sp/800/63/4/final"
         }
       ],
-      "words": 65
+      "words": 65,
+      "type": "security",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Меры защиты",
+          "content": "Пароль остаётся распространённым фактором входа, но современные рекомендации требуют длинной фразы, проверки по спискам утечек и многофакторной аутентификации. Хранить пароли в открытом виде недопустимо: ещё в CTSS утечка файла паролей показала цену такой ошибки."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт меры защиты: история, стандарты и ограничения.",
+          "rows": [
+            {
+              "label": "Первое массовое применение",
+              "value": "CTSS, MIT, 1961"
+            },
+            {
+              "label": "Хранение в CTSS",
+              "value": "открытый файл паролей; утечка 1966 года"
+            },
+            {
+              "label": "Современное хранение",
+              "value": "хеши с солью (Argon2, bcrypt, scrypt)"
+            },
+            {
+              "label": "Стандарт",
+              "value": "NIST SP 800-63B-4"
+            },
+            {
+              "label": "Усиление",
+              "value": "MFA, менеджеры паролей, проверка утечек"
+            },
+            {
+              "label": "Главная слабость",
+              "value": "человек и повторное использование паролей"
+            }
+          ],
+          "source": "MIT, история CTSS — https://people.csail.mit.edu/saltzer/CTSS/CTSS-Documents/CTSS_50th_anniversary_web_03.pdf; NIST SP 800-63-4 — https://csrc.nist.gov/pubs/sp/800/63/4/final",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "sec-politika-paroley",
@@ -563,7 +608,7 @@
       "priority": "P0",
       "status": "verified",
       "what": "Беспарольный вход с помощью криптографического ключа на устройстве.",
-      "who": "FIDO2 — 2018, WebAuthn — 2019, W3C и FIDO Alliance.",
+      "who": "FIDO2 — 2018, WebAuthn — 2019; WebAuthn Level 3 стал рекомендацией W3C 25 августа 2026 года.",
       "hook": "Пароль никуда не передаётся: устройство доказывает владение ключом, поэтому украсть «пароль» физически нечего.",
       "why": "Passkeys сохраняют привычную дверь входа, но делают кражу секрета бессмысленной: пароль никуда не передаётся. Это радикально снижает риск фишинга и утечек.",
       "links": [
@@ -573,17 +618,66 @@
       ],
       "sources": [
         {
-          "text": "W3C WebAuthn",
+          "text": "W3C — Web Authentication: Level 3 (Recommendation, 25 August 2026)",
           "kind": "primary",
-          "url": "https://www.w3.org/TR/webauthn-2/"
+          "url": "https://www.w3.org/TR/webauthn-3"
         },
         {
-          "text": "FIDO Alliance — спецификации",
+          "text": "FIDO Alliance — Specifications",
           "kind": "secondary",
           "url": "https://fidoalliance.org/specifications/"
         }
       ],
-      "words": 52
+      "words": 58,
+      "type": "security",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Меры защиты",
+          "content": "Passkey заменяет пароль парой ключей: сервер хранит только открытую часть, а закрытый ключ подписывает вызов для конкретного сайта. Фишинговая страница не может получить секрет, но остаётся риск потери устройства и необходимость продумать восстановление доступа."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт технологии: стандарты, версии и свойства.",
+          "rows": [
+            {
+              "label": "FIDO2",
+              "value": "2018"
+            },
+            {
+              "label": "WebAuthn Level 1",
+              "value": "2019, W3C Recommendation"
+            },
+            {
+              "label": "WebAuthn Level 2",
+              "value": "2021"
+            },
+            {
+              "label": "WebAuthn Level 3",
+              "value": "25 августа 2026, W3C Recommendation"
+            },
+            {
+              "label": "Криптография",
+              "value": "пара открытый/закрытый ключ; секрет не покидает устройство"
+            },
+            {
+              "label": "Хранение",
+              "value": "устройство или синхронизируемый менеджер ключей"
+            },
+            {
+              "label": "Защита",
+              "value": "phishing-resistant, без общего секрета на сервере"
+            }
+          ],
+          "source": "W3C — Web Authentication: Level 3 (Recommendation, 25 August 2026) — https://www.w3.org/TR/webauthn-3; FIDO Alliance — Specifications — https://fidoalliance.org/specifications/",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "sec-biometriya",
@@ -739,17 +833,66 @@
       ],
       "sources": [
         {
-          "text": "NIST SP 800-41 Rev. 1",
+          "text": "NIST SP 800-41 Rev. 1 — Guidelines on Firewalls and Firewall Policy",
           "kind": "primary",
           "url": "https://csrc.nist.gov/pubs/sp/800/41/r1/final"
         },
         {
-          "text": "IEEE Xplore — публикации по сетевым экранам",
+          "text": "Wikipedia «Firewall (computing)»",
           "kind": "secondary",
-          "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=firewall"
+          "url": "https://en.wikipedia.org/wiki/Firewall_(computing)"
         }
       ],
-      "words": 60
+      "words": 60,
+      "type": "security",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Меры защиты",
+          "content": "Межсетевой экран фильтрует трафик по адресам, портам и состоянию соединений, отделяя внешнюю сеть от внутренней. Классический периметр не спасает от атак изнутри и от фишинга, поэтому его дополняют сегментацией и моделью Zero Trust."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт средства защиты: поколения, правила и ограничения.",
+          "rows": [
+            {
+              "label": "Появление",
+              "value": "конец 1980-х — начало 1990-х"
+            },
+            {
+              "label": "Первое поколение",
+              "value": "пакетные фильтры"
+            },
+            {
+              "label": "Второе поколение",
+              "value": "stateful inspection (1990-е)"
+            },
+            {
+              "label": "Стандарт",
+              "value": "NIST SP 800-41 Rev. 1 (2009)"
+            },
+            {
+              "label": "Модель по умолчанию",
+              "value": "периметр «внутри доверяем, снаружи нет»"
+            },
+            {
+              "label": "Современный подход",
+              "value": "сегментация, DMZ, next-generation firewall"
+            },
+            {
+              "label": "Ограничение",
+              "value": "не защищает от угроз внутри периметра"
+            }
+          ],
+          "source": "NIST SP 800-41 Rev. 1 — Guidelines on Firewalls and Firewall Policy — https://csrc.nist.gov/pubs/sp/800/41/r1/final; Wikipedia «Firewall (computing)» — https://en.wikipedia.org/wiki/Firewall_(computing)",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "sec-vlan",
@@ -801,17 +944,66 @@
       ],
       "sources": [
         {
-          "text": "NIST SP 800-207",
+          "text": "NIST SP 800-207 — Zero Trust Architecture",
           "kind": "primary",
           "url": "https://csrc.nist.gov/pubs/sp/800/207/final"
         },
         {
-          "text": "Forrester — Zero Trust",
+          "text": "CISA — Zero Trust Maturity Model",
           "kind": "secondary",
-          "url": "https://www.forrester.com/zero-trust/"
+          "url": "https://www.cisa.gov/zero-trust-maturity-model"
         }
       ],
-      "words": 67
+      "words": 67,
+      "type": "security",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Меры защиты",
+          "content": "Zero Trust отменяет предположение, что внутренняя сеть безопасна: каждый запрос к ресурсу проверяется по личности, устройству и контексту. Подход снижает ущерб от компрометации, но требует централизованной идентификации, журналирования и дисциплины политик."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт модели: термин, стандарт и принципы.",
+          "rows": [
+            {
+              "label": "Термин",
+              "value": "популяризирован в 2010 году, Forrester"
+            },
+            {
+              "label": "Стандарт",
+              "value": "NIST SP 800-207 (август 2020)"
+            },
+            {
+              "label": "Модель зрелости",
+              "value": "CISA Zero Trust Maturity Model 2.0 (2023)"
+            },
+            {
+              "label": "Принципы",
+              "value": "проверка каждого запроса, минимальные привилегии, mTLS"
+            },
+            {
+              "label": "Компоненты",
+              "value": "PDP/PEP, RBAC, микросегментация"
+            },
+            {
+              "label": "Отличие от периметра",
+              "value": "нет неявно доверенной внутренней сети"
+            },
+            {
+              "label": "Цена",
+              "value": "сложность внедрения и эксплуатации"
+            }
+          ],
+          "source": "NIST SP 800-207 — Zero Trust Architecture — https://csrc.nist.gov/pubs/sp/800/207/final; CISA — Zero Trust Maturity Model — https://www.cisa.gov/zero-trust-maturity-model",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "sec-mtls",
@@ -949,7 +1141,7 @@
       "priority": "P0",
       "status": "verified",
       "what": "Программа выплат внешним исследователям за найденные уязвимости.",
-      "who": "Первые программы — 1990-е (NetBSD, Mozilla), массовыми стали в 2010-х.",
+      "who": "Первая программа — Netscape, 10 октября 1995 года; массовыми bug bounty стали в 2010-х с развитием платформ HackerOne и Bugcrowd.",
       "hook": "Компании платят не за атаку, а за отказ от неё: цена находки ниже цены инцидента, и это делает оборону экономически выгодной.",
       "why": "Bug bounty показывает, что обнаружение можно сделать экономически выгодным: цена находки ниже цены инцидента. Программы встраивают внешних исследователей в оборону, поощряя раскрытие уязвимостей.",
       "links": [
@@ -959,7 +1151,7 @@
       ],
       "sources": [
         {
-          "text": "NIST SP 800-216",
+          "text": "NIST SP 800-216 — Recommendations for Federal Vulnerability Disclosure Guidelines",
           "kind": "primary",
           "url": "https://csrc.nist.gov/pubs/sp/800/216/final"
         },
@@ -969,7 +1161,52 @@
           "url": "https://www.hackerone.com/"
         }
       ],
-      "words": 61
+      "words": 71,
+      "type": "security",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Меры защиты",
+          "content": "Bug bounty встраивает внешних исследователей в поиск уязвимостей: компания платит за находку раньше, чем её использует злоумышленник. Программа требует чётких правил доступа, сроков раскрытия и бюджета; она дополняет, а не заменяет внутренний аудит и пентесты."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт практики: модель, стандарты и участники.",
+          "rows": [
+            {
+              "label": "Первая программа",
+              "value": "Netscape, 10 октября 1995 года"
+            },
+            {
+              "label": "Массовое распространение",
+              "value": "2010-е, платформы HackerOne и Bugcrowd"
+            },
+            {
+              "label": "Стандарт",
+              "value": "NIST SP 800-216 (2023), рекомендации по disclosed vulnerabilities"
+            },
+            {
+              "label": "Оценка",
+              "value": "CVSS v4.0 (2023)"
+            },
+            {
+              "label": "Модель",
+              "value": "вознаграждение за подтверждённую уязвимость"
+            },
+            {
+              "label": "Ограничение",
+              "value": "не заменяет внутренний аудит и пентест"
+            }
+          ],
+          "source": "NIST SP 800-216 — Recommendations for Federal Vulnerability Disclosure Guidelines — https://csrc.nist.gov/pubs/sp/800/216/final; HackerOne — официальный сайт — https://www.hackerone.com/",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "sec-code-review",
@@ -1316,7 +1553,52 @@
           "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines"
         }
       ],
-      "words": 67
+      "words": 67,
+      "type": "standard",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Меры защиты",
+          "content": "Диффи и Хеллман впервые показали, как две стороны по открытому каналу договариваются о секретном ключе, не пересылая его. Современные протоколы используют эфемерный ECDHE, обеспечивающий прямую секретность; схема требует проверки параметров и защиты от атак «человек посередине»."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт схемы: публикация, математика и применение.",
+          "rows": [
+            {
+              "label": "Статья",
+              "value": "«New Directions in Cryptography», 1976"
+            },
+            {
+              "label": "Авторы",
+              "value": "Уитфилд Диффи и Мартин Хеллман"
+            },
+            {
+              "label": "RSA",
+              "value": "1977, Ривест, Шамир, Адлеман"
+            },
+            {
+              "label": "Идея",
+              "value": "открытый обмен ключами через одностороннюю функцию"
+            },
+            {
+              "label": "Современное применение",
+              "value": "ECDHE в TLS, SSH, IPsec"
+            },
+            {
+              "label": "Стойкость",
+              "value": "зависит от сложности дискретного логарифма"
+            }
+          ],
+          "source": "Diffie, Hellman (1976) — https://doi.org/10.1109/TIT.1976.1055638; RSA (1977) — https://dl.acm.org/doi/10.1145/359340.359342; NIST, криптографические стандарты — https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "sec-ecc",
@@ -1397,10 +1679,10 @@
       "group": null,
       "priority": "P0",
       "status": "verified",
-      "what": "Протокол шифрования веб-трафика.",
-      "who": "SSL — 1995, Netscape; TLS 1.0 — 1999; TLS 1.3 — 2018.",
-      "hook": "Первые версии SSL содержали ошибки, которые годами не считались критичными, — и именно поэтому протокол переписывали трижды.",
-      "why": "SSL/TLS — основа защиты транзакций: без шифрования канала онлайн-торговля невозможна, но за защиту платят задержкой и стоимостью. Три переписывания протокола показывают цену обнаруженных со временем ошибок.",
+      "what": "Протокол шифрования веб-трафика, сменивший SSL 3.0; актуальная версия — TLS 1.3.",
+      "who": "SSL 3.0 — 1996; TLS 1.0 — 1999, RFC 2246; TLS 1.3 — 2018, RFC 8446; TLS 1.0/1.1 официально устарели по RFC 8996 (2021).",
+      "hook": "В марте 2021 года IETF официально запретил использовать TLS 1.0 и 1.1 (RFC 8996); современный стандарт — TLS 1.3 (RFC 8446, 2018).",
+      "why": "TLS — основа защиты веб-транзакций; отказ от устаревших версий закрывает известные слабости, но требует обновления старых клиентов и серверов.",
       "links": [
         "сертификаты",
         "HTTPS",
@@ -1408,17 +1690,67 @@
       ],
       "sources": [
         {
-          "text": "RFC 8446",
+          "text": "RFC 2246 — TLS Protocol Version 1.0",
           "kind": "primary",
-          "url": "https://www.rfc-editor.org/rfc/rfc8446"
+          "url": "https://www.rfc-editor.org/rfc/rfc2246"
         },
         {
-          "text": "IETF, рабочая группа TLS",
+          "text": "RFC 8996 — Deprecating TLS 1.0 and TLS 1.1",
           "kind": "secondary",
-          "url": "https://datatracker.ietf.org/wg/tls/about/"
+          "url": "https://www.rfc-editor.org/rfc/rfc8996"
+        },
+        {
+          "text": "RFC 8446 — TLS 1.3",
+          "kind": "secondary",
+          "url": "https://www.rfc-editor.org/rfc/rfc8446"
         }
       ],
-      "words": 58
+      "words": 76,
+      "type": "standard",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Меры защиты",
+          "content": "TLS 1.0 заменил SSL 3.0 и добавил HMAC и другие улучшения, но сохранил уязвимые алгоритмы. В 2021 году IETF официально признал TLS 1.0 и 1.1 устаревшими (RFC 8996); актуальная версия — TLS 1.3 с сокращённым рукопожатием и обязательным шифрованием."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт протокола: версии, стандарты и статус.",
+          "rows": [
+            {
+              "label": "SSL 3.0",
+              "value": "1996"
+            },
+            {
+              "label": "TLS 1.0",
+              "value": "1999, RFC 2246"
+            },
+            {
+              "label": "TLS 1.2",
+              "value": "2008, RFC 5246"
+            },
+            {
+              "label": "TLS 1.3",
+              "value": "2018, RFC 8446"
+            },
+            {
+              "label": "Устаревание TLS 1.0/1.1",
+              "value": "RFC 8996, март 2021"
+            },
+            {
+              "label": "Назначение",
+              "value": "шифрование и аутентификация веб-трафика"
+            }
+          ],
+          "source": "RFC 2246 — TLS Protocol Version 1.0 — https://www.rfc-editor.org/rfc/rfc2246; RFC 8996 — Deprecating TLS 1.0 and TLS 1.1 — https://www.rfc-editor.org/rfc/rfc8996; RFC 8446 — TLS 1.3 — https://www.rfc-editor.org/rfc/rfc8446",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "sec-tls-1-2",
@@ -1640,7 +1972,52 @@
           "url": "https://law.justia.com/cases/federal/appellate-courts/F2/928/504/"
         }
       ],
-      "words": 71
+      "words": 71,
+      "type": "incident",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Хронология и меры",
+          "content": "Червь использовал известные ошибки и слабые пароли, но из-за ошибки в логике размножения заражал машины повторно и быстро выводил их из строя. Инцидент показал отсутствие координации: оповещение шло по телефону, и привёл к созданию CERT/CC."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт инцидента: дата, масштаб и реакция.",
+          "rows": [
+            {
+              "label": "Дата",
+              "value": "2 ноября 1988"
+            },
+            {
+              "label": "Автор",
+              "value": "Роберт Таппан Моррис, Cornell"
+            },
+            {
+              "label": "Масштаб",
+              "value": "около 6 000 машин (около 10% сети)"
+            },
+            {
+              "label": "Уязвимости",
+              "value": "sendmail, finger, rsh, слабые пароли"
+            },
+            {
+              "label": "Реакция",
+              "value": "создание CERT/CC в декабре 1988"
+            },
+            {
+              "label": "Суд",
+              "value": "US v. Morris (1991): условный срок, штраф и общественные работы"
+            }
+          ],
+          "source": "CERT/CC, отчёт 1988 — https://www.cert.org/historical/advisories/CA-1988-01.cfm; United States v. Morris — судебные документы — https://law.justia.com/cases/federal/appellate-courts/F2/928/504/",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "sec-michelangelo-1992",
@@ -1758,7 +2135,56 @@
           "url": "https://heartbleed.com/"
         }
       ],
-      "words": 64
+      "words": 64,
+      "type": "incident",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Хронология и меры",
+          "content": "Heartbleed позволяла получить фрагменты памяти сервера, включая ключи сессий и данные пользователей, из-за отсутствия проверки длины в heartbeat-запросе. Ошибка находилась в одной из самых распространённых криптобиблиотек, поэтому после раскрытия пришлось массово менять сертификаты и обновлять OpenSSL."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт уязвимости: идентификатор, сроки и масштаб.",
+          "rows": [
+            {
+              "label": "CVE",
+              "value": "CVE-2014-0160"
+            },
+            {
+              "label": "Раскрытие",
+              "value": "7 апреля 2014"
+            },
+            {
+              "label": "Компонент",
+              "value": "OpenSSL 1.0.1–1.0.1f, расширение Heartbeat"
+            },
+            {
+              "label": "Утечка",
+              "value": "до 64 КБ памяти сервера на запрос"
+            },
+            {
+              "label": "Исправление",
+              "value": "OpenSSL 1.0.1g"
+            },
+            {
+              "label": "Масштаб на момент раскрытия",
+              "value": "около 17% защищённых веб-серверов (оценка)"
+            },
+            {
+              "label": "Класс",
+              "value": "CWE-125, чтение за границами буфера"
+            }
+          ],
+          "source": "NVD, CVE-2014-0160 — https://nvd.nist.gov/vuln/detail/CVE-2014-0160; Heartbleed, публичный отчёт — https://heartbleed.com/",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "sec-target-2013",
@@ -1820,7 +2246,56 @@
           "url": "https://www.cisa.gov/news-events/alerts/2017/05/12/indicators-associated-wannacry-ransomware"
         }
       ],
-      "words": 61
+      "words": 61,
+      "type": "incident",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Хронология и меры",
+          "content": "WannaCry шифровал файлы и требовал выкуп в биткоинах, используя exploit EternalBlue для распространения по SMBv1. Патч MS17-010 вышел за два месяца до атаки, но многие системы не были обновлены; регистрация домена-переключателя остановила первую волну."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт атаки: уязвимость, масштаб и меры.",
+          "rows": [
+            {
+              "label": "Дата начала",
+              "value": "12 мая 2017"
+            },
+            {
+              "label": "Уязвимость",
+              "value": "CVE-2017-0144, SMBv1 / EternalBlue"
+            },
+            {
+              "label": "Патч",
+              "value": "MS17-010, март 2017"
+            },
+            {
+              "label": "Масштаб",
+              "value": "около 200–230 тыс. машин в 150 странах (оценка)"
+            },
+            {
+              "label": "Пострадавшие",
+              "value": "больницы NHS, телеком, банки, производство"
+            },
+            {
+              "label": "Остановка",
+              "value": "регистрация kill-switch домена"
+            },
+            {
+              "label": "Вывод",
+              "value": "отложенные патчи как накопленный риск"
+            }
+          ],
+          "source": "NVD, CVE-2017-0144 — https://nvd.nist.gov/vuln/detail/CVE-2017-0144; CISA, оповещение о WannaCry — https://www.cisa.gov/news-events/alerts/2017/05/12/indicators-associated-wannacry-ransomware",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "sec-notpetya-2017",

@@ -33,7 +33,60 @@
           "url": "https://www.computerhistory.org/collections/catalog/?q=Magnavox+Odyssey"
         }
       ],
-      "words": 51
+      "words": 51,
+      "type": "console",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Особенности и наследие",
+          "content": "Odyssey не содержала процессора: игровые объекты рисовались электроникой, а поле задавалось плёнкой поверх экрана телевизора. Это первая коммерческая домашняя консоль, открывшая рынок бытовых видеоигр."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт консоли: год, архитектура и управление.",
+          "rows": [
+            {
+              "label": "Год",
+              "value": "1972"
+            },
+            {
+              "label": "Производитель",
+              "value": "Magnavox"
+            },
+            {
+              "label": "Автор",
+              "value": "Ральф Бер"
+            },
+            {
+              "label": "Архитектура",
+              "value": "дискретная логика, без процессора"
+            },
+            {
+              "label": "Управление",
+              "value": "два аналоговых контроллера"
+            },
+            {
+              "label": "Дополнения",
+              "value": "прозрачные плёнки-оверлеи на экран"
+            },
+            {
+              "label": "Цена",
+              "value": "$99,95"
+            },
+            {
+              "label": "Продажи",
+              "value": "около 350 тыс. (оценка)"
+            }
+          ],
+          "source": "Wikipedia «Magnavox Odyssey» — https://en.wikipedia.org/wiki/Magnavox_Odyssey; Computer History Museum, каталог — https://www.computerhistory.org/collections/catalog/?q=Magnavox+Odyssey",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "cn-odyssey-100",
@@ -76,8 +129,8 @@
       "status": "verified",
       "what": "Консоль на картриджах, задавшая формат домашних игр на десятилетие.",
       "who": "Сентябрь 1977, Atari, $199.",
-      "hook": "Atari не мешала сторонним разработчикам делать игры — и к 1982-му держала около 80% рынка, а через год рынок рухнул именно из-за отсутствия контроля.",
-      "why": "Пример того, что доступность и открытость платформы могут обернуться против неё: сторонние разработчики обеспечили быстрый рост, а затем обвал рынка в 1983 году. Этот урок о балансе между свободой и контролем стал одним из главных в истории индустрии.",
+      "hook": "Сначала Atari не пускала сторонних разработчиков; ушедшие из неё программисты основали Activision в 1979 году, и поток сторонних картриджей стал одной из причин кризиса 1983 года.",
+      "why": "Пример того, что открытость платформы может обернуться против неё: сторонние разработчики обеспечили быстрый рост, но отсутствие контроля качества и перепроизводство привели к обвалу рынка в 1983 году.",
       "links": [
         "крах 1983",
         "Activision",
@@ -90,12 +143,65 @@
           "url": "https://en.wikipedia.org/wiki/Atari_2600"
         },
         {
-          "text": "The New Yorker, 2014",
+          "text": "Computer History Museum, каталог",
           "kind": "secondary",
-          "url": "https://www.newyorker.com/business/currency/excavating-the-video-game-industrys-past"
+          "url": "https://www.computerhistory.org/collections/catalog/?q=Atari+2600"
         }
       ],
-      "words": 75
+      "words": 66,
+      "type": "console",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Обещание против факта",
+          "content": "Открытость платформы дала быстрый рост: ушедшие из Atari программисты основали Activision в 1979 году, и сторонние издатели заполнили полки. Но поток некачественных игр и перепроизводство картриджей стали одной из причин кризиса видеоигр 1983 года."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт консоли: процессор, память, носитель и тираж.",
+          "rows": [
+            {
+              "label": "Дата",
+              "value": "сентябрь 1977"
+            },
+            {
+              "label": "Производитель",
+              "value": "Atari"
+            },
+            {
+              "label": "Процессор",
+              "value": "MOS 6507, 1,19 МГц"
+            },
+            {
+              "label": "ОЗУ",
+              "value": "128 байт"
+            },
+            {
+              "label": "Видео",
+              "value": "TIA, 160×192, спрайты"
+            },
+            {
+              "label": "Носитель",
+              "value": "картриджи 2–4 КБ"
+            },
+            {
+              "label": "Цена",
+              "value": "$199"
+            },
+            {
+              "label": "Продажи",
+              "value": "около 30 млн"
+            }
+          ],
+          "source": "Wikipedia «Atari 2600» — https://en.wikipedia.org/wiki/Atari_2600; Computer History Museum, каталог — https://www.computerhistory.org/collections/catalog/?q=Atari+2600",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "cn-intellivision",
@@ -178,7 +284,7 @@
       "status": "verified",
       "what": "Консоль, вернувшая рынок после краха 1983 года.",
       "who": "15 июля 1983 (Япония), 18 октября 1985 (США), Nintendo, $179,99.",
-      "hook": "Лок-аут-чип 10NES физически не давал запустить нелицензионную игру, а лицензия стоила 30% — так родилась современная платформенная модель.",
+      "hook": "Чип 10NES блокировал нелицензионные картриджи, а лицензированные картриджи для NES производились на мощностях Nintendo — так родилась платформенная модель контроля.",
       "why": "Поворотный момент: чтобы восстановить доверие к рынку после краха, Nintendo ввела жёсткий контроль качества и лицензирование. Эта модель, при всей спорности, вернула индустрию к жизни и определила правила для последующих платформ.",
       "links": [
         "Seal of Quality",
@@ -197,7 +303,60 @@
           "url": "https://law.justia.com/cases/federal/appellate-courts/F2/975/832/"
         }
       ],
-      "words": 66
+      "words": 68,
+      "type": "console",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Обещание против факта",
+          "content": "После кризиса 1983 года Nintendo вернула доверие розницы через контроль качества и лицензирование: картриджи для NES выпускались на мощностях Nintendo, а чип 10NES блокировал нелицензионные картриджи. Модель восстановила рынок, но дала Nintendo огромную власть над издателями."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт консоли: даты, процессор, память и продажи.",
+          "rows": [
+            {
+              "label": "Famicom (Япония)",
+              "value": "15 июля 1983"
+            },
+            {
+              "label": "NES (США)",
+              "value": "18 октября 1985 (тестовый запуск)"
+            },
+            {
+              "label": "Производитель",
+              "value": "Nintendo"
+            },
+            {
+              "label": "Процессор",
+              "value": "Ricoh 2A03, 1,79 МГц (NTSC)"
+            },
+            {
+              "label": "ОЗУ",
+              "value": "2 КБ RAM, 2 КБ VRAM"
+            },
+            {
+              "label": "Видео",
+              "value": "256×240, 54 цвета"
+            },
+            {
+              "label": "Продажи",
+              "value": "61,91 млн NES/Famicom"
+            },
+            {
+              "label": "Лицензия",
+              "value": "10NES lockout-чип"
+            }
+          ],
+          "source": "Wikipedia «Nintendo Entertainment System» — https://en.wikipedia.org/wiki/Nintendo_Entertainment_System; Atari Games v. Nintendo — судебные документы — https://law.justia.com/cases/federal/appellate-courts/F2/975/832/",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "cn-sega-master-system",
@@ -384,8 +543,8 @@
       "status": "verified",
       "what": "CD-консоль, которая сменила лидера рынка.",
       "who": "3 декабря 1994 (Япония), 9 сентября 1995 (США), Sony, $299.",
-      "hook": "Издатель платил Sony около ¥1800 за диск, из которых ¥1600 были комиссией, — и Sony принимала возврат непроданных дисков, чего не делала Nintendo с картриджами.",
-      "why": "Демонстрация того, что носитель может значить больше процессора: дешёвый CD сделал игры доступнее для издателей и покупателей. Это и обеспечило PlayStation широкую аудиторию и смену лидера рынка.",
+      "hook": "Sony вышла на рынок после разрыва с Nintendo по проекту CD-приставки для SNES и сделала ставку на CD-ROM: дешёвый носитель снизил цену выпуска игр для издателей.",
+      "why": "Демонстрация того, что носитель может значить не меньше процессора: CD-ROM сделал игры дешевле в производстве и позволил привлечь больше издателей, обеспечив широкую библиотеку и смену лидера рынка.",
       "links": [
         "CD-ROM",
         "Square",
@@ -403,7 +562,60 @@
           "url": "https://en.wikipedia.org/wiki/PlayStation_(console)"
         }
       ],
-      "words": 67
+      "words": 68,
+      "type": "console",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Обещание против факта",
+          "content": "Sony вышла на рынок после разрыва с Nintendo по проекту CD-приставки для SNES и сделала ставку на CD-ROM. Дешёвый носитель снизил затраты издателей на выпуск игр и помог PlayStation сменить лидера поколения."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт консоли: даты, процессор, носитель и продажи.",
+          "rows": [
+            {
+              "label": "Япония",
+              "value": "3 декабря 1994"
+            },
+            {
+              "label": "США",
+              "value": "9 сентября 1995"
+            },
+            {
+              "label": "Производитель",
+              "value": "Sony"
+            },
+            {
+              "label": "Процессор",
+              "value": "R3000A, 33,3 МГц"
+            },
+            {
+              "label": "ОЗУ",
+              "value": "2 МБ RAM, 1 МБ VRAM"
+            },
+            {
+              "label": "Носитель",
+              "value": "CD-ROM"
+            },
+            {
+              "label": "Цена",
+              "value": "$299 (США)"
+            },
+            {
+              "label": "Продажи",
+              "value": "102,49 млн"
+            }
+          ],
+          "source": "Sony Interactive Entertainment, история — https://www.sie.com/en/corporate/history.html; Wikipedia «PlayStation» — https://en.wikipedia.org/wiki/PlayStation_(console)",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "cn-nintendo-64",
@@ -521,7 +733,60 @@
           "url": "https://en.wikipedia.org/wiki/PlayStation_2"
         }
       ],
-      "words": 54
+      "words": 54,
+      "type": "console",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Обещание против факта",
+          "content": "На старте PS2 была одним из самых доступных DVD-плееров, поэтому её покупали не только ради игр. Обратная совместимость с PlayStation и огромная библиотека обеспечили более 160 млн проданных консолей — рекорд, к которому к 2026 году приблизилась оригинальная Switch (157,2 млн)."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт консоли: даты, архитектура, DVD и продажи.",
+          "rows": [
+            {
+              "label": "Япония",
+              "value": "4 марта 2000"
+            },
+            {
+              "label": "США",
+              "value": "26 октября 2000"
+            },
+            {
+              "label": "Производитель",
+              "value": "Sony"
+            },
+            {
+              "label": "Процессор",
+              "value": "Emotion Engine, 294,9 МГц"
+            },
+            {
+              "label": "ОЗУ",
+              "value": "32 МБ RDRAM"
+            },
+            {
+              "label": "Носитель",
+              "value": "DVD-ROM и CD-ROM"
+            },
+            {
+              "label": "Обратная совместимость",
+              "value": "игры PlayStation"
+            },
+            {
+              "label": "Продажи",
+              "value": "более 160 млн (Sony, 2012)"
+            }
+          ],
+          "source": "Sony — данные продаж PlayStation 2 — https://www.sie.com/en/corporate/history.html; Wikipedia «PlayStation 2» — https://en.wikipedia.org/wiki/PlayStation_2",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "cn-gamecube",
@@ -631,7 +896,60 @@
           "url": "https://en.wikipedia.org/wiki/Xbox_360"
         }
       ],
-      "words": 68
+      "words": 68,
+      "type": "console",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Обещание против факта",
+          "content": "Microsoft продавала консоль ниже себестоимости, рассчитывая вернуть деньги на играх и Xbox Live. Массовый брак «красное кольцо» вынудил продлить гарантию и потратить более $1 млрд, но онлайн-сервис и библиотека игр сделали платформу успешной."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт консоли: даты, железо, онлайн и брак.",
+          "rows": [
+            {
+              "label": "Дата",
+              "value": "22 ноября 2005 (США)"
+            },
+            {
+              "label": "Производитель",
+              "value": "Microsoft"
+            },
+            {
+              "label": "Процессор",
+              "value": "Xenon, 3 ядра по 3,2 ГГц"
+            },
+            {
+              "label": "ОЗУ",
+              "value": "512 МБ GDDR3"
+            },
+            {
+              "label": "Носитель",
+              "value": "DVD"
+            },
+            {
+              "label": "Цены на старте",
+              "value": "$299,99 / $399,99"
+            },
+            {
+              "label": "Продажи",
+              "value": "около 84 млн"
+            },
+            {
+              "label": "Проблема",
+              "value": "массовый брак «красное кольцо»"
+            }
+          ],
+          "source": "Omdia (ранее iSuppli) — https://omdia.tech.informa.com/; Wikipedia «Xbox 360» — https://en.wikipedia.org/wiki/Xbox_360",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "cn-playstation-3",
@@ -651,17 +969,70 @@
       ],
       "sources": [
         {
-          "text": "iSuppli, 2006",
+          "text": "Sony Interactive Entertainment — история",
           "kind": "primary",
-          "url": "https://omdia.tech.informa.com/"
+          "url": "https://www.sie.com/en/corporate/history.html"
         },
         {
-          "text": "Ars Technica, 2006",
+          "text": "Ars Technica — анализ запуска PS3 (2006)",
           "kind": "secondary",
-          "url": "https://arstechnica.com/gaming/2006/11/8239"
+          "url": "https://arstechnica.com/gaming/2006/11/8239/"
         }
       ],
-      "words": 72
+      "words": 72,
+      "type": "console",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Обещание против факта",
+          "content": "PS3 несла Blu-ray и процессор Cell, но на старте стоила $499–599 и продавалась в убыток. Поколение выиграла более доступная Wii, а PS3 догнала конкурентов лишь после снижения цены и выхода сильных эксклюзивов."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт консоли: даты, цены, архитектура и продажи.",
+          "rows": [
+            {
+              "label": "Япония",
+              "value": "11 ноября 2006"
+            },
+            {
+              "label": "США",
+              "value": "17 ноября 2006"
+            },
+            {
+              "label": "Производитель",
+              "value": "Sony"
+            },
+            {
+              "label": "Процессор",
+              "value": "Cell, 3,2 ГГц"
+            },
+            {
+              "label": "ОЗУ",
+              "value": "256 МБ XDR + 256 МБ GDDR3"
+            },
+            {
+              "label": "Носитель",
+              "value": "Blu-ray"
+            },
+            {
+              "label": "Цена на старте",
+              "value": "$499 / $599"
+            },
+            {
+              "label": "Продажи",
+              "value": "около 87,4 млн"
+            }
+          ],
+          "source": "Sony Interactive Entertainment — история — https://www.sie.com/en/corporate/history.html; Ars Technica — анализ запуска PS3 (2006) — https://arstechnica.com/gaming/2006/11/8239/",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "cn-wii",
@@ -691,7 +1062,60 @@
           "url": "https://en.wikipedia.org/wiki/Wii"
         }
       ],
-      "words": 69
+      "words": 69,
+      "type": "console",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Обещание против факта",
+          "content": "Wii уступала конкурентам по графике, но предлагала интуитивное жестовое управление и оставалась дешёвой. Ставка на семьи и казуальную аудиторию сделала её лидером поколения по продажам."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт консоли: дата, цена, управление и продажи.",
+          "rows": [
+            {
+              "label": "Дата",
+              "value": "19 ноября 2006"
+            },
+            {
+              "label": "Производитель",
+              "value": "Nintendo"
+            },
+            {
+              "label": "Процессор",
+              "value": "Broadway, 729 МГц"
+            },
+            {
+              "label": "ОЗУ",
+              "value": "88 МБ"
+            },
+            {
+              "label": "Накопитель",
+              "value": "512 МБ флеш-памяти"
+            },
+            {
+              "label": "Видео",
+              "value": "до 480p"
+            },
+            {
+              "label": "Управление",
+              "value": "Wii Remote с акселерометром"
+            },
+            {
+              "label": "Продажи",
+              "value": "101,63 млн"
+            }
+          ],
+          "source": "Nintendo IR, продажи оборудования — https://www.nintendo.co.jp/ir/en/finance/hard_soft/; Wikipedia «Wii» — https://en.wikipedia.org/wiki/Wii",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "cn-zeebo",
@@ -902,7 +1326,7 @@
       "status": "verified",
       "what": "Портативная консоль на батарейках с зелёным экраном.",
       "who": "21 апреля 1989 (Япония), Nintendo, $89,95.",
-      "hook": "У неё был слабый экран без подсветки, но 118,7 млн проданных штук — потому что в комплекте шёл Tetris, а батарейки жили десятки часов.",
+      "hook": "У неё был слабый экран без подсветки, но 118,7 млн проданных штук: в западных комплектах шёл Tetris, а батарейки жили десятки часов.",
       "why": "Показал, что в портативном сегменте решают не характеристики, а автономность и удачный набор игр. Слабый экран не помешал Game Boy стать одной из самых массовых консолей в истории.",
       "links": [
         "Tetris",
@@ -921,7 +1345,60 @@
           "url": "https://en.wikipedia.org/wiki/Game_Boy"
         }
       ],
-      "words": 65
+      "words": 63,
+      "type": "console",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Обещание против факта",
+          "content": "Game Boy не имел подсветки и цветного экрана, но работал десятки часов от обычных батареек и стоил недорого. В западных комплектах с ним шёл Tetris, что сделало консоль массовой."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт консоли: дата, железо, автономность и продажи.",
+          "rows": [
+            {
+              "label": "Япония",
+              "value": "21 апреля 1989"
+            },
+            {
+              "label": "Производитель",
+              "value": "Nintendo"
+            },
+            {
+              "label": "Процессор",
+              "value": "Sharp LR35902, 4,19 МГц"
+            },
+            {
+              "label": "ОЗУ",
+              "value": "8 КБ"
+            },
+            {
+              "label": "Экран",
+              "value": "160×144, 4 оттенка зелёного"
+            },
+            {
+              "label": "Питание",
+              "value": "4×AA, около 30 часов"
+            },
+            {
+              "label": "Цена в США",
+              "value": "$89,95"
+            },
+            {
+              "label": "Продажи",
+              "value": "118,69 млн"
+            }
+          ],
+          "source": "Nintendo IR, продажи оборудования — https://www.nintendo.co.jp/ir/en/finance/hard_soft/; Wikipedia «Game Boy» — https://en.wikipedia.org/wiki/Game_Boy",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "cn-game-boy-pocket",
@@ -3314,10 +3791,10 @@
       "group": null,
       "priority": "P2",
       "status": "verified",
-      "what": "Гибридная консоль: домашняя и портативная одновременно.",
-      "who": "3 марта 2017, Nintendo, $299,99.",
-      "hook": "Она объединила два рынка, которые двадцать лет считались разными, — и к осени 2026 года разошлась тиражом 157,2 млн, обогнав почти всё, кроме PS2.",
-      "why": "Итог трилеммы: Switch не стала выбирать между мощностью и ценой, а заново определила, чем может быть консоль. Гибридный формат объединил домашние и портативные игры и принёс рекордные продажи.",
+      "what": "Японская компания, основанная в 1889 году как производитель игральных карт и ставшая одним из мировых лидеров видеоигр.",
+      "who": "23 сентября 1889 года, Фусадзиро Ямаути, Киото; современная Nintendo Co., Ltd. зарегистрирована в ноябре 1947 года. Президент — Сюнтаро Фурукава.",
+      "hook": "К 30 сентября 2026 года Switch 2 разошлась тиражом 26,35 млн, а оригинальная Switch — 157,2 млн; обе цифры взяты из отчётности Nintendo.",
+      "why": "История Nintendo показывает, как компания с рынка игральных карт стала задавать стандарты домашних и портативных игр — от NES и Game Boy до гибридной Switch и Switch 2. Текущие продажи консолей и финансовая отчётность делают её одним из главных игроков индустрии.",
       "links": [
         "Tegra X1",
         "Switch 2",
@@ -3325,17 +3802,83 @@
       ],
       "sources": [
         {
-          "text": "Nintendo IR, данные о продажах",
+          "text": "Nintendo — Company Profile",
           "kind": "primary",
-          "url": "https://www.nintendo.co.jp/ir/en/finance/hard_soft/"
+          "url": "https://www.nintendo.co.jp/corporate/en/outline/index.html"
         },
         {
-          "text": "Gematsu, данные на 30.09.2026",
+          "text": "Nintendo — Financial Results FY2026 (8 мая 2026)",
+          "kind": "secondary",
+          "url": "https://www.nintendo.co.jp/ir/pdf/2026/260508_4e.pdf"
+        },
+        {
+          "text": "Gematsu — Switch 2 sales top 26.35 million (ноябрь 2026)",
           "kind": "secondary",
           "url": "https://www.gematsu.com/2026/11/switch-2-worldwide-sales-top-26-35-million-switch-tops-157-20-million"
         }
       ],
-      "words": 63
+      "words": 101,
+      "type": "company",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Компания сегодня",
+          "content": "Nintendo начиналась с игральных карт ханафуда в Киото, а во второй половине XX века стала одним из лидеров видеоигровой индустрии. Современный портфель включает консоли Switch и Switch 2, франшизы Mario, The Legend of Zelda, Pokémon и Animal Crossing; финансовый год, завершившийся 31 марта 2026 года, Nintendo закрыла с выручкой 2 313,0 млрд иен и операционной прибылью 360,1 млрд иен."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт компании: история, руководство и актуальные показатели.",
+          "rows": [
+            {
+              "label": "Основание",
+              "value": "23 сентября 1889, Киото"
+            },
+            {
+              "label": "Основатель",
+              "value": "Фусадзиро Ямаути"
+            },
+            {
+              "label": "Регистрация компании",
+              "value": "ноябрь 1947"
+            },
+            {
+              "label": "Штаб-квартира",
+              "value": "Киото, Япония"
+            },
+            {
+              "label": "Президент",
+              "value": "Сюнтаро Фурукава"
+            },
+            {
+              "label": "Сотрудники",
+              "value": "8 964 (сентябрь 2026)"
+            },
+            {
+              "label": "Выручка FY2026",
+              "value": "2 313,0 млрд иен (+98,6%)"
+            },
+            {
+              "label": "Операционная прибыль FY2026",
+              "value": "360,1 млрд иен"
+            },
+            {
+              "label": "Switch 2",
+              "value": "запуск 5 июня 2025; 26,35 млн продаж к 30.09.2026"
+            },
+            {
+              "label": "Switch (оригинал)",
+              "value": "157,2 млн продаж к 30.09.2026"
+            }
+          ],
+          "source": "Nintendo — Company Profile — https://www.nintendo.co.jp/corporate/en/outline/index.html; Nintendo — Financial Results FY2026 (8 мая 2026) — https://www.nintendo.co.jp/ir/pdf/2026/260508_4e.pdf; Gematsu — Switch 2 sales top 26.35 million (ноябрь 2026) — https://www.gematsu.com/2026/11/switch-2-worldwide-sales-top-26-35-million-switch-tops-157-20-million",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "cn-sony-interactive-entertainment",

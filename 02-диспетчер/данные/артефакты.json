@@ -1,0 +1,513 @@
+{
+  "version": 1,
+  "updated": "2026-12-17",
+  "description": "Профильные блоки и артефакты 10 базовых образцов тома «Диспетчер». Схема совместима с ПЛАТФОРМА.md §4 (type, blocks, artifacts).",
+  "items": {
+    "os-gm-naa-i-o": {
+      "type": "os",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт ОС: платформа, тип и ключевые функции.",
+          "rows": [
+            {
+              "label": "Платформа",
+              "value": "IBM 704"
+            },
+            {
+              "label": "Год",
+              "value": "1956"
+            },
+            {
+              "label": "Авторы",
+              "value": "General Motors Research и North American Aviation"
+            },
+            {
+              "label": "Тип",
+              "value": "резидентный монитор, пакетная обработка"
+            },
+            {
+              "label": "Управление",
+              "value": "управляющие карты смены заданий"
+            },
+            {
+              "label": "Предшественник",
+              "value": "ручное управление машиной"
+            },
+            {
+              "label": "Наследие",
+              "value": "первая ОС с автоматической сменой заданий"
+            }
+          ],
+          "source": "Wikipedia «GM-NAA I/O» — https://en.wikipedia.org/wiki/GM-NAA_I/O; Computer History Museum, таймлайн 1956 — https://www.computerhistory.org/timeline/1956/",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Возможности и ограничения",
+          "content": "GM-NAA I/O постоянно находилась в памяти и по управляющей карте выбирала следующее задание из входного потока. Пользователь не имел интерактивного доступа: программа и данные готовились заранее и передавались пакетом."
+        }
+      ]
+    },
+    "os-ctss": {
+      "type": "os",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт ОС: платформа, даты и механизм разделения времени.",
+          "rows": [
+            {
+              "label": "Платформа",
+              "value": "IBM 709, затем IBM 7090"
+            },
+            {
+              "label": "Демонстрация",
+              "value": "ноябрь 1961, MIT"
+            },
+            {
+              "label": "Сервис",
+              "value": "с 1963 года"
+            },
+            {
+              "label": "Тип",
+              "value": "разделение времени общего назначения"
+            },
+            {
+              "label": "Терминалы",
+              "value": "телетайпы с поточной обработкой команд"
+            },
+            {
+              "label": "Память",
+              "value": "32K слов 36-бит"
+            },
+            {
+              "label": "Наследие",
+              "value": "первая многопользовательская интерактивная ОС"
+            }
+          ],
+          "source": "Wikipedia «Compatible Time-Sharing System» — https://en.wikipedia.org/wiki/Compatible_Time-Sharing_System; MIT, история CTSS — https://people.csail.mit.edu/saltzer/CTSS/CTSS-Documents/CTSS_50th_anniversary_web_03.pdf",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Возможности и ограничения",
+          "content": "CTSS делила процессорное время на кванты и позволяла нескольким пользователям одновременно работать с машиной, переключая задания. Защита оказалась неполной: файл паролей хранился в открытом виде и в 1966 году был случайно выведен в приветствии."
+        }
+      ]
+    },
+    "os-its": {
+      "type": "os",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт ОС: платформа, даты и архитектурные особенности.",
+          "rows": [
+            {
+              "label": "Платформа",
+              "value": "PDP-6, затем PDP-10"
+            },
+            {
+              "label": "Даты",
+              "value": "1964–1967, MIT"
+            },
+            {
+              "label": "Тип",
+              "value": "интерактивная ОС с разделением времени"
+            },
+            {
+              "label": "Защита памяти",
+              "value": "отсутствует, единое адресное пространство"
+            },
+            {
+              "label": "Пользователи",
+              "value": "AI Lab и Project MAC"
+            },
+            {
+              "label": "Наследие",
+              "value": "среда для TECO, Emacs, MacLisp"
+            }
+          ],
+          "source": "Wikipedia «Incompatible Timesharing System» — https://en.wikipedia.org/wiki/Incompatible_Time-Sharing_System; Архив исходников ITS — https://github.com/PDP-10/its",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Возможности и ограничения",
+          "content": "ITS намеренно отказывалась от защиты памяти: это упрощало отладку и ускоряла систему, но ошибка любой программы могла остановить машину. ОС оставалась в эксплуатации до 1990 года и стала средой ранней культуры MIT."
+        }
+      ]
+    },
+    "os-vm-370": {
+      "type": "os",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт ОС: платформа, роль гипервизора и компоненты.",
+          "rows": [
+            {
+              "label": "Платформа",
+              "value": "IBM System/370"
+            },
+            {
+              "label": "Анонс",
+              "value": "2 августа 1972"
+            },
+            {
+              "label": "Тип",
+              "value": "гипервизор"
+            },
+            {
+              "label": "Гостевая среда",
+              "value": "CMS (Conversational Monitor System)"
+            },
+            {
+              "label": "Предшественник",
+              "value": "CP-67 / CP/CMS"
+            },
+            {
+              "label": "Наследник",
+              "value": "IBM z/VM"
+            },
+            {
+              "label": "Задача",
+              "value": "изоляция многих виртуальных машин на одном сервере"
+            }
+          ],
+          "source": "IBM, история VM/370 — https://www.ibm.com/support/pages/zvm/history/50th/vm370ori.pdf; Wikipedia «VM (operating system)» — https://en.wikipedia.org/wiki/VM_(operating_system)",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Возможности и ограничения",
+          "content": "VM/370 запускала несколько виртуальных машин с собственными CMS; гость мог перезагрузить свою среду, не мешая соседям. Виртуализация оставалась массовой на мейнфреймах IBM, а на x86 вернулась в 1990–2000-х."
+        }
+      ]
+    },
+    "os-multics": {
+      "type": "os",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт ОС: история, архитектура и модель защиты.",
+          "rows": [
+            {
+              "label": "Платформа",
+              "value": "GE-645, затем Honeywell 6180"
+            },
+            {
+              "label": "Разработка",
+              "value": "с 1964, MIT / Bell Labs / GE"
+            },
+            {
+              "label": "Рабочая версия",
+              "value": "1969"
+            },
+            {
+              "label": "Память",
+              "value": "сегментно-страничная организация"
+            },
+            {
+              "label": "Защита",
+              "value": "8 колец защиты"
+            },
+            {
+              "label": "ФС",
+              "value": "иерархическая, единое адресное пространство файлов"
+            },
+            {
+              "label": "Наследие",
+              "value": "вдохновила Unix"
+            }
+          ],
+          "source": "multicians.org, история Multics — https://multicians.org/; Wikipedia «Multics» — https://en.wikipedia.org/wiki/Multics",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Возможности и ограничения",
+          "content": "Multics ввела кольца защиты, сегментацию со страничной подкачкой и единый иерархический каталог. Система была сложной и требовала мощных машин, но её идеи вошли в Unix и последующие ОС."
+        }
+      ]
+    },
+    "os-cp-m": {
+      "type": "os",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт ОС: платформа, структура и назначение.",
+          "rows": [
+            {
+              "label": "Платформа",
+              "value": "Intel 8080, Zilog Z80 и совместимые"
+            },
+            {
+              "label": "Год",
+              "value": "1974"
+            },
+            {
+              "label": "Автор",
+              "value": "Гэри Килдолл, Digital Research"
+            },
+            {
+              "label": "Структура",
+              "value": "CCP, BDOS, BIOS"
+            },
+            {
+              "label": "Адресное пространство",
+              "value": "64 КБ"
+            },
+            {
+              "label": "Носитель",
+              "value": "дискета 8″ и 5,25″"
+            },
+            {
+              "label": "Наследие",
+              "value": "прототип MS-DOS"
+            }
+          ],
+          "source": "Computer History Museum, исходники CP/M — https://computerhistory.org/blog/early-digital-research-cpm-source-code/; Wikipedia «CP/M» — https://en.wikipedia.org/wiki/CP/M",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Возможности и ограничения",
+          "content": "Разделение на машинно-зависимый BIOS и переносимые CCP/BDOS позволило CP/M работать на десятках несовместимых машин. ОС стала стандартом для 8-битных компьютеров до прихода IBM PC и MS-DOS."
+        }
+      ]
+    },
+    "os-amigaos-1-x": {
+      "type": "os",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт ОС: версии, платформа и компоненты.",
+          "rows": [
+            {
+              "label": "Платформа",
+              "value": "Commodore Amiga 1000, Motorola 68000"
+            },
+            {
+              "label": "Версии 1.x",
+              "value": "AmigaOS 1.0 (1985), 1.1 (1986), 1.2 (1986), 1.3 (1988)"
+            },
+            {
+              "label": "Ядро",
+              "value": "Exec, около 13 КБ"
+            },
+            {
+              "label": "Интерфейс",
+              "value": "Intuition"
+            },
+            {
+              "label": "ФС",
+              "value": "AmigaDOS / OFS"
+            },
+            {
+              "label": "Многозадачность",
+              "value": "вытесняющая, приоритетная"
+            },
+            {
+              "label": "Носитель",
+              "value": "дискета 3,5″ 880 КБ"
+            }
+          ],
+          "source": "AmigaOS — официальный сайт — https://www.amigaos.net/; Wikipedia «Exec (Amiga)» — https://en.wikipedia.org/wiki/Exec_(Amiga)",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Возможности и ограничения",
+          "content": "AmigaOS 1.x давала домашней машине вытесняющую многозадачность и графический интерфейс. Основная задача — работа с графикой и звуком; совместимость с UNIX и PC ограничивалась эмуляцией и отдельными программами."
+        }
+      ]
+    },
+    "os-sel4": {
+      "type": "os",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт ОС: микроядро, верификация и платформы.",
+          "rows": [
+            {
+              "label": "Разработка",
+              "value": "с 2004, NICTA / Data61 (Австралия)"
+            },
+            {
+              "label": "Публикация",
+              "value": "2009"
+            },
+            {
+              "label": "Тип",
+              "value": "микроядро"
+            },
+            {
+              "label": "Верификация",
+              "value": "формальное доказательство функциональной корректности ядра (ARMv7)"
+            },
+            {
+              "label": "Архитектуры",
+              "value": "ARM, x86, RISC-V"
+            },
+            {
+              "label": "Лицензия",
+              "value": "BSD-2-Clause"
+            },
+            {
+              "label": "Размер ядра",
+              "value": "около 10 тыс. строк кода"
+            }
+          ],
+          "source": "sel4.systems — https://sel4.systems/; Wikipedia «seL4» — https://en.wikipedia.org/wiki/SeL4",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Возможности и ограничения",
+          "content": "seL4 выносит драйверы и сервисы в пользовательское пространство, а корректность ядра на ARMv7 доказана формально относительно спецификации. Цена — сложность разработки и необходимость заново доказывать свойства при изменении ядра."
+        }
+      ]
+    },
+    "os-templeos": {
+      "type": "os",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт ОС: автор, архитектура и язык.",
+          "rows": [
+            {
+              "label": "Автор",
+              "value": "Терри Дэвис"
+            },
+            {
+              "label": "Даты",
+              "value": "с 2003 (J Operating System), TempleOS — с 2013"
+            },
+            {
+              "label": "Архитектура",
+              "value": "x86-64"
+            },
+            {
+              "label": "Язык",
+              "value": "HolyC"
+            },
+            {
+              "label": "Защита",
+              "value": "ring 0, единое адресное пространство, без пейджинга"
+            },
+            {
+              "label": "Графика",
+              "value": "собственный интерфейс и компилятор"
+            },
+            {
+              "label": "Статус",
+              "value": "заморожен после 2017 года"
+            }
+          ],
+          "source": "Архив templeos.org — https://templeos.org/; Wikipedia «TempleOS» — https://en.wikipedia.org/wiki/TempleOS",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Возможности и ограничения",
+          "content": "TempleOS писалась одним автором с нуля: ядро, компилятор HolyC и графическая оболочка. Отказ от пейджинга и защиты памяти давал низкую задержку, но любая ошибка приложения могла обрушить систему."
+        }
+      ]
+    },
+    "os-menuetos": {
+      "type": "os",
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт ОС: платформа, размер и особенности.",
+          "rows": [
+            {
+              "label": "Платформа",
+              "value": "x86 (32-бит и 64-бит)"
+            },
+            {
+              "label": "Автор",
+              "value": "Вилле Турьянмаа"
+            },
+            {
+              "label": "Год",
+              "value": "2000"
+            },
+            {
+              "label": "Язык",
+              "value": "ассемблер"
+            },
+            {
+              "label": "Размер",
+              "value": "GUI-система помещается на дискету 1,44 МБ"
+            },
+            {
+              "label": "Форк",
+              "value": "KolibriOS (2004)"
+            },
+            {
+              "label": "Применение",
+              "value": "минималистичная настольная ОС"
+            }
+          ],
+          "source": "MenuetOS — официальный сайт — https://menuetos.net/; KolibriOS — официальный сайт — https://kolibrios.org/en/; Wikipedia «KolibriOS» — https://en.wikipedia.org/wiki/KolibriOS",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Возможности и ограничения",
+          "content": "MenuetOS написана целиком на ассемблере и запускает графический интерфейс с окнами, файлами и сетью на минимальных ресурсах. Ассемблер экономит память, но ограничивает переносимость и скорость разработки."
+        }
+      ]
+    }
+  }
+}

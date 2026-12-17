@@ -23,17 +23,70 @@
       ],
       "sources": [
         {
-          "text": "BBN — официальный сайт",
+          "text": "Computer History Museum — Internet History",
           "kind": "primary",
-          "url": "https://www.bbn.com/"
+          "url": "https://www.computerhistory.org/internethistory/"
         },
         {
-          "text": "Computer History Museum, «Internet History»",
+          "text": "Wikipedia «ARPANET»",
           "kind": "secondary",
-          "url": "https://www.computerhistory.org/internethistory/"
+          "url": "https://en.wikipedia.org/wiki/ARPANET"
         }
       ],
-      "words": 77
+      "words": 77,
+      "type": "protocol",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Что решает и ограничения",
+          "content": "IMP отделял хосты от сети: каждый узел сам принимал и пересылал пакеты, а хостам оставалось говорить на общем протоколе. Четыре первые IMP проверили коммутацию пакетов на практике и стали основой ARPANET, из которой вырос интернет."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт узла: платформа, даты, функции и первые адреса.",
+          "rows": [
+            {
+              "label": "Год",
+              "value": "1969"
+            },
+            {
+              "label": "Организация",
+              "value": "BBN Technologies, проект ARPA"
+            },
+            {
+              "label": "Платформа",
+              "value": "Honeywell DDP-516"
+            },
+            {
+              "label": "Функция",
+              "value": "коммутация пакетов и маршрутизация для хостов"
+            },
+            {
+              "label": "Первый IMP",
+              "value": "UCLA, сентябрь 1969"
+            },
+            {
+              "label": "Первое сообщение",
+              "value": "29 октября 1969, «LO»"
+            },
+            {
+              "label": "Узлы к декабрю 1969",
+              "value": "UCLA, SRI, UCSB, Университет Юты"
+            },
+            {
+              "label": "Каналы",
+              "value": "50 кбит/с"
+            }
+          ],
+          "source": "Computer History Museum — Internet History — https://www.computerhistory.org/internethistory/; Wikipedia «ARPANET» — https://en.wikipedia.org/wiki/ARPANET",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "net-ncp",
@@ -125,17 +178,66 @@
       ],
       "sources": [
         {
-          "text": "IEEE 802.3",
+          "text": "IEEE 802.3 Ethernet Working Group",
           "kind": "primary",
           "url": "https://www.ieee802.org/3/"
         },
         {
-          "text": "Xerox PARC — официальный сайт",
+          "text": "Wikipedia «Ethernet»",
           "kind": "secondary",
-          "url": "https://www.parc.com/"
+          "url": "https://en.wikipedia.org/wiki/Ethernet"
         }
       ],
-      "words": 74
+      "words": 74,
+      "type": "protocol",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Что решает и ограничения",
+          "content": "Ethernet предложил простой способ делить общий кабель между компьютерами, а стандартизация IEEE 802.3 сделала его массовым. В современных сетях коллизий нет: коммутаторы дают выделенные дуплексные каналы, а скорости выросли от 10 Мбит/с до сотен гигабит в секунду."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт технологии: стандарт, скорость, доступ к среде и эволюция.",
+          "rows": [
+            {
+              "label": "Год",
+              "value": "1973, Xerox PARC"
+            },
+            {
+              "label": "Автор",
+              "value": "Роберт Меткалф"
+            },
+            {
+              "label": "Стандарт",
+              "value": "IEEE 802.3 (1983)"
+            },
+            {
+              "label": "Первая версия",
+              "value": "10BASE5, 10 Мбит/с, общая шина"
+            },
+            {
+              "label": "Метод доступа",
+              "value": "CSMA/CD в классическом Ethernet"
+            },
+            {
+              "label": "Современный вид",
+              "value": "коммутируемые дуплексные сети 1/10/100/400/800 Гбит/с"
+            },
+            {
+              "label": "Длина кадра",
+              "value": "от 64 до 1518 байт (без VLAN-тега)"
+            }
+          ],
+          "source": "IEEE 802.3 Ethernet Working Group — https://www.ieee802.org/3/; Wikipedia «Ethernet» — https://en.wikipedia.org/wiki/Ethernet",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "net-token-ring",
@@ -307,17 +409,66 @@
       ],
       "sources": [
         {
-          "text": "RFC 793",
+          "text": "RFC 793 — Transmission Control Protocol",
           "kind": "primary",
           "url": "https://www.rfc-editor.org/rfc/rfc793"
         },
         {
-          "text": "«A Protocol for Packet Network Intercommunication» (1974)",
+          "text": "RFC 9293 — Transmission Control Protocol (STD 7)",
           "kind": "secondary",
-          "url": "https://doi.org/10.1109/TCOM.1974.1092259"
+          "url": "https://www.rfc-editor.org/rfc/rfc9293"
         }
       ],
-      "words": 71
+      "words": 71,
+      "type": "protocol",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Что решает и ограничения",
+          "content": "TCP создаёт надёжный поток байтов поверх ненадёжной сети: получатель подтверждает доставку, отправитель повторяет потерянное и снижает темп при перегрузке. Надёжность стоит задержки и состояния соединения, поэтому для игр и потокового видео часто используют UDP."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт протокола: стандарты, заголовок и функции.",
+          "rows": [
+            {
+              "label": "Статья",
+              "value": "1974, Винт Серф и Роберт Кан"
+            },
+            {
+              "label": "RFC 793",
+              "value": "1981"
+            },
+            {
+              "label": "Актуальный стандарт",
+              "value": "RFC 9293 (2022)"
+            },
+            {
+              "label": "Уровень",
+              "value": "транспортный (L4)"
+            },
+            {
+              "label": "Минимальный заголовок",
+              "value": "20 байт"
+            },
+            {
+              "label": "Порты",
+              "value": "16-бит, 0–65535"
+            },
+            {
+              "label": "Функции",
+              "value": "подтверждения, повторная передача, управление перегрузкой"
+            }
+          ],
+          "source": "RFC 793 — Transmission Control Protocol — https://www.rfc-editor.org/rfc/rfc793; RFC 9293 — Transmission Control Protocol (STD 7) — https://www.rfc-editor.org/rfc/rfc9293",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "net-udp",
@@ -361,17 +512,66 @@
       ],
       "sources": [
         {
-          "text": "RFC 9000",
+          "text": "RFC 9000 — QUIC: A UDP-Based Multiplexed and Secure Transport",
           "kind": "primary",
           "url": "https://www.rfc-editor.org/rfc/rfc9000"
         },
         {
-          "text": "Google Research, публикации о QUIC",
+          "text": "RFC 9114 — HTTP/3",
           "kind": "secondary",
-          "url": "https://research.google/pubs/?q=QUIC"
+          "url": "https://www.rfc-editor.org/rfc/rfc9114"
         }
       ],
-      "words": 67
+      "words": 67,
+      "type": "protocol",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Что решает и ограничения",
+          "content": "QUIC убрал головную блокировку TCP: потеря пакета в одном потоке не задерживает остальные. Протокол шифрует почти все заголовки и объединяет транспорт с TLS 1.3, но требует больше вычислений и усложняет работу промежуточных сетевых устройств."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт протокола: стандарты, транспорт и свойства.",
+          "rows": [
+            {
+              "label": "Год",
+              "value": "2012, Google"
+            },
+            {
+              "label": "Стандарт",
+              "value": "RFC 9000 (май 2021)"
+            },
+            {
+              "label": "Безопасность",
+              "value": "TLS 1.3 встроен (RFC 9001)"
+            },
+            {
+              "label": "Транспорт",
+              "value": "поверх UDP"
+            },
+            {
+              "label": "Потоки",
+              "value": "независимые, без HOL-блокировки между потоками"
+            },
+            {
+              "label": "Установка",
+              "value": "1-RTT и 0-RTT"
+            },
+            {
+              "label": "HTTP/3",
+              "value": "RFC 9114 (2022)"
+            }
+          ],
+          "source": "RFC 9000 — QUIC: A UDP-Based Multiplexed and Secure Transport — https://www.rfc-editor.org/rfc/rfc9000; RFC 9114 — HTTP/3 — https://www.rfc-editor.org/rfc/rfc9114",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "net-rtp",
@@ -500,8 +700,8 @@
       "group": "Имена и адреса",
       "priority": "P0",
       "status": "verified",
-      "what": "Распределённая система имён, превращающая адрес в доменное имя.",
-      "who": "1983–1984, Пол Мокапетрис и Джон Постел; RFC 1034/1035.",
+      "what": "Распределённая система имён, превращающая доменное имя в IP-адрес и обратно.",
+      "who": "1983–1984, Пол Мокапетрис; RFC 1034/1035 опубликованы в 1987 году.",
       "hook": "Вся система держится на 13 корневых серверах, но их физически сотни — за счёт anycast один адрес отвечает из десятков точек мира.",
       "why": "DNS избавил пользователей от запоминания числовых адресов и сделал сеть удобной для людей. Кэширование ускорило установку соединений, но породило обратную сторону: записи могут какое-то время отставать от реальности.",
       "links": [
@@ -521,7 +721,56 @@
           "url": "https://root-servers.org/"
         }
       ],
-      "words": 66
+      "words": 69,
+      "type": "protocol",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Что решает и ограничения",
+          "content": "DNS переводит доменное имя в IP-адрес и обратно, избавляя пользователей от запоминания числовых адресов. Кэширование ускоряет ответы, но изменения могут расходиться по серверам в пределах TTL; DNSSEC защищает целостность, но не конфиденциальность запросов."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт системы: стандарты, порты и корневая инфраструктура.",
+          "rows": [
+            {
+              "label": "Даты",
+              "value": "1983–1984, RFC 1034/1035 — 1987"
+            },
+            {
+              "label": "Авторы",
+              "value": "Пол Мокапетрис; Джон Постел участвовал в развитии"
+            },
+            {
+              "label": "Уровень",
+              "value": "прикладной"
+            },
+            {
+              "label": "Порты",
+              "value": "53 UDP и TCP"
+            },
+            {
+              "label": "Корневые серверы",
+              "value": "13 идентификаторов, сотни anycast-экземпляров"
+            },
+            {
+              "label": "Безопасность",
+              "value": "DNSSEC (RFC 4033–4035)"
+            },
+            {
+              "label": "Кэширование",
+              "value": "TTL записи, до истечения срока"
+            }
+          ],
+          "source": "RFC 1034 — https://www.rfc-editor.org/rfc/rfc1034; ICANN, корневые серверы — https://root-servers.org/",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "net-dhcp",
@@ -754,9 +1003,9 @@
       "group": "Прикладные",
       "priority": "P0",
       "status": "verified",
-      "what": "Протокол прикладного уровня, на котором держится веб.",
+      "what": "Протокол прикладного уровня для передачи гипертекста; версия 1.1 закрепила постоянные соединения и хост-заголовок.",
       "who": "1997, RFC 2068/2616, рабочая группа IETF.",
-      "hook": "В первой версии на каждое изображение открывалось отдельное соединение, и браузеры годами обходили это хаками вроде «шести параллельных загрузок».",
+      "hook": "До HTTP/1.1 браузеры открывали отдельное соединение почти на каждый ресурс; keep-alive и конвейер упростили загрузку, но очередь запросов осталась — её решили HTTP/2 и HTTP/3.",
       "why": "HTTP/1.1 стал основой массового веб-трафика: кэширование и заголовки позволили обслуживать миллионы страниц. Одновременно проявилась проблема множества соединений на одну страницу, которая позже привела к созданию HTTP/2.",
       "links": [
         "WWW",
@@ -765,17 +1014,66 @@
       ],
       "sources": [
         {
-          "text": "RFC 2616",
+          "text": "RFC 9112 — HTTP/1.1",
           "kind": "primary",
-          "url": "https://www.rfc-editor.org/rfc/rfc2616"
+          "url": "https://www.rfc-editor.org/rfc/rfc9112"
         },
         {
-          "text": "W3C, история HTTP",
+          "text": "Wikipedia «HTTP»",
           "kind": "secondary",
-          "url": "https://www.w3.org/Protocols/History.html"
+          "url": "https://en.wikipedia.org/wiki/HTTP"
         }
       ],
-      "words": 58
+      "words": 70,
+      "type": "protocol",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Что решает и ограничения",
+          "content": "HTTP/1.1 ввёл постоянные соединения и хост-заголовок, позволив обслуживать много запросов по одному TCP-соединению. Проблема очереди запросов и шесть параллельных соединений браузера привели к HTTP/2 с мультиплексированием и HTTP/3 поверх QUIC."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт протокола: версии, соединения и заголовки.",
+          "rows": [
+            {
+              "label": "RFC 2068",
+              "value": "1997"
+            },
+            {
+              "label": "RFC 2616",
+              "value": "1999"
+            },
+            {
+              "label": "RFC 7230–7235",
+              "value": "2014"
+            },
+            {
+              "label": "RFC 9110–9112",
+              "value": "2022"
+            },
+            {
+              "label": "Соединения",
+              "value": "keep-alive по умолчанию"
+            },
+            {
+              "label": "Конвейер",
+              "value": "pipelining без гарантии порядка ответов"
+            },
+            {
+              "label": "Преемники",
+              "value": "HTTP/2 (2015), HTTP/3 (2022)"
+            }
+          ],
+          "source": "RFC 9112 — HTTP/1.1 — https://www.rfc-editor.org/rfc/rfc9112; Wikipedia «HTTP» — https://en.wikipedia.org/wiki/HTTP",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "net-http-2",
@@ -955,17 +1253,62 @@
       ],
       "sources": [
         {
-          "text": "RFC 4271",
+          "text": "RFC 4271 — A Border Gateway Protocol 4 (BGP-4)",
           "kind": "primary",
           "url": "https://www.rfc-editor.org/rfc/rfc4271"
         },
         {
-          "text": "NANOG — материалы",
+          "text": "ARIN — RPKI",
           "kind": "secondary",
-          "url": "https://www.nanog.org/"
+          "url": "https://www.arin.net/resources/manage/rpki/"
         }
       ],
-      "words": 74
+      "words": 74,
+      "type": "protocol",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Что решает и ограничения",
+          "content": "BGP обменивается достижимостью префиксов между автономными системами и выбирает маршруты по AS-path и атрибутам. Базовый протокол не проверяет, кому принадлежит префикс, поэтому для защиты всё шире применяют RPKI и фильтрацию; полностью проблема доверия не решена."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт протокола: стандарты, параметры и защита.",
+          "rows": [
+            {
+              "label": "Первая версия",
+              "value": "1989, RFC 1105"
+            },
+            {
+              "label": "BGP-4",
+              "value": "1994, RFC 1654; действующий RFC 4271 (2006)"
+            },
+            {
+              "label": "Транспорт",
+              "value": "TCP, порт 179"
+            },
+            {
+              "label": "Единица обмена",
+              "value": "анонсы маршрутов и AS-path"
+            },
+            {
+              "label": "Защита",
+              "value": "RPKI (RFC 6480, 2012) и валидация происхождения"
+            },
+            {
+              "label": "Применение",
+              "value": "маршрутизация между автономными системами"
+            }
+          ],
+          "source": "RFC 4271 — A Border Gateway Protocol 4 (BGP-4) — https://www.rfc-editor.org/rfc/rfc4271; ARIN — RPKI — https://www.arin.net/resources/manage/rpki/",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "net-ospf",
@@ -1670,12 +2013,61 @@
           "url": "https://www.akamai.com/company/company-history"
         },
         {
-          "text": "MIT, публикации по CDN",
+          "text": "Wikipedia «Akamai Technologies»",
           "kind": "secondary",
-          "url": "https://dspace.mit.edu/"
+          "url": "https://en.wikipedia.org/wiki/Akamai_Technologies"
         }
       ],
-      "words": 77
+      "words": 77,
+      "type": "organization",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Что решает и ограничения",
+          "content": "Akamai размещает копии контента на серверах ближе к пользователям и выбирает маршрут по состоянию сети, снижая задержку и нагрузку на источники. Зависимость от одного CDN создаёт риск концентрации: крупный сбой затрагивает сразу множество сайтов."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт компании: основание, технология и масштаб.",
+          "rows": [
+            {
+              "label": "Основана",
+              "value": "1998"
+            },
+            {
+              "label": "Основатели",
+              "value": "Том Литон и Дэниел Левин"
+            },
+            {
+              "label": "Происхождение",
+              "value": "исследования MIT по алгоритмам размещения контента"
+            },
+            {
+              "label": "Штаб-квартира",
+              "value": "Кембридж, Массачусетс"
+            },
+            {
+              "label": "Модель",
+              "value": "сеть доставки контента (CDN) и edge-вычисления"
+            },
+            {
+              "label": "IPO",
+              "value": "1999"
+            },
+            {
+              "label": "Роль",
+              "value": "кэширование и маршрутизация трафика ближе к пользователю"
+            }
+          ],
+          "source": "Akamai — история компании — https://www.akamai.com/company/company-history; Wikipedia «Akamai Technologies» — https://en.wikipedia.org/wiki/Akamai_Technologies",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "net-cloudflare",
@@ -2641,7 +3033,52 @@
           "url": "https://law.justia.com/cases/federal/appellate-courts/F2/928/504/"
         }
       ],
-      "words": 60
+      "words": 60,
+      "type": "incident",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Хронология и уроки",
+          "content": "Червь намеренно использовал ошибки в sendmail и finger, но просчёт с повторным заражением превратил его в саморазрушающуюся атаку. Инцидент показал необходимость координации и привёл к созданию CERT/CC в декабре 1988 года."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт инцидента: дата, охват и последствия.",
+          "rows": [
+            {
+              "label": "Дата",
+              "value": "2 ноября 1988"
+            },
+            {
+              "label": "Автор",
+              "value": "Роберт Таппан Моррис, Cornell"
+            },
+            {
+              "label": "Векторы",
+              "value": "sendmail, finger, rsh/exec, слабые пароли"
+            },
+            {
+              "label": "Масштаб",
+              "value": "около 6 000 машин (около 10% раннего интернета)"
+            },
+            {
+              "label": "Последствия",
+              "value": "остановка ARPANET на сутки, создание CERT/CC"
+            },
+            {
+              "label": "Суд",
+              "value": "US v. Morris, 1991, условный срок и штраф"
+            }
+          ],
+          "source": "CERT/CC, отчёт 1988 — https://www.cert.org/historical/advisories/CA-1988-01.cfm; United States v. Morris — судебные документы — https://law.justia.com/cases/federal/appellate-courts/F2/928/504/",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "net-www-1989",
@@ -2725,17 +3162,62 @@
       ],
       "sources": [
         {
-          "text": "NANOG, разбор инцидента",
+          "text": "RIPE NCC — YouTube hijacking: a RIS case study",
           "kind": "primary",
-          "url": "https://www.nanog.org/"
+          "url": "https://www.ripe.net/publications/news/industry-developments/youtube-hijacking-a-ripe-ncc-ris-case-study"
         },
         {
-          "text": "RIPE, публикации",
+          "text": "Wikipedia «Border Gateway Protocol»",
           "kind": "secondary",
-          "url": "https://www.ripe.net/publications/"
+          "url": "https://en.wikipedia.org/wiki/Border_Gateway_Protocol"
         }
       ],
-      "words": 71
+      "words": 71,
+      "type": "incident",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Хронология и уроки",
+          "content": "Пакистанский провайдер пытался заблокировать YouTube внутри страны, но объявил маршрут на глобальном уровне. Hong Kong PCCW принял анонс и распространил его, после чего значительная часть пользователей не могла открыть сайт; инцидент стал аргументом за RPKI и фильтрацию префиксов."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт инцидента: дата, участники и механизм.",
+          "rows": [
+            {
+              "label": "Дата",
+              "value": "24 февраля 2008"
+            },
+            {
+              "label": "Участники",
+              "value": "Pakistan Telecom (PTCL) и PCCW"
+            },
+            {
+              "label": "Причина",
+              "value": "анонс более специфичного префикса YouTube"
+            },
+            {
+              "label": "Длительность",
+              "value": "около двух часов"
+            },
+            {
+              "label": "Последствия",
+              "value": "трафик YouTube ушёл в Пакистан и стал недоступен для части мира"
+            },
+            {
+              "label": "Урок",
+              "value": "доверие BGP без RPKI и фильтрации"
+            }
+          ],
+          "source": "RIPE NCC — YouTube hijacking: a RIS case study — https://www.ripe.net/publications/news/industry-developments/youtube-hijacking-a-ripe-ncc-ris-case-study; Wikipedia «Border Gateway Protocol» — https://en.wikipedia.org/wiki/Border_Gateway_Protocol",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "net-otklyucheniya-v-egipte-2011",

@@ -23,17 +23,66 @@
       ],
       "sources": [
         {
-          "text": "IBM, документация IMS 15.5.0",
+          "text": "IBM — документация IMS",
           "kind": "primary",
           "url": "https://www.ibm.com/docs/en/ims/15.5.0"
         },
         {
-          "text": "Computer History Museum, каталог",
+          "text": "Wikipedia «Information Management System»",
           "kind": "secondary",
-          "url": "https://www.computerhistory.org/collections/catalog/?q=IMS"
+          "url": "https://en.wikipedia.org/wiki/Information_Management_System"
         }
       ],
-      "words": 64
+      "words": 64,
+      "type": "database",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Особенности и ограничения",
+          "content": "IMS хранит записи в виде дерева: быстрый доступ к потомкам достигается навигацией от корня, но произвольные join-запросы затруднены. СУБД создана для Apollo и до сих пор работает в высоконагруженных транзакционных системах."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт СУБД: история, модель данных и язык запросов.",
+          "rows": [
+            {
+              "label": "Разработка",
+              "value": "1966–1968, IBM"
+            },
+            {
+              "label": "Заказ",
+              "value": "программа Apollo (NASA)"
+            },
+            {
+              "label": "Модель",
+              "value": "иерархическая"
+            },
+            {
+              "label": "Язык",
+              "value": "DL/I"
+            },
+            {
+              "label": "Платформа",
+              "value": "System/360, позже z/OS"
+            },
+            {
+              "label": "Транзакции",
+              "value": "OLTP под управлением TM/IMS"
+            },
+            {
+              "label": "Статус",
+              "value": "используется в банках и страховании"
+            }
+          ],
+          "source": "IBM — документация IMS — https://www.ibm.com/docs/en/ims/15.5.0; Wikipedia «Information Management System» — https://en.wikipedia.org/wiki/Information_Management_System",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "db-ids",
@@ -141,17 +190,62 @@
       ],
       "sources": [
         {
-          "text": "IBM History, реляционные базы данных",
+          "text": "IBM — история реляционных СУБД",
           "kind": "primary",
           "url": "https://www.ibm.com/history/relational-database"
         },
         {
-          "text": "ACM, статьи о System R",
+          "text": "Chamberlin et al., «A History and Evaluation of System R»",
           "kind": "secondary",
           "url": "https://dl.acm.org/doi/10.1145/320455.320457"
         }
       ],
-      "words": 57
+      "words": 57,
+      "type": "database",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Особенности и ограничения",
+          "content": "System R показала, что декларативный SQL можно исполнять эффективно с помощью оптимизатора, который сам выбирает порядок соединений и индексы. Проект стал основой коммерческих реляционных СУБД IBM."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт проекта: годы, вклад и ограничения.",
+          "rows": [
+            {
+              "label": "Годы",
+              "value": "1974–1979, IBM San Jose"
+            },
+            {
+              "label": "Руководители",
+              "value": "Джим Грей, Рэй Бойс, Дон Чемберлин и др."
+            },
+            {
+              "label": "Вклад",
+              "value": "SQL, оптимизатор запросов, транзакции"
+            },
+            {
+              "label": "Модель",
+              "value": "реляционная"
+            },
+            {
+              "label": "Прототип",
+              "value": "SQL/DS и DB2 выросли из исследований"
+            },
+            {
+              "label": "Публикация",
+              "value": "1976, ACM TODS"
+            }
+          ],
+          "source": "IBM — история реляционных СУБД — https://www.ibm.com/history/relational-database; Chamberlin et al., «A History and Evaluation of System R» — https://dl.acm.org/doi/10.1145/320455.320457",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "db-ingres",
@@ -179,7 +273,7 @@
       ],
       "sources": [
         {
-          "text": "Oracle — компания и история",
+          "text": "Oracle — история и профиль компании",
           "kind": "primary",
           "url": "https://www.oracle.com/corporate/"
         },
@@ -189,7 +283,56 @@
           "url": "https://en.wikipedia.org/wiki/Oracle_Database"
         }
       ],
-      "words": 52
+      "words": 52,
+      "type": "database",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Особенности и ограничения",
+          "content": "Oracle V2 стала первой коммерчески успешной реляционной СУБД и показала, что SQL можно продавать корпоративным заказчикам. Название «V2» было маркетинговым ходом: версии V1 не существовало."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт СУБД: компания, версия и исторический контекст.",
+          "rows": [
+            {
+              "label": "Компания",
+              "value": "Relational Software (основана 1977), позже Oracle"
+            },
+            {
+              "label": "Версия",
+              "value": "Oracle V2, 1979"
+            },
+            {
+              "label": "Модель",
+              "value": "реляционная"
+            },
+            {
+              "label": "Язык",
+              "value": "SQL"
+            },
+            {
+              "label": "Первая платформа",
+              "value": "PDP-11 под RSX-11"
+            },
+            {
+              "label": "Основатели",
+              "value": "Ларри Эллисон, Боб Майнер, Эд Оутс"
+            },
+            {
+              "label": "Особенность",
+              "value": "коммерческий продукт, а не исследовательский прототип"
+            }
+          ],
+          "source": "Oracle — история и профиль компании — https://www.oracle.com/corporate/; Wikipedia «Oracle Database» — https://en.wikipedia.org/wiki/Oracle_Database",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "db-oracle-7",
@@ -246,9 +389,9 @@
       "group": "Реляционные",
       "priority": "P0",
       "status": "verified",
-      "what": "Объектно-реляционная СУБД с открытым кодом.",
-      "who": "1996 (как Postgres95), проект восходит к Berkeley POSTGRES 1986 года.",
-      "hook": "Она единственная из массовых СУБД выросла из академического проекта, а не из продукта — и поэтому умеет почти всё, но требует настроек.",
+      "what": "Объектно-реляционная СУБД с открытым исходным кодом, выросшая из проекта POSTGRES Калифорнийского университета в Беркли.",
+      "who": "1986 — POSTGRES (Беркли); 1996 — переименование в PostgreSQL; актуальная версия — 19.0 (19 ноября 2026 года).",
+      "hook": "В ноябре 2026 года вышла PostgreSQL 19 — новая мажорная версия выходит примерно раз в год и поддерживается 5 лет.",
       "why": "Главная особенность — расширяемость: можно добавлять собственные типы и индексы, но за это приходится платить сложностью настройки. Академическое происхождение объясняет и широту возможностей, и требовательность к администратору.",
       "links": [
         "POSTGRES",
@@ -257,17 +400,66 @@
       ],
       "sources": [
         {
-          "text": "PostgreSQL, документация",
+          "text": "PostgreSQL — Versioning Policy",
           "kind": "primary",
-          "url": "https://www.postgresql.org/docs/"
+          "url": "https://www.postgresql.org/support/versioning/"
         },
         {
-          "text": "PostgreSQL, история POSTGRES",
+          "text": "PostgreSQL — Release Notes",
           "kind": "secondary",
-          "url": "https://www.postgresql.org/docs/current/history.html"
+          "url": "https://www.postgresql.org/docs/release/"
         }
       ],
-      "words": 64
+      "words": 78,
+      "type": "database",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Особенности и ограничения",
+          "content": "PostgreSQL — объектно-реляционная СУБД с MVCC, расширяемыми типами и богатым набором индексов. Она выросла из академического POSTGRES Майкла Стоунбрейкера и требует от администратора понимания настроек, зато поддерживает широкий спектр задач."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт СУБД: история, версия и ключевые свойства.",
+          "rows": [
+            {
+              "label": "Проект",
+              "value": "POSTGRES, 1986, Калифорнийский университет в Беркли"
+            },
+            {
+              "label": "Переименование",
+              "value": "1996, PostgreSQL"
+            },
+            {
+              "label": "Актуальная версия",
+              "value": "PostgreSQL 19 (19 ноября 2026)"
+            },
+            {
+              "label": "Лицензия",
+              "value": "PostgreSQL License"
+            },
+            {
+              "label": "Гарантии",
+              "value": "ACID, MVCC, сериализуемость SSI"
+            },
+            {
+              "label": "Расширяемость",
+              "value": "собственные типы, индексы, расширения"
+            },
+            {
+              "label": "Поддержка версий",
+              "value": "5 лет для каждой мажорной ветки"
+            }
+          ],
+          "source": "PostgreSQL — Versioning Policy — https://www.postgresql.org/support/versioning/; PostgreSQL — Release Notes — https://www.postgresql.org/docs/release/",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "db-mysql",
@@ -277,7 +469,7 @@
       "priority": "P0",
       "status": "verified",
       "what": "Массовая реляционная СУБД для веба.",
-      "who": "1995, MySQL AB, Михаэль Видениус и Дэвид Аксмарк.",
+      "who": "1995, MySQL AB, Михаэль Видениус и Дэвид Аксмарк; с 2010 года принадлежит Oracle. Актуальные ветки на 2026 год: 26.10 Innovation и 9.7 / 8.4 LTS.",
       "hook": "Долгое время по умолчанию работала на хранилище без транзакций (MyISAM) — сайты были быстрее, но «тихо» теряли данные при сбое.",
       "why": "На примере MySQL наглядно виден компромисс между скоростью и надёжностью на уровне хранилища. Выбор нетранзакционного MyISAM долго определял облик веб-приложений.",
       "links": [
@@ -287,17 +479,66 @@
       ],
       "sources": [
         {
-          "text": "MySQL, документация",
+          "text": "MySQL 26.10 Reference Manual — Releases: Innovation and LTS",
           "kind": "primary",
-          "url": "https://dev.mysql.com/doc/"
+          "url": "https://dev.mysql.com/doc/refman/26.10/en/mysql-releases.html"
         },
         {
-          "text": "MySQL, история",
+          "text": "Oracle MySQL Blog — July 2026 GA Releases",
           "kind": "secondary",
-          "url": "https://www.mysql.com/about/"
+          "url": "https://blogs.oracle.com/mysql/mysql-july-2026-ga-releases-now-available"
         }
       ],
-      "words": 53
+      "words": 70,
+      "type": "database",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Особенности и ограничения",
+          "content": "MySQL получила массовость в веб-стеке LAMP благодаря скорости и простоте. Ранняя версия по умолчанию использовала MyISAM без транзакций, но с 5.5 года по умолчанию работает InnoDB с транзакциями и MVCC; с 2026 года Oracle перешла на календарное версионирование."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт СУБД: история, версии и гарантии.",
+          "rows": [
+            {
+              "label": "Создана",
+              "value": "1995, MySQL AB"
+            },
+            {
+              "label": "Основатели",
+              "value": "Михаэль Видениус и Дэвид Аксмарк"
+            },
+            {
+              "label": "Владелец",
+              "value": "Oracle (с 2010)"
+            },
+            {
+              "label": "Хранилище по умолчанию",
+              "value": "InnoDB с MySQL 5.5 (2010)"
+            },
+            {
+              "label": "Актуальные ветки (2026)",
+              "value": "MySQL 26.10 Innovation (20 октября 2026), 9.7 LTS и 8.4 LTS"
+            },
+            {
+              "label": "Лицензия",
+              "value": "GPLv2 и коммерческая"
+            },
+            {
+              "label": "Модель разработки",
+              "value": "календарные версии YY.M.P с 2026 года"
+            }
+          ],
+          "source": "MySQL 26.10 Reference Manual — Releases: Innovation and LTS — https://dev.mysql.com/doc/refman/26.10/en/mysql-releases.html; Oracle MySQL Blog — July 2026 GA Releases — https://blogs.oracle.com/mysql/mysql-july-2026-ga-releases-now-available",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "db-mariadb",
@@ -429,7 +670,7 @@
       ],
       "sources": [
         {
-          "text": "Google, статья «Bigtable» (2006)",
+          "text": "Google Research — Bigtable: A Distributed Storage System for Structured Data",
           "kind": "primary",
           "url": "https://research.google/pubs/pub27898/"
         },
@@ -439,7 +680,56 @@
           "url": "https://en.wikipedia.org/wiki/Bigtable"
         }
       ],
-      "words": 44
+      "words": 44,
+      "type": "database",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Особенности и ограничения",
+          "content": "Bigtable не поддерживает реляционные join-ы: запросы строятся по ключу строки и диапазонам, а схема гибко меняется в колонках. Такая модель даёт горизонтальный масштаб, но переносит логику соединений в приложение."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт системы: статья, модель и влияние.",
+          "rows": [
+            {
+              "label": "Статья",
+              "value": "2006, OSDI, Google"
+            },
+            {
+              "label": "Авторы",
+              "value": "Фэй Чанг и др."
+            },
+            {
+              "label": "Модель",
+              "value": "широкие разреженные таблицы: row key, column family, timestamp"
+            },
+            {
+              "label": "Резервирование",
+              "value": "GFS / Colossus"
+            },
+            {
+              "label": "Масштаб",
+              "value": "тысячи серверов"
+            },
+            {
+              "label": "Сервис",
+              "value": "Google Cloud Bigtable (2015)"
+            },
+            {
+              "label": "Влияние",
+              "value": "HBase, Cassandra и другие NoSQL-хранилища"
+            }
+          ],
+          "source": "Google Research — Bigtable: A Distributed Storage System for Structured Data — https://research.google/pubs/pub27898/; Wikipedia «Bigtable» — https://en.wikipedia.org/wiki/Bigtable",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "db-dynamo",
@@ -459,7 +749,7 @@
       ],
       "sources": [
         {
-          "text": "Amazon, статья «Dynamo» (2007)",
+          "text": "Amazon — Dynamo: Amazon's Highly Available Key-value Store (SOSP 2007)",
           "kind": "primary",
           "url": "https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf"
         },
@@ -469,7 +759,56 @@
           "url": "https://en.wikipedia.org/wiki/Dynamo_(storage_system)"
         }
       ],
-      "words": 54
+      "words": 54,
+      "type": "database",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Особенности и ограничения",
+          "content": "Dynamo выбирает доступность: система принимает запись даже при конкурирующих версиях, а конфликт разрешает клиент или приложение. Это обеспечивает отказоустойчивость и низкую задержку, но требует явной логики слияния данных."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт системы: статья, архитектура и компромиссы.",
+          "rows": [
+            {
+              "label": "Статья",
+              "value": "2007, SOSP, Amazon"
+            },
+            {
+              "label": "Модель",
+              "value": "key-value"
+            },
+            {
+              "label": "Согласованность",
+              "value": "eventual consistency"
+            },
+            {
+              "label": "Механизмы",
+              "value": "consistent hashing, векторные часы, hinted handoff"
+            },
+            {
+              "label": "Выбор",
+              "value": "AP по CAP"
+            },
+            {
+              "label": "Влияние",
+              "value": "Cassandra, Riak, DynamoDB"
+            },
+            {
+              "label": "Потребитель",
+              "value": "Amazon Web Services"
+            }
+          ],
+          "source": "Amazon — Dynamo: Amazon's Highly Available Key-value Store (SOSP 2007) — https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf; Wikipedia «Dynamo (storage system)» — https://en.wikipedia.org/wiki/Dynamo_(storage_system)",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "db-cassandra",
@@ -617,7 +956,7 @@
       ],
       "sources": [
         {
-          "text": "Google, статья «Spanner» (2012)",
+          "text": "Google Research — Spanner: Google's Globally Distributed Database",
           "kind": "primary",
           "url": "https://research.google/pubs/spanner-googles-globally-distributed-database-2/"
         },
@@ -627,7 +966,56 @@
           "url": "https://en.wikipedia.org/wiki/Spanner_(database)"
         }
       ],
-      "words": 62
+      "words": 62,
+      "type": "database",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Особенности и ограничения",
+          "content": "Spanner использует TrueTime, чтобы упорядочивать транзакции глобально: система ждёт истечения доверительного интервала и только затем фиксирует результат. Это даёт строгую согласованность, но каждая запись платит задержкой, зависящей от географии."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт системы: синхронизация времени, консенсус и гарантии.",
+          "rows": [
+            {
+              "label": "Статья",
+              "value": "2012, OSDI, Google"
+            },
+            {
+              "label": "Модель",
+              "value": "распределённая реляционная СУБД"
+            },
+            {
+              "label": "Часы",
+              "value": "TrueTime API с доверительным интервалом"
+            },
+            {
+              "label": "Консенсус",
+              "value": "Paxos на группах реплик"
+            },
+            {
+              "label": "Гарантия",
+              "value": "внешне согласованные транзакции"
+            },
+            {
+              "label": "Сервис",
+              "value": "Google Cloud Spanner (2017)"
+            },
+            {
+              "label": "Компромисс",
+              "value": "CP: согласованность за счёт задержки"
+            }
+          ],
+          "source": "Google Research — Spanner: Google's Globally Distributed Database — https://research.google/pubs/spanner-googles-globally-distributed-database-2/; Wikipedia «Spanner (database)» — https://en.wikipedia.org/wiki/Spanner_(database)",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "db-foundationdb",
@@ -935,7 +1323,7 @@
       ],
       "sources": [
         {
-          "text": "Codd, «A Relational Model of Data…» (1970)",
+          "text": "Codd, «A Relational Model of Data for Large Shared Data Banks» (1970)",
           "kind": "primary",
           "url": "https://dl.acm.org/doi/10.1145/362384.362685"
         },
@@ -945,7 +1333,52 @@
           "url": "https://amturing.acm.org/award_winners/codd_1000892.cfm"
         }
       ],
-      "words": 62
+      "words": 62,
+      "type": "model",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Особенности и ограничения",
+          "content": "Кодд предложил хранить данные в наборах отношений и не зависеть от физического порядка, заменив деревья и сети на таблицы. Декларативные запросы и нормализация упростили сопровождение, но потребовали оптимизаторов запросов."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт модели: автор, публикация и ключевые понятия.",
+          "rows": [
+            {
+              "label": "Автор",
+              "value": "Эдгар Кодд"
+            },
+            {
+              "label": "Публикация",
+              "value": "1970, Communications of the ACM"
+            },
+            {
+              "label": "Модель",
+              "value": "отношения (таблицы), кортежи, домены"
+            },
+            {
+              "label": "Математическая основа",
+              "value": "реляционная алгебра и исчисление"
+            },
+            {
+              "label": "Ключи",
+              "value": "первичные и внешние ключи"
+            },
+            {
+              "label": "Влияние",
+              "value": "System R, SQL, Oracle, PostgreSQL"
+            }
+          ],
+          "source": "Codd, «A Relational Model of Data for Large Shared Data Banks» (1970) — https://dl.acm.org/doi/10.1145/362384.362685; ACM Turing Award — Edgar F. Codd — https://amturing.acm.org/award_winners/codd_1000892.cfm",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "db-domeny-i-atributy",
@@ -2621,7 +3054,7 @@
       "what": "Стандарт языка запросов, закрепивший SQL как общий язык баз данных.",
       "who": "1992, ANSI/ISO.",
       "hook": "Стандарт закрепил поведение, но не производительность: два сервера с одинаковым запросом могут отвечать за миллисекунду и за минуту.",
-      "why": "Единый стандарт языка удешевил создание новых СУБД, но не снял вопрос выбора между согласованностью и доступностью (CAP).",
+      "why": "Единый стандарт языка удешевил создание новых СУБД и упростил перенос приложений, но производительность и поведение при сбоях всё равно остаются ответственностью конкретной реализации.",
       "links": [
         "SQL",
         "ANSI",
@@ -2629,17 +3062,62 @@
       ],
       "sources": [
         {
-          "text": "ISO/IEC 9075:1992",
+          "text": "ISO/IEC 9075:1992 — Information technology — Database languages — SQL",
           "kind": "primary",
           "url": "https://www.iso.org/standard/16659.html"
         },
         {
-          "text": "ANSI Webstore — ISO/IEC 9075:1992",
+          "text": "Wikipedia «SQL»",
           "kind": "secondary",
-          "url": "https://webstore.ansi.org/standards/iso/isoiec90751992"
+          "url": "https://en.wikipedia.org/wiki/SQL"
         }
       ],
-      "words": 47
+      "words": 53,
+      "type": "standard",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Особенности и ограничения",
+          "content": "SQL-92 закрепил общий синтаксис и семантику запросов, что позволило переносить приложения между СУБД. Стандарт не решает вопросы производительности и согласованности в распределённых системах: эти свойства зависят от реализации."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт стандарта: номер, даты и эволюция.",
+          "rows": [
+            {
+              "label": "Стандарт",
+              "value": "ANSI X3.135-1992 / ISO/IEC 9075:1992"
+            },
+            {
+              "label": "Год",
+              "value": "1992"
+            },
+            {
+              "label": "Ключевые новшества",
+              "value": "целостность, представления, транзакции, JOIN-ы"
+            },
+            {
+              "label": "Следующие редакции",
+              "value": "SQL:1999, SQL:2003, SQL:2011, SQL:2016, SQL:2023"
+            },
+            {
+              "label": "Диалекты",
+              "value": "PostgreSQL, Oracle, SQL Server, MySQL"
+            },
+            {
+              "label": "Переносимость",
+              "value": "высокая на уровне SQL-92, ниже дляvendor-расширений"
+            }
+          ],
+          "source": "ISO/IEC 9075:1992 — Information technology — Database languages — SQL — https://www.iso.org/standard/16659.html; Wikipedia «SQL» — https://en.wikipedia.org/wiki/SQL",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "db-sql-1999",

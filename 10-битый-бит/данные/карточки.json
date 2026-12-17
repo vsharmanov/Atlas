@@ -14,7 +14,7 @@
       "status": "verified",
       "what": "Картонный носитель с пробитыми отверстиями, первый массовый способ хранить данные.",
       "who": "1890 (табулятор Холлерита), массово в вычислительной технике — с 1950-х.",
-      "hook": "Карта — это одна запись фиксированной длины: чтобы вставить строку в середину, приходилось физически пересортировывать весь колоды.",
+      "hook": "Карта — это одна запись фиксированной длины: чтобы вставить строку в середину, приходилось физически пересортировывать всю колоду.",
       "why": "Первый массовый носитель: последовательный, хрупкий, но понятный по устройству.",
       "links": [
         "табулятор",
@@ -33,7 +33,52 @@
           "url": "https://www.computerhistory.org/collections/catalog/?q=punch+card"
         }
       ],
-      "words": 46
+      "words": 46,
+      "type": "media",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Особенности и ограничения",
+          "content": "Перфокарта хранит одну фиксированную запись, поэтому вставка строки в середину требовала физической пересортировки колоды. Носитель был хрупким и громоздким, но именно он впервые сделал обработку данных массовой."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт носителя: стандарт, ёмкость и применение.",
+          "rows": [
+            {
+              "label": "Год",
+              "value": "1890, табулятор Холлерита; US Census"
+            },
+            {
+              "label": "Стандарт IBM",
+              "value": "80 колонок, 12 строк (1928)"
+            },
+            {
+              "label": "Ёмкость",
+              "value": "80 символов на карту"
+            },
+            {
+              "label": "Размер",
+              "value": "187×83 мм (формат IBM)"
+            },
+            {
+              "label": "Ввод",
+              "value": "перфоратор и карточный считыватель"
+            },
+            {
+              "label": "Применение",
+              "value": "перепись, бухгалтерия, программирование 1950–1970-х"
+            }
+          ],
+          "source": "IBM History — перфокарты — https://www.ibm.com/history/punched-card; Computer History Museum, каталог — https://www.computerhistory.org/collections/catalog/?q=punch+card",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "stor-perfolenta",
@@ -51,7 +96,7 @@
       "priority": "P0",
       "status": "verified",
       "what": "Долговременный последовательный носитель на катушке.",
-      "who": "1952 (IBM 726), позже LTO-стандарт.",
+      "who": "1952, IBM 726 (с IBM 701); 7-дорожечный формат на 1/2-дюймовой ленте.",
       "hook": "Лента жива до сих пор: современные картриджи LTO хранят десятки терабайт и служат десятилетия — потому что последовательный доступ оказался экономичнее случайного.",
       "why": "Первый «архивный» носитель: дёшево, ёмко, но чтобы найти файл, нужно промотать всю ленту.",
       "links": [
@@ -61,17 +106,66 @@
       ],
       "sources": [
         {
-          "text": "IBM History — магнитная лента",
+          "text": "IBM — история магнитной ленты",
           "kind": "primary",
           "url": "https://www.ibm.com/history/magnetic-tape"
         },
         {
-          "text": "Wikipedia «Linear Tape-Open»",
+          "text": "Wikipedia «Magnetic tape data storage»",
           "kind": "secondary",
-          "url": "https://en.wikipedia.org/wiki/Linear_Tape-Open"
+          "url": "https://en.wikipedia.org/wiki/Magnetic_tape_data_storage"
         }
       ],
-      "words": 45
+      "words": 51,
+      "type": "media",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Особенности и ограничения",
+          "content": "Лента давала дешёвое и ёмкое архивное хранение, но последовательный доступ требовал перемотки. Семь дорожек стали первым массовым форматом магнитной ленты для IBM 701, а позже его сменили 9-дорожечные ленты и современные LTO-картриджи."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт носителя: формат, плотность и применение.",
+          "rows": [
+            {
+              "label": "Год",
+              "value": "1952, IBM 726"
+            },
+            {
+              "label": "Формат",
+              "value": "1/2 дюйма, 7 дорожек (6 данных + 1 контрольная)"
+            },
+            {
+              "label": "Плотность",
+              "value": "100 символов на дюйм (первые модели)"
+            },
+            {
+              "label": "Скорость",
+              "value": "75 дюймов/с, около 7 500 символов/с"
+            },
+            {
+              "label": "Ёмкость катушки",
+              "value": "около 2,3 млн символов (2400 футов)"
+            },
+            {
+              "label": "Доступ",
+              "value": "последовательный"
+            },
+            {
+              "label": "Наследие",
+              "value": "9-дорожечные ленты и LTO"
+            }
+          ],
+          "source": "IBM — история магнитной ленты — https://www.ibm.com/history/magnetic-tape; Wikipedia «Magnetic tape data storage» — https://en.wikipedia.org/wiki/Magnetic_tape_data_storage",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "stor-lenta-9-dorozhechnaya",
@@ -97,8 +191,8 @@
       "priority": "P0",
       "status": "verified",
       "what": "Стандарт ленточных картриджей для архивов.",
-      "who": "2000, консорциум LTO; поколения до LTO-9.",
-      "hook": "Лента остаётся самым дешёвым способом хранить петабайты: у неё низкая цена за терабайт и десятилетия службы, но доступ к одному файлу занимает минуты.",
+      "who": "2000, консорциум LTO Program; LTO-9 — 2021; LTO-10 — спецификация 2025 года (30 ТБ native, анонс 40 ТБ в 2026 году).",
+      "hook": "Лента остаётся самым дешёвым способом хранить петабайты: LTO-9 даёт 18 ТБ native, а LTO-10 в 2025–2026 годах — 30–40 ТБ native на картридж, но доступ к одному файлу занимает минуты.",
       "why": "Холодный архив: максимум долговечности за минимум удобства.",
       "links": [
         "LTFS",
@@ -107,17 +201,66 @@
       ],
       "sources": [
         {
-          "text": "Wikipedia «Linear Tape-Open»",
+          "text": "StorageReview — LTO Program Unveils LTO-10 40TB Ultrium Cartridge",
           "kind": "primary",
-          "url": "https://en.wikipedia.org/wiki/Linear_Tape-Open"
+          "url": "https://www.storagereview.com/news/lto-program-unveils-lto-10-40tb-ultrium-cartridge-updates-roadmap-toward-913tb-archival-tape"
         },
         {
-          "text": "SNIA — материалы",
+          "text": "Wikipedia «Linear Tape-Open»",
           "kind": "secondary",
-          "url": "https://www.snia.org/"
+          "url": "https://en.wikipedia.org/wiki/Linear_Tape-Open"
         }
       ],
-      "words": 41
+      "words": 63,
+      "type": "media",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Особенности и ограничения",
+          "content": "Лента остаётся самым дешёвым способом хранить петабайты: низкая цена за терабайт, десятилетия хранения и энергонезависимость в библиотеке. Плата — последовательный доступ: найти один файл можно за минуты, а приводы и картриджи требуют совместимости поколений."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт стандарта: поколения, ёмкость и текущий статус.",
+          "rows": [
+            {
+              "label": "Организация",
+              "value": "LTO Program: HPE, IBM, Quantum"
+            },
+            {
+              "label": "Стандарт",
+              "value": "LTO Ultrium, с 2000 года"
+            },
+            {
+              "label": "LTO-9",
+              "value": "2021: 18 ТБ native / 45 ТБ со сжатием 2,5:1"
+            },
+            {
+              "label": "Скорость LTO-9",
+              "value": "до 400 МБ/с native"
+            },
+            {
+              "label": "LTO-10",
+              "value": "спецификация август 2025: 30 ТБ native / 75 ТБ compressed"
+            },
+            {
+              "label": "LTO-10 40 ТБ",
+              "value": "анонс 2026 года: 40 ТБ native / 100 ТБ compressed"
+            },
+            {
+              "label": "Файловая система",
+              "value": "LTFS"
+            }
+          ],
+          "source": "StorageReview — LTO Program Unveils LTO-10 40TB Ultrium Cartridge — https://www.storagereview.com/news/lto-program-unveils-lto-10-40tb-ultrium-cartridge-updates-roadmap-toward-913tb-archival-tape; Wikipedia «Linear Tape-Open» — https://en.wikipedia.org/wiki/Linear_Tape-Open",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "stor-dectape",
@@ -142,28 +285,81 @@
       "group": null,
       "priority": "P0",
       "status": "verified",
-      "what": "Накопитель на магнитных пластинах с произвольным доступом.",
-      "who": "1956, IBM RAMAC 305 — 5 МБ на 50 пластинах.",
-      "hook": "Первый диск весил около тонны и хранил столько, сколько сейчас занимает одна фотография.",
-      "why": "Первый быстрый носитель: скорость есть, но движущиеся части изнашиваются, и каждый сбой — потеря.",
+      "what": "Первый жёсткий диск форм-фактора 5,25 дюйма — накопитель Seagate ST-506 ёмкостью 5 МБ.",
+      "who": "1980, Seagate Technology; ёмкость 5 МБ после форматирования, интерфейс ST-506.",
+      "hook": "ST-506 был первым 5,25-дюймовым жёстким диском: он занял место дисковода гибких дисков и стоил около $1500, а его интерфейс дал имя целому поколению контроллеров.",
+      "why": "Накопитель сделал жёсткий диск доступным для персональных компьютеров: ёмкость в 5 МБ и произвольный доступ ускорили появление массовых ПК с винчестерами, хотя движущиеся части оставались источником отказов.",
       "links": [
-        "RAID",
-        "SMART",
-        "bad blocks."
+        "интерфейс ST-506",
+        "Seagate ST-412",
+        "MFM-кодирование"
       ],
       "sources": [
         {
-          "text": "IBM History — RAMAC",
+          "text": "Wikipedia «ST-506»",
           "kind": "primary",
-          "url": "https://www.ibm.com/history/ramac"
+          "url": "https://en.wikipedia.org/wiki/ST-506"
         },
         {
-          "text": "Computer History Museum, каталог",
+          "text": "Seagate ST-506 — описание",
           "kind": "secondary",
-          "url": "https://www.computerhistory.org/collections/catalog/?q=RAMAC"
+          "url": "https://www.lo-tech.co.uk/downloads/Other/DS_Seagate%20ST-506.pdf"
         }
       ],
-      "words": 44
+      "words": 74,
+      "type": "media",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Особенности и ограничения",
+          "content": "ST-506 стал первым 5,25-дюймовым жёстким диском: он помещался в корпус дисковода гибких дисков и позволил персональным компьютерам получить винчестер. Интерфейс ST-506 надолго стал отраслевым стандартом подключения накопителей."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт накопителя: ёмкость, механика и интерфейс.",
+          "rows": [
+            {
+              "label": "Модель",
+              "value": "Seagate ST-506"
+            },
+            {
+              "label": "Год",
+              "value": "1980"
+            },
+            {
+              "label": "Форм-фактор",
+              "value": "5,25″, full-height"
+            },
+            {
+              "label": "Ёмкость",
+              "value": "5 МБ после форматирования (6 МБ без форматирования)"
+            },
+            {
+              "label": "Механика",
+              "value": "4 головки, 306 цилиндров, 3600 об/мин"
+            },
+            {
+              "label": "Кодирование",
+              "value": "MFM"
+            },
+            {
+              "label": "Интерфейс",
+              "value": "ST-506 (позже стандарт ST-506/ST-412)"
+            },
+            {
+              "label": "Цена на старте",
+              "value": "около $1500"
+            }
+          ],
+          "source": "Wikipedia «ST-506» — https://en.wikipedia.org/wiki/ST-506; Seagate ST-506 — описание — https://www.lo-tech.co.uk/downloads/Other/DS_Seagate%20ST-506.pdf",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "stor-hdd-20-mb",
@@ -285,7 +481,7 @@
       "priority": "P0",
       "status": "verified",
       "what": "Гибкий магнитный диск в жёстком корпусе.",
-      "who": "1982 (Sony), стандарт до 2000-х.",
+      "who": "1981, Sony; формат 90 мм; ёмкость 1,44 МБ (HD) получила массовое распространение в 1980–1990-е годы.",
       "hook": "Её ёмкость почти не росла: 1,44 МБ оставались пределом двадцать лет, потому что важна была совместимость, а не объём.",
       "why": "Массовый носитель: дешёвый и удобный, но с катастрофически малой ёмкостью.",
       "links": [
@@ -305,7 +501,52 @@
           "url": "https://ecma-international.org/publications-and-standards/standards/ecma-147/"
         }
       ],
-      "words": 40
+      "words": 50,
+      "type": "media",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Особенности и ограничения",
+          "content": "3,5-дюймовая дискета была компактнее, прочнее и удобнее 5,25-дюймовой, а жёсткий корпус и шторка защищали поверхность. Ёмкость 1,44 МБ считалась достаточной для программ и драйверов, но к концу 1990-х стала ограничением, которое сменили CD-R и флеш-память."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт носителя: формат, ёмкость и эволюция.",
+          "rows": [
+            {
+              "label": "Разработчик",
+              "value": "Sony"
+            },
+            {
+              "label": "Появление",
+              "value": "1981 (первые диски), массово — 1980-е"
+            },
+            {
+              "label": "Формат",
+              "value": "90 мм, жёсткий корпус, металлическая шторка"
+            },
+            {
+              "label": "Ёмкость HD",
+              "value": "1,44 МБ (2 стороны, 80 дорожек, 18 секторов)"
+            },
+            {
+              "label": "Стандарт",
+              "value": "ECMA-147"
+            },
+            {
+              "label": "Бытовой предел",
+              "value": "1,44 МБ оставался стандартом в 1990-е"
+            }
+          ],
+          "source": "Sony — корпоративная история — https://www.sony.com/en/SonyInfo/CorporateInfo/History/; ECMA-147 — https://ecma-international.org/publications-and-standards/standards/ecma-147/",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "stor-3",
@@ -387,7 +628,7 @@
       "priority": "P0",
       "status": "estimate",
       "what": "Оптический диск с однократной записью.",
-      "who": "1988 (стандарт Orange Book), массово — с середины 1990-х.",
+      "who": "начало 1990-х, Philips и Sony; стандарт Orange Book Part II (CD-R).",
       "hook": "Заявленный срок жизни «до 100 лет» относился к идеальным условиям, а реальные диски часто деградировали за 10–15 лет из-за качества красителя и клея.",
       "why": "Первый «свой» архив: записал один раз — и надеешься, что доживёт.",
       "links": [
@@ -407,7 +648,56 @@
           "url": "https://www.loc.gov/preservation/scientists/projects/cd-r_dvd-r_rw_longevity.html"
         }
       ],
-      "words": 48
+      "words": 50,
+      "type": "media",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Особенности и ограничения",
+          "content": "CD-R записывается один раз: лазер меняет состояние органического красителя, а прочитать диск можно в обычном CD-приводе. Заявленные «до 100 лет» относятся к идеальным условиям; реальные диски деградируют быстрее из-за качества красителя, клея и хранения."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт носителя: стандарт, ёмкость и долговечность.",
+          "rows": [
+            {
+              "label": "Разработчики",
+              "value": "Philips и Sony"
+            },
+            {
+              "label": "Стандарт",
+              "value": "Orange Book Part II (CD-R), начало 1990-х"
+            },
+            {
+              "label": "Ёмкость",
+              "value": "650–700 МБ (74–80 минут аудио)"
+            },
+            {
+              "label": "Запись",
+              "value": "однократная, лазерная"
+            },
+            {
+              "label": "Формат данных",
+              "value": "ISO 9660"
+            },
+            {
+              "label": "Срок службы",
+              "value": "зависит от красителя и условий; оценки от 5–10 до 100+ лет"
+            },
+            {
+              "label": "Современный статус",
+              "value": "нишевый архивный и аудионоситель"
+            }
+          ],
+          "source": "Philips — официальный сайт — https://www.philips.com/; Library of Congress, долговечность CD-R — https://www.loc.gov/preservation/scientists/projects/cd-r_dvd-r_rw_longevity.html",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "stor-cd-rw",
@@ -632,12 +922,57 @@
           "url": "https://toshiba.semicon-storage.com/ap-en/storage/about-our-storage-products/milestones.html"
         },
         {
-          "text": "JEDEC — стандарты",
+          "text": "Wikipedia «Flash memory»",
           "kind": "secondary",
-          "url": "https://www.jedec.org/standards-documents"
+          "url": "https://en.wikipedia.org/wiki/Flash_memory"
         }
       ],
-      "words": 48
+      "words": 48,
+      "type": "media",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Особенности и ограничения",
+          "content": "Флеш-память хранит заряд в изолированной ячейке и не имеет движущихся частей, поэтому устойчива к ударам и быстро читает данные. Ресурс ограничен числом циклов стирания; wear leveling и TRIM продлевают жизнь SSD, но со временем ячейки всё равно изнашиваются."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт технологии: автор, типы памяти и ресурс.",
+          "rows": [
+            {
+              "label": "Основы",
+              "value": "1984, Фудзио Масуока, Toshiba"
+            },
+            {
+              "label": "Типы",
+              "value": "NOR (1984), NAND (1987)"
+            },
+            {
+              "label": "Ячейка",
+              "value": "плавающий затвор / charge trap"
+            },
+            {
+              "label": "Масштабирование",
+              "value": "3D NAND, TLC/QLC"
+            },
+            {
+              "label": "Ресурс",
+              "value": "от 1 тыс. до 100 тыс. циклов перезаписи в зависимости от типа"
+            },
+            {
+              "label": "Современное применение",
+              "value": "SSD, карты памяти, USB-накопители"
+            }
+          ],
+          "source": "Toshiba — история продуктов хранения — https://toshiba.semicon-storage.com/ap-en/storage/about-our-storage-products/milestones.html; Wikipedia «Flash memory» — https://en.wikipedia.org/wiki/Flash_memory",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "stor-ssd-sata",
@@ -766,10 +1101,10 @@
       "group": null,
       "priority": "P0",
       "status": "estimate",
-      "what": "Оптический диск с неорганическим слоем записи, рассчитанный на столетия.",
-      "who": "2009, Millenniata.",
-      "hook": "Идея проста: обычный краситель разлагается, а неорганический слой — нет; но прочитать такой диск через сто лет можно только если сохранится привод.",
-      "why": "Предельный случай архива: носитель рассчитан на столетия и переживёт формат диска, что превращает долговечность в новую проблему хранения.",
+      "what": "Оптический диск с неорганическим слоем записи, рассчитанный на архивное хранение; выпускается в форматах DVD и Blu-ray.",
+      "who": "2009, компания Millenniata; в 2016 году Millenniata прекратила деятельность, а в 2020-х диски выпускают лицензиаты Verbatim и Ritek / RiDATA.",
+      "hook": "Заявленный срок хранения — до 1000 лет, но независимых испытаний такой длительности нет: технология оценивается ускоренным старением, а прочитать диск через столетия можно только при сохранении совместимого привода.",
+      "why": "Предельный случай архива: носитель рассчитан пережить формат диска, но долговечность зависит от условий хранения и доступности приводов, поэтому M-DISC всё равно требует миграции данных.",
       "links": [
         "DVD-R",
         "архив",
@@ -777,17 +1112,71 @@
       ],
       "sources": [
         {
-          "text": "M-DISC — официальный сайт",
+          "text": "M-DISC — Technology",
           "kind": "primary",
-          "url": "https://www.mdisc.com/"
+          "url": "https://www.mdisc.com/technology.html"
         },
         {
-          "text": "ISO/IEC 10995",
+          "text": "Big Iron — M-DISC Archival Claims vs Reality: The 2026 Verdict",
           "kind": "secondary",
-          "url": "https://www.iso.org/standard/46182.html"
+          "url": "https://www.bigiron.cc/guides/m-disc-archival-claims-vs-reality-the-2026-verdict"
+        },
+        {
+          "text": "Wikipedia «M-DISC»",
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/M-DISC"
         }
       ],
-      "words": 51
+      "words": 88,
+      "type": "media",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Особенности и ограничения",
+          "content": "M-DISC заменяет органический краситель неорганическим слоем, который производитель называет устойчивым к свету, температуре и влажности. Независимых столетних наблюдений нет: срок оценивают ускоренным старением, а после банкротства Millenniata производство поддерживается лицензиатами."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт носителя: технология, формат и текущий статус.",
+          "rows": [
+            {
+              "label": "Год",
+              "value": "2009, Millenniata"
+            },
+            {
+              "label": "Форматы",
+              "value": "DVD-R 4,7 ГБ; Blu-ray 25/50/100 ГБ"
+            },
+            {
+              "label": "Слой записи",
+              "value": "неорганический, «каменный»"
+            },
+            {
+              "label": "Заявленный срок",
+              "value": "до 1000 лет по данным производителя"
+            },
+            {
+              "label": "Судьба Millenniata",
+              "value": "банкротство в 2016 году; права и производство перешли к лицензиатам"
+            },
+            {
+              "label": "Производство в 2020-х",
+              "value": "Verbatim, Ritek / RiDATA"
+            },
+            {
+              "label": "Ограничение",
+              "value": "нужен совместимый привод и сохранение формата"
+            }
+          ],
+          "source": "M-DISC — Technology — https://www.mdisc.com/technology.html; Big Iron — M-DISC Archival Claims vs Reality: The 2026 Verdict — https://www.bigiron.cc/guides/m-disc-archival-claims-vs-reality-the-2026-verdict; Wikipedia «M-DISC» — https://en.wikipedia.org/wiki/M-DISC",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "stor-kvarcevoe-steklo",
@@ -1005,7 +1394,7 @@
       "priority": "P0",
       "status": "verified",
       "what": "Механизм, при котором каждая запись проверяется по хешу, а не только читается.",
-      "who": "2005, Sun Microsystems, проект ZFS.",
+      "who": "2004–2005, Sun Microsystems; с 2013 года развивается как OpenZFS (актуальная версия 2.4.5, декабрь 2026 года).",
       "hook": "Система может обнаружить «тихую порчу» данных, о которой диск сообщает, что всё в порядке, — и восстановить блок из реплики.",
       "why": "Вводит самовосстановление данных: ошибка обнаруживается и исправляется при наличии избыточности.",
       "links": [
@@ -1015,17 +1404,66 @@
       ],
       "sources": [
         {
-          "text": "Oracle Solaris ZFS Administration Guide",
+          "text": "OpenZFS — документация",
           "kind": "primary",
-          "url": "https://docs.oracle.com/cd/E19253-01/819-5461/index.html"
+          "url": "https://openzfs.github.io/openzfs-docs/"
         },
         {
-          "text": "OpenZFS — документация",
+          "text": "OpenZFS — релизы на GitHub",
           "kind": "secondary",
-          "url": "https://openzfs.github.io/openzfs-docs/"
+          "url": "https://github.com/openzfs/zfs/releases"
         }
       ],
-      "words": 47
+      "words": 57,
+      "type": "format",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Особенности и ограничения",
+          "content": "ZFS объединяет файловую систему и менеджер томов, записывает новые блоки copy-on-write и хранит контрольные суммы на каждом уровне дерева. При обнаружении порчи данных система может восстановить блок из реплики; цена — требовательность к памяти и сложность администрирования."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт файловой системы: происхождение, функции и версия.",
+          "rows": [
+            {
+              "label": "Разработка",
+              "value": "Sun Microsystems, 2004–2005"
+            },
+            {
+              "label": "Открытый код",
+              "value": "2005, OpenSolaris; с 2013 — OpenZFS"
+            },
+            {
+              "label": "Тип",
+              "value": "файловая система и менеджер томов"
+            },
+            {
+              "label": "Контроль целостности",
+              "value": "checksums для данных и метаданных"
+            },
+            {
+              "label": "Снапшоты",
+              "value": "copy-on-write, потоковая репликация"
+            },
+            {
+              "label": "RAID-Z",
+              "value": "избыточность с проверкой контрольных сумм"
+            },
+            {
+              "label": "Актуальная версия OpenZFS",
+              "value": "2.4.5 (3 декабря 2026)"
+            }
+          ],
+          "source": "OpenZFS — документация — https://openzfs.github.io/openzfs-docs/; OpenZFS — релизы на GitHub — https://github.com/openzfs/zfs/releases",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "stor-btrfs",
@@ -1482,28 +1920,77 @@
       "group": null,
       "priority": "P0",
       "status": "verified",
-      "what": "Массив дисков с избыточностью.",
-      "who": "1988, статья «A Case for Redundant Arrays of Inexpensive Disks» (Паттерсон, Гибсон, Кац).",
-      "hook": "Аббревиатура расшифровывалась как « inexpensive» — дешёвые диски вместо одного дорогого; позже её переименовали в «independent», потому что слово плохо продавалось.",
-      "why": "Первая настоящая страховка: выживание при отказе ценой ёмкости.",
+      "what": "Режим RAID без избыточности: данные разбиваются на блоки и распределяются между дисками для повышения скорости и суммарной ёмкости.",
+      "who": "Термин RAID 0 закрепился за нерезервированным страйпингом; статья Паттерсона, Гибсона и Каца «A Case for Redundant Arrays of Inexpensive Disks» (1988) описала избыточные уровни RAID 1–5.",
+      "hook": "В RAID 0 нет чётности и зеркалирования: отказ любого диска уничтожает весь массив, а не только его часть.",
+      "why": "RAID 0 даёт скорость и суммарную ёмкость ценой полной потери данных при отказе одного диска; поэтому он подходит для временных данных, но не для резервного копирования.",
       "links": [
+        "RAID 1",
         "RAID 5",
-        "RAID-Z",
-        "«RAID — не бэкап»."
+        "RAID-Z"
       ],
       "sources": [
         {
-          "text": "Patterson, Gibson, Katz (1988)",
+          "text": "Patterson, Gibson, Katz, «A Case for Redundant Arrays of Inexpensive Disks» (1988)",
           "kind": "primary",
           "url": "https://dl.acm.org/doi/10.1145/50202.50214"
         },
         {
-          "text": "SNIA — материалы",
+          "text": "Wikipedia «RAID»",
           "kind": "secondary",
-          "url": "https://www.snia.org/"
+          "url": "https://en.wikipedia.org/wiki/RAID"
         }
       ],
-      "words": 46
+      "words": 88,
+      "type": "mechanism",
+      "blocks": [
+        {
+          "id": "profile",
+          "title": "Особенности и ограничения",
+          "content": "RAID 0 распределяет блоки между дисками, увеличивая скорость и суммарную ёмкость, но не хранит резервных копий. Отказ любого диска разрушает весь массив, поэтому RAID 0 не является средством резервирования и не заменяет бэкап."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт механизма: страйпинг, ёмкость и риски.",
+          "rows": [
+            {
+              "label": "Тип",
+              "value": "RAID 0, страйпинг без чётности и зеркалирования"
+            },
+            {
+              "label": "Ёмкость",
+              "value": "сумма ёмкостей дисков"
+            },
+            {
+              "label": "Производительность",
+              "value": "растёт за счёт параллельного чтения и записи"
+            },
+            {
+              "label": "Избыточность",
+              "value": "отсутствует"
+            },
+            {
+              "label": "Отказ диска",
+              "value": "потеря данных всего массива"
+            },
+            {
+              "label": "Применение",
+              "value": "временные данные и кэш, где допустима потеря"
+            },
+            {
+              "label": "Связь со статьёй 1988 года",
+              "value": "исходная работа Паттерсона, Гибсона и Каца описывала избыточные уровни RAID 1–5"
+            }
+          ],
+          "source": "Patterson, Gibson, Katz, «A Case for Redundant Arrays of Inexpensive Disks» (1988) — https://dl.acm.org/doi/10.1145/50202.50214; Wikipedia «RAID» — https://en.wikipedia.org/wiki/RAID",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-17",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "stor-raid-1",
