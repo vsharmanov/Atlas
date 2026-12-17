@@ -10,7 +10,7 @@
       "title": "IMS",
       "category": "СУБД",
       "group": "Иерархические и сетевые",
-      "priority": "P2",
+      "priority": "P1",
       "status": "verified",
       "what": "Иерархическая СУБД IBM, созданная для программы Apollo.",
       "who": "1966–1968, IBM, при участии сотрудников North American Aviation.",
@@ -40,7 +40,7 @@
       "title": "IDS",
       "category": "СУБД",
       "group": "Иерархические и сетевые",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -48,7 +48,7 @@
       "title": "IDMS",
       "category": "СУБД",
       "group": "Иерархические и сетевые",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -56,7 +56,7 @@
       "title": "TOTAL",
       "category": "СУБД",
       "group": "Иерархические и сетевые",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -64,7 +64,7 @@
       "title": "CODASYL DBMS",
       "category": "СУБД",
       "group": "Иерархические и сетевые",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -72,7 +72,7 @@
       "title": "ADABAS",
       "category": "СУБД",
       "group": "Иерархические и сетевые",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -88,7 +88,7 @@
       "title": "RDM",
       "category": "СУБД",
       "group": "Иерархические и сетевые",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -104,7 +104,7 @@
       "title": "Datacom/DB",
       "category": "СУБД",
       "group": "Иерархические и сетевые",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -112,7 +112,7 @@
       "title": "SUPRA",
       "category": "СУБД",
       "group": "Иерархические и сетевые",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -120,7 +120,7 @@
       "title": "MDBS",
       "category": "СУБД",
       "group": "Иерархические и сетевые",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -128,7 +128,7 @@
       "title": "System R",
       "category": "СУБД",
       "group": "Реляционные",
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Исследовательский прототип реляционной СУБД, где появился SQL.",
       "who": "1974–1979, IBM San Jose; SQL предложили Дон Чемберлин и Рэй Бойс.",
@@ -158,7 +158,7 @@
       "title": "Ingres",
       "category": "СУБД",
       "group": "Реляционные",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -166,7 +166,7 @@
       "title": "Oracle v2",
       "category": "СУБД",
       "group": "Реляционные",
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Первая коммерчески успешная реляционная СУБД.",
       "who": "1979, Relational Software (позже Oracle), Ларри Эллисон.",
@@ -196,7 +196,7 @@
       "title": "Oracle 7",
       "category": "СУБД",
       "group": "Реляционные",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -204,7 +204,7 @@
       "title": "DB2",
       "category": "СУБД",
       "group": "Реляционные",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -212,7 +212,7 @@
       "title": "SQL/DS",
       "category": "СУБД",
       "group": "Реляционные",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -228,7 +228,7 @@
       "title": "Sybase ASE",
       "category": "СУБД",
       "group": "Реляционные",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -236,7 +236,7 @@
       "title": "Microsoft SQL Server",
       "category": "СУБД",
       "group": "Реляционные",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -244,7 +244,7 @@
       "title": "PostgreSQL",
       "category": "СУБД",
       "group": "Реляционные",
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Объектно-реляционная СУБД с открытым кодом.",
       "who": "1996 (как Postgres95), проект восходит к Berkeley POSTGRES 1986 года.",
@@ -274,7 +274,7 @@
       "title": "MySQL",
       "category": "СУБД",
       "group": "Реляционные",
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Массовая реляционная СУБД для веба.",
       "who": "1995, MySQL AB, Михаэль Видениус и Дэвид Аксмарк.",
@@ -304,7 +304,7 @@
       "title": "MariaDB",
       "category": "СУБД",
       "group": "Реляционные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -312,7 +312,7 @@
       "title": "Firebird",
       "category": "СУБД",
       "group": "Реляционные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -320,7 +320,7 @@
       "title": "InterBase",
       "category": "СУБД",
       "group": "Реляционные",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -328,7 +328,7 @@
       "title": "SQLite",
       "category": "СУБД",
       "group": "Реляционные",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -336,7 +336,7 @@
       "title": "H2",
       "category": "СУБД",
       "group": "Реляционные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -344,7 +344,7 @@
       "title": "HSQLDB",
       "category": "СУБД",
       "group": "Реляционные",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -352,7 +352,7 @@
       "title": "Derby",
       "category": "СУБД",
       "group": "Реляционные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -360,7 +360,7 @@
       "title": "Teradata",
       "category": "СУБД",
       "group": "Реляционные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -368,7 +368,7 @@
       "title": "Netezza",
       "category": "СУБД",
       "group": "Реляционные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -376,7 +376,7 @@
       "title": "Greenplum",
       "category": "СУБД",
       "group": "Реляционные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -384,7 +384,7 @@
       "title": "Vertica",
       "category": "СУБД",
       "group": "Реляционные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -392,7 +392,7 @@
       "title": "Redshift",
       "category": "СУБД",
       "group": "Реляционные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -400,7 +400,7 @@
       "title": "Snowflake",
       "category": "СУБД",
       "group": "Реляционные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -408,7 +408,7 @@
       "title": "BigQuery",
       "category": "СУБД",
       "group": "Реляционные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -416,7 +416,7 @@
       "title": "BigTable",
       "category": "СУБД",
       "group": "NoSQL и распределённые",
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Распределённое хранилище Google для очень больших таблиц.",
       "who": "2006 (статья), Google.",
@@ -446,7 +446,7 @@
       "title": "Dynamo",
       "category": "СУБД",
       "group": "NoSQL и распределённые",
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Распределённое key-value хранилище Amazon, выбравшее доступность вместо согласованности.",
       "who": "2007, Amazon; статья — 2007.",
@@ -476,7 +476,7 @@
       "title": "Cassandra",
       "category": "СУБД",
       "group": "NoSQL и распределённые",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -484,7 +484,7 @@
       "title": "HBase",
       "category": "СУБД",
       "group": "NoSQL и распределённые",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -492,7 +492,7 @@
       "title": "MongoDB",
       "category": "СУБД",
       "group": "NoSQL и распределённые",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -500,7 +500,7 @@
       "title": "CouchDB",
       "category": "СУБД",
       "group": "NoSQL и распределённые",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -508,7 +508,7 @@
       "title": "Couchbase",
       "category": "СУБД",
       "group": "NoSQL и распределённые",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -516,7 +516,7 @@
       "title": "Riak",
       "category": "СУБД",
       "group": "NoSQL и распределённые",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -524,7 +524,7 @@
       "title": "Redis",
       "category": "СУБД",
       "group": "NoSQL и распределённые",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -532,7 +532,7 @@
       "title": "Memcached",
       "category": "СУБД",
       "group": "NoSQL и распределённые",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -540,7 +540,7 @@
       "title": "Neo4j",
       "category": "СУБД",
       "group": "NoSQL и распределённые",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -548,7 +548,7 @@
       "title": "OrientDB",
       "category": "СУБД",
       "group": "NoSQL и распределённые",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -556,7 +556,7 @@
       "title": "ArangoDB",
       "category": "СУБД",
       "group": "NoSQL и распределённые",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -564,7 +564,7 @@
       "title": "Redis Cluster",
       "category": "СУБД",
       "group": "NoSQL и распределённые",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -572,7 +572,7 @@
       "title": "FaunaDB",
       "category": "СУБД",
       "group": "NoSQL и распределённые",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -580,7 +580,7 @@
       "title": "CockroachDB",
       "category": "СУБД",
       "group": "NoSQL и распределённые",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -588,7 +588,7 @@
       "title": "TiDB",
       "category": "СУБД",
       "group": "NoSQL и распределённые",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -596,7 +596,7 @@
       "title": "YugabyteDB",
       "category": "СУБД",
       "group": "NoSQL и распределённые",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -604,7 +604,7 @@
       "title": "Spanner",
       "category": "СУБД",
       "group": "NoSQL и распределённые",
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Глобально распределённая база Google с внешне согласованными транзакциями.",
       "who": "2012 (статья), Google.",
@@ -634,7 +634,7 @@
       "title": "FoundationDB",
       "category": "СУБД",
       "group": "NoSQL и распределённые",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -642,7 +642,7 @@
       "title": "ClickHouse",
       "category": "СУБД",
       "group": "Аналитические",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -650,7 +650,7 @@
       "title": "Druid",
       "category": "СУБД",
       "group": "Аналитические",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -658,7 +658,7 @@
       "title": "Pinot",
       "category": "СУБД",
       "group": "Аналитические",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -666,7 +666,7 @@
       "title": "DuckDB",
       "category": "СУБД",
       "group": "Аналитические",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -674,7 +674,7 @@
       "title": "MonetDB",
       "category": "СУБД",
       "group": "Аналитические",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -682,7 +682,7 @@
       "title": "SAP HANA",
       "category": "СУБД",
       "group": "Аналитические",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -690,7 +690,7 @@
       "title": "Exasol",
       "category": "СУБД",
       "group": "Аналитические",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -698,7 +698,7 @@
       "title": "Kylin",
       "category": "СУБД",
       "group": "Аналитические",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -706,7 +706,7 @@
       "title": "Presto",
       "category": "СУБД",
       "group": "Аналитические",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -714,7 +714,7 @@
       "title": "Trino",
       "category": "СУБД",
       "group": "Аналитические",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -722,7 +722,7 @@
       "title": "Impala",
       "category": "СУБД",
       "group": "Аналитические",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -730,7 +730,7 @@
       "title": "Spark SQL",
       "category": "СУБД",
       "group": "Аналитические",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -738,7 +738,7 @@
       "title": "Databricks",
       "category": "СУБД",
       "group": "Аналитические",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -746,7 +746,7 @@
       "title": "Amazon Athena",
       "category": "СУБД",
       "group": "Аналитические",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -754,7 +754,7 @@
       "title": "Elasticsearch (как поиск)",
       "category": "СУБД",
       "group": "Аналитические",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -762,7 +762,7 @@
       "title": "Pinecone",
       "category": "СУБД",
       "group": "Векторные и специализированные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -770,7 +770,7 @@
       "title": "Milvus",
       "category": "СУБД",
       "group": "Векторные и специализированные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -778,7 +778,7 @@
       "title": "Weaviate",
       "category": "СУБД",
       "group": "Векторные и специализированные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -786,7 +786,7 @@
       "title": "Qdrant",
       "category": "СУБД",
       "group": "Векторные и специализированные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -794,7 +794,7 @@
       "title": "Chroma",
       "category": "СУБД",
       "group": "Векторные и специализированные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -802,7 +802,7 @@
       "title": "pgvector",
       "category": "СУБД",
       "group": "Векторные и специализированные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -810,7 +810,7 @@
       "title": "FAISS (библиотека)",
       "category": "СУБД",
       "group": "Векторные и специализированные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -818,7 +818,7 @@
       "title": "Vespa",
       "category": "СУБД",
       "group": "Векторные и специализированные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -826,7 +826,7 @@
       "title": "Solr",
       "category": "СУБД",
       "group": "Векторные и специализированные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -834,7 +834,7 @@
       "title": "Sphinx",
       "category": "СУБД",
       "group": "Векторные и специализированные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -842,7 +842,7 @@
       "title": "Lucene",
       "category": "СУБД",
       "group": "Векторные и специализированные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -850,7 +850,7 @@
       "title": "OpenSearch",
       "category": "СУБД",
       "group": "Векторные и специализированные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -858,7 +858,7 @@
       "title": "InfluxDB",
       "category": "СУБД",
       "group": "Векторные и специализированные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -866,7 +866,7 @@
       "title": "TimescaleDB",
       "category": "СУБД",
       "group": "Векторные и специализированные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -874,7 +874,7 @@
       "title": "Prometheus TSDB",
       "category": "СУБД",
       "group": "Векторные и специализированные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -890,7 +890,7 @@
       "title": "Dgraph",
       "category": "СУБД",
       "group": "Векторные и специализированные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -898,7 +898,7 @@
       "title": "JanusGraph",
       "category": "СУБД",
       "group": "Векторные и специализированные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -914,7 +914,7 @@
       "title": "сетевая CODASYL",
       "category": "Модели данных",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -922,7 +922,7 @@
       "title": "реляционная",
       "category": "Модели данных",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Статья, предложившая хранить данные в таблицах с отношениями вместо деревьев и сетей.",
       "who": "1970, IBM, Эдгар Кодд.",
@@ -960,7 +960,7 @@
       "title": "нормализация 1НФ",
       "category": "Модели данных",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -968,7 +968,7 @@
       "title": "2НФ",
       "category": "Модели данных",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -976,7 +976,7 @@
       "title": "3НФ",
       "category": "Модели данных",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -984,7 +984,7 @@
       "title": "BCNF",
       "category": "Модели данных",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -992,7 +992,7 @@
       "title": "денормализация",
       "category": "Модели данных",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1008,7 +1008,7 @@
       "title": "объектно-реляционная",
       "category": "Модели данных",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1016,7 +1016,7 @@
       "title": "документная",
       "category": "Модели данных",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1024,7 +1024,7 @@
       "title": "ключ-значение",
       "category": "Модели данных",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1032,7 +1032,7 @@
       "title": "колоночная",
       "category": "Модели данных",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1040,7 +1040,7 @@
       "title": "графовая",
       "category": "Модели данных",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1120,7 +1120,7 @@
       "title": "snowflake schema",
       "category": "Модели данных",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1136,7 +1136,7 @@
       "title": "OLTP",
       "category": "Модели данных",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1144,7 +1144,7 @@
       "title": "OLAP",
       "category": "Модели данных",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1152,7 +1152,7 @@
       "title": "HTAP",
       "category": "Модели данных",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1160,7 +1160,7 @@
       "title": "lakehouse",
       "category": "Модели данных",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1168,7 +1168,7 @@
       "title": "data mesh",
       "category": "Модели данных",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1176,7 +1176,7 @@
       "title": "CRDT",
       "category": "Модели данных",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1184,7 +1184,7 @@
       "title": "event sourcing",
       "category": "Модели данных",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1192,7 +1192,7 @@
       "title": "CQRS",
       "category": "Модели данных",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1200,7 +1200,7 @@
       "title": "MVCC-модель",
       "category": "Модели данных",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1208,7 +1208,7 @@
       "title": "append-only",
       "category": "Модели данных",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1224,7 +1224,7 @@
       "title": "sharding",
       "category": "Модели данных",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1232,7 +1232,7 @@
       "title": "репликация master-slave",
       "category": "Модели данных",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1248,7 +1248,7 @@
       "title": "ACID",
       "category": "Механизмы",
       "group": "Транзакции",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1256,7 +1256,7 @@
       "title": "BEGIN/COMMIT",
       "category": "Механизмы",
       "group": "Транзакции",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1264,7 +1264,7 @@
       "title": "ROLLBACK",
       "category": "Механизмы",
       "group": "Транзакции",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1272,7 +1272,7 @@
       "title": "savepoint",
       "category": "Механизмы",
       "group": "Транзакции",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1280,7 +1280,7 @@
       "title": "изоляция READ UNCOMMITTED",
       "category": "Механизмы",
       "group": "Транзакции",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1288,7 +1288,7 @@
       "title": "READ COMMITTED",
       "category": "Механизмы",
       "group": "Транзакции",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1296,7 +1296,7 @@
       "title": "REPEATABLE READ",
       "category": "Механизмы",
       "group": "Транзакции",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1304,7 +1304,7 @@
       "title": "SERIALIZABLE",
       "category": "Механизмы",
       "group": "Транзакции",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1312,7 +1312,7 @@
       "title": "MVCC",
       "category": "Механизмы",
       "group": "Транзакции",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1320,7 +1320,7 @@
       "title": "блокировка строки",
       "category": "Механизмы",
       "group": "Транзакции",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1328,7 +1328,7 @@
       "title": "блокировка таблицы",
       "category": "Механизмы",
       "group": "Транзакции",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1336,7 +1336,7 @@
       "title": "deadlock detection",
       "category": "Механизмы",
       "group": "Транзакции",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1344,7 +1344,7 @@
       "title": "двухфазная фиксация",
       "category": "Механизмы",
       "group": "Транзакции",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1368,7 +1368,7 @@
       "title": "компенсирующая транзакция",
       "category": "Механизмы",
       "group": "Транзакции",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1376,7 +1376,7 @@
       "title": "optimistic concurrency",
       "category": "Механизмы",
       "group": "Транзакции",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1384,7 +1384,7 @@
       "title": "pessimistic concurrency",
       "category": "Механизмы",
       "group": "Транзакции",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1392,7 +1392,7 @@
       "title": "write-ahead log",
       "category": "Механизмы",
       "group": "Транзакции",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1400,7 +1400,7 @@
       "title": "checkpoint",
       "category": "Механизмы",
       "group": "Транзакции",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1416,7 +1416,7 @@
       "title": "B-tree",
       "category": "Механизмы",
       "group": "Хранение",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1424,7 +1424,7 @@
       "title": "B+tree",
       "category": "Механизмы",
       "group": "Хранение",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1432,7 +1432,7 @@
       "title": "LSM-tree",
       "category": "Механизмы",
       "group": "Хранение",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1440,7 +1440,7 @@
       "title": "heap",
       "category": "Механизмы",
       "group": "Хранение",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1456,7 +1456,7 @@
       "title": "covering index",
       "category": "Механизмы",
       "group": "Хранение",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1464,7 +1464,7 @@
       "title": "bitmap index",
       "category": "Механизмы",
       "group": "Хранение",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1472,7 +1472,7 @@
       "title": "hash index",
       "category": "Механизмы",
       "group": "Хранение",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1480,7 +1480,7 @@
       "title": "GiST",
       "category": "Механизмы",
       "group": "Хранение",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1488,7 +1488,7 @@
       "title": "GIN",
       "category": "Механизмы",
       "group": "Хранение",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1496,7 +1496,7 @@
       "title": "bloom filter",
       "category": "Механизмы",
       "group": "Хранение",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1504,7 +1504,7 @@
       "title": "column store",
       "category": "Механизмы",
       "group": "Хранение",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1520,7 +1520,7 @@
       "title": "компрессия",
       "category": "Механизмы",
       "group": "Хранение",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1528,7 +1528,7 @@
       "title": "репликация",
       "category": "Механизмы",
       "group": "Распределение",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1536,7 +1536,7 @@
       "title": "кворум",
       "category": "Механизмы",
       "group": "Распределение",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1544,7 +1544,7 @@
       "title": "leader election",
       "category": "Механизмы",
       "group": "Распределение",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1552,7 +1552,7 @@
       "title": "split-brain",
       "category": "Механизмы",
       "group": "Распределение",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1560,7 +1560,7 @@
       "title": "anti-entropy",
       "category": "Механизмы",
       "group": "Распределение",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1576,7 +1576,7 @@
       "title": "consistent hashing",
       "category": "Механизмы",
       "group": "Распределение",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1592,7 +1592,7 @@
       "title": "rebalancing",
       "category": "Механизмы",
       "group": "Распределение",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1600,7 +1600,7 @@
       "title": "hot partition",
       "category": "Механизмы",
       "group": "Распределение",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1608,7 +1608,7 @@
       "title": "multi-region",
       "category": "Механизмы",
       "group": "Распределение",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1624,7 +1624,7 @@
       "title": "failover",
       "category": "Механизмы",
       "group": "Распределение",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1632,7 +1632,7 @@
       "title": "fencing token",
       "category": "Механизмы",
       "group": "Распределение",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1640,7 +1640,7 @@
       "title": "clock skew",
       "category": "Механизмы",
       "group": "Распределение",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1648,7 +1648,7 @@
       "title": "планировщик",
       "category": "Механизмы",
       "group": "Запросы",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1656,7 +1656,7 @@
       "title": "cost-based optimizer",
       "category": "Механизмы",
       "group": "Запросы",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1664,7 +1664,7 @@
       "title": "rule-based optimizer",
       "category": "Механизмы",
       "group": "Запросы",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1680,7 +1680,7 @@
       "title": "cardinality estimation",
       "category": "Механизмы",
       "group": "Запросы",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1688,7 +1688,7 @@
       "title": "join (nested loop / hash / merge)",
       "category": "Механизмы",
       "group": "Запросы",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1696,7 +1696,7 @@
       "title": "pushdown",
       "category": "Механизмы",
       "group": "Запросы",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1704,7 +1704,7 @@
       "title": "materialized view",
       "category": "Механизмы",
       "group": "Запросы",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1720,7 +1720,7 @@
       "title": "prepared statement",
       "category": "Механизмы",
       "group": "Запросы",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1728,7 +1728,7 @@
       "title": "cursor",
       "category": "Механизмы",
       "group": "Запросы",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1736,7 +1736,7 @@
       "title": "window function",
       "category": "Механизмы",
       "group": "Запросы",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1744,7 +1744,7 @@
       "title": "CTE",
       "category": "Механизмы",
       "group": "Запросы",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1752,7 +1752,7 @@
       "title": "триггер",
       "category": "Механизмы",
       "group": "Запросы",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1760,7 +1760,7 @@
       "title": "хранимая процедура",
       "category": "Механизмы",
       "group": "Запросы",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1768,7 +1768,7 @@
       "title": "vacuum",
       "category": "Механизмы",
       "group": "Прочее",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1776,7 +1776,7 @@
       "title": "autovacuum",
       "category": "Механизмы",
       "group": "Прочее",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1784,7 +1784,7 @@
       "title": "bloat",
       "category": "Механизмы",
       "group": "Прочее",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1792,7 +1792,7 @@
       "title": "sharding key",
       "category": "Механизмы",
       "group": "Прочее",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1800,7 +1800,7 @@
       "title": "partition pruning",
       "category": "Механизмы",
       "group": "Прочее",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1808,7 +1808,7 @@
       "title": "backup",
       "category": "Механизмы",
       "group": "Прочее",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1816,7 +1816,7 @@
       "title": "point-in-time recovery",
       "category": "Механизмы",
       "group": "Прочее",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1824,7 +1824,7 @@
       "title": "репликационный лаг",
       "category": "Механизмы",
       "group": "Прочее",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1832,7 +1832,7 @@
       "title": "read-your-writes",
       "category": "Механизмы",
       "group": "Прочее",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1840,7 +1840,7 @@
       "title": "monotonic reads",
       "category": "Механизмы",
       "group": "Прочее",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1848,7 +1848,7 @@
       "title": "causal consistency",
       "category": "Механизмы",
       "group": "Прочее",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1856,7 +1856,7 @@
       "title": "eventual consistency",
       "category": "Механизмы",
       "group": "Прочее",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1864,7 +1864,7 @@
       "title": "strong consistency",
       "category": "Механизмы",
       "group": "Прочее",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1872,7 +1872,7 @@
       "title": "linearizability",
       "category": "Механизмы",
       "group": "Прочее",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1880,7 +1880,7 @@
       "title": "serializability",
       "category": "Механизмы",
       "group": "Прочее",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1888,7 +1888,7 @@
       "title": "SQL",
       "category": "Языки запросов",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1896,7 +1896,7 @@
       "title": "SEQUEL",
       "category": "Языки запросов",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1904,7 +1904,7 @@
       "title": "QUEL",
       "category": "Языки запросов",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1912,7 +1912,7 @@
       "title": "ISBL",
       "category": "Языки запросов",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1920,7 +1920,7 @@
       "title": "реляционная алгебра",
       "category": "Языки запросов",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1928,7 +1928,7 @@
       "title": "реляционное исчисление",
       "category": "Языки запросов",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1936,7 +1936,7 @@
       "title": "DDL",
       "category": "Языки запросов",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1944,7 +1944,7 @@
       "title": "DML",
       "category": "Языки запросов",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1952,7 +1952,7 @@
       "title": "DCL",
       "category": "Языки запросов",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1960,7 +1960,7 @@
       "title": "TCL",
       "category": "Языки запросов",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1968,7 +1968,7 @@
       "title": "хранимые процедуры PL/SQL",
       "category": "Языки запросов",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1976,7 +1976,7 @@
       "title": "T-SQL",
       "category": "Языки запросов",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1984,7 +1984,7 @@
       "title": "PL/pgSQL",
       "category": "Языки запросов",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1992,7 +1992,7 @@
       "title": "psql",
       "category": "Языки запросов",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2000,7 +2000,7 @@
       "title": "SQL/PSM",
       "category": "Языки запросов",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2016,7 +2016,7 @@
       "title": "CTE",
       "category": "Языки запросов",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2024,7 +2024,7 @@
       "title": "MERGE",
       "category": "Языки запросов",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2032,7 +2032,7 @@
       "title": "UPSERT",
       "category": "Языки запросов",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2040,7 +2040,7 @@
       "title": "RETURNING",
       "category": "Языки запросов",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2048,7 +2048,7 @@
       "title": "EXPLAIN",
       "category": "Языки запросов",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2056,7 +2056,7 @@
       "title": "EXPLAIN ANALYZE",
       "category": "Языки запросов",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2064,7 +2064,7 @@
       "title": "Cypher",
       "category": "Языки запросов",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2072,7 +2072,7 @@
       "title": "Gremlin",
       "category": "Языки запросов",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2080,7 +2080,7 @@
       "title": "SPARQL",
       "category": "Языки запросов",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2096,7 +2096,7 @@
       "title": "Datalog",
       "category": "Языки запросов",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2104,7 +2104,7 @@
       "title": "MDX",
       "category": "Языки запросов",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2112,7 +2112,7 @@
       "title": "DAX",
       "category": "Языки запросов",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2120,7 +2120,7 @@
       "title": "KQL",
       "category": "Языки запросов",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2128,7 +2128,7 @@
       "title": "Flux",
       "category": "Языки запросов",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2136,7 +2136,7 @@
       "title": "PromQL",
       "category": "Языки запросов",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2144,7 +2144,7 @@
       "title": "JSONPath",
       "category": "Языки запросов",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2152,7 +2152,7 @@
       "title": "JMESPath",
       "category": "Языки запросов",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2160,7 +2160,7 @@
       "title": "XPath",
       "category": "Языки запросов",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2168,7 +2168,7 @@
       "title": "XQuery",
       "category": "Языки запросов",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2176,7 +2176,7 @@
       "title": "LINQ",
       "category": "Языки запросов",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2192,7 +2192,7 @@
       "title": "AQL",
       "category": "Языки запросов",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2200,7 +2200,7 @@
       "title": "PartiQL",
       "category": "Языки запросов",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2208,7 +2208,7 @@
       "title": "Эдгар Кодд",
       "category": "Люди",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2600,7 +2600,7 @@
       "title": "SQL-86",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2608,7 +2608,7 @@
       "title": "SQL-89",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2616,7 +2616,7 @@
       "title": "SQL-92",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Стандарт языка запросов, закрепивший SQL как общий язык баз данных.",
       "who": "1992, ANSI/ISO.",
@@ -2646,7 +2646,7 @@
       "title": "SQL:1999",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2654,7 +2654,7 @@
       "title": "SQL:2003",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2662,7 +2662,7 @@
       "title": "SQL:2008",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2670,7 +2670,7 @@
       "title": "SQL:2011",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2678,7 +2678,7 @@
       "title": "SQL:2016",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2686,7 +2686,7 @@
       "title": "SQL:2023",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2694,7 +2694,7 @@
       "title": "ODBC",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2702,7 +2702,7 @@
       "title": "JDBC",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2758,7 +2758,7 @@
       "title": "TPC-C",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2766,7 +2766,7 @@
       "title": "TPC-H",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2782,7 +2782,7 @@
       "title": "YCSB",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2790,7 +2790,7 @@
       "title": "Jepsen",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2798,7 +2798,7 @@
       "title": "ACID-декларация",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2806,7 +2806,7 @@
       "title": "CAP-теорема",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2814,7 +2814,7 @@
       "title": "PACELC",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2822,7 +2822,7 @@
       "title": "BASE",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2830,7 +2830,7 @@
       "title": "CRDT-спецификация",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2942,7 +2942,7 @@
       "title": "потеря транзакций в банке (1980-е)",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2958,7 +2958,7 @@
       "title": "Oracle-инциденты 1990-х",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2966,7 +2966,7 @@
       "title": "MySQL «тихая» потеря данных",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2982,7 +2982,7 @@
       "title": "split-brain в кластере",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -3006,7 +3006,7 @@
       "title": "потеря данных в MongoDB",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -3014,7 +3014,7 @@
       "title": "Cassandra-рассинхрон",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -3022,7 +3022,7 @@
       "title": "DynamoDB-инцидент (2015)",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -3030,7 +3030,7 @@
       "title": "Azure SQL сбой",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -3038,7 +3038,7 @@
       "title": "Spanner-статья",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -3078,7 +3078,7 @@
       "title": "ошибка планировщика",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -3086,7 +3086,7 @@
       "title": "регрессия Postgres 9.0",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -3094,7 +3094,7 @@
       "title": "неудачный vacuum",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -3102,7 +3102,7 @@
       "title": "bloat и деградация",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -3110,7 +3110,7 @@
       "title": "потеря бэкапа",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -3126,7 +3126,7 @@
       "title": "ransomware на бэкапах",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -3174,7 +3174,7 @@
       "title": "миграция Teradata",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -3190,7 +3190,7 @@
       "title": "отказ от Oracle",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -3214,7 +3214,7 @@
       "title": "failover, который не сработал",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -3222,7 +3222,7 @@
       "title": "кворум без большинства",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -3238,7 +3238,7 @@
       "title": "реплика отстала на час",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {

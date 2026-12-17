@@ -10,7 +10,7 @@
       "title": "ARPANET IMP",
       "category": "Протоколы",
       "group": "Канальный и сетевой",
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Первый узел сети с коммутацией пакетов — специализированный мини-компьютер, а не хост.",
       "who": "1969, BBN Technologies, проект ARPA; первый IMP установлен в UCLA в сентябре.",
@@ -56,7 +56,7 @@
       "title": "IPv4",
       "category": "Протоколы",
       "group": "Канальный и сетевой",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -64,7 +64,7 @@
       "title": "IPv6",
       "category": "Протоколы",
       "group": "Канальный и сетевой",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -72,7 +72,7 @@
       "title": "ICMP",
       "category": "Протоколы",
       "group": "Канальный и сетевой",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -80,7 +80,7 @@
       "title": "IGMP",
       "category": "Протоколы",
       "group": "Канальный и сетевой",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -88,7 +88,7 @@
       "title": "ARP",
       "category": "Протоколы",
       "group": "Канальный и сетевой",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -96,7 +96,7 @@
       "title": "RARP",
       "category": "Протоколы",
       "group": "Канальный и сетевой",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -104,7 +104,7 @@
       "title": "NDP",
       "category": "Протоколы",
       "group": "Канальный и сетевой",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -112,7 +112,7 @@
       "title": "Ethernet",
       "category": "Протоколы",
       "group": "Канальный и сетевой",
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Семейство технологий локальной сети с общей средой и контролем коллизий.",
       "who": "1973, Xerox PARC, Роберт Меткалф; стандарт IEEE 802.3 — 1983.",
@@ -142,7 +142,7 @@
       "title": "Token Ring",
       "category": "Протоколы",
       "group": "Канальный и сетевой",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -150,7 +150,7 @@
       "title": "FDDI",
       "category": "Протоколы",
       "group": "Канальный и сетевой",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -158,7 +158,7 @@
       "title": "ATM",
       "category": "Протоколы",
       "group": "Канальный и сетевой",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -166,7 +166,7 @@
       "title": "X.25",
       "category": "Протоколы",
       "group": "Канальный и сетевой",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -174,7 +174,7 @@
       "title": "Frame Relay",
       "category": "Протоколы",
       "group": "Канальный и сетевой",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -182,7 +182,7 @@
       "title": "PPP",
       "category": "Протоколы",
       "group": "Канальный и сетевой",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -206,7 +206,7 @@
       "title": "VLAN 802.1Q",
       "category": "Протоколы",
       "group": "Канальный и сетевой",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -214,7 +214,7 @@
       "title": "STP",
       "category": "Протоколы",
       "group": "Канальный и сетевой",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -222,7 +222,7 @@
       "title": "RSTP",
       "category": "Протоколы",
       "group": "Канальный и сетевой",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -230,7 +230,7 @@
       "title": "LACP",
       "category": "Протоколы",
       "group": "Канальный и сетевой",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -238,7 +238,7 @@
       "title": "LLDP",
       "category": "Протоколы",
       "group": "Канальный и сетевой",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -254,7 +254,7 @@
       "title": "MPLS",
       "category": "Протоколы",
       "group": "Канальный и сетевой",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -262,7 +262,7 @@
       "title": "GRE",
       "category": "Протоколы",
       "group": "Канальный и сетевой",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -270,7 +270,7 @@
       "title": "IPsec",
       "category": "Протоколы",
       "group": "Канальный и сетевой",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -278,7 +278,7 @@
       "title": "NAT",
       "category": "Протоколы",
       "group": "Канальный и сетевой",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -286,7 +286,7 @@
       "title": "PAT",
       "category": "Протоколы",
       "group": "Канальный и сетевой",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -294,7 +294,7 @@
       "title": "TCP",
       "category": "Протоколы",
       "group": "Транспорт",
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Транспортный протокол с подтверждениями, повторами и управлением перегрузкой.",
       "who": "1974 (статья Кана и Серфа), стандарт — RFC 793, 1981.",
@@ -324,7 +324,7 @@
       "title": "UDP",
       "category": "Протоколы",
       "group": "Транспорт",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -332,7 +332,7 @@
       "title": "SCTP",
       "category": "Протоколы",
       "group": "Транспорт",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -340,7 +340,7 @@
       "title": "DCCP",
       "category": "Протоколы",
       "group": "Транспорт",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -348,7 +348,7 @@
       "title": "QUIC",
       "category": "Протоколы",
       "group": "Транспорт",
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Транспортный протокол поверх UDP с шифрованием и мультиплексированием.",
       "who": "2012, Google; стандарт RFC 9000 — 2021.",
@@ -378,7 +378,7 @@
       "title": "RTP",
       "category": "Протоколы",
       "group": "Транспорт",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -386,7 +386,7 @@
       "title": "RTCP",
       "category": "Протоколы",
       "group": "Транспорт",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -394,7 +394,7 @@
       "title": "SCTP multihoming",
       "category": "Протоколы",
       "group": "Транспорт",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -402,7 +402,7 @@
       "title": "Cubic",
       "category": "Протоколы",
       "group": "Транспорт",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -410,7 +410,7 @@
       "title": "Reno",
       "category": "Протоколы",
       "group": "Транспорт",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -418,7 +418,7 @@
       "title": "Tahoe",
       "category": "Протоколы",
       "group": "Транспорт",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -434,7 +434,7 @@
       "title": "BBR",
       "category": "Протоколы",
       "group": "Транспорт",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -442,7 +442,7 @@
       "title": "SACK",
       "category": "Протоколы",
       "group": "Транспорт",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -450,7 +450,7 @@
       "title": "ECN",
       "category": "Протоколы",
       "group": "Транспорт",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -458,7 +458,7 @@
       "title": "Nagle",
       "category": "Протоколы",
       "group": "Транспорт",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -466,7 +466,7 @@
       "title": "Slow Start",
       "category": "Протоколы",
       "group": "Транспорт",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -482,7 +482,7 @@
       "title": "Path MTU Discovery",
       "category": "Протоколы",
       "group": "Транспорт",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -498,7 +498,7 @@
       "title": "DNS",
       "category": "Протоколы",
       "group": "Имена и адреса",
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Распределённая система имён, превращающая адрес в доменное имя.",
       "who": "1983–1984, Пол Мокапетрис и Джон Постел; RFC 1034/1035.",
@@ -528,7 +528,7 @@
       "title": "DHCP",
       "category": "Протоколы",
       "group": "Имена и адреса",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -544,7 +544,7 @@
       "title": "mDNS",
       "category": "Протоколы",
       "group": "Имена и адреса",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -552,7 +552,7 @@
       "title": "DNS-over-HTTPS",
       "category": "Протоколы",
       "group": "Имена и адреса",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -560,7 +560,7 @@
       "title": "DNS-over-TLS",
       "category": "Протоколы",
       "group": "Имена и адреса",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -568,7 +568,7 @@
       "title": "DNSSEC",
       "category": "Протоколы",
       "group": "Имена и адреса",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -576,7 +576,7 @@
       "title": "EDNS",
       "category": "Протоколы",
       "group": "Имена и адреса",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -592,7 +592,7 @@
       "title": "Whois",
       "category": "Протоколы",
       "group": "Имена и адреса",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -600,7 +600,7 @@
       "title": "RDAP",
       "category": "Протоколы",
       "group": "Имена и адреса",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -608,7 +608,7 @@
       "title": "Anycast",
       "category": "Протоколы",
       "group": "Имена и адреса",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -616,7 +616,7 @@
       "title": "CIDR",
       "category": "Протоколы",
       "group": "Имена и адреса",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -624,7 +624,7 @@
       "title": "NAT64",
       "category": "Протоколы",
       "group": "Имена и адреса",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -632,7 +632,7 @@
       "title": "CGNAT",
       "category": "Протоколы",
       "group": "Имена и адреса",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -640,7 +640,7 @@
       "title": "Telnet",
       "category": "Протоколы",
       "group": "Прикладные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -648,7 +648,7 @@
       "title": "FTP",
       "category": "Протоколы",
       "group": "Прикладные",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -656,7 +656,7 @@
       "title": "SFTP",
       "category": "Протоколы",
       "group": "Прикладные",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -664,7 +664,7 @@
       "title": "TFTP",
       "category": "Протоколы",
       "group": "Прикладные",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -672,7 +672,7 @@
       "title": "SCP",
       "category": "Протоколы",
       "group": "Прикладные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -680,7 +680,7 @@
       "title": "SMTP",
       "category": "Протоколы",
       "group": "Прикладные",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -688,7 +688,7 @@
       "title": "POP3",
       "category": "Протоколы",
       "group": "Прикладные",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -696,7 +696,7 @@
       "title": "IMAP",
       "category": "Протоколы",
       "group": "Прикладные",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -704,7 +704,7 @@
       "title": "MIME",
       "category": "Протоколы",
       "group": "Прикладные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -712,7 +712,7 @@
       "title": "NNTP",
       "category": "Протоколы",
       "group": "Прикладные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -720,7 +720,7 @@
       "title": "Gopher",
       "category": "Протоколы",
       "group": "Прикладные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -736,7 +736,7 @@
       "title": "HTTP/0.9",
       "category": "Протоколы",
       "group": "Прикладные",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -744,7 +744,7 @@
       "title": "HTTP/1.0",
       "category": "Протоколы",
       "group": "Прикладные",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -752,7 +752,7 @@
       "title": "HTTP/1.1",
       "category": "Протоколы",
       "group": "Прикладные",
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Протокол прикладного уровня, на котором держится веб.",
       "who": "1997, RFC 2068/2616, рабочая группа IETF.",
@@ -782,7 +782,7 @@
       "title": "HTTP/2",
       "category": "Протоколы",
       "group": "Прикладные",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -790,7 +790,7 @@
       "title": "HTTP/3",
       "category": "Протоколы",
       "group": "Прикладные",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -798,7 +798,7 @@
       "title": "HTTPS",
       "category": "Протоколы",
       "group": "Прикладные",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -806,7 +806,7 @@
       "title": "SSL",
       "category": "Протоколы",
       "group": "Прикладные",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -814,7 +814,7 @@
       "title": "TLS",
       "category": "Протоколы",
       "group": "Прикладные",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -822,7 +822,7 @@
       "title": "WebSocket",
       "category": "Протоколы",
       "group": "Прикладные",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -830,7 +830,7 @@
       "title": "WebRTC",
       "category": "Протоколы",
       "group": "Прикладные",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -838,7 +838,7 @@
       "title": "SPDY",
       "category": "Протоколы",
       "group": "Прикладные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -846,7 +846,7 @@
       "title": "SIP",
       "category": "Протоколы",
       "group": "Прикладные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -854,7 +854,7 @@
       "title": "XMPP",
       "category": "Протоколы",
       "group": "Прикладные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -862,7 +862,7 @@
       "title": "IRC",
       "category": "Протоколы",
       "group": "Прикладные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -870,7 +870,7 @@
       "title": "LDAP",
       "category": "Протоколы",
       "group": "Прикладные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -878,7 +878,7 @@
       "title": "Kerberos",
       "category": "Протоколы",
       "group": "Прикладные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -886,7 +886,7 @@
       "title": "NTP",
       "category": "Протоколы",
       "group": "Прикладные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -894,7 +894,7 @@
       "title": "SNMP",
       "category": "Протоколы",
       "group": "Прикладные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -902,7 +902,7 @@
       "title": "Syslog",
       "category": "Протоколы",
       "group": "Прикладные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -910,7 +910,7 @@
       "title": "SSH",
       "category": "Протоколы",
       "group": "Прикладные",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -918,7 +918,7 @@
       "title": "NFS",
       "category": "Протоколы",
       "group": "Прикладные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -926,7 +926,7 @@
       "title": "SMB",
       "category": "Протоколы",
       "group": "Прикладные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -934,7 +934,7 @@
       "title": "NetBIOS",
       "category": "Протоколы",
       "group": "Прикладные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -942,7 +942,7 @@
       "title": "BGP",
       "category": "Протоколы",
       "group": "Маршрутизация",
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Протокол маршрутизации между автономными системами, то есть между провайдерами.",
       "who": "1989, стандарт RFC 4271 (BGP-4 — 1994).",
@@ -972,7 +972,7 @@
       "title": "OSPF",
       "category": "Протоколы",
       "group": "Маршрутизация",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -980,7 +980,7 @@
       "title": "RIP",
       "category": "Протоколы",
       "group": "Маршрутизация",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -988,7 +988,7 @@
       "title": "IS-IS",
       "category": "Протоколы",
       "group": "Маршрутизация",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -996,7 +996,7 @@
       "title": "EIGRP",
       "category": "Протоколы",
       "group": "Маршрутизация",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1028,7 +1028,7 @@
       "title": "BGP-атрибуты",
       "category": "Протоколы",
       "group": "Маршрутизация",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1052,7 +1052,7 @@
       "title": "RPKI",
       "category": "Протоколы",
       "group": "Маршрутизация",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1060,7 +1060,7 @@
       "title": "anycast routing",
       "category": "Протоколы",
       "group": "Маршрутизация",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1076,7 +1076,7 @@
       "title": "MPLS-TE",
       "category": "Протоколы",
       "group": "Маршрутизация",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1092,7 +1092,7 @@
       "title": "SD-WAN",
       "category": "Протоколы",
       "group": "Маршрутизация",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1108,7 +1108,7 @@
       "title": "BFD",
       "category": "Протоколы",
       "group": "Маршрутизация",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1116,7 +1116,7 @@
       "title": "graceful restart",
       "category": "Протоколы",
       "group": "Маршрутизация",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1124,7 +1124,7 @@
       "title": "BitTorrent",
       "category": "Протоколы",
       "group": "Прикладные и распределённые",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1132,7 +1132,7 @@
       "title": "DHT",
       "category": "Протоколы",
       "group": "Прикладные и распределённые",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1140,7 +1140,7 @@
       "title": "Gnutella",
       "category": "Протоколы",
       "group": "Прикладные и распределённые",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1164,7 +1164,7 @@
       "title": "Usenet",
       "category": "Протоколы",
       "group": "Прикладные и распределённые",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1180,7 +1180,7 @@
       "title": "gRPC",
       "category": "Протоколы",
       "group": "Прикладные и распределённые",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1188,7 +1188,7 @@
       "title": "SOAP",
       "category": "Протоколы",
       "group": "Прикладные и распределённые",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1196,7 +1196,7 @@
       "title": "XML-RPC",
       "category": "Протоколы",
       "group": "Прикладные и распределённые",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1204,7 +1204,7 @@
       "title": "REST",
       "category": "Протоколы",
       "group": "Прикладные и распределённые",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1212,7 +1212,7 @@
       "title": "GraphQL",
       "category": "Протоколы",
       "group": "Прикладные и распределённые",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1220,7 +1220,7 @@
       "title": "MQTT",
       "category": "Протоколы",
       "group": "Прикладные и распределённые",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1228,7 +1228,7 @@
       "title": "AMQP",
       "category": "Протоколы",
       "group": "Прикладные и распределённые",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1244,7 +1244,7 @@
       "title": "CoAP",
       "category": "Протоколы",
       "group": "Прикладные и распределённые",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1252,7 +1252,7 @@
       "title": "OAuth 2.0",
       "category": "Протоколы",
       "group": "Прикладные и распределённые",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1260,7 +1260,7 @@
       "title": "OpenID Connect",
       "category": "Протоколы",
       "group": "Прикладные и распределённые",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1268,7 +1268,7 @@
       "title": "SAML",
       "category": "Протоколы",
       "group": "Прикладные и распределённые",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1276,7 +1276,7 @@
       "title": "WireGuard",
       "category": "Протоколы",
       "group": "Прикладные и распределённые",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1284,7 +1284,7 @@
       "title": "ARPANET",
       "category": "Сети и организации",
       "group": "Исторические сети",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1332,7 +1332,7 @@
       "title": "FidoNet",
       "category": "Сети и организации",
       "group": "Исторические сети",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1348,7 +1348,7 @@
       "title": "Usenet",
       "category": "Сети и организации",
       "group": "Исторические сети",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1404,7 +1404,7 @@
       "title": "Minitel",
       "category": "Сети и организации",
       "group": "Исторические сети",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1412,7 +1412,7 @@
       "title": "Relcom",
       "category": "Сети и организации",
       "group": "Исторические сети",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1436,7 +1436,7 @@
       "title": "PSINet",
       "category": "Сети и организации",
       "group": "Операторы и обмены",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1452,7 +1452,7 @@
       "title": "Level 3",
       "category": "Сети и организации",
       "group": "Операторы и обмены",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1460,7 +1460,7 @@
       "title": "Cogent",
       "category": "Сети и организации",
       "group": "Операторы и обмены",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1468,7 +1468,7 @@
       "title": "NTT",
       "category": "Сети и организации",
       "group": "Операторы и обмены",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1476,7 +1476,7 @@
       "title": "Tata Communications",
       "category": "Сети и организации",
       "group": "Операторы и обмены",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1484,7 +1484,7 @@
       "title": "Hurricane Electric",
       "category": "Сети и организации",
       "group": "Операторы и обмены",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1492,7 +1492,7 @@
       "title": "Telia",
       "category": "Сети и организации",
       "group": "Операторы и обмены",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1500,7 +1500,7 @@
       "title": "KDDI",
       "category": "Сети и организации",
       "group": "Операторы и обмены",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1524,7 +1524,7 @@
       "title": "Rostelecom",
       "category": "Сети и организации",
       "group": "Операторы и обмены",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1532,7 +1532,7 @@
       "title": "MTS",
       "category": "Сети и организации",
       "group": "Операторы и обмены",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1540,7 +1540,7 @@
       "title": "Beeline",
       "category": "Сети и организации",
       "group": "Операторы и обмены",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1548,7 +1548,7 @@
       "title": "Megafon",
       "category": "Сети и организации",
       "group": "Операторы и обмены",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1556,7 +1556,7 @@
       "title": "DE-CIX",
       "category": "Сети и организации",
       "group": "Операторы и обмены",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1564,7 +1564,7 @@
       "title": "AMS-IX",
       "category": "Сети и организации",
       "group": "Операторы и обмены",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1572,7 +1572,7 @@
       "title": "LINX",
       "category": "Сети и организации",
       "group": "Операторы и обмены",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1588,7 +1588,7 @@
       "title": "Cisco",
       "category": "Сети и организации",
       "group": "Компании",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1596,7 +1596,7 @@
       "title": "Juniper",
       "category": "Сети и организации",
       "group": "Компании",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1604,7 +1604,7 @@
       "title": "3Com",
       "category": "Сети и организации",
       "group": "Компании",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1612,7 +1612,7 @@
       "title": "DEC",
       "category": "Сети и организации",
       "group": "Компании",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1620,7 +1620,7 @@
       "title": "IBM",
       "category": "Сети и организации",
       "group": "Компании",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1628,7 +1628,7 @@
       "title": "Sun",
       "category": "Сети и организации",
       "group": "Компании",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1636,7 +1636,7 @@
       "title": "Novell",
       "category": "Сети и организации",
       "group": "Компании",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1644,7 +1644,7 @@
       "title": "Netscape",
       "category": "Сети и организации",
       "group": "Компании",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1652,7 +1652,7 @@
       "title": "Akamai",
       "category": "Сети и организации",
       "group": "Компании",
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Сеть доставки контента, ставящая копии данных ближе к пользователю.",
       "who": "1998, Массачусетский технологический институт; основатели — Том Литон и Дэниел Левин.",
@@ -1682,7 +1682,7 @@
       "title": "Cloudflare",
       "category": "Сети и организации",
       "group": "Компании",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1690,7 +1690,7 @@
       "title": "Fastly",
       "category": "Сети и организации",
       "group": "Компании",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1698,7 +1698,7 @@
       "title": "Limelight",
       "category": "Сети и организации",
       "group": "Компании",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1706,7 +1706,7 @@
       "title": "AWS",
       "category": "Сети и организации",
       "group": "Компании",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1714,7 +1714,7 @@
       "title": "Azure",
       "category": "Сети и организации",
       "group": "Компании",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1722,7 +1722,7 @@
       "title": "GCP",
       "category": "Сети и организации",
       "group": "Компании",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1730,7 +1730,7 @@
       "title": "DigitalOcean",
       "category": "Сети и организации",
       "group": "Компании",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1738,7 +1738,7 @@
       "title": "Hetzner",
       "category": "Сети и организации",
       "group": "Компании",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1746,7 +1746,7 @@
       "title": "OVH",
       "category": "Сети и организации",
       "group": "Компании",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1754,7 +1754,7 @@
       "title": "Equinix",
       "category": "Сети и организации",
       "group": "Компании",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1770,7 +1770,7 @@
       "title": "Arista",
       "category": "Сети и организации",
       "group": "Компании",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1778,7 +1778,7 @@
       "title": "Broadcom",
       "category": "Сети и организации",
       "group": "Компании",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1786,7 +1786,7 @@
       "title": "ICANN",
       "category": "Сети и организации",
       "group": "Управление",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1794,7 +1794,7 @@
       "title": "IANA",
       "category": "Сети и организации",
       "group": "Управление",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1802,7 +1802,7 @@
       "title": "IETF",
       "category": "Сети и организации",
       "group": "Управление",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1810,7 +1810,7 @@
       "title": "ISOC",
       "category": "Сети и организации",
       "group": "Управление",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1818,7 +1818,7 @@
       "title": "W3C",
       "category": "Сети и организации",
       "group": "Управление",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1826,7 +1826,7 @@
       "title": "IEEE",
       "category": "Сети и организации",
       "group": "Управление",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1834,7 +1834,7 @@
       "title": "ITU",
       "category": "Сети и организации",
       "group": "Управление",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1842,7 +1842,7 @@
       "title": "RIPE NCC",
       "category": "Сети и организации",
       "group": "Управление",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1850,7 +1850,7 @@
       "title": "ARIN",
       "category": "Сети и организации",
       "group": "Управление",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1858,7 +1858,7 @@
       "title": "APNIC",
       "category": "Сети и организации",
       "group": "Управление",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1866,7 +1866,7 @@
       "title": "LACNIC",
       "category": "Сети и организации",
       "group": "Управление",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1874,7 +1874,7 @@
       "title": "AfriNIC",
       "category": "Сети и организации",
       "group": "Управление",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1882,7 +1882,7 @@
       "title": "CERT/CC",
       "category": "Сети и организации",
       "group": "Управление",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1890,7 +1890,7 @@
       "title": "FIRST",
       "category": "Сети и организации",
       "group": "Управление",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1898,7 +1898,7 @@
       "title": "NANOG",
       "category": "Сети и организации",
       "group": "Управление",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1906,7 +1906,7 @@
       "title": "IAB",
       "category": "Сети и организации",
       "group": "Управление",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1914,7 +1914,7 @@
       "title": "IRTF",
       "category": "Сети и организации",
       "group": "Управление",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1922,7 +1922,7 @@
       "title": "ICANN GAC",
       "category": "Сети и организации",
       "group": "Управление",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1930,7 +1930,7 @@
       "title": "root servers",
       "category": "Сети и организации",
       "group": "Управление",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1946,7 +1946,7 @@
       "title": "модем 300",
       "category": "Технологии",
       "group": "Доступ",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2010,7 +2010,7 @@
       "title": "ISDN",
       "category": "Технологии",
       "group": "Доступ",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2018,7 +2018,7 @@
       "title": "ADSL",
       "category": "Технологии",
       "group": "Доступ",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2026,7 +2026,7 @@
       "title": "VDSL",
       "category": "Технологии",
       "group": "Доступ",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2034,7 +2034,7 @@
       "title": "кабельный модем",
       "category": "Технологии",
       "group": "Доступ",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2042,7 +2042,7 @@
       "title": "T1",
       "category": "Технологии",
       "group": "Доступ",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2050,7 +2050,7 @@
       "title": "T3",
       "category": "Технологии",
       "group": "Доступ",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2058,7 +2058,7 @@
       "title": "OC-3",
       "category": "Технологии",
       "group": "Доступ",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2066,7 +2066,7 @@
       "title": "OC-48",
       "category": "Технологии",
       "group": "Доступ",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2074,7 +2074,7 @@
       "title": "DWDM",
       "category": "Технологии",
       "group": "Доступ",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2082,7 +2082,7 @@
       "title": "PON",
       "category": "Технологии",
       "group": "Доступ",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2090,7 +2090,7 @@
       "title": "оптоволокно",
       "category": "Технологии",
       "group": "Доступ",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2106,7 +2106,7 @@
       "title": "10BASE5",
       "category": "Технологии",
       "group": "Локальные сети",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2114,7 +2114,7 @@
       "title": "10BASE2",
       "category": "Технологии",
       "group": "Локальные сети",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2122,7 +2122,7 @@
       "title": "10BASE-T",
       "category": "Технологии",
       "group": "Локальные сети",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2130,7 +2130,7 @@
       "title": "100BASE-TX",
       "category": "Технологии",
       "group": "Локальные сети",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2138,7 +2138,7 @@
       "title": "1000BASE-T",
       "category": "Технологии",
       "group": "Локальные сети",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2146,7 +2146,7 @@
       "title": "10GBASE-T",
       "category": "Технологии",
       "group": "Локальные сети",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2154,7 +2154,7 @@
       "title": "Wi-Fi 802.11b",
       "category": "Технологии",
       "group": "Локальные сети",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2194,7 +2194,7 @@
       "title": "Bluetooth",
       "category": "Технологии",
       "group": "Локальные сети",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2202,7 +2202,7 @@
       "title": "PoE",
       "category": "Технологии",
       "group": "Локальные сети",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2210,7 +2210,7 @@
       "title": "SFP-модуль",
       "category": "Технологии",
       "group": "Локальные сети",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2226,7 +2226,7 @@
       "title": "GSM",
       "category": "Технологии",
       "group": "Мобильные",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2234,7 +2234,7 @@
       "title": "CDMA",
       "category": "Технологии",
       "group": "Мобильные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2242,7 +2242,7 @@
       "title": "2G",
       "category": "Технологии",
       "group": "Мобильные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2250,7 +2250,7 @@
       "title": "GPRS",
       "category": "Технологии",
       "group": "Мобильные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2258,7 +2258,7 @@
       "title": "EDGE",
       "category": "Технологии",
       "group": "Мобильные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2266,7 +2266,7 @@
       "title": "3G",
       "category": "Технологии",
       "group": "Мобильные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2274,7 +2274,7 @@
       "title": "UMTS",
       "category": "Технологии",
       "group": "Мобильные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2282,7 +2282,7 @@
       "title": "HSPA",
       "category": "Технологии",
       "group": "Мобильные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2290,7 +2290,7 @@
       "title": "4G",
       "category": "Технологии",
       "group": "Мобильные",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2298,7 +2298,7 @@
       "title": "LTE",
       "category": "Технологии",
       "group": "Мобильные",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2306,7 +2306,7 @@
       "title": "5G",
       "category": "Технологии",
       "group": "Мобильные",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2322,7 +2322,7 @@
       "title": "спутник GEO",
       "category": "Технологии",
       "group": "Мобильные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2330,7 +2330,7 @@
       "title": "LEO",
       "category": "Технологии",
       "group": "Мобильные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2338,7 +2338,7 @@
       "title": "VSAT",
       "category": "Технологии",
       "group": "Мобильные",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2346,7 +2346,7 @@
       "title": "коммутация пакетов",
       "category": "Технологии",
       "group": "Инфраструктура",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2354,7 +2354,7 @@
       "title": "коммутация каналов",
       "category": "Технологии",
       "group": "Инфраструктура",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2362,7 +2362,7 @@
       "title": "коммутатор L2",
       "category": "Технологии",
       "group": "Инфраструктура",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2370,7 +2370,7 @@
       "title": "маршрутизатор L3",
       "category": "Технологии",
       "group": "Инфраструктура",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2378,7 +2378,7 @@
       "title": "балансировщик",
       "category": "Технологии",
       "group": "Инфраструктура",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2386,7 +2386,7 @@
       "title": "обратный прокси",
       "category": "Технологии",
       "group": "Инфраструктура",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2394,7 +2394,7 @@
       "title": "VPN-концентратор",
       "category": "Технологии",
       "group": "Инфраструктура",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2402,7 +2402,7 @@
       "title": "CDN-узел",
       "category": "Технологии",
       "group": "Инфраструктура",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2410,7 +2410,7 @@
       "title": "кэш",
       "category": "Технологии",
       "group": "Инфраструктура",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2418,7 +2418,7 @@
       "title": "DNS-резолвер",
       "category": "Технологии",
       "group": "Инфраструктура",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2426,7 +2426,7 @@
       "title": "корневой сервер",
       "category": "Технологии",
       "group": "Инфраструктура",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2434,7 +2434,7 @@
       "title": "PoP",
       "category": "Технологии",
       "group": "Инфраструктура",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2442,7 +2442,7 @@
       "title": "датацентр",
       "category": "Технологии",
       "group": "Инфраструктура",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2450,7 +2450,7 @@
       "title": "кросс-коннект",
       "category": "Технологии",
       "group": "Инфраструктура",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2458,7 +2458,7 @@
       "title": "SLA",
       "category": "Технологии",
       "group": "Инфраструктура",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2466,7 +2466,7 @@
       "title": "сетевой экран",
       "category": "Технологии",
       "group": "Прочее",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2474,7 +2474,7 @@
       "title": "IDS/IPS",
       "category": "Технологии",
       "group": "Прочее",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2482,7 +2482,7 @@
       "title": "WAF",
       "category": "Технологии",
       "group": "Прочее",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2490,7 +2490,7 @@
       "title": "DDoS-митигация",
       "category": "Технологии",
       "group": "Прочее",
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2498,7 +2498,7 @@
       "title": "сетевой анализатор",
       "category": "Технологии",
       "group": "Прочее",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2506,7 +2506,7 @@
       "title": "трассировка",
       "category": "Технологии",
       "group": "Прочее",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2514,7 +2514,7 @@
       "title": "ping",
       "category": "Технологии",
       "group": "Прочее",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2522,7 +2522,7 @@
       "title": "netflow",
       "category": "Технологии",
       "group": "Прочее",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2530,7 +2530,7 @@
       "title": "sFlow",
       "category": "Технологии",
       "group": "Прочее",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2546,7 +2546,7 @@
       "title": "RUM",
       "category": "Технологии",
       "group": "Прочее",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2554,7 +2554,7 @@
       "title": "APM",
       "category": "Технологии",
       "group": "Прочее",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2562,7 +2562,7 @@
       "title": "service mesh",
       "category": "Технологии",
       "group": "Прочее",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2570,7 +2570,7 @@
       "title": "оверлейная сеть",
       "category": "Технологии",
       "group": "Прочее",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2578,7 +2578,7 @@
       "title": "туннель",
       "category": "Технологии",
       "group": "Прочее",
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2586,7 +2586,7 @@
       "title": "первое сообщение ARPANET (1969)",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2602,7 +2602,7 @@
       "title": "TCP/IP flag day (1983)",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2610,7 +2610,7 @@
       "title": "DNS (1984)",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2648,7 +2648,7 @@
       "title": "WWW (1989)",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2664,7 +2664,7 @@
       "title": "Netscape IPO (1995)",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2696,7 +2696,7 @@
       "title": "AWS (2006)",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2712,7 +2712,7 @@
       "title": "BGP-хайджек YouTube (2008)",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Инцидент, когда пакистанский провайдер случайно объявил маршруты YouTube на весь мир.",
       "who": "24 февраля 2008, Pakistan Telecom и PCCW.",
@@ -2766,7 +2766,7 @@
       "title": "DDoS на Dyn (2016)",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2782,7 +2782,7 @@
       "title": "сбой Cloudflare (2019)",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2790,7 +2790,7 @@
       "title": "DNS flag day (2019)",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2798,7 +2798,7 @@
       "title": "сбой AWS (2020)",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2830,7 +2830,7 @@
       "title": "IPv6 launch (2012)",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2838,7 +2838,7 @@
       "title": "HTTP/3 RFC (2022)",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2854,7 +2854,7 @@
       "title": "сбой Azure (2023)",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2894,7 +2894,7 @@
       "title": "QUIC RFC (2021)",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2902,7 +2902,7 @@
       "title": "TLS 1.3 (2018)",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2910,7 +2910,7 @@
       "title": "DNSSEC root (2010)",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2918,7 +2918,7 @@
       "title": "RPKI rollout",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2926,7 +2926,7 @@
       "title": "5G запуск",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2966,7 +2966,7 @@
       "title": "Gopher-каталог",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2982,7 +2982,7 @@
       "title": "Google (1998)",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2990,7 +2990,7 @@
       "title": "BitTorrent (2001)",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -3494,7 +3494,7 @@
       "title": "RFC 791 (IP)",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -3502,7 +3502,7 @@
       "title": "RFC 793 (TCP)",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -3510,7 +3510,7 @@
       "title": "RFC 768 (UDP)",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -3518,7 +3518,7 @@
       "title": "RFC 1034/1035 (DNS)",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -3526,7 +3526,7 @@
       "title": "RFC 2616 (HTTP/1.1)",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -3534,7 +3534,7 @@
       "title": "RFC 7540 (HTTP/2)",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -3542,7 +3542,7 @@
       "title": "RFC 9114 (HTTP/3)",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -3550,7 +3550,7 @@
       "title": "RFC 8446 (TLS 1.3)",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -3566,7 +3566,7 @@
       "title": "RFC 2460 (IPv6)",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -3574,7 +3574,7 @@
       "title": "RFC 4291 (адресация IPv6)",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -3582,7 +3582,7 @@
       "title": "RFC 5321 (SMTP)",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -3598,7 +3598,7 @@
       "title": "RFC 1939 (POP3)",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -3606,7 +3606,7 @@
       "title": "RFC 2131 (DHCP)",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -3614,7 +3614,7 @@
       "title": "RFC 826 (ARP)",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -3622,7 +3622,7 @@
       "title": "RFC 1058 (RIP)",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -3630,7 +3630,7 @@
       "title": "RFC 2328 (OSPF)",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -3638,7 +3638,7 @@
       "title": "RFC 4271 (BGP-4)",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -3646,7 +3646,7 @@
       "title": "RFC 3031 (MPLS)",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -3654,7 +3654,7 @@
       "title": "RFC 2474 (DSCP)",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -3662,7 +3662,7 @@
       "title": "RFC 3168 (ECN)",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -3678,7 +3678,7 @@
       "title": "RFC 2018 (SACK)",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -3686,7 +3686,7 @@
       "title": "RFC 9000 (QUIC)",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -3694,7 +3694,7 @@
       "title": "RFC 9300 (HTTP/3)",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -3718,7 +3718,7 @@
       "title": "RFC 6749 (OAuth)",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {

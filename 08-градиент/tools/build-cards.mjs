@@ -208,6 +208,15 @@ const orphans = fullCards.filter((c) => !used.has(c.title)).map((c) => c.title);
 const outDir = path.join(ROOT, "данные");
 fs.mkdirSync(outDir, { recursive: true });
 
+const overridesPath = path.join(outDir, "приоритеты.json");
+if (fs.existsSync(overridesPath)) {
+  const overrides = JSON.parse(fs.readFileSync(overridesPath, "utf8"));
+  for (const card of cards) {
+    const priority = overrides[card.id] ?? overrides[card.title];
+    if (priority === "P0" || priority === "P1" || priority === "P2") card.priority = priority;
+  }
+}
+
 const filled = cards.filter((c) => c.status !== "stub").length;
 fs.writeFileSync(
   path.join(outDir, "карточки.json"),

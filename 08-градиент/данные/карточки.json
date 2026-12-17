@@ -10,7 +10,7 @@
       "title": "перцептрон",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Первая обучаемая модель, которая классифицировала простые изображения.",
       "who": "1958, Cornell Aeronautical Laboratory, Фрэнк Розенблатт.",
@@ -40,7 +40,7 @@
       "title": "адалин",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -48,7 +48,7 @@
       "title": "мадлайн",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -56,7 +56,7 @@
       "title": "марковская цепь",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -64,7 +64,7 @@
       "title": "байесовская сеть",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -72,7 +72,7 @@
       "title": "скрытая марковская модель",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -80,7 +80,7 @@
       "title": "k-ближайших соседей",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -88,7 +88,7 @@
       "title": "линейная регрессия",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -96,7 +96,7 @@
       "title": "логистическая регрессия",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -104,7 +104,7 @@
       "title": "метод опорных векторов",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -112,7 +112,7 @@
       "title": "решающее дерево",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -120,7 +120,7 @@
       "title": "случайный лес",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -128,7 +128,7 @@
       "title": "градиентный бустинг",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -136,7 +136,7 @@
       "title": "XGBoost",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -144,7 +144,7 @@
       "title": "LightGBM",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -152,7 +152,7 @@
       "title": "CatBoost",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -160,7 +160,7 @@
       "title": "наивный Байес",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -168,7 +168,7 @@
       "title": "гауссов процесс",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -176,7 +176,7 @@
       "title": "EM-алгоритм",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -184,7 +184,7 @@
       "title": "смесь гауссиан",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -192,7 +192,7 @@
       "title": "k-means",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -200,7 +200,7 @@
       "title": "DBSCAN",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -208,7 +208,7 @@
       "title": "PCA",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -216,7 +216,7 @@
       "title": "t-SNE",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -224,7 +224,7 @@
       "title": "UMAP",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -232,7 +232,7 @@
       "title": "автоэнкодер",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -240,7 +240,7 @@
       "title": "вариационный автоэнкодер",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -248,7 +248,7 @@
       "title": "GAN",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -256,7 +256,7 @@
       "title": "DCGAN",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -264,7 +264,7 @@
       "title": "StyleGAN",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -272,7 +272,7 @@
       "title": "диффузионная модель",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -280,7 +280,7 @@
       "title": "свёрточная сеть",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -288,7 +288,7 @@
       "title": "LeNet-5",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Свёрточная сеть для распознавания рукописных цифр.",
       "who": "1998, AT&T Bell Labs, Ян Лекун.",
@@ -318,7 +318,7 @@
       "title": "AlexNet",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Сеть, которая выиграла ImageNet с большим отрывом и запустила эпоху глубокого обучения.",
       "who": "2012, Университет Торонто, Алекс Крижевский, Илья Суцкевер, Джеффри Хинтон.",
@@ -348,7 +348,7 @@
       "title": "VGG",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -356,7 +356,7 @@
       "title": "ResNet",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -364,7 +364,7 @@
       "title": "Inception",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -372,7 +372,7 @@
       "title": "MobileNet",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -380,7 +380,7 @@
       "title": "EfficientNet",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -388,7 +388,7 @@
       "title": "YOLO",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -396,7 +396,7 @@
       "title": "U-Net",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -404,7 +404,7 @@
       "title": "Mask R-CNN",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -412,7 +412,7 @@
       "title": "рекуррентная сеть",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -420,7 +420,7 @@
       "title": "LSTM",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -428,7 +428,7 @@
       "title": "GRU",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -436,7 +436,7 @@
       "title": "seq2seq",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -444,7 +444,7 @@
       "title": "attention",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -452,7 +452,7 @@
       "title": "трансформер",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Архитектура на механизме внимания, ставшая основой современных языковых моделей.",
       "who": "2017, Google, статья «Attention Is All You Need».",
@@ -483,7 +483,7 @@
       "title": "BERT",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -491,7 +491,7 @@
       "title": "GPT-1",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -499,7 +499,7 @@
       "title": "GPT-2",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -507,7 +507,7 @@
       "title": "GPT-3",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Языковая модель с 175 млрд параметров, показавшая обучение «по нескольким примерам».",
       "who": "2020, OpenAI.",
@@ -537,7 +537,7 @@
       "title": "GPT-4",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -545,7 +545,7 @@
       "title": "T5",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -553,7 +553,7 @@
       "title": "RoBERTa",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -561,7 +561,7 @@
       "title": "LLama",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -569,7 +569,7 @@
       "title": "Mistral",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -577,7 +577,7 @@
       "title": "CLIP",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -585,7 +585,7 @@
       "title": "DALL",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -601,7 +601,7 @@
       "title": "Stable Diffusion",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -609,7 +609,7 @@
       "title": "Whisper",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -617,7 +617,7 @@
       "title": "AlphaGo",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Система, победившая чемпиона мира по го.",
       "who": "2016, DeepMind; матч с Ли Седолем — март 2016.",
@@ -647,7 +647,7 @@
       "title": "AlphaZero",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -655,7 +655,7 @@
       "title": "MuZero",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -663,7 +663,7 @@
       "title": "DQN",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -671,7 +671,7 @@
       "title": "A3C",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -679,7 +679,7 @@
       "title": "PPO",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -687,7 +687,7 @@
       "title": "word2vec",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Метод, превращающий слова в векторы, где близкие по смыслу слова стоят рядом.",
       "who": "2013, Google, Томас Миколов.",
@@ -717,7 +717,7 @@
       "title": "GloVe",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -725,7 +725,7 @@
       "title": "FastText",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -733,7 +733,7 @@
       "title": "эмбеддинги предложений",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -741,7 +741,7 @@
       "title": "рекомендательная модель",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -749,7 +749,7 @@
       "title": "матричная факторизация",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -765,7 +765,7 @@
       "title": "DeepFM",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -773,7 +773,7 @@
       "title": "графовая нейросеть",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -781,7 +781,7 @@
       "title": "GNN",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -789,7 +789,7 @@
       "title": "нейронный Тьюринг",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -797,7 +797,7 @@
       "title": "RAG-система",
       "category": "Модели",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -805,7 +805,7 @@
       "title": "MNIST",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -813,7 +813,7 @@
       "title": "CIFAR-10",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -821,7 +821,7 @@
       "title": "CIFAR-100",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -829,7 +829,7 @@
       "title": "ImageNet",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -837,7 +837,7 @@
       "title": "COCO",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -845,7 +845,7 @@
       "title": "Pascal VOC",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -861,7 +861,7 @@
       "title": "IMDB reviews",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -869,7 +869,7 @@
       "title": "20 Newsgroups",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -877,7 +877,7 @@
       "title": "Reuters-21578",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -885,7 +885,7 @@
       "title": "Penn Treebank",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -893,7 +893,7 @@
       "title": "WikiText",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -901,7 +901,7 @@
       "title": "Common Crawl",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -909,7 +909,7 @@
       "title": "The Pile",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -933,7 +933,7 @@
       "title": "SQuAD",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -941,7 +941,7 @@
       "title": "GLUE",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -949,7 +949,7 @@
       "title": "SuperGLUE",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -957,7 +957,7 @@
       "title": "WMT",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -973,7 +973,7 @@
       "title": "LibriSpeech",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -981,7 +981,7 @@
       "title": "AudioSet",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -989,7 +989,7 @@
       "title": "Kinetics",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -997,7 +997,7 @@
       "title": "UCF101",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1005,7 +1005,7 @@
       "title": "Cityscapes",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1013,7 +1013,7 @@
       "title": "KITTI",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1021,7 +1021,7 @@
       "title": "nuScenes",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1029,7 +1029,7 @@
       "title": "Waymo Open",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1037,7 +1037,7 @@
       "title": "HumanEval",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1045,7 +1045,7 @@
       "title": "MBPP",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1053,7 +1053,7 @@
       "title": "GSM8K",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1061,7 +1061,7 @@
       "title": "MMLU",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1069,7 +1069,7 @@
       "title": "HellaSwag",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1077,7 +1077,7 @@
       "title": "TriviaQA",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1085,7 +1085,7 @@
       "title": "Natural Questions",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1093,7 +1093,7 @@
       "title": "MS MARCO",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1101,7 +1101,7 @@
       "title": "LAMA",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1109,7 +1109,7 @@
       "title": "FEVER",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1125,7 +1125,7 @@
       "title": "SNLI",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1141,7 +1141,7 @@
       "title": "AG News",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1149,7 +1149,7 @@
       "title": "Amazon Reviews",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1157,7 +1157,7 @@
       "title": "Movielens",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1165,7 +1165,7 @@
       "title": "Netflix Prize",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1173,7 +1173,7 @@
       "title": "Kaggle Titanic",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1181,7 +1181,7 @@
       "title": "UCI Iris",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1189,7 +1189,7 @@
       "title": "Boston Housing",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1197,7 +1197,7 @@
       "title": "PTB-XL",
       "category": "Датасеты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1205,7 +1205,7 @@
       "title": "обучение с учителем",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1213,7 +1213,7 @@
       "title": "без учителя",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1221,7 +1221,7 @@
       "title": "с подкреплением",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1229,7 +1229,7 @@
       "title": "самоконтроль",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1237,7 +1237,7 @@
       "title": "функция потерь",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1245,7 +1245,7 @@
       "title": "градиентный спуск",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1253,7 +1253,7 @@
       "title": "обратное распространение",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Метод обучения многослойных сетей, который сделал возможным современный глубокий ИИ.",
       "who": "1986, Дэвид Румельхарт, Джеффри Хинтон, Рональд Уильямс (идея восходит к 1970-м).",
@@ -1283,7 +1283,7 @@
       "title": "скорость обучения",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1291,7 +1291,7 @@
       "title": "эпоха",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1299,7 +1299,7 @@
       "title": "батч",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1307,7 +1307,7 @@
       "title": "эпоха/шаг",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1315,7 +1315,7 @@
       "title": "переобучение",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1323,7 +1323,7 @@
       "title": "недообучение",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1331,7 +1331,7 @@
       "title": "регуляризация",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1339,7 +1339,7 @@
       "title": "dropout",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1347,7 +1347,7 @@
       "title": "early stopping",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1355,7 +1355,7 @@
       "title": "кросс-валидация",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1363,7 +1363,7 @@
       "title": "отложенная выборка",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1371,7 +1371,7 @@
       "title": "утечка данных",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1379,7 +1379,7 @@
       "title": "дисбаланс классов",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1387,7 +1387,7 @@
       "title": "метрика accuracy",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1395,7 +1395,7 @@
       "title": "precision",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1403,7 +1403,7 @@
       "title": "recall",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1411,7 +1411,7 @@
       "title": "F1",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1419,7 +1419,7 @@
       "title": "ROC-AUC",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1427,7 +1427,7 @@
       "title": "PR-кривая",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1435,7 +1435,7 @@
       "title": "матрица ошибок",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1451,7 +1451,7 @@
       "title": "ReLU",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1467,7 +1467,7 @@
       "title": "softmax",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1491,7 +1491,7 @@
       "title": "batch norm",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1499,7 +1499,7 @@
       "title": "остаточные связи",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1507,7 +1507,7 @@
       "title": "затухание градиента",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1515,7 +1515,7 @@
       "title": "взрыв градиента",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1523,7 +1523,7 @@
       "title": "клиппинг",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1531,7 +1531,7 @@
       "title": "оптимизатор SGD",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1539,7 +1539,7 @@
       "title": "momentum",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1547,7 +1547,7 @@
       "title": "Adam",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1555,7 +1555,7 @@
       "title": "AdamW",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1571,7 +1571,7 @@
       "title": "warmup",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1579,7 +1579,7 @@
       "title": "эмбеддинг",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1587,7 +1587,7 @@
       "title": "one-hot",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1595,7 +1595,7 @@
       "title": "токенизация",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1603,7 +1603,7 @@
       "title": "BPE",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1611,7 +1611,7 @@
       "title": "attention",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1619,7 +1619,7 @@
       "title": "self-attention",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1627,7 +1627,7 @@
       "title": "multi-head",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1635,7 +1635,7 @@
       "title": "позиционное кодирование",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1643,7 +1643,7 @@
       "title": "контекстное окно",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1651,7 +1651,7 @@
       "title": "температура",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1659,7 +1659,7 @@
       "title": "top-k",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1667,7 +1667,7 @@
       "title": "beam search",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1675,7 +1675,7 @@
       "title": "галлюцинация",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1683,7 +1683,7 @@
       "title": "RLHF",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1691,7 +1691,7 @@
       "title": "fine-tuning",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1699,7 +1699,7 @@
       "title": "LoRA",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1707,7 +1707,7 @@
       "title": "дистилляция",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1715,7 +1715,7 @@
       "title": "квантизация",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1723,7 +1723,7 @@
       "title": "прунинг",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1731,7 +1731,7 @@
       "title": "инференс",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1739,7 +1739,7 @@
       "title": "latency",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1747,7 +1747,7 @@
       "title": "throughput",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1755,7 +1755,7 @@
       "title": "TPU/GPU",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1763,7 +1763,7 @@
       "title": "MLOps",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1771,7 +1771,7 @@
       "title": "дрейф данных",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1779,7 +1779,7 @@
       "title": "A/B-тест",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1787,7 +1787,7 @@
       "title": "интерпретируемость",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1795,7 +1795,7 @@
       "title": "SHAP",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1803,7 +1803,7 @@
       "title": "LIME",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1811,7 +1811,7 @@
       "title": "adversarial example",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1819,7 +1819,7 @@
       "title": "catastrophic forgetting",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1827,7 +1827,7 @@
       "title": "scaling laws",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1835,7 +1835,7 @@
       "title": "emergent abilities",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1843,7 +1843,7 @@
       "title": "alignment",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1851,7 +1851,7 @@
       "title": "red teaming",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1859,7 +1859,7 @@
       "title": "бенчмарк",
       "category": "Концепты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1867,7 +1867,7 @@
       "title": "Уоррен Маккаллок",
       "category": "Люди",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1883,7 +1883,7 @@
       "title": "Алан Тьюринг",
       "category": "Люди",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1899,7 +1899,7 @@
       "title": "Фрэнк Розенблатт",
       "category": "Люди",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1931,7 +1931,7 @@
       "title": "Джеффри Хинтон",
       "category": "Люди",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1939,7 +1939,7 @@
       "title": "Йошуа Бенжио",
       "category": "Люди",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2355,7 +2355,7 @@
       "title": "лампа",
       "category": "Железо",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2363,7 +2363,7 @@
       "title": "транзистор",
       "category": "Железо",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2371,7 +2371,7 @@
       "title": "интегральная схема",
       "category": "Железо",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2379,7 +2379,7 @@
       "title": "суперкомпьютер Cray",
       "category": "Железо",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2387,7 +2387,7 @@
       "title": "Connection Machine",
       "category": "Железо",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2395,7 +2395,7 @@
       "title": "массив FPGA",
       "category": "Железо",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2403,7 +2403,7 @@
       "title": "GPU GeForce 256",
       "category": "Железо",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2411,7 +2411,7 @@
       "title": "CUDA",
       "category": "Железо",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2419,7 +2419,7 @@
       "title": "Tesla V100",
       "category": "Железо",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2427,7 +2427,7 @@
       "title": "A100",
       "category": "Железо",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2435,7 +2435,7 @@
       "title": "H100",
       "category": "Железо",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2443,7 +2443,7 @@
       "title": "TPU v1",
       "category": "Железо",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2451,7 +2451,7 @@
       "title": "TPU v4",
       "category": "Железо",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2459,7 +2459,7 @@
       "title": "NPU",
       "category": "Железо",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2467,7 +2467,7 @@
       "title": "Tensor Core",
       "category": "Железо",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2475,7 +2475,7 @@
       "title": "InfiniBand",
       "category": "Железо",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2483,7 +2483,7 @@
       "title": "NVLink",
       "category": "Железо",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2491,7 +2491,7 @@
       "title": "кластер на 1000 GPU",
       "category": "Железо",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2499,7 +2499,7 @@
       "title": "Google TPU pod",
       "category": "Железо",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2507,7 +2507,7 @@
       "title": "AWS Trainium",
       "category": "Железо",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2515,7 +2515,7 @@
       "title": "Inferentia",
       "category": "Железо",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2523,7 +2523,7 @@
       "title": "Apple Neural Engine",
       "category": "Железо",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2531,7 +2531,7 @@
       "title": "Snapdragon NPU",
       "category": "Железо",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2539,7 +2539,7 @@
       "title": "Jetson",
       "category": "Железо",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2547,7 +2547,7 @@
       "title": "Raspberry Pi",
       "category": "Железо",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2587,7 +2587,7 @@
       "title": "энергопотребление инференса",
       "category": "Железо",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2611,7 +2611,7 @@
       "title": "HBM",
       "category": "Железо",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2619,7 +2619,7 @@
       "title": "GDDR6",
       "category": "Железо",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2627,7 +2627,7 @@
       "title": "NVMe-массив",
       "category": "Железо",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2635,7 +2635,7 @@
       "title": "сеть 400G",
       "category": "Железо",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2643,7 +2643,7 @@
       "title": "планировщик Slurm",
       "category": "Железо",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2651,7 +2651,7 @@
       "title": "Kubernetes",
       "category": "Железо",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2659,7 +2659,7 @@
       "title": "Ray",
       "category": "Железо",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2667,7 +2667,7 @@
       "title": "Дартмутская конференция (1956)",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2675,7 +2675,7 @@
       "title": "перцептрон (1958)",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2683,7 +2683,7 @@
       "title": "ELIZA (1966)",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Программа-собеседник, имитирующая психотерапевта.",
       "who": "1966, MIT, Джозеф Вейценбаум.",
@@ -2713,7 +2713,7 @@
       "title": "MYCIN (1972)",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Экспертная система для диагностики инфекций крови.",
       "who": "1972–1976, Stanford, Эдвард Шортлифф.",
@@ -2743,7 +2743,7 @@
       "title": "первый бум экспертных систем",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2759,7 +2759,7 @@
       "title": "«зима ИИ» (1974)",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2775,7 +2775,7 @@
       "title": "обратное распространение (1986)",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2799,7 +2799,7 @@
       "title": "LSTM (1997)",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2807,7 +2807,7 @@
       "title": "ImageNet (2009)",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2815,7 +2815,7 @@
       "title": "AlexNet (2012)",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2831,7 +2831,7 @@
       "title": "Word2Vec (2013)",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2839,7 +2839,7 @@
       "title": "GAN (2014)",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2847,7 +2847,7 @@
       "title": "AlphaGo (2016)",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2855,7 +2855,7 @@
       "title": "Transformer (2017)",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2863,7 +2863,7 @@
       "title": "BERT (2018)",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2871,7 +2871,7 @@
       "title": "GPT-2 (2019)",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2879,7 +2879,7 @@
       "title": "GPT-3 (2020)",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2887,7 +2887,7 @@
       "title": "AlphaFold (2020)",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2895,7 +2895,7 @@
       "title": "DALL",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2911,7 +2911,7 @@
       "title": "ChatGPT (2022)",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2919,7 +2919,7 @@
       "title": "GPT-4 (2023)",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2983,7 +2983,7 @@
       "title": "дефицит GPU",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2991,7 +2991,7 @@
       "title": "открытые датасеты и их отзыв",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2999,7 +2999,7 @@
       "title": "бенчмарк-гонка",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -3031,7 +3031,7 @@
       "title": "MLOps-бум",
       "category": "События",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {

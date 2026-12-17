@@ -10,7 +10,7 @@
       "title": "перфокарта",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Картонный носитель с пробитыми отверстиями, первый массовый способ хранить данные.",
       "who": "1890 (табулятор Холлерита), массово в вычислительной технике — с 1950-х.",
@@ -40,7 +40,7 @@
       "title": "перфолента",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -48,7 +48,7 @@
       "title": "магнитная лента 7-дорожечная",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Долговременный последовательный носитель на катушке.",
       "who": "1952 (IBM 726), позже LTO-стандарт.",
@@ -78,7 +78,7 @@
       "title": "лента 9-дорожечная",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -86,7 +86,7 @@
       "title": "лента LTO-1",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -94,7 +94,7 @@
       "title": "LTO-9",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Стандарт ленточных картриджей для архивов.",
       "who": "2000, консорциум LTO; поколения до LTO-9.",
@@ -124,7 +124,7 @@
       "title": "DECtape",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -132,7 +132,7 @@
       "title": "сменный пакет дисков",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -140,7 +140,7 @@
       "title": "жёсткий диск 5 МБ (ST-506)",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Накопитель на магнитных пластинах с произвольным доступом.",
       "who": "1956, IBM RAMAC 305 — 5 МБ на 50 пластинах.",
@@ -170,7 +170,7 @@
       "title": "HDD 20 МБ",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -178,7 +178,7 @@
       "title": "HDD 40 МБ",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -186,7 +186,7 @@
       "title": "HDD 500 МБ",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -194,7 +194,7 @@
       "title": "HDD 1 ГБ",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -202,7 +202,7 @@
       "title": "HDD 4 ГБ",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -210,7 +210,7 @@
       "title": "HDD 40 ГБ",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -218,7 +218,7 @@
       "title": "HDD 500 ГБ",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -226,7 +226,7 @@
       "title": "HDD 4 ТБ",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -234,7 +234,7 @@
       "title": "HDD helium",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -242,7 +242,7 @@
       "title": "SAS-диск",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -250,7 +250,7 @@
       "title": "SATA-диск",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -258,7 +258,7 @@
       "title": "SCSI-диск",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -266,7 +266,7 @@
       "title": "дискета 8″",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -274,7 +274,7 @@
       "title": "5,25″",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -282,7 +282,7 @@
       "title": "3,5″",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Гибкий магнитный диск в жёстком корпусе.",
       "who": "1982 (Sony), стандарт до 2000-х.",
@@ -312,7 +312,7 @@
       "title": "3″",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -328,7 +328,7 @@
       "title": "Zip",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -336,7 +336,7 @@
       "title": "Jaz",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -344,7 +344,7 @@
       "title": "LS-120",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -352,7 +352,7 @@
       "title": "MO-диск",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -360,7 +360,7 @@
       "title": "Bernoulli",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -368,7 +368,7 @@
       "title": "SyQuest",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -376,7 +376,7 @@
       "title": "CD-ROM",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -384,7 +384,7 @@
       "title": "CD-R",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "estimate",
       "what": "Оптический диск с однократной записью.",
       "who": "1988 (стандарт Orange Book), массово — с середины 1990-х.",
@@ -414,7 +414,7 @@
       "title": "CD-RW",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -422,7 +422,7 @@
       "title": "DVD-ROM",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -430,7 +430,7 @@
       "title": "DVD-R",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -438,7 +438,7 @@
       "title": "DVD-RAM",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -446,7 +446,7 @@
       "title": "Blu-ray",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -454,7 +454,7 @@
       "title": "BD-R",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -462,7 +462,7 @@
       "title": "HD DVD",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -470,7 +470,7 @@
       "title": "UMD",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -478,7 +478,7 @@
       "title": "MiniDisc",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -486,7 +486,7 @@
       "title": "DAT",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -494,7 +494,7 @@
       "title": "DDS",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -502,7 +502,7 @@
       "title": "DLT",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -510,7 +510,7 @@
       "title": "AIT",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -518,7 +518,7 @@
       "title": "QIC",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -526,7 +526,7 @@
       "title": "VHS-данные",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -534,7 +534,7 @@
       "title": "аудиокассета с данными",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -542,7 +542,7 @@
       "title": "ROM-картридж",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -550,7 +550,7 @@
       "title": "флеш-карта CF",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -558,7 +558,7 @@
       "title": "SD",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -566,7 +566,7 @@
       "title": "miniSD",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -574,7 +574,7 @@
       "title": "microSD",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -582,7 +582,7 @@
       "title": "Memory Stick",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -590,7 +590,7 @@
       "title": "xD-Picture",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -598,7 +598,7 @@
       "title": "MMC",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -606,7 +606,7 @@
       "title": "USB-флешка",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -614,7 +614,7 @@
       "title": "флеш-память",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Твердотельный носитель без движущихся частей.",
       "who": "1984 (основы, Фудзио Масуока), массово — с 2000-х.",
@@ -644,7 +644,7 @@
       "title": "SSD SATA",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -652,7 +652,7 @@
       "title": "SSD NVMe",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -660,7 +660,7 @@
       "title": "M.2",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -668,7 +668,7 @@
       "title": "U.2",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -676,7 +676,7 @@
       "title": "Optane",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -684,7 +684,7 @@
       "title": "NAND SLC",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -692,7 +692,7 @@
       "title": "MLC",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -700,7 +700,7 @@
       "title": "TLC",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -708,7 +708,7 @@
       "title": "QLC",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -716,7 +716,7 @@
       "title": "3D NAND",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -724,7 +724,7 @@
       "title": "MRAM",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -732,7 +732,7 @@
       "title": "ReRAM",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -740,7 +740,7 @@
       "title": "FRAM",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -748,7 +748,7 @@
       "title": "PCRAM",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -756,7 +756,7 @@
       "title": "голографический диск",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -764,7 +764,7 @@
       "title": "M-DISC",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "estimate",
       "what": "Оптический диск с неорганическим слоем записи, рассчитанный на столетия.",
       "who": "2009, Millenniata.",
@@ -794,7 +794,7 @@
       "title": "кварцевое стекло",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -802,7 +802,7 @@
       "title": "ДНК-хранилище",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -810,7 +810,7 @@
       "title": "киноплёнка (данные)",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -818,7 +818,7 @@
       "title": "микрофильм",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -826,7 +826,7 @@
       "title": "бумажная распечатка",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -834,7 +834,7 @@
       "title": "глиняная табличка",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -842,7 +842,7 @@
       "title": "облачный бакет",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -850,7 +850,7 @@
       "title": "холодный архив",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -858,7 +858,7 @@
       "title": "ленточная библиотека",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -866,7 +866,7 @@
       "title": "оптическая библиотека",
       "category": "Носители",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -874,7 +874,7 @@
       "title": "ASCII",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -882,7 +882,7 @@
       "title": "EBCDIC",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -890,7 +890,7 @@
       "title": "Baudot",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -898,7 +898,7 @@
       "title": "BCD",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -906,7 +906,7 @@
       "title": "FAT12",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -914,7 +914,7 @@
       "title": "FAT16",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -922,7 +922,7 @@
       "title": "FAT32",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -930,7 +930,7 @@
       "title": "exFAT",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -938,7 +938,7 @@
       "title": "NTFS",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -946,7 +946,7 @@
       "title": "HFS",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -954,7 +954,7 @@
       "title": "HFS+",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -962,7 +962,7 @@
       "title": "APFS",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -970,7 +970,7 @@
       "title": "ext2",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -978,7 +978,7 @@
       "title": "ext3",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -986,7 +986,7 @@
       "title": "ext4",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -994,7 +994,7 @@
       "title": "XFS",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1002,7 +1002,7 @@
       "title": "ZFS",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Механизм, при котором каждая запись проверяется по хешу, а не только читается.",
       "who": "2005, Sun Microsystems, проект ZFS.",
@@ -1032,7 +1032,7 @@
       "title": "Btrfs",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1040,7 +1040,7 @@
       "title": "ReiserFS",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1048,7 +1048,7 @@
       "title": "JFS",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1056,7 +1056,7 @@
       "title": "ISO 9660",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1064,7 +1064,7 @@
       "title": "UDF",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1072,7 +1072,7 @@
       "title": "Joliet",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1080,7 +1080,7 @@
       "title": "Rock Ridge",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1088,7 +1088,7 @@
       "title": "tar",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1096,7 +1096,7 @@
       "title": "cpio",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1104,7 +1104,7 @@
       "title": "ZIP",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1112,7 +1112,7 @@
       "title": "RAR",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1120,7 +1120,7 @@
       "title": "7z",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1128,7 +1128,7 @@
       "title": "gzip",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1136,7 +1136,7 @@
       "title": "bzip2",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1144,7 +1144,7 @@
       "title": "xz",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1152,7 +1152,7 @@
       "title": "zstd",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1160,7 +1160,7 @@
       "title": "LZMA",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1168,7 +1168,7 @@
       "title": "JPEG",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1176,7 +1176,7 @@
       "title": "PNG",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1184,7 +1184,7 @@
       "title": "GIF",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1192,7 +1192,7 @@
       "title": "TIFF",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1200,7 +1200,7 @@
       "title": "BMP",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1208,7 +1208,7 @@
       "title": "RAW",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1216,7 +1216,7 @@
       "title": "PSD",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1224,7 +1224,7 @@
       "title": "MP3",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1232,7 +1232,7 @@
       "title": "AAC",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1240,7 +1240,7 @@
       "title": "FLAC",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1248,7 +1248,7 @@
       "title": "WAV",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1256,7 +1256,7 @@
       "title": "OGG",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1264,7 +1264,7 @@
       "title": "MPEG-2",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1272,7 +1272,7 @@
       "title": "H.264",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1280,7 +1280,7 @@
       "title": "H.265",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1288,7 +1288,7 @@
       "title": "AV1",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1296,7 +1296,7 @@
       "title": "AVI",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1304,7 +1304,7 @@
       "title": "MOV",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1312,7 +1312,7 @@
       "title": "MKV",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1328,7 +1328,7 @@
       "title": "PostScript",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1336,7 +1336,7 @@
       "title": "DOC",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1344,7 +1344,7 @@
       "title": "RTF",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1352,7 +1352,7 @@
       "title": "ODF",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1360,7 +1360,7 @@
       "title": "OOXML",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1368,7 +1368,7 @@
       "title": "CSV",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1376,7 +1376,7 @@
       "title": "JSON",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1384,7 +1384,7 @@
       "title": "XML",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1392,7 +1392,7 @@
       "title": "Parquet",
       "category": "Форматы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1400,7 +1400,7 @@
       "title": "контрольная сумма",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1408,7 +1408,7 @@
       "title": "CRC32",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1416,7 +1416,7 @@
       "title": "MD5",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1424,7 +1424,7 @@
       "title": "SHA-1",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1432,7 +1432,7 @@
       "title": "SHA-256",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1440,7 +1440,7 @@
       "title": "чётность",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1448,7 +1448,7 @@
       "title": "ECC",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1456,7 +1456,7 @@
       "title": "Hamming-код",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1472,7 +1472,7 @@
       "title": "LDPC",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1480,7 +1480,7 @@
       "title": "RAID 0",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Массив дисков с избыточностью.",
       "who": "1988, статья «A Case for Redundant Arrays of Inexpensive Disks» (Паттерсон, Гибсон, Кац).",
@@ -1510,7 +1510,7 @@
       "title": "RAID 1",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1518,7 +1518,7 @@
       "title": "RAID 5",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1526,7 +1526,7 @@
       "title": "RAID 6",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1534,7 +1534,7 @@
       "title": "RAID 10",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1542,7 +1542,7 @@
       "title": "RAID-Z",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1550,7 +1550,7 @@
       "title": "зеркало",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1558,7 +1558,7 @@
       "title": "страйп",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1566,7 +1566,7 @@
       "title": "избыточность",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1574,7 +1574,7 @@
       "title": "репликация",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1582,7 +1582,7 @@
       "title": "снапшот",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1590,7 +1590,7 @@
       "title": "версионирование",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1598,7 +1598,7 @@
       "title": "журналирование",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1606,7 +1606,7 @@
       "title": "copy-on-write",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1614,7 +1614,7 @@
       "title": "дедупликация",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1622,7 +1622,7 @@
       "title": "сжатие без потерь",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1630,7 +1630,7 @@
       "title": "сжатие с потерями",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1638,7 +1638,7 @@
       "title": "шифрование диска",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1646,7 +1646,7 @@
       "title": "управление ключами",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1654,7 +1654,7 @@
       "title": "KMS",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1662,7 +1662,7 @@
       "title": "HSM",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1670,7 +1670,7 @@
       "title": "архивная политика",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1678,7 +1678,7 @@
       "title": "ретеншн",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1686,7 +1686,7 @@
       "title": "3-2-1",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1694,7 +1694,7 @@
       "title": "3-2-1-1-0",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1702,7 +1702,7 @@
       "title": "ротация",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1726,7 +1726,7 @@
       "title": "SMART",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1734,7 +1734,7 @@
       "title": "bad blocks",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1742,7 +1742,7 @@
       "title": "remap",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1750,7 +1750,7 @@
       "title": "выравнивание",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1758,7 +1758,7 @@
       "title": "TRIM",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1766,7 +1766,7 @@
       "title": "wear leveling",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1782,7 +1782,7 @@
       "title": "write amplification",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1798,7 +1798,7 @@
       "title": "барьер",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1806,7 +1806,7 @@
       "title": "fsync",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1814,7 +1814,7 @@
       "title": "журнал транзакций",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1822,7 +1822,7 @@
       "title": "миграция носителя",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1838,7 +1838,7 @@
       "title": "каталогизация",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1846,7 +1846,7 @@
       "title": "инвентаризация",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1862,7 +1862,7 @@
       "title": "эмуляция",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1878,7 +1878,7 @@
       "title": "конвертер",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1886,7 +1886,7 @@
       "title": "миграция формата",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1894,7 +1894,7 @@
       "title": "lossy-конвертация",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1910,7 +1910,7 @@
       "title": "ERM",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1918,7 +1918,7 @@
       "title": "цифровая археология",
       "category": "Механизмы",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1926,7 +1926,7 @@
       "title": "ISO 9660",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1934,7 +1934,7 @@
       "title": "UDF",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1942,7 +1942,7 @@
       "title": "ECMA-119",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1950,7 +1950,7 @@
       "title": "ECMA-167",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1958,7 +1958,7 @@
       "title": "SCSI",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1966,7 +1966,7 @@
       "title": "ATA",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1974,7 +1974,7 @@
       "title": "SATA",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1982,7 +1982,7 @@
       "title": "NVMe",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1990,7 +1990,7 @@
       "title": "SAS",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1998,7 +1998,7 @@
       "title": "USB Mass Storage",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2006,7 +2006,7 @@
       "title": "MMC",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2014,7 +2014,7 @@
       "title": "SD Specification",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2022,7 +2022,7 @@
       "title": "JEDEC",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2030,7 +2030,7 @@
       "title": "ONFI",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2038,7 +2038,7 @@
       "title": "T10 DIF",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2046,7 +2046,7 @@
       "title": "SNIA",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2062,7 +2062,7 @@
       "title": "LTFS",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2070,7 +2070,7 @@
       "title": "TAR",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2078,7 +2078,7 @@
       "title": "POSIX",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2086,7 +2086,7 @@
       "title": "ISO 8601",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2094,7 +2094,7 @@
       "title": "RFC 4180 (CSV)",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2102,7 +2102,7 @@
       "title": "PDF/A",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2118,7 +2118,7 @@
       "title": "TIFF/EP",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2126,7 +2126,7 @@
       "title": "JPEG 2000",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2134,7 +2134,7 @@
       "title": "MPEG-4",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2142,7 +2142,7 @@
       "title": "H.264",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2150,7 +2150,7 @@
       "title": "OAIS",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2158,7 +2158,7 @@
       "title": "PREMIS",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2166,7 +2166,7 @@
       "title": "METS",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2174,7 +2174,7 @@
       "title": "BagIt",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2182,7 +2182,7 @@
       "title": "Dublin Core",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2190,7 +2190,7 @@
       "title": "FAIR",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2198,7 +2198,7 @@
       "title": "NIST SP 800-88",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2206,7 +2206,7 @@
       "title": "ISO 27040",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2214,7 +2214,7 @@
       "title": "ISO 15489",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2230,7 +2230,7 @@
       "title": "WORM",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2238,7 +2238,7 @@
       "title": "M-DISC спецификация",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2246,7 +2246,7 @@
       "title": "потеря данных Apollo 11 (ленты)",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2262,7 +2262,7 @@
       "title": "«лента залипла»",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2294,7 +2294,7 @@
       "title": "сбой контроллера RAID",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2302,7 +2302,7 @@
       "title": "«RAID — не бэкап»",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2318,7 +2318,7 @@
       "title": "тихая порча данных",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2326,7 +2326,7 @@
       "title": "потеря ключа шифрования",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2334,7 +2334,7 @@
       "title": "сбой облака 2011",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2342,7 +2342,7 @@
       "title": "сбой S3 2017",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2350,7 +2350,7 @@
       "title": "сбой GitLab 2017",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2358,7 +2358,7 @@
       "title": "потеря бэкапов в больнице",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2366,7 +2366,7 @@
       "title": "сгоревшая серверная",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2374,7 +2374,7 @@
       "title": "потеря архива киностудии",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2398,7 +2398,7 @@
       "title": "утерянная дискета с исходниками",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2414,7 +2414,7 @@
       "title": "архив на CD-R через 10 лет",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2438,7 +2438,7 @@
       "title": "дедупликация съела данные",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2446,7 +2446,7 @@
       "title": "снапшот поверх данных",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2478,7 +2478,7 @@
       "title": "забытый пароль архива",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2486,7 +2486,7 @@
       "title": "потеря ключа PGP",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2494,7 +2494,7 @@
       "title": "несовместимость LTFS",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2510,7 +2510,7 @@
       "title": "тихая деградация SSD",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2518,7 +2518,7 @@
       "title": "износ NAND",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2526,7 +2526,7 @@
       "title": "ошибка прошивки SSD",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2542,7 +2542,7 @@
       "title": "пожар в датацентре OVH (2021)",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2550,7 +2550,7 @@
       "title": "наводнение в серверной",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2710,7 +2710,7 @@
       "title": "Тим Бернерс-Ли (архив)",
       "category": "Люди",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {

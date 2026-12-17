@@ -10,7 +10,7 @@
       "title": "переполнение буфера",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -18,7 +18,7 @@
       "title": "ошибка в обработке ввода",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -26,7 +26,7 @@
       "title": "инъекция команд",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -34,7 +34,7 @@
       "title": "SQL-инъекция",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -50,7 +50,7 @@
       "title": "подделка запроса",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -58,7 +58,7 @@
       "title": "небезопасная десериализация",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -66,7 +66,7 @@
       "title": "обход пути",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -74,7 +74,7 @@
       "title": "гонка состояний",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -82,7 +82,7 @@
       "title": "целочисленное переполнение",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -90,7 +90,7 @@
       "title": "нулевой указатель",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -98,7 +98,7 @@
       "title": "утечка памяти",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -114,7 +114,7 @@
       "title": "повышение привилегий",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -122,7 +122,7 @@
       "title": "слабое хранение паролей",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -130,7 +130,7 @@
       "title": "повторное использование пароля",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -138,7 +138,7 @@
       "title": "отсутствие ограничения попыток",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -146,7 +146,7 @@
       "title": "предсказуемый токен",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -154,7 +154,7 @@
       "title": "небезопасный криптоалгоритм",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -162,7 +162,7 @@
       "title": "слабый генератор случайных чисел",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -170,7 +170,7 @@
       "title": "устаревшая библиотека",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -178,7 +178,7 @@
       "title": "небезопасные зависимости",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -186,7 +186,7 @@
       "title": "подмена пакета",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -194,7 +194,7 @@
       "title": "тайпсквоттинг",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -202,7 +202,7 @@
       "title": "фишинг",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -210,7 +210,7 @@
       "title": "социальная инженерия",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -218,7 +218,7 @@
       "title": "вредоносное вложение",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -226,7 +226,7 @@
       "title": "поддельный сайт",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -234,7 +234,7 @@
       "title": "перехват сессии",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -242,7 +242,7 @@
       "title": "фиксация сессии",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -250,7 +250,7 @@
       "title": "CSRF",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -258,7 +258,7 @@
       "title": "кликджекинг",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -266,7 +266,7 @@
       "title": "open redirect",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -274,7 +274,7 @@
       "title": "SSRF",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -282,7 +282,7 @@
       "title": "XXE",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -290,7 +290,7 @@
       "title": "небезопасный CORS",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -298,7 +298,7 @@
       "title": "утечка через логи",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -306,7 +306,7 @@
       "title": "открытый бакет",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -314,7 +314,7 @@
       "title": "открытая база",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -322,7 +322,7 @@
       "title": "дефолтный пароль",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -330,7 +330,7 @@
       "title": "открытый порт",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -338,7 +338,7 @@
       "title": "отсутствие шифрования",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -346,7 +346,7 @@
       "title": "слабый TLS",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -354,7 +354,7 @@
       "title": "небезопасный Wi-Fi",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -362,7 +362,7 @@
       "title": "поддельная точка доступа",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -370,7 +370,7 @@
       "title": "атака на DNS",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -378,7 +378,7 @@
       "title": "отравление кэша",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -386,7 +386,7 @@
       "title": "подмена сертификата",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -394,7 +394,7 @@
       "title": "уязвимость в прошивке",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -410,7 +410,7 @@
       "title": "компрометация сборки",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -418,7 +418,7 @@
       "title": "вредоносное обновление",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -426,7 +426,7 @@
       "title": "инсайдер",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -434,7 +434,7 @@
       "title": "уволенный сотрудник",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -442,7 +442,7 @@
       "title": "избыточные права",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -458,7 +458,7 @@
       "title": "боковое перемещение",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -466,7 +466,7 @@
       "title": "шифровальщик",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -474,7 +474,7 @@
       "title": "кража бэкапов",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -482,7 +482,7 @@
       "title": "отсутствие плана восстановления",
       "category": "Классы уязвимостей",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -490,7 +490,7 @@
       "title": "пароль",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Первый массовый способ подтвердить, что ты — это ты.",
       "who": "Практика с 1960-х; в многопользовательских системах — с CTSS (1961).",
@@ -520,7 +520,7 @@
       "title": "политика паролей",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -528,7 +528,7 @@
       "title": "менеджер паролей",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -536,7 +536,7 @@
       "title": "двухфакторная аутентификация",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -544,7 +544,7 @@
       "title": "аппаратный ключ",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -552,7 +552,7 @@
       "title": "одноразовый код",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -560,7 +560,7 @@
       "title": "passkeys",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Беспарольный вход с помощью криптографического ключа на устройстве.",
       "who": "FIDO2 — 2018, WebAuthn — 2019, W3C и FIDO Alliance.",
@@ -590,7 +590,7 @@
       "title": "биометрия",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -606,7 +606,7 @@
       "title": "OAuth",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -614,7 +614,7 @@
       "title": "OpenID Connect",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -630,7 +630,7 @@
       "title": "RBAC",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -638,7 +638,7 @@
       "title": "ABAC",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -646,7 +646,7 @@
       "title": "наименьшие привилегии",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -654,7 +654,7 @@
       "title": "разделение обязанностей",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -662,7 +662,7 @@
       "title": "аудит доступа",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -670,7 +670,7 @@
       "title": "журналирование",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -678,7 +678,7 @@
       "title": "SIEM",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -686,7 +686,7 @@
       "title": "корреляция событий",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -694,7 +694,7 @@
       "title": "EDR",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -702,7 +702,7 @@
       "title": "антивирус",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -710,7 +710,7 @@
       "title": "песочница",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -718,7 +718,7 @@
       "title": "сегментация сети",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -726,7 +726,7 @@
       "title": "межсетевой экран",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Устройство или программа, фильтрующая трафик по правилам.",
       "who": "Конец 1980-х; массово — с 1990-х (пакетные фильтры, затем stateful).",
@@ -756,7 +756,7 @@
       "title": "VLAN",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -764,7 +764,7 @@
       "title": "микросегментация",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -772,7 +772,7 @@
       "title": "DMZ",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -780,7 +780,7 @@
       "title": "VPN",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -788,7 +788,7 @@
       "title": "zero trust",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Модель, в которой ни одному запросу не доверяют по умолчанию — даже изнутри сети.",
       "who": "Термин популяризирован в 2010-х; формализация — NIST SP 800-207 (2020).",
@@ -818,7 +818,7 @@
       "title": "mTLS",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -826,7 +826,7 @@
       "title": "шифрование диска",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -834,7 +834,7 @@
       "title": "шифрование в транзите",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -842,7 +842,7 @@
       "title": "управление ключами",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -850,7 +850,7 @@
       "title": "HSM",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -858,7 +858,7 @@
       "title": "KMS",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -874,7 +874,7 @@
       "title": "3-2-1",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -882,7 +882,7 @@
       "title": "офлайн-копия",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -890,7 +890,7 @@
       "title": "проверка восстановления",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -898,7 +898,7 @@
       "title": "план реагирования",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -906,7 +906,7 @@
       "title": "учебные тревоги",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -914,7 +914,7 @@
       "title": "патч-менеджмент",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -922,7 +922,7 @@
       "title": "инвентаризация активов",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -930,7 +930,7 @@
       "title": "сканирование уязвимостей",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -938,7 +938,7 @@
       "title": "пентест",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -946,7 +946,7 @@
       "title": "bug bounty",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Программа выплат внешним исследователям за найденные уязвимости.",
       "who": "Первые программы — 1990-е (NetBSD, Mozilla), массовыми стали в 2010-х.",
@@ -976,7 +976,7 @@
       "title": "code review",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -984,7 +984,7 @@
       "title": "SAST",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -992,7 +992,7 @@
       "title": "DAST",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1000,7 +1000,7 @@
       "title": "SCA",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1008,7 +1008,7 @@
       "title": "подпись артефактов",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1016,7 +1016,7 @@
       "title": "SBOM",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1024,7 +1024,7 @@
       "title": "воспроизводимые сборки",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1032,7 +1032,7 @@
       "title": "изолированная среда",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1040,7 +1040,7 @@
       "title": "rate limiting",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1056,7 +1056,7 @@
       "title": "капча",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1064,7 +1064,7 @@
       "title": "валидация ввода",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1072,7 +1072,7 @@
       "title": "параметризованные запросы",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1080,7 +1080,7 @@
       "title": "экранирование",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1088,7 +1088,7 @@
       "title": "CSP",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1096,7 +1096,7 @@
       "title": "HttpOnly",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1104,7 +1104,7 @@
       "title": "SameSite",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1112,7 +1112,7 @@
       "title": "HSTS",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1120,7 +1120,7 @@
       "title": "проверка сертификатов",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1128,7 +1128,7 @@
       "title": "pinning",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1136,7 +1136,7 @@
       "title": "ротация секретов",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1144,7 +1144,7 @@
       "title": "vault",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1152,7 +1152,7 @@
       "title": "DLP",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1160,7 +1160,7 @@
       "title": "классификация данных",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1168,7 +1168,7 @@
       "title": "минимизация данных",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1184,7 +1184,7 @@
       "title": "уведомление об утечке",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1192,7 +1192,7 @@
       "title": "обучение сотрудников",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1200,7 +1200,7 @@
       "title": "фишинг-симуляция",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1216,7 +1216,7 @@
       "title": "honeypot",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1224,7 +1224,7 @@
       "title": "threat modeling",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1232,7 +1232,7 @@
       "title": "STRIDE",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1248,7 +1248,7 @@
       "title": "KPI безопасности",
       "category": "Меры защиты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -1256,7 +1256,7 @@
       "title": "DES",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1264,7 +1264,7 @@
       "title": "3DES",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1272,7 +1272,7 @@
       "title": "AES",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1280,7 +1280,7 @@
       "title": "RSA",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1288,7 +1288,7 @@
       "title": "Diffie–Hellman",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Схема, где ключ шифрования можно публиковать, а секретным остаётся только второй ключ.",
       "who": "1976, Уитфилд Диффи и Мартин Хеллман; RSA — 1977, Ривест, Шамир, Адлеман.",
@@ -1323,7 +1323,7 @@
       "title": "ECC",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1331,7 +1331,7 @@
       "title": "SHA-1",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1339,7 +1339,7 @@
       "title": "SHA-2",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1347,7 +1347,7 @@
       "title": "SHA-3",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1355,7 +1355,7 @@
       "title": "HMAC",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1363,7 +1363,7 @@
       "title": "PBKDF2",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1371,7 +1371,7 @@
       "title": "bcrypt",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1379,7 +1379,7 @@
       "title": "scrypt",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1387,7 +1387,7 @@
       "title": "Argon2",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1395,7 +1395,7 @@
       "title": "TLS 1.0",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Протокол шифрования веб-трафика.",
       "who": "SSL — 1995, Netscape; TLS 1.0 — 1999; TLS 1.3 — 2018.",
@@ -1425,7 +1425,7 @@
       "title": "TLS 1.2",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1433,7 +1433,7 @@
       "title": "TLS 1.3",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1441,7 +1441,7 @@
       "title": "SSL 3.0",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1449,7 +1449,7 @@
       "title": "IPsec",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1457,7 +1457,7 @@
       "title": "SSH",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1465,7 +1465,7 @@
       "title": "PGP",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1473,7 +1473,7 @@
       "title": "S/MIME",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1481,7 +1481,7 @@
       "title": "X.509",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1489,7 +1489,7 @@
       "title": "OCSP",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1497,7 +1497,7 @@
       "title": "CT (Certificate Transparency)",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1505,7 +1505,7 @@
       "title": "OWASP Top 10",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1513,7 +1513,7 @@
       "title": "CWE",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1521,7 +1521,7 @@
       "title": "CVSS",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1529,7 +1529,7 @@
       "title": "CVE",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1537,7 +1537,7 @@
       "title": "NIST SP 800-53",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1545,7 +1545,7 @@
       "title": "ISO 27001",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1553,7 +1553,7 @@
       "title": "PCI DSS",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1561,7 +1561,7 @@
       "title": "GDPR",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1569,7 +1569,7 @@
       "title": "HIPAA",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1577,7 +1577,7 @@
       "title": "SOC 2",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1585,7 +1585,7 @@
       "title": "FIDO2",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1593,7 +1593,7 @@
       "title": "WebAuthn",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1609,7 +1609,7 @@
       "title": "OAuth 2.1",
       "category": "Стандарты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1617,7 +1617,7 @@
       "title": "червь Морриса (1988)",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Первый массовый сетевой инцидент и организация, созданная для реакции на такие события.",
       "who": "2 ноября 1988; CERT/CC основан в 1988 при Университете Карнеги — Меллона.",
@@ -1719,7 +1719,7 @@
       "title": "Stuxnet (2010)",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1735,7 +1735,7 @@
       "title": "Heartbleed (2014)",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "verified",
       "what": "Уязвимость в популярной криптобиблиотеке, из-за которой серверы отдавали куски своей памяти.",
       "who": "Обнаружена в 2014 (OpenSSL), затронула значительную часть интернета.",
@@ -1789,7 +1789,7 @@
       "title": "Mirai (2016)",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1797,7 +1797,7 @@
       "title": "WannaCry (2017)",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "estimate",
       "what": "Массовая атака шифровальщика, остановившая больницы и компании в 2017 году.",
       "who": "Май 2017; уязвимость в протоколе общего доступа Windows.",
@@ -1875,7 +1875,7 @@
       "title": "Log4Shell (2021)",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -1883,7 +1883,7 @@
       "title": "SolarWinds (2020)",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2075,7 +2075,7 @@
       "title": "Desjardins (2019)",
       "category": "Инциденты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2155,7 +2155,7 @@
       "title": "Роберт Моррис",
       "category": "Люди",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2483,7 +2483,7 @@
       "title": "Wireshark",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2531,7 +2531,7 @@
       "title": "OWASP ZAP",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2547,7 +2547,7 @@
       "title": "Kali Linux",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2555,7 +2555,7 @@
       "title": "John the Ripper",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2563,7 +2563,7 @@
       "title": "Hashcat",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2571,7 +2571,7 @@
       "title": "Aircrack-ng",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2579,7 +2579,7 @@
       "title": "Snort",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2587,7 +2587,7 @@
       "title": "Suricata",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2595,7 +2595,7 @@
       "title": "Zeek",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2603,7 +2603,7 @@
       "title": "Splunk",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2611,7 +2611,7 @@
       "title": "ELK",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2619,7 +2619,7 @@
       "title": "Graylog",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2627,7 +2627,7 @@
       "title": "Wazuh",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2643,7 +2643,7 @@
       "title": "Falco",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2659,7 +2659,7 @@
       "title": "Trivy",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2667,7 +2667,7 @@
       "title": "Snyk",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2675,7 +2675,7 @@
       "title": "Dependabot",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2683,7 +2683,7 @@
       "title": "Renovate",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2691,7 +2691,7 @@
       "title": "SonarQube",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2699,7 +2699,7 @@
       "title": "Semgrep",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2707,7 +2707,7 @@
       "title": "Bandit",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2715,7 +2715,7 @@
       "title": "Gitleaks",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2731,7 +2731,7 @@
       "title": "Vault",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2739,7 +2739,7 @@
       "title": "Keycloak",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2747,7 +2747,7 @@
       "title": "OpenSSL",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2755,7 +2755,7 @@
       "title": "GnuPG",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2763,7 +2763,7 @@
       "title": "Certbot",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2779,7 +2779,7 @@
       "title": "YubiKey",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2787,7 +2787,7 @@
       "title": "Duo",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2811,7 +2811,7 @@
       "title": "Tailscale",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2827,7 +2827,7 @@
       "title": "OpenVPN",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P0",
       "status": "stub"
     },
     {
@@ -2835,7 +2835,7 @@
       "title": "pfSense",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2843,7 +2843,7 @@
       "title": "iptables",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2851,7 +2851,7 @@
       "title": "nftables",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2859,7 +2859,7 @@
       "title": "fail2ban",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2867,7 +2867,7 @@
       "title": "ModSecurity",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2875,7 +2875,7 @@
       "title": "CrowdSec",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2891,7 +2891,7 @@
       "title": "TheHive",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2899,7 +2899,7 @@
       "title": "MISP",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2907,7 +2907,7 @@
       "title": "VirusTotal",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2915,7 +2915,7 @@
       "title": "Shodan (как обзор)",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2923,7 +2923,7 @@
       "title": "Censys",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
@@ -2931,7 +2931,7 @@
       "title": "Have I Been Pwned",
       "category": "Инструменты",
       "group": null,
-      "priority": "P2",
+      "priority": "P1",
       "status": "stub"
     },
     {
