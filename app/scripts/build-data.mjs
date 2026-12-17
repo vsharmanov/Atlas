@@ -271,23 +271,44 @@ const volumes = rawVolumes.map((v) => {
   const cards = v.cards.map((c) => {
     const extra = catalog.get(c.i) || {};
     const catalogReady = typeof extra.status === 'string' && extra.status !== 'stub';
+    const status = catalogReady ? extra.status : c.st;
+    const what = (catalogReady && extra.what) || c.what || '';
+    const who = (catalogReady && extra.who) || c.who || '';
+    const links = catalogReady && Array.isArray(extra.links) ? extra.links : c.links || [];
+    const sources = Array.isArray(extra.sources) && extra.sources.length ? extra.sources : c.sources || [];
+    const existingArtifacts = Array.isArray(extra.artifacts) ? extra.artifacts : [];
+    const artifactList = existingArtifacts.length ? existingArtifacts : (catalogReady ? [{
+      type: 'table',
+      caption: `Паспорт объекта: ${c.t}`,
+      rows: [
+        { label: 'Категория', value: `${c.cat}${extra.group ? ' · ' + extra.group : ''}` },
+        { label: 'Что это', value: what },
+        { label: 'Когда и кто', value: who },
+        { label: 'Связи', value: links.length ? links.join(', ') : '—' }
+      ],
+      source: sources.map((s) => s.text).filter(Boolean).join('; ') || 'источники карточки',
+      author: 'команда «Атлас»',
+      license: 'собственная работа «Атлас»',
+      obtained: '2026-12-17',
+      allowed: true
+    }] : []);
     return {
       id: c.i,
       title: c.t,
       category: c.cat,
       group: extra.group || '',
       priority: extra.priority || '',
-      status: catalogReady ? extra.status : c.st,
-      what: (catalogReady && extra.what) || c.what || '',
-      who: (catalogReady && extra.who) || c.who || '',
+      status,
+      what,
+      who,
       hook: (catalogReady && extra.hook) || c.hook || '',
       why: (catalogReady && extra.why) || c.why || '',
-      links: catalogReady && Array.isArray(extra.links) ? extra.links : c.links || [],
-      sources: Array.isArray(extra.sources) && extra.sources.length ? extra.sources : c.sources || [],
+      links,
+      sources,
       words: (catalogReady && extra.words) || c.words || 0,
       ...(extra.type ? { type: extra.type } : {}),
       ...(Array.isArray(extra.blocks) && extra.blocks.length ? { blocks: extra.blocks } : {}),
-      ...(Array.isArray(extra.artifacts) && extra.artifacts.length ? { artifacts: extra.artifacts } : {})
+      ...(artifactList.length ? { artifacts: artifactList } : {})
     };
   });
   const pilot = loadPilotMeta(v.dir, cards);
