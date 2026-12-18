@@ -154,11 +154,7 @@ jobs:
         shell: bash
         run: |
           df -h
-          pkill -f 'GradleDaemon' || true
-          pkill -f 'org.gradle.launcher.daemon' || true
-          sleep 2
-          sudo rm -rf /usr/local/lib/android/sdk/ndk /usr/share/dotnet /opt/hostedtoolcache/CodeQL /home/runner/.gradle /usr/local/lib/android/sdk/platforms /usr/local/lib/android/sdk/build-tools || true
-          rm -rf app/src-tauri/target app/src-tauri/gen/android/app/build || true
+          sudo rm -rf /usr/share/dotnet /opt/hostedtoolcache/CodeQL || true
           df -h
       - name: Smoke-test APK on Android emulator
         uses: reactivecircus/android-emulator-runner@v2.38.0

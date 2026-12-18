@@ -374,7 +374,7 @@ const appPkg = JSON.parse(fs.readFileSync(path.join(appRoot, 'package.json'), 'u
 const artifactCards = volumes.reduce((sum, v) => sum + v.cards.filter((c) => Array.isArray(c.artifacts) && c.artifacts.length > 0).length, 0);
 const enArticles = volumes.reduce((sum, v) => sum + v.cards.filter((c) => c.status !== 'stub' && c.en).length, 0);
 const meta = {
-  appVersion: appPkg.version || '0.1.0',
+  appVersion: appPkg.version || '0.1.1',
   contentVersion: '2026-12-18',
   volumes: volumes.length,
   articles: total,
