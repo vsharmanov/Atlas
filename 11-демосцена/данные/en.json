@@ -1985,10 +1985,10 @@
     },
     "demo-unreal": {
       "title": "Unreal",
-      "what": "Unreal is a demo by the Finnish group Future Crew, released in July 1992 at Assembly 1992. This multi-part IBM PC work for MS-DOS became one of the first big megademos on the PC and won the PC demo competition.",
-      "who": "It was made by the Finnish group Future Crew, with graphics by Abyss and music by Skaven and Purple Motion. The demo became one of the crew's signature works.",
-      "hook": "Unreal won at the first Assembly in 1992, and Future Crew's next work, Second Reality, carried the working title Unreal ][ during development.",
-      "why": "The demo shows how the PC scene began catching up with the Amiga in spectacle: vector balls, plasma, scrollers and 3D scenes are joined into one big show. It remains an important milestone on the way to Second Reality.",
+      "what": "Unreal is a demo by the Finnish group Future Crew, released in July 1992 at Assembly 1992. This multi-part IBM PC work for MS-DOS became one of the first big megademos on the PC and won the PC demo competition. Demozoo dates the release to 26 July 1992; the work was later included in the MindCandy Volume 1: PC Demos anthology, and the demo itself is often called one of the first truly big PC demos.",
+      "who": "It was made by the Finnish group Future Crew from Helsinki, founded in 1986 as a Commodore 64 crew and working on PC since 1988. The demo involved Abyss (graphics) and Skaven and Purple Motion (music), along with other members; it became one of the crew's signature works. Future Crew members include Abyss, Gore, Psi, Purple, Skaven, Trug and Wildfire, and some of them later founded Remedy Entertainment (Max Payne, Control), Futuremark (3DMark) and Bugbear Entertainment. Skaven and Purple Motion were members of Future Crew and authors of the tracker Scream Tracker (Scream Tracker 3 came out in 1994).",
+      "hook": "Unreal won at the first Assembly in 1992, and Future Crew's next work, Second Reality, carried the working title Unreal ][ during development. The later v1.1 version was more compatible and ran on some newer machines, but it shortened the first part's scroller and replaced the line 'let's kick some balls': the full version is valued in v1.0. The first Assembly took place on 24–26 July 1992 in Kauniainen.",
+      "why": "The demo shows how the PC scene began catching up with the Amiga in spectacle: vector balls, plasma, scrollers and 3D scenes are joined into one big show. It gathered techniques already familiar to the Amiga scene and proved that the IBM PC could carry a long multi-part presentation. It remains an important milestone on the way to Second Reality and one of the first examples of a big megademo on the PC. The win at the first Assembly immediately made Future Crew one of the leading groups of the PC scene.",
       "links": [
         "Future Crew",
         "Second Reality",
@@ -1999,12 +1999,21 @@
       "sources": [
         "Unreal on pouët.net",
         "Unreal — Assembly Archive 1992",
-        "Unreal — Internet Archive"
+        "Unreal — Internet Archive",
+        "Unreal — Demozoo"
       ],
       "blocks": [
         {
           "title": "Technical breakdown",
-          "content": "A multi-part MS-DOS demo: a sequence of effects including vector objects, plasma, scrollers and three-dimensional scenes. The later v1.1 version fixed compatibility and had a shortened scroller compared with v1.0; the archived unreal11.zip copy takes about 1.3 MB."
+          "content": "A multi-part MS-DOS demo: a sequence of effects including vector objects, plasma, scrollers and three-dimensional scenes. The v1.1 version fixed compatibility and had a shortened scroller compared with v1.0: in the first part of v1.0 the two arguing scrollers are longer, while the line 'let's kick some balls' is replaced in v1.1. The archived unreal11.zip copy takes about 1.3 MB. The demo was distributed as a DOS archive and runs on 386/486-class machines, and today in DOSBox emulators."
+        },
+        {
+          "title": "Music and credits",
+          "content": "The Unreal soundtrack was written by Skaven and Purple Motion in tracker format; both musicians were in Future Crew and took part in developing the Scream Tracker editor. The music plays in separate parts under the scenes, and a long scroller closes the show. Abyss made the graphics, responsible for three-dimensional objects; the credits list him as the graphics author. For 1992, the combination of tracker music, plasma, vector objects and three-dimensional scenes was a rare level for an IBM PC."
+        },
+        {
+          "title": "Place in the scene",
+          "content": "Unreal appeared at the first Assembly, a demoparty held on 24–26 July 1992 in Kauniainen by Future Crew, Complex and Rebels. Winning the PC demo competition secured Future Crew's reputation as a leading PC scene group and showed that PC works could compete with the Amiga in scale. The work was later included in the MindCandy Volume 1: PC Demos collection, and its title lived on in the working title of Second Reality, Unreal ][. Today Unreal remains one of the key works of the early PC scene and is often mentioned alongside Second Reality."
         }
       ],
       "artifacts": [
@@ -2034,9 +2043,17 @@
             {
               "label": "Music",
               "value": "Skaven, Purple Motion"
+            },
+            {
+              "label": "Versions",
+              "value": "v1.0 and v1.1 (v1.1 has a shortened scroller)"
+            },
+            {
+              "label": "Collection",
+              "value": "MindCandy Volume 1: PC Demos"
             }
           ],
-          "source": "Pouët.net (prod.php?which=1274), Assembly Archive 1992, Internet Archive",
+          "source": "Pouët.net (prod.php?which=1274), Assembly Archive 1992, Internet Archive, Demozoo",
           "author": "Atlas team",
           "license": "Atlas original work"
         }
@@ -2044,10 +2061,10 @@
     },
     "demo-desert-dream": {
       "title": "Desert Dream",
-      "what": "Desert Dream is a demo by the Danish group Kefrens, released in April 1993 at The Gathering 1993. This two-disk Amiga 500 (OCS/ECS) work lasts about 15 minutes and won the Amiga demo competition.",
-      "who": "Its authors are coder and composer Laxity, coder Zeus, and graphics artists Airwalk, Blizzart and R.W.O.; Vention coded the hidden part. The demo became one of the best-known works of Kefrens and the Danish Amiga scene.",
-      "hook": "The demo hides a secret part: on the second disk it was opened by pressing the mouse buttons and joystick fire at the same time, and the WHDLoad version launches it with a separate option.",
-      "why": "Desert Dream is a benchmark of effect-and-music synchronisation on the Amiga OCS/ECS and one of the platform's key classic releases. Its three-dimensional vector intro, dot effects and Laxity's soundtrack are still regarded as a model Amiga demo.",
+      "what": "Desert Dream is a demo by the Danish group Kefrens, released in April 1993 at The Gathering 1993 in Lillestrøm, Norway. This two-disk Amiga 500 (OCS/ECS) work lasts about 15 minutes and won the Amiga demo competition. The premiere took place on 10 April 1993. It is one of the best-known and highest-rated Amiga demos: on Pouët.net it has remakes Desert Dream Remake and Desert Dream 2022, as well as a separate port.",
+      "who": "Its authors are coder and composer Laxity, coder Zeus, and graphics artists Airwalk, Blizzart, Laxity and R.W.O.; Vention coded the hidden part, and Mellica is also credited for graphics. Laxity was not only the main programmer but also a designer, text author and composer of the multi-part soundtrack; the design was made by Airwalk, Laxity and Zeus. The demo became one of the best-known works of Kefrens and the Danish Amiga scene, and the group itself is among the key crews of the era. According to Microzeit, Laxity was a 'Renaissance man': he was responsible for code, graphics, design and music.",
+      "hook": "The demo hides a secret part: on the second disk it was opened by pressing the mouse buttons and joystick fire at the same time, and the WHDLoad version launches it with a separate option CUSTOM2. The hidden part is a separate intro with music and effects. In the WHDLoad install one can also skip the intro (CUSTOM1) or disable the timing fix (CUSTOM3). StingRay's WHDLoad patch was released as version 1.2 on 28 September 2018 and supports the 68000.",
+      "why": "Desert Dream is a benchmark of effect-and-music synchronisation on the Amiga OCS/ECS and one of the platform's key classic releases. Its three-dimensional vector intro, dot effects and Laxity's soundtrack are still regarded as a model Amiga demo. The first four minutes, with a story intro about the ancient Kefrens, pyramids and rockets, make the biggest impression; the intro also hides a joke aimed at the Danish group Melon Dezign. Many sceners call the work the best demo for the Amiga 500.",
       "links": [
         "Kefrens",
         "Amiga 500",
@@ -2059,12 +2076,21 @@
       "sources": [
         "Desert Dream on pouët.net",
         "Amiga Scene: Desert Dream — Microzeit",
-        "WHDLoad install for Desert Dream (Kefrens)"
+        "WHDLoad install for Desert Dream (Kefrens)",
+        "Desert Dream — Demozoo"
       ],
       "blocks": [
         {
           "title": "Technical breakdown",
-          "content": "A trackmo for the Amiga 500/OCS-ECS: a continuous stream of vector and dot effects under Laxity's single soundtrack, opening with a three-dimensional vector intro about the ancient Kefrens and pyramids. The demo spans 2 disks and contains a hidden part; the WHDLoad patch fixes timing and runs with 512 KB ChipMem and 512 KB OtherMem."
+          "content": "A trackmo for the Amiga 500/OCS-ECS: a continuous stream of vector and dot effects under Laxity's single soundtrack, opening with a three-dimensional vector intro about the ancient Kefrens and pyramids. The demo spans 2 disks and contains a hidden part; the WHDLoad patch fixes timing, access faults and self-modifying code, interrupts and the tunnel line routine, and adds 13 blitter waits. The install runs with 512 KB ChipMem and 512 KB OtherMem (plus 1.8 MB OtherMem for preload), supports the 68000 and allows skipping the intro (CUSTOM1), enabling the hidden part (CUSTOM2) or disabling the timing and tunnel fixes (CUSTOM3 and CUSTOM4)."
+        },
+        {
+          "title": "Story and music",
+          "content": "The intro tells of the ancient people called the Kefrens, who lived in the same land as the Egyptians: they are distinguished by their anonymity towards melons and by a pyramid with a built-in rocket launcher. The melon reference is a friendly jab at the Danish group Melon Dezign: according to legend, they parodied Kefrens in one of their works, which started the scene joke. Laxity's soundtrack is split into several parts and is still considered one of the best in Amiga history; tight synchronisation with it is the demo's main strength."
+        },
+        {
+          "title": "Editions and legacy",
+          "content": "The original was distributed on two disks; Pouët.net lists the remakes Desert Dream Remake and Desert Dream 2022, as well as a separate port. In 2023 Microzeit called Desert Dream one of the absolute classics of the demoscene and noted that at that time the work held 50th place in the overall Pouët.net ranking. Sceners also mention a C64 remake, and StingRay's WHDLoad install, whose last version (1.2 of 28 September 2018) supports the 68000."
         }
       ],
       "artifacts": [
@@ -2094,9 +2120,17 @@
             {
               "label": "Hardware",
               "value": "512 KB ChipMem + 512 KB OtherMem (WHDLoad)"
+            },
+            {
+              "label": "Credits",
+              "value": "Laxity, Zeus, Airwalk, Blizzart, R.W.O., Vention"
+            },
+            {
+              "label": "Remakes",
+              "value": "Desert Dream Remake, Desert Dream 2022"
             }
           ],
-          "source": "Pouët.net (prod.php?which=1483), Microzeit — Amiga Scene: Desert Dream, WHDLoad",
+          "source": "Pouët.net (prod.php?which=1483), Microzeit — Amiga Scene: Desert Dream, WHDLoad, Demozoo",
           "author": "Atlas team",
           "license": "Atlas original work"
         }
@@ -2104,10 +2138,10 @@
     },
     "demo-mental-hangover": {
       "title": "Mental Hangover",
-      "what": "Mental Hangover is a trackmo by the group Scoopex, released in April 1990 at the Swedish Elite Easter Conference 1990. This Amiga OCS/ECS work took 1st place in the Amiga demo competition and changed the demo format: the continuous trackmo replaced the megademo.",
-      "who": "Slayer wrote the code, Reward made the graphics, and Uncle Tom composed the music 'Madness Took Me'. Released under the Scoopex banner, the demo became a turning point in the history of the group and the whole Amiga scene.",
-      "hook": "Mental Hangover is considered the first trackmo: data was streamed continuously from disk, and Uncle Tom's music 'Madness Took Me' was inspired by the arcade game Marble Madness.",
-      "why": "The demo set the trackmo standard for several years to come: the viewer watched one continuous show rather than a set of separate parts. It is also often called one of the first demos with deliberate 'design'.",
+      "what": "Mental Hangover is a trackmo by the group Scoopex, released in April 1990 at the Swedish Elite Easter Conference 1990. This Amiga OCS/ECS work took 1st place in the Amiga demo competition and changed the demo format: the continuous trackmo replaced the megademo. The demo shipped on one disk, was included in the MindCandy Volume 2: Amiga Demos collection with an audio commentary by TMB, and remains one of the best-known releases of the Finnish group. According to Scoopex, the release is dated 12 April 1990.",
+      "who": "Slayer wrote the code, Reward made the graphics, and Uncle Tom composed the music 'Madness Took Me'. Released under the Scoopex banner, the demo became a turning point in the history of the Amiga scene. Uncle Tom said he wrote the track on commission from the Finnish section of Scoopex and was inspired by the arcade game Marble Madness: he played it a lot and transferred some elements of the game's music into the track, twisting them heavily. The demo was included in the MindCandy Volume 2: Amiga Demos collection with an audio commentary by TMB, and later got a port for the Atari STE. The credits list only three authors: Slayer, Reward and Uncle Tom.",
+      "hook": "Mental Hangover is considered the first trackmo: data was streamed continuously from disk, and Uncle Tom's music 'Madness Took Me' was inspired by the arcade game Marble Madness. Before it, major demos were built as megademos of separate parts joined by a RAM-resident loader; Mental Hangover abandoned that scheme and opened up the free-flowing presentation. The work is also reputed to be the first demo with deliberate 'design'.",
+      "why": "The demo set the trackmo standard for several years to come: the viewer watched one continuous show rather than a set of parts. It is also often called one of the first demos with deliberate 'design'. It showed that synchronising effects with tracker music and a common script mattered more than individual tricks; a port for the Atari STE also shows the work's influence beyond the Amiga. Today Mental Hangover is on the lists of essential Amiga demos, and the pivotal role of the work is noted both by scene historians and by Pouët.net users.",
       "links": [
         "Scoopex",
         "Trackmo",
@@ -2124,8 +2158,16 @@
       ],
       "blocks": [
         {
-          "title": "Technical breakdown",
-          "content": "A trackmo on the Amiga OCS/ECS with continuous disk streaming (trackloading): this linked effects and music without a repeated loader. The demo uses vector and raster graphics, scrollers and the track 'Madness Took Me'; the WHDLoad version takes 1 disk, fixes memory access faults and requires 512 KB ChipMem."
+          "title": "How the trackmo works",
+          "content": "A trackmo on the Amiga OCS/ECS (512 KB ChipMem) with continuous disk streaming (trackloading): this was the first use of such a scheme in a demo. It linked effects and music without a repeated loader. The demo uses vector and raster graphics, scrollers, stencil vectors and the track 'Madness Took Me'; the WHDLoad version takes 1 disk, fixes three memory access faults, adds blitter waits and fixes the end part. For preload it needs 512 KB ChipMem and 1 MB FastMem."
+        },
+        {
+          "title": "Music and design",
+          "content": "'Madness Took Me' is an unusual track for Uncle Tom: the composer explained its chaotic feel and strange effects by his passion for the arcade game Marble Madness and elements taken from its music. The piece was written for the Amiga in tracker format and became the demo's calling card and one of the most recognisable tunes of the Amiga scene. The demo took 1st place at the Swedish Elite Easter Conference 1990, and the fixed WHDLoad version came out in the 2000s."
+        },
+        {
+          "title": "Legacy and versions",
+          "content": "Scoopex describes Mental Hangover as a production that changed the approach to making demos and gave rise to the trackmo category. The scene recognised the work as historic: Pouët.net commenters call it the first trackmo and one of the first demos with real design. Updates to the WHDLoad installer came in the 2000s (version 1.2 dated 26 December 2006, by MiCK and Wepl), and the work remains on the lists of Amiga OCS/ECS classics. A port for the Atari STE also exists."
         }
       ],
       "artifacts": [
@@ -2155,9 +2197,17 @@
             {
               "label": "Hardware",
               "value": "512 KB ChipMem; 1 MB FastMem for preload (WHDLoad)"
+            },
+            {
+              "label": "Collection",
+              "value": "MindCandy Volume 2: Amiga Demos"
+            },
+            {
+              "label": "Format",
+              "value": "first trackmo (trackloading)"
             }
           ],
-          "source": "Pouët.net (prod.php?which=1472), Scoopex (scoopex1988.org), WHDLoad",
+          "source": "Pouët.net (prod.php?which=1472), Scoopex (scoopex1988.org), WHDLoad, Kestra Bitworld",
           "author": "Atlas team",
           "license": "Atlas original work"
         }
@@ -2165,10 +2215,10 @@
     },
     "demo-hardwired": {
       "title": "Hardwired",
-      "what": "Hardwired is a demo by Crionics and The Silents, released in December 1991 at The Party 1991. This Amiga OCS/ECS work took 2nd place in the Amiga demo competition yet became one of the platform's best-known demos.",
-      "who": "The demo was created jointly by Crionics and The Silents: Deftronic, Murphy, Saxs, The Spy and Guzzler wrote the code, and Jesper Kyd composed the music. Kyd later became known for the Hitman and Assassin's Creed soundtracks.",
-      "hook": "Despite taking 2nd place at The Party 1991, Hardwired is often called one of the most influential Amiga demos; its music was written by Jesper Kyd.",
-      "why": "Hardwired showed the level of the Amiga OCS/ECS in 1991 and influenced later demos through its combination of cinematic design, dense graphics and a strong soundtrack. The demo remains a platform classic and an example of mature OCS/ECS presentation.",
+      "what": "Hardwired is a demo by Crionics and The Silents, released in December 1991 at The Party 1991. This Amiga OCS/ECS work took 2nd place in the Amiga demo competition yet became one of the platform's best-known demos. The exact release date is 28 December 1991; the demo came on two disks and went down in history as one of the most influential Amiga trackmos. The work is counted among the golden fund of the Amiga OCS/ECS.",
+      "who": "The demo was created jointly by Crionics and The Silents: Deftronic, Murphy, Saxs, The Spy and Guzzler wrote the code, Mikael Balle, Sionic and Zycho made the graphics, and Jesper Kyd composed the music. Kyd later became known for the Hitman and Assassin's Creed soundtracks. Crionics was responsible for programming, while The Silents handled design and music; the collaboration became a model for two scene crews. The credits list five coders, three graphic artists and one composer, a large team for an Amiga demo in 1991.",
+      "hook": "Despite taking 2nd place at the first The Party in 1991, Hardwired is often called one of the most influential Amiga demos; its music was written by Jesper Kyd. The magazine R.A.W in February 1992 named it the best demo of 1991, and in February 1993 it topped the list of best trackmos in The Charts 1. The first place at The Party 1991 went to Odyssey, yet Hardwired entered history as the benchmark.",
+      "why": "Hardwired showed the level of the Amiga OCS/ECS in 1991 and influenced later demos through its combination of cinematic design, dense graphics and a strong soundtrack. The demo remains a platform classic. Its techniques — pixelised vectors, glenz vectors and detailed raster graphics — were copied for years afterwards. The demo was an event for the Amiga 500 and an example of mature OCS/ECS presentation, and many sceners believe the work deserved first place.",
       "links": [
         "Crionics",
         "The Silents",
@@ -2180,12 +2230,22 @@
       "sources": [
         "Hardwired on pouët.net",
         "WHDLoad install for Hardwired (Crionics & Silents)",
-        "ExoticA Wiki — The Silents"
+        "ExoticA Wiki — The Silents",
+        "Hardwired — Demozoo",
+        "A Fistful of Demos: The Collection, Chapter III — Marin Comics"
       ],
       "blocks": [
         {
           "title": "Technical breakdown",
-          "content": "An Amiga OCS/ECS demo assembled by Crionics and The Silents: a dense sequence of effects under Jesper Kyd's single soundtrack. Its techniques include pixelised vectors, glenz vectors and detailed raster graphics; the WHDLoad patch fixes operation on accelerated machines and requires 1 MB ChipMem and 0.5 MB OtherMem."
+          "content": "An Amiga OCS/ECS demo assembled by Crionics and The Silents: a dense sequence of effects under Jesper Kyd's single soundtrack. Its techniques include pixelised vectors, glenz vectors (including a 48-face glenz object), smooth line morphing, detailed raster graphics, a cube transforming into the logo, and a ray-traced scene that sceners still recall with irony. The WHDLoad patch fixes operation on accelerated machines, in particular the transformation of pixelised vectors for a 68030 at 50 MHz, and requires 1 MB ChipMem and 0.5 MB OtherMem. The installer was prepared by Mr.Larmer and Wepl at the end of 1997, and version 1.1 of 28 January 2001 added the 68030 fix."
+        },
+        {
+          "title": "Music by Jesper Kyd",
+          "content": "The soundtrack was written by Jesper Kyd, for whom Hardwired became one of his first major works: it is built on the track Global Trash 3, and some fragments, according to sceners, echo David Whittaker's music for the game Panther. Kyd later became known for the Hitman and Assassin's Creed soundtracks, while the music from Hardwired is still used on the scene and in retrospectives. The track was released separately as the module Global Trash 3 in October 1991."
+        },
+        {
+          "title": "Legacy",
+          "content": "Hardwired was an event for the Amiga scene: viewers and critics discussed its design, graphics and music as a new level for the OCS/ECS. In 1992 R.A.W named it the best demo of 1991, and in 1993 it topped the list of best trackmos in The Charts 1. The work came on two disks and influenced many later demos; its techniques and structure became a model for Amiga trackmos of the 1990s. Today the WHDLoad install for Hardwired is maintained, and the work remains a reference point for the platform."
         }
       ],
       "artifacts": [
@@ -2215,9 +2275,17 @@
             {
               "label": "Hardware",
               "value": "1 MB ChipMem + 0.5 MB OtherMem (WHDLoad)"
+            },
+            {
+              "label": "Graphics",
+              "value": "Mikael Balle, Sionic, Zycho"
+            },
+            {
+              "label": "Recognition",
+              "value": "R.A.W — best demo 1991; The Charts 1 — best trackmo (1993)"
             }
           ],
-          "source": "Pouët.net (prod.php?which=981), WHDLoad, ExoticA Wiki: The Silents",
+          "source": "Pouët.net (prod.php?which=981), WHDLoad, ExoticA Wiki: The Silents, Demozoo",
           "author": "Atlas team",
           "license": "Atlas original work"
         }
@@ -2225,10 +2293,10 @@
     },
     "demo-9-fingers": {
       "title": "9 Fingers",
-      "what": "9 Fingers is a demo by the Norwegian group Spaceballs, released on 29 December 1993 at The Party 1993. This two-disk demo for the Amiga OCS/ECS took 4th place in the Amiga demo competition and followed State of the Art.",
-      "who": "The demo was created by Spaceballs: Lone Starr wrote the code, Travolta composed the music, and Major Asshole, President Screw, TMB Designs and Vinnie are also credited. The work develops the dance theme of State of the Art.",
-      "hook": "The title 9 Fingers appeared after Lone Starr broke one of his fingers and finished the code with only nine fingers. Despite taking 4th place, the demo became an Amiga classic.",
-      "why": "9 Fingers developed the idea of State of the Art: the dancing figures became polygonal, while precomputed animation and Travolta's track made the demo one of the most recognisable on the Amiga 500. It remains a popular example of the 'music-video' approach in the demoscene.",
+      "what": "9 Fingers is a demo by the Norwegian group Spaceballs, released on 29 December 1993 at The Party 1993. This two-disk demo for the Amiga OCS/ECS took 4th place in the Amiga demo competition and followed State of the Art. The work is also known as Nine Fingers, was included in the MindCandy Volume 2: Amiga Demos collection and remains one of the most recognisable Spaceballs productions. The demo uses precomputed vector animation algorithms developed by Lone Starr.",
+      "who": "The demo was created by Spaceballs: Lone Starr, Major Asshole and President Screw wrote the code (the latter was responsible for the trackloader), TMB Designs made the graphics, and Travolta and Vinnie composed the music. The work develops the dance theme of State of the Art. Spaceballs is a Norwegian group, probably the oldest surviving demogroup in the country; it is also known for State of the Art (1992). The credits list three coders, one graphic artist and two musicians. The dance numbers were performed by real girls whose movements were converted into polygonal animation.",
+      "hook": "The title 9 Fingers appeared after Lone Starr broke one of his fingers and finished the code with only nine fingers. Despite taking 4th place, the demo became an Amiga classic. In 1993 Spaceballs already had State of the Art behind them, which won at The Party 1992. A Making of video accompanies the work: it shows how a real girl was filmed and processed for the demo, and how her dance was turned into polygonal animation.",
+      "why": "9 Fingers developed the idea of State of the Art: the dancing figures became polygonal, while precomputed animation and Travolta's track made the demo one of the most recognisable on the Amiga 500. It remains a popular example of the 'music-video' approach in the demoscene. The dancing figures in 9 Fingers are polygonal and use more bitplanes than in State of the Art; for their animation Lone Starr wrote an advanced vector tracer and his own animation packer. The demo was also included in the MindCandy Volume 2: Amiga Demos collection and is repeatedly called the best example of a dance 'music-video' demo on the Amiga.",
       "links": [
         "Spaceballs",
         "State of the Art (demo)",
@@ -2240,12 +2308,22 @@
       "sources": [
         "9 Fingers on pouët.net",
         "9 Fingers — Kestra Bitworld (janeway)",
-        "WHDLoad install for 9 Fingers (Spaceballs)"
+        "WHDLoad install for 9 Fingers (Spaceballs)",
+        "9 Fingers — Demozoo",
+        "Demo Beats and MTV Vibes: History and Analysis of State of the Art — Marin Comics"
       ],
       "blocks": [
         {
-          "title": "Technical breakdown",
-          "content": "A trackmo on the Amiga OCS/ECS with precomputed vector animation: the dancing figures use more bitplanes than in State of the Art and are synchronised with Travolta's track. The demo takes 2 disks; the WHDLoad version requires 1 MB ChipMem and 0.5 MB OtherMem."
+          "title": "How the demo works",
+          "content": "A trackmo on the Amiga OCS/ECS with precomputed vector animation: the dancing figures use more bitplanes than in State of the Art and are synchronised with Travolta's track. The demo takes 2 disks; the WHDLoad version requires 1 MB ChipMem and 0.5 MB OtherMem. The demo also plays on the 'INSERT DISK 2' command: without the second disk the show does not continue. The animation is based on Lone Starr's vector tracer and animation packer, later refined for full-colour output."
+        },
+        {
+          "title": "Music",
+          "content": "The soundtrack was written by Travolta and Vinnie, both members of Spaceballs. The music is in the dance and techno style of the early 1990s and became one of the reasons for the demo's popularity; Travolta's track is repeatedly called the best part of the work. The track spread as a separate module and still plays at scene parties, while the Making of video shows how the dancers moved to it during filming."
+        },
+        {
+          "title": "Legacy and comparisons",
+          "content": "9 Fingers is often compared with State of the Art: some viewers consider the sequel technically more advanced but less innovative. The work took 4th place at The Party 1993, where State of the Art had won a year earlier, and still entered the platform's classics. The demo was included in the MindCandy Volume 2: Amiga Demos collection; Pouët.net lists the separate remix Pilgrimage and the Making of video. The polygonal dancers of 9 Fingers and the vector figures of State of the Art became a topic of comparison among sceners, and the Making of video became a separate source on precomputed animation production."
         }
       ],
       "artifacts": [
@@ -2275,9 +2353,17 @@
             {
               "label": "Hardware",
               "value": "1 MB ChipMem + 0.5 MB OtherMem (WHDLoad)"
+            },
+            {
+              "label": "Graphics",
+              "value": "TMB Designs"
+            },
+            {
+              "label": "Collection",
+              "value": "MindCandy Volume 2: Amiga Demos"
             }
           ],
-          "source": "Pouët.net (prod.php?which=100), Kestra Bitworld (Janeway, id=1060), WHDLoad",
+          "source": "Pouët.net (prod.php?which=100), Kestra Bitworld (Janeway, id=1060), WHDLoad, Demozoo",
           "author": "Atlas team",
           "license": "Atlas original work"
         }
@@ -2285,10 +2371,10 @@
     },
     "demo-jesus-on-e-s": {
       "title": "Jesus on E's",
-      "what": "Jesus on E's is a landmark trackmo demo by the British group LSD for Amiga OCS/ECS, released in October 1992: a long rave mix with animation and synchronised effects, split across two disk images.",
-      "who": "It was shown at the Digital Symposium 1992 party in the Amiga demo competition (unranked); the music was written by Echo (Graham Gray).",
-      "hook": "Unusually long for its time, it offers about half an hour of continuous music and repeating animations squeezed onto two Amiga floppy disks.",
-      "why": "The demo became one of the early examples of a music video on the demoscene and is still regarded as a classic of the Amiga era, while its soundtrack survives as separate Protracker modules.",
+      "what": "Jesus on E's is a landmark trackmo demo by the British group LSD for Amiga OCS/ECS, released in October 1992: a long rave mix with animation and synchronised effects, split across two disk images. The music flows almost without pauses, and the on-screen scenes change in time with the track; the piece runs for about half an hour and remains one of the early examples of a music video on the demoscene. Much of the graphics is built on pre-made animations and simple effects.",
+      "who": "The release was shown at the Digital Symposium 1992 party in the Amiga demo competition, where it was unranked. The group LSD is a British collective of the Amiga era; the music was written by Echo (Graham Gray). The work was distributed on two floppy disks for Amiga OCS/ECS: the archive images lsd-jesusoneas-a.dms and lsd-jesusoneas-b.dms occupy 670 417 and 766 437 bytes. The soundtrack survives separately: Scene.org hosts the module archive and both images, and the Pouët.net entry also links to a YouTube recording of the demo. The demo remains the calling card of the group: it is the release most often named as LSD's main work.",
+      "hook": "Unusually long for its time, it offers about half an hour of continuous music and repeating animations squeezed onto two Amiga floppy disks. The music itself barely repeats: even decades later viewers note that the rave mix runs longer than most demos of the period and feels like a full-length music video, with each new scene changing in sync with the rhythm.",
+      "why": "The demo became one of the early examples of a music video on the demoscene and is still regarded as a classic of the Amiga era, while its soundtrack survives as separate Protracker modules. In 1992 a 30-minute release on two floppy disks was a rare running time, and music was the main argument of the work: it gave the demo a second life as a stand-alone music collection. For many viewers it was the first encounter with rave music straight from a home computer screen.",
       "links": [
         "LSD",
         "Digital Symposium 1992",
@@ -2300,12 +2386,22 @@
       "sources": [
         "Pouët.net — Jesus on E's (LSD)",
         "Scene.org — archive image lsd-jesusoneas-a.dms",
+        "Scene.org — archive image lsd-jesusoneas-b.dms",
+        "Scene.org — soundtrack archive jesusone's.zip (Demodulate)",
         "ExoticA — Jesus On E's"
       ],
       "blocks": [
         {
           "title": "How the demo works",
-          "content": "Jesus on E's is not a collection of separate effects but a continuous trackmo: the music flows almost without pauses, and the on-screen scenes (simple effects, sprites, black-and-white animation) change in time with it. Much of the graphics consists of pre-made animations and simple effects, which allowed a long mix to fit into the limited memory of the Amiga and be stored on two floppy disks. The soundtrack was assembled from Protracker modules by Echo (Graham Gray), and the archived DMS images occupy 670 417 and 766 437 bytes."
+          "content": "Jesus on E's is not a collection of separate effects but a continuous trackmo: the music flows almost without pauses, and the on-screen scenes change in time with it. The frames alternate simple effects — rotating circles, wireframe rectangles, waves and sprites — with pre-made black-and-white animation and cartoon inserts, complemented by concentric circles, sine curves, moving chequers, shade bobs and kaleidoscopes. This approach allowed a long mix to fit into the limited memory of the Amiga and be stored on two floppy disks: the archived DMS images occupy 670 417 and 766 437 bytes."
+        },
+        {
+          "title": "Music and sound",
+          "content": "The soundtrack was written by Echo (Graham Gray), a member of LSD who assembled the tracker modules into a single rave set. Music comes first here: scene changes and animation switches are tied to the musical flow, so the work feels like a music video rather than an effects showcase. The soundtrack modules survive and circulate separately: Scene.org hosts the archive jesusone's.zip from the Demodulate collection, which gathers the music in one set. Each module is a separate track, and together they form a continuous mix without pauses between compositions."
+        },
+        {
+          "title": "Legacy and reception",
+          "content": "At Digital Symposium 1992 the work received no place, because the Amiga demo competition was left unranked; nevertheless, only a few years later it was being called a classic. Viewers and scene authors remember Jesus on E's as a pioneer of rave aesthetics in demos: the half-hour music mix and music-video direction were ahead of their time. Today the demo remains an example of how Amiga OCS/ECS handled a long-form work, while the archived images and modules keep it accessible. In Pouët.net reviews the work appears both as a pioneer of rave aesthetics and as a contested classic: its musical coherence is praised, while the repetitiveness of the effects is criticised."
         }
       ],
       "artifacts": [
@@ -2325,6 +2421,10 @@
               "value": "Amiga OCS/ECS"
             },
             {
+              "label": "Type",
+              "value": "demo (trackmo)"
+            },
+            {
               "label": "Party and compo",
               "value": "Digital Symposium 1992, Amiga demo competition"
             },
@@ -2333,11 +2433,19 @@
               "value": "unranked"
             },
             {
+              "label": "Music",
+              "value": "Echo (Graham Gray)"
+            },
+            {
               "label": "Size",
               "value": "2 DMS images: 670 417 and 766 437 bytes"
+            },
+            {
+              "label": "Duration",
+              "value": "about half an hour"
             }
           ],
-          "source": "Pouët.net — release page; Scene.org — archive images; ExoticA — production entry",
+          "source": "Pouët.net — release page; Scene.org — archive images and soundtrack; ExoticA — production entry",
           "author": "Atlas team",
           "license": "Atlas original work"
         }
@@ -2345,10 +2453,10 @@
     },
     "demo-fr-025-the-popular-demo": {
       "title": "fr-025: the.popular.demo",
-      "what": "fr-025: the.popular.demo is a Windows demo by the German group Farbrausch, released in April 2003: a music video with character animation, vocals and an electronic soundtrack.",
-      "who": "It was made by fiver (fiver2) — direction and visuals, chaos — code, wayfinder — music, giZmo — character design; at Breakpoint 2003 the demo took 1st place in the PC demo competition.",
-      "hook": "The title proved prophetic: besides 1st place at Breakpoint 2003, the demo won the Scene.org Awards 2003 public choice prize and earned three nominations — best demo, best effects and best soundtrack.",
-      "why": "It is one of Farbrausch's peaks and a notable landmark of the 2000s demoscene: cinematic direction, character animation and the in-house .werkkzeug1 toolkit, plus a vivid style that influenced later works.",
+      "what": "fr-025: the.popular.demo is a Windows demo by the German group Farbrausch, released in April 2003: a music video with character animation, vocals and an electronic soundtrack. Its direction shapes the piece as a disco-style dance clip — with bright colours, glowing surfaces and character choreography — while music is synthesised and mixed to picture. The characters dance to electronic music, while changing camera setups and lighting set the mood of each scene. The final version final2 additionally offered resolution selection, a windowed mode and quality settings.",
+      "who": "It was made by fiver (fiver2) — direction and visuals, chaos — code, wayfinder — music, giZmo — design, modelling and weighting, sarah hill — rigging, animation and choreography, mike may — vocals, tiberius — character bones, phaser — additional graphics, jeff oxborrow — recording, ronny — pre-recording. At Breakpoint 2003 the demo took 1st place in the PC demo competition. The work became a major release of the team in 2003 and one of its best-known productions. The final version credits list every role, from direction and code to vocal recording and pre-recording.",
+      "hook": "The title proved prophetic: besides 1st place at Breakpoint 2003, the demo won the Scene.org Awards 2003 public choice prize and earned three nominations — best demo, best effects and best soundtrack. The final version archive fr-025-final2.zip occupies 8 608 196 bytes (8.21 MB), and the executable inside is 8 854 016 bytes. Even years later it is called one of the scene's most positive releases.",
+      "why": "It is one of Farbrausch's peaks and a notable landmark of the 2000s demoscene: cinematic direction, character animation and the in-house .werkkzeug1 toolkit, plus a vivid style that influenced later works. The demo showed that a PC production could look like a professional music video: it is often called a benchmark of the pop demo and one of the scene's most accessible releases for a general audience. Despite criticism of the vocals, even detractors praised the quality of the picture and colours. The premiere at Breakpoint 2003 drew cheers, and viewers in the comments compared the work to an MTV music video.",
       "links": [
         "Farbrausch",
         "Breakpoint 2003",
@@ -2359,13 +2467,22 @@
       ],
       "sources": [
         "Pouët.net — fr-025: the.popular.demo (Farbrausch)",
-        "Scene.org — fr-025-final2.zip archive",
+        "Scene.org — fr-025-final2.zip archive and final version readme",
+        "Pouët.net — NFO of fr-025 final version",
         "Wikipedia — Farbrausch"
       ],
       "blocks": [
         {
           "title": "Technology and composition",
-          "content": "The demo was assembled in Farbrausch's own werkkzeug1 toolkit: scenes, characters and animation are arranged on a single timeline, while the music is synthesised and mixed to picture. fiver2's direction shapes the piece as a music video with characters, vocals (Mike May) and changing camera setups. The final version fr-025-final2.zip occupies 8.21 MB and adds resolution selection, a windowed mode, multisampling and support for the 16:10 aspect ratio."
+          "content": "The demo was assembled in Farbrausch's own werkkzeug1 toolkit: scenes, characters and animation are arranged on a single timeline, while the music is synthesised and mixed to picture. fiver2's direction shapes the piece as a music video with characters, Mike May's vocals and changing camera setups. The final version fr-025-final2.zip occupies 8.21 MB and adds resolution selection (with optimisations for 1024x768), a windowed mode, multisampling with DirectX 9.0a, support for the 16:10 aspect ratio, a low image quality option, a wait-for-vblank switch and a benchmark mode. The authors separately note that the settings allowed the picture to be tuned to a particular graphics card."
+        },
+        {
+          "title": "Characters and choreography",
+          "content": "At the centre of the video are dancing three-dimensional characters moving to disco music; their appearance was the main surprise for the Breakpoint 2003 audience. sarah hill handled rigging, animation and choreography, giZmo — design, modelling and weighting, tiberius — the character bones. Mike May recorded the vocals, jeff oxborrow supervised recording, and ronny handled the pre-recording. Viewers especially noted the smoothness of the animation and the pop style, unusual for a demo."
+        },
+        {
+          "title": "Legacy and reception",
+          "content": "At Breakpoint 2003 the work won the PC demo competition and took the Scene.org Awards 2003 public choice prize, along with nominations for best demo, best effects and best soundtrack. The demo is often called one of Farbrausch's most recognisable releases: it influenced the visual language of later PC demos and ranks among the scene's finest works. On Pouët.net the fr-025 entry links to the original release, the remix fr025 final final and the collection Demo or Die! Vol. 1. Reviews of the demoscene cite it as an example of a successful fusion of music video and software graphics."
         }
       ],
       "artifacts": [
@@ -2390,14 +2507,26 @@
             },
             {
               "label": "Result",
-              "value": "1st place; Scene.org Awards 2003 public choice (nominations: best demo, best effects, best soundtrack)"
+              "value": "1st place"
+            },
+            {
+              "label": "Awards",
+              "value": "Scene.org Awards 2003 public choice; nominations: best demo, best effects, best soundtrack"
             },
             {
               "label": "Size",
-              "value": "final version — 8.21 MB (fr-025-final2.zip)"
+              "value": "final version — 8.21 MB (fr-025-final2.zip, 8 608 196 bytes); exe 8 854 016 bytes"
+            },
+            {
+              "label": "Team",
+              "value": "fiver2, chaos, wayfinder, sarah hill, giZmo, mike may, tiberius, phaser, jeff oxborrow, ronny"
+            },
+            {
+              "label": "Final settings",
+              "value": "resolution, windowed mode, multisampling (DirectX 9.0a), 16:10, benchmark"
             }
           ],
-          "source": "Pouët.net — release page; Scene.org — final version archive; Wikipedia — Farbrausch",
+          "source": "Pouët.net — release page and NFO; Scene.org — final version archive; Wikipedia — Farbrausch",
           "author": "Atlas team",
           "license": "Atlas original work"
         }
@@ -2405,10 +2534,10 @@
     },
     "demo-fr-041-debris": {
       "title": "fr-041: debris.",
-      "what": "fr-041: debris. is a 256 KB Windows demo by Farbrausch, released in April 2007: a futuristic city ride with procedural models and textures, shot as one continuous cinematic camera flight.",
-      "who": "It was shown at Breakpoint 2007, where it took 1st place in the PC demo competition; visuals and direction — fiver2 (theunitedstatesofamerica), code — chaos and ryg, music — ronny, synthesizer — kb, sound — wayfinder.",
-      "hook": "Despite the 256 KB category, the executable is only 177 KB; the demo topped Pouët's all-time ranking and won the Scene.org Awards 2007 prize for best direction.",
-      "why": "It is a benchmark of Farbrausch's technical maturity: the werkkzeug3/kkrieger engine with a new lighting and material system, shadow volumes and procedural content generation; the demo became a landmark of the 2007 demoscene.",
+      "what": "fr-041: debris. is a 256 KB Windows demo by Farbrausch, released in April 2007: a futuristic city ride with procedural models and textures, shot as one continuous cinematic camera flight. The camera travels through a collapsing metropolis where buildings crumble into cubes, while lighting, fog and shadows create an uneasy atmosphere; the work took 1st place in the PC demo competition and became one of the best-known demos of 2007.",
+      "who": "It was shown at Breakpoint 2007, where it took 1st place in the PC demo competition; visuals and direction — fiver2 (theunitedstatesofamerica), code — chaos and ryg, additional code — tron, music — ronny, synthesizer — kb, sound effects — wayfinder, additional graphics — giZMo, special thanks — fried. The recommended requirements from the readme: Core2Duo or Athlon X2 from 2.4 GHz, 1024 MB RAM and a GeForce 7600 or Radeon X1600 class graphics card with 256 MB VRAM. The archive fr-041_debris.zip weighs 183 462 bytes (179.16 KB), and the executable fr-041_debris.exe is 181 248 bytes (177 KB).",
+      "hook": "Despite the 256 KB category, the executable is only 177 KB; the demo topped Pouët's all-time ranking and won the Scene.org Awards 2007 prize for best direction. The fr-041_debris.zip archive weighs 183 462 bytes (179.16 KB), and the exe inside is 181 248 bytes: in the history of the scene it is one of the most convincing examples of how small size combines with cinematic scope.",
+      "why": "It is a benchmark of Farbrausch's technical maturity: the werkkzeug3/kkrieger engine with a new lighting and material system, shadow volumes and procedural content generation; the demo became a landmark of the 2007 demoscene. The new lighting and material system was used seriously here for the first time (individual scenes had already used it in fr-048: precision, started later), while abandoning size-optimised versions of the data simplified production and allowed the team to focus on image quality. The combination of authored direction, procedural textures and very small size made the work a reference point for later PC demos.",
       "links": [
         "Farbrausch",
         "Breakpoint 2007",
@@ -2419,17 +2548,22 @@
       ],
       "sources": [
         "Pouët.net — fr-041: debris. (Farbrausch)",
-        "Scene.org — fr-041_debris.zip archive",
+        "Scene.org — fr-041_debris.zip archive and readme",
+        "Pouët.net — NFO of fr-041: debris.",
         "Wikipedia — Farbrausch"
       ],
       "blocks": [
         {
           "title": "Engine and rendering",
-          "content": "At its heart is the werkkzeug3/kkrieger engine with a new lighting and material system; models and textures are generated procedurally, and shadows are computed through shadow volumes, which makes the demo CPU-hungry. The minimum requirements from the readme: Pentium 4 2 GHz or Athlon 2000+ with SSE, 512 MB RAM, a PS 2.0 graphics card with 128 MB VRAM, DirectX 9.0c; the fr-041_debris.zip archive weighs 183 462 bytes (179.16 KB), the exe — 177 KB."
+          "content": "At its heart is the werkkzeug3/kkrieger engine with a new lighting and material system; models and textures are generated procedurally, and shadows are computed through shadow volumes. Because many animated models have to be transformed by hand, the demo is CPU-hungry — especially towards the finale. The minimum requirements from the readme: Pentium 4 2 GHz or Athlon 2000+ with SSE, 512 MB RAM, a PS 2.0 graphics card with 128 MB VRAM, DirectX 9.0c. Size optimisations of the data were deliberately not applied: the authors note that this made the project easier to build."
         },
         {
-          "title": "Direction and sound",
-          "content": "The film is cut as one continuous camera flight through a collapsing city; visuals and direction — fiver2 (theunitedstatesofamerica), code — chaos, ryg and tron, music — ronny, synthesizer — kb, sound effects — wayfinder, additional graphics — giZMo."
+          "title": "Settings and direction",
+          "content": "The viewer could choose the resolution, aspect ratio, multisampling and texture quality (normal, high or ultra), disable shadows or wait for vertical sync. The film is cut as one continuous camera flight through a collapsing city; visuals and direction — fiver2 (theunitedstatesofamerica), code — chaos, ryg and tron, music — ronny, synthesizer — kb, sound effects — wayfinder, additional graphics — giZMo. Shadow volumes remained from the previous lighting pipeline: the team did not want to rewrite the whole pipeline in the middle of the project."
+        },
+        {
+          "title": "Legacy and reception",
+          "content": "At Breakpoint 2007 the demo took 1st place in the PC demo competition, won the Scene.org Awards 2007 prize for best direction and earned nominations for best demo, best effects and public choice. The work topped Pouët.net's all-time ranking and still ranks among the scene's highest-rated productions; its camera style and collapsing city inspired imitators. The technical notes in the readme stress that this is the first major project on the updated werkkzeug3 engine. The technical notes end with an announcement of the upcoming .werkkzeug3 texture edition. The work became one of the main releases of Breakpoint 2007 and is often listed among the best demos of the decade."
         }
       ],
       "artifacts": [
@@ -2454,14 +2588,26 @@
             },
             {
               "label": "Size",
-              "value": "archive 183 462 bytes (179.16 KB); exe 177 KB"
+              "value": "archive 183 462 bytes (179.16 KB); exe 181 248 bytes (177 KB)"
             },
             {
-              "label": "Hardware",
+              "label": "Minimum requirements",
               "value": "Pentium 4 2 GHz / Athlon 2000+ (SSE), 512 MB RAM, PS 2.0 graphics card with 128 MB VRAM, DirectX 9.0c"
+            },
+            {
+              "label": "Recommended requirements",
+              "value": "Core2Duo / Athlon X2 from 2.4 GHz, 1024 MB RAM, GeForce 7600 / Radeon X1600 with 256 MB VRAM"
+            },
+            {
+              "label": "Engine",
+              "value": "werkkzeug3/kkrieger with a new lighting and material system, shadow volumes"
+            },
+            {
+              "label": "Team",
+              "value": "fiver2 (theunitedstatesofamerica), chaos, ryg, tron, ronny, kb, wayfinder, giZMo"
             }
           ],
-          "source": "Pouët.net — release page; Scene.org — archive and readme; Wikipedia — Farbrausch",
+          "source": "Pouët.net — release page and NFO; Scene.org — archive and readme; Wikipedia — Farbrausch",
           "author": "Atlas team",
           "license": "Atlas original work"
         }
@@ -2469,10 +2615,10 @@
     },
     "demo-fr-029-dopplerdefekt": {
       "title": "fr-029: dopplerdefekt",
-      "what": "fr-029: dopplerdefekt is a 64 KB Windows intro by the German group Farbrausch, released in December 2002 and shown at The Ultimate Meeting 2002 party.",
-      "who": "Its authors are kb (code), ryg (code and graphics), cp (graphics) and wayfinder (music); at The Ultimate Meeting 2002 the intro took 1st place in the PC 64k competition.",
-      "hook": "In file_id.diz the authors joke that \"real 3D\" in 64 KB will cost 48 KB — and they did pack the exe down to 46.5 KB; viewing requires red-cyan glasses (anaglyph stereo).",
-      "why": "It is an early example of stereoscopic anaglyph 3D in the demoscene and compact proof of the power of Farbrausch's procedural graphics: the intro was nominated at the Scene.org Awards 2002 for most original concept.",
+      "what": "fr-029: dopplerdefekt is a 64 KB Windows intro by the German group Farbrausch, released in December 2002 and shown at The Ultimate Meeting 2002 party. The work is built around an anaglyph stereo effect: red-cyan glasses turn the flat image into a three-dimensional scene, while the title alludes to the Doppler effect. The intro is entirely procedural: geometry and textures are created by code, and the music is synthesised on the fly.",
+      "who": "Its authors are kb (code), ryg (code and graphics), cp (graphics) and wayfinder (music); at The Ultimate Meeting 2002 the intro took 1st place in the PC 64k competition. According to ryg, the work was made in about two weeks before and during the party: the team ran slightly out of time, so the intro is not as polished or well-synced as planned. The readme required a Duron 650 MHz, GeForce2 GTS and 64 MB RAM, and viewing was intended with red-cyan glasses.",
+      "hook": "In file_id.diz the authors joke that real 3D in 64 KB will cost 48 KB — and they did pack the exe down to 46.5 KB; viewing requires red-cyan glasses (anaglyph stereo). The fr029.zip archive occupies 48 973 bytes, the exe is 47 616 bytes, and besides them the archive contains a readme and file_id.diz. The picture can be made out entirely without the glasses — but there is no depth.",
+      "why": "It is an early example of stereoscopic anaglyph 3D in the demoscene and compact proof of the power of Farbrausch's procedural graphics: the intro was nominated at the Scene.org Awards 2002 for most original concept. The work showed that even within the strict 64 KB limit one can build a full three-dimensional world — at the cost of a heavy load on the graphics card. For many viewers it was their first encounter with a stereoscopic demo, and the release remains among the most discussed 64k intros of the early 2000s.",
       "links": [
         "Farbrausch",
         "The Ultimate Meeting 2002",
@@ -2482,13 +2628,22 @@
       ],
       "sources": [
         "Pouët.net — fr-029: dopplerdefekt (Farbrausch)",
-        "Scene.org — fr029.zip archive",
+        "Scene.org — fr029.zip archive and readme",
+        "Pouët.net — NFO of fr-029: dopplerdefekt",
         "Wikipedia — Farbrausch"
       ],
       "blocks": [
         {
           "title": "Technology and effect",
-          "content": "The intro is built entirely around an anaglyph stereo effect: red-cyan glasses turn the flat image into a three-dimensional scene, while the title alludes to the Doppler effect. The whole program weighs 64 KB (the fr029.zip archive is 48 973 bytes, the exe is 46.5 KB; the archive also contains readme and file_id.diz), and the readme requirements are Duron 650 MHz, GeForce2 GTS and 64 MB RAM."
+          "content": "The intro is built entirely around an anaglyph stereo effect: the glasses turn the flat image into a three-dimensional scene, while the title alludes to the Doppler effect. The readme specifies red-cyan glasses and a GeForce1-class graphics card; red-blue glasses work but lose colour, red-green was not tested. The whole program weighs 64 KB: the fr029.zip archive is 48 973 bytes, the exe is 47 616 bytes (46.5 KB), the archive also contains readme and file_id.diz; the requirements are Duron 650 MHz, GeForce2 GTS and 64 MB RAM. The stereo pair is built from two images with a small horizontal shift, so without glasses the edges of objects look doubled, and the depth of the effect can be adjusted by moving closer to or further from the screen."
+        },
+        {
+          "title": "Music and sound",
+          "content": "wayfinder wrote the music; according to him, the soundtrack uses no samples at all — everything is synthesised in software. Synthesis and mixing fit into the same 64 KB limit, and the track became one of the most memorable in Farbrausch's early catalogue. In the notes ryg promised a fixed final version with a no3d switch, but no separate final is listed on Pouët.net. According to the participants, the stereo effect looked much better on the party's big screen than on a home monitor; similar experiments existed in the demoscene earlier — people recall Third Dimension by Cryptoburners."
+        },
+        {
+          "title": "Legacy and reception",
+          "content": "At The Ultimate Meeting 2002 the intro took 1st place in the PC 64k competition, and at the Scene.org Awards 2002 it was nominated for most original concept. The work became an early example of stereoscopic anaglyph 3D in the demoscene and compact proof of the capabilities of Farbrausch's procedural graphics. Viewers remember it as an experiment that drew attention to anaglyph and paved the way for later stereo releases. Both authors and viewers agree that it was the stereo effect, rather than the effects themselves, that made the work memorable."
         }
       ],
       "artifacts": [
@@ -2513,14 +2668,26 @@
             },
             {
               "label": "Size",
-              "value": "archive 48 973 bytes; exe 46.5 KB"
+              "value": "archive 48 973 bytes; exe 47 616 bytes (46.5 KB)"
             },
             {
               "label": "Hardware",
-              "value": "Duron 650 MHz, GeForce2 GTS, 64 MB RAM; viewed with red-cyan glasses"
+              "value": "Duron 650 MHz, GeForce2 GTS, 64 MB RAM"
+            },
+            {
+              "label": "Viewing",
+              "value": "red-cyan glasses; red-blue glasses work with colour loss"
+            },
+            {
+              "label": "Team",
+              "value": "kb, ryg, cp, wayfinder"
+            },
+            {
+              "label": "Title",
+              "value": "allusion to the Doppler effect and anaglyph stereo"
             }
           ],
-          "source": "Pouët.net — release page; Scene.org — archive and file_id.diz; Wikipedia — Farbrausch",
+          "source": "Pouët.net — release page and NFO; Scene.org — archive and readme; Wikipedia — Farbrausch",
           "author": "Atlas team",
           "license": "Atlas original work"
         }
@@ -2528,10 +2695,10 @@
     },
     "demo-fr-030-candytron": {
       "title": "fr-030: candytron",
-      "what": "fr-030: candytron is a 64 KB Windows intro by Farbrausch, released in April 2003 at Breakpoint 2003; a three-dimensional intro with textures, models, animation and synthesised vocals.",
-      "who": "It was shown at Breakpoint 2003, where it took 2nd place in the PC 64k competition; its authors are chaos and ryg (code), kb (code and music), giZmo (graphics).",
-      "hook": "The competition version was unfinished: the last fix was submitted 10 minutes before the competition, and the final version with new content came out about 3 months later; yet the intro still won the Scene.org Awards 2003 prize for best 64k intro.",
-      "why": "Candytron shows the maturity of 64 KB intros of the early 2000s: three-dimensional models, a texture generator, post-processing, speech synthesis and music all fit into 64 KB, the final version weighs 69 633 bytes.",
+      "what": "fr-030: candytron is a 64 KB Windows intro by Farbrausch, released in April 2003 at Breakpoint 2003; a three-dimensional intro with textures, models, animation and synthesised vocals. At the centre is a girl named Josie: giZmo built her three-dimensional model, and a software voice synthesiser sings her song. The action revolves around a digital girl named Josie trying to break out of her cage; her lines alternate with warnings from a robot guard.",
+      "who": "It was shown at Breakpoint 2003, where it took 2nd place in the PC 64k competition; its authors are chaos (code: base system, 3D engine, texture generator and main tool code), ryg (code: mesh engine, post-processing, exe packer and additional tool code), gizmo (textures, models, animation, timing) and kb (music, sound code, voice synthesis). giZMo gave special thanks to fiver2, who helped a lot with the title part. The release was added to the Pouët.net database in April 2003, right after the competition.",
+      "hook": "The competition version was unfinished: the last fix was submitted 10 minutes before the competition, and the final version with new content came out about 3 months later; yet the intro still won the Scene.org Awards 2003 prize for best 64k intro. Final version 1.01 fixed bugs that appeared only in rare cases, and its archive fr-030_candytron_final.zip weighs 69 633 bytes.",
+      "why": "Candytron shows the maturity of 64 KB intros of the early 2000s: three-dimensional models, a texture generator, post-processing, speech synthesis and music all fit into 64 KB, the final version weighs 69 633 bytes. The intro is remembered above all for Josie's model and kb's synthesised vocal track — a rare technique for 64k at the time, discussed even by critics of the visuals. The authors themselves called the party version deliberately candy-like: no poser, no pixelshader, just candy.",
       "links": [
         "Farbrausch",
         "Breakpoint 2003",
@@ -2541,13 +2708,23 @@
       ],
       "sources": [
         "Pouët.net — fr-030: candytron (Farbrausch)",
-        "Scene.org — fr-030_candytron_final.zip archive",
+        "Scene.org — fr-030_candytron_final.zip archive and readme",
+        "Scene.org — fr-030_candytron_party.zip party version archive",
+        "Pouët.net — NFO of fr-030: candytron",
         "Wikipedia — Farbrausch"
       ],
       "blocks": [
         {
           "title": "Versions and structure",
-          "content": "The intro exists in two noticeably different versions: the competition release (April 2003) and final 1.01, released about 3 months after the party with almost entirely new content. According to the final readme, the minimum requirements are Pentium II 400 MHz, a TNT2-class graphics card, 256 MB RAM and DirectX 9.0; the fr-030_candytron_final.zip archive occupies 69 633 bytes (68 KB), and the exe is 64 KB."
+          "content": "The intro exists in two noticeably different versions: the competition release (April 2003) and final 1.01, released about 3 months after the party with almost entirely new content. The final readme explains the delay by the team working in sequence rather than in parallel, and by gizmo being unhappy with the party version. According to the readme, the minimum requirements are Pentium II 400 MHz (800 MHz recommended), a TNT2-class graphics card (GeForce2 recommended), 256 MB RAM and DirectX 9.0; the fr-030_candytron_final.zip archive occupies 69 633 bytes (68 KB), and the exe is 65 536 bytes (64 KB). Besides the exe and readme, the final archive contains a file_id.diz with the brief note 2nd @ breakpoint 2003."
+        },
+        {
+          "title": "Sound and speech synthesis",
+          "content": "kb wrote the music and the sound code; the centrepiece was software voice synthesis replacing recorded vocals. The final readme prints the full lyrics — the story of a girl named Josie trying to break out of her cage — and the lines of a robot guard. In the party version the words were hard to make out, while the final readme already prints the full text and jokes that Josie might actually be singing a chocolate chip cookie recipe. A robot line warns of an attempted escape and puts the chance of success at 20 percent."
+        },
+        {
+          "title": "Legacy and reception",
+          "content": "At Breakpoint 2003 the intro took 2nd place in the PC 64k competition, behind Project Genesis; at the Scene.org Awards 2003 it won the prize for best 64k intro. The work showed that 64 KB can hold smooth human animation, textures, shaders and vocals, and so entered history as one of the technically mature 64k releases of the era. On Pouët.net the fr-030 entry ranks it among the highest-rated 64k intros, and the final archive remains available on Scene.org. The work was included in the collection Demo or Die! Vol. 1 and became one of the best-known 64k intros of the early 2000s."
         }
       ],
       "artifacts": [
@@ -2572,14 +2749,26 @@
             },
             {
               "label": "Size",
-              "value": "final archive 69 633 bytes (68 KB); exe 64 KB"
+              "value": "final archive 69 633 bytes (68 KB); exe 65 536 bytes (64 KB)"
             },
             {
               "label": "Hardware",
-              "value": "Pentium II 400 MHz, TNT2, 256 MB RAM, DirectX 9.0"
+              "value": "Pentium II 400 MHz (800 MHz recommended), TNT2 (GeForce2 recommended), 256 MB RAM, DirectX 9.0"
+            },
+            {
+              "label": "Versions",
+              "value": "party version (April 2003) and final 1.01 (about 3 months later)"
+            },
+            {
+              "label": "Heroine",
+              "value": "Josie, synthesised vocals"
+            },
+            {
+              "label": "Team",
+              "value": "chaos, ryg, gizmo, kb"
             }
           ],
-          "source": "Pouët.net — release page; Scene.org — archive and readme; Wikipedia — Farbrausch",
+          "source": "Pouët.net — release page and NFO; Scene.org — archives and readme; Wikipedia — Farbrausch",
           "author": "Atlas team",
           "license": "Atlas original work"
         }
@@ -2587,10 +2776,10 @@
     },
     "demo-spaceballs": {
       "title": "Spaceballs",
-      "what": "A Norwegian Amiga demogroup from Halden, known for demos with vector animation and music-driven editing; the oldest active demogroup in Norway.",
-      "who": "Founded in 1988 by Dark Helmet (Rune Winsevik); Lone Starr joined the same year, later followed by Major Asshole, Yoghurt and Vinnie.",
-      "hook": "\"State of the Art\" (December 1992) won The Party 1992, fit on a single floppy disk and ran on an Amiga 500.",
-      "why": "It set the standard for Amiga demos as a complete music video and influenced the scene; its footage was shown on MTV, and the group is associated with \"9 Fingers\" (1993) and \"Wayfarer\" (1992).",
+      "what": "Spaceballs (SPB) is a Norwegian Amiga demogroup from Halden, known for demos with vector animation and music-driven editing; the oldest active demogroup in Norway. The group was founded by Dark Helmet in 1988 and named after Mel Brooks's film Spaceballs (1987). It works mainly on Amiga OCS/ECS and releases demos, intros and 4K productions. Over the years it has also released works for Amiga AGA and the Commodore 64.",
+      "who": "Founded in 1988 by Dark Helmet (Rune Winsevik), who took his nickname from a character in the film; Lone Starr joined the same year, and in 1989 Major Asshole, Defender (later President Screw) and Yoghurt followed. In December 1991 the Members Intro lists Lone Starr, Dark Helmet, President Screw, Major Asshole, Sator, Babar, Yoghurt, Vinnie, Zakka and Nick. In 1992 the artist TMB Designs joined from The Silents, and in 1993 the authors of the R.A.W disk magazine Lord Helmet, Perplex and Kingpin. In 1997 Yoghurt reorganized the group, bringing back former members and recruiting new ones.",
+      "hook": "\"State of the Art\" (December 1992) won The Party 1992, fit on a single floppy disk and ran on an Amiga 500. The premiere took place on 29 December 1992. Produced from summer to December 1992, the demo used vector animation of dancers and expansion-port memory; it was shown on MTV and on the FR3 channel in the Micro Kid's programme.",
+      "why": "It set the standard for Amiga demos as a complete music video and influenced the scene; its footage was shown on MTV, and the group is associated with \"9 Fingers\" (1993) and \"Wayfarer\" (1992). \"Wayfarer\" won The Gathering in April 1992, \"9 Fingers\" took 4th place at The Party 1993 and shipped on two floppy disks, while \"Spasmolytic\" (June 1991) finished fifth at Amega Party. The group remained active in 2024.",
       "links": [
         "State of the Art",
         "9 Fingers",
@@ -2605,8 +2794,16 @@
       ],
       "blocks": [
         {
+          "title": "History and name",
+          "content": "The group grew out of Dark Helmet's hobby: in 1988 he founded Spaceballs in Halden, taking the name from the film Spaceballs (1987) and the members' nicknames from its characters. The first demos came in 1990, and in June 1991 at Amega Party the group presented \"Spasmolytic\", which took 5th place. In April 1992 \"Wayfarer\" won The Gathering in Lillestrøm, after which Spaceballs entered the ranks of leading Amiga groups."
+        },
+        {
           "title": "Breaking down \"State of the Art\"",
-          "content": "\"State of the Art\" is built on vector animation: the dancers' movements were digitised and converted into vectors, while footage from music videos and the title sequence of the James Bond film was reproduced with geometric shapes. For the effects, the authors used the capabilities of the Amiga chipset and expansion-port memory. The music is Travolta's track \"Condom Corruption\"."
+          "content": "\"State of the Art\" is built on vector animation: the dancers' movements were digitised and converted into vectors, while footage from Marky Mark and the Funky Bunch music videos and the title sequence of the James Bond film Licence to Kill was reproduced with geometric shapes. For the effects, the authors used the capabilities of the Amiga chipset and expansion-port memory. The music is Travolta's track \"Condom Corruption\", the graphics are by TMB Designs. The demo was shown on MTV and on the FR3 channel, and in 1993 Stingray of Skid Row fixed it for other Amiga models."
+        },
+        {
+          "title": "Legacy and later works",
+          "content": "Reactions to \"State of the Art\" were split: some saw a breakthrough, others criticised its reliance on visual editing and techno instead of real-time processing, but over time the work became a cult classic. Later achievements include \"Mobile: Destination Unknown\" (3rd place at The Gathering 1993), \"The Last Finger\" (2nd place at The Gathering 1995), \"Hippie Machinery\" and \"Quakeroo\" (first places at The Gathering 1998), \"Hypnopolis\" (1st place at The Gathering 2000) and \"King of Fuck\" (2nd place at Assembly 2001)."
         }
       ],
       "artifacts": [
@@ -2616,6 +2813,10 @@
             {
               "label": "Founded",
               "value": "1988, Halden, Norway"
+            },
+            {
+              "label": "Name",
+              "value": "from Mel Brooks's film Spaceballs (1987)"
             },
             {
               "label": "Key members",
@@ -2630,6 +2831,10 @@
               "value": "Wayfarer — 1st place at The Gathering 1992; State of the Art — 1st place at The Party 1992; 9 Fingers — 4th place at The Party 1993"
             },
             {
+              "label": "Platform",
+              "value": "Amiga OCS/ECS"
+            },
+            {
               "label": "Status",
               "value": "Oldest active demogroup in Norway"
             }
@@ -2642,10 +2847,10 @@
     },
     "demo-kefrens": {
       "title": "Kefrens",
-      "what": "A Danish Amiga demogroup, known for the two-disk demo \"Desert Dream\" and the \"Megademo\" series of the late 1980s.",
-      "who": "Founded in 1987 as The Starlight Project (Razmo, Metallion, Mellica), renamed Kefrens in 1988; disbanded in 1994.",
-      "hook": "\"Desert Dream\" (April 1993) took 1st place at The Gathering 1993; its credits include Laxity, Zeus, Vention, Airwalk, R.W.O, Blizzart and Dice.",
-      "why": "The group combined a story-driven demo with synchronisation to Laxity's music; \"Desert Dream\" is still remixed, and the Kefrens bars effect became a separate scene concept.",
+      "what": "Kefrens is a Danish Amiga demogroup known for the two-disk demo \"Desert Dream\" and the \"Megademo\" series of the late 1980s. The group went through two phases — the 1988–1990 lineup and a new generation of 1991–1994 — and worked mainly on Amiga OCS/ECS. Besides megademos, Kefrens released trackmos, music disks and intros; its history is divided into two lineups separated by a generational change.",
+      "who": "Founded in 1987 as The Starlight Project (Razmo, Metallion, Mellica), renamed Kefrens in 1988 and disbanded in 1994. The group had two lineups: the first existed in 1988–1990 and included Detron, Razter, JTF and Box; the second emerged in late 1991. Razmo wrote music, Metallion — code and utilities, Mellica — code. Members over the years included Razmo, Metallion, Mellica, Detron, Laxity, Zeus, Vention, Airwalk, R.W.O, Blizzart and Dice. The credits of \"Desert Dream\" list Laxity, Zeus, Vention, Airwalk, R.W.O, Blizzart and Dice.",
+      "hook": "\"Desert Dream\" (April 1993) took 1st place at The Gathering 1993; its credits list Laxity, Zeus, Vention, Airwalk, R.W.O, Blizzart and Dice. The two-disk Amiga OCS/ECS trackmo was released on 7 April 1993 and became the group's best-known work; two secret parts are hidden on the disk.",
+      "why": "The group combined a story-driven demo with synchronisation to Laxity's music; \"Desert Dream\" is still remixed, and the Kefrens bars effect became a separate scene concept. Kefrens showed how to build a long trackmo on Amiga OCS/ECS with a single storyline and musical dramaturgy: \"Desert Dream\" is regarded as a benchmark for synchronising effects with the track, and its hidden parts and two-disk architecture became part of the group's legend. Besides \"Desert Dream\", the group's legacy includes the trackmos \"Guardian Dragon\" and \"Guardian Dragon II\".",
       "links": [
         "Desert Dream",
         "Kefrens bars",
@@ -2660,8 +2865,16 @@
       ],
       "blocks": [
         {
+          "title": "History and two lineups",
+          "content": "Kefrens began as The Starlight Project: in 1987 it was founded by Razmo, Metallion and Mellica and renamed in 1988. The first lineup released megademos and trackmos, including Megademo 5 (12 February 1989), Megademo 7 (18 September 1989), Megademo VIII (19 February 1990, two disks) and \"The Wall\" (29 December 1990). Megademo 5 took 3rd place at Bamiga Sector 1 and Warfalcons Party, Megademo VIII won the Kefrens and Dexion Party '90, and \"The Wall\" was released at the Dexion X-Mas Conference '90. The second lineup, assembled in late 1991, continued with the trackmos \"Guardian Dragon\" (28 September 1991) and \"Guardian Dragon II\" (26 June 1992)."
+        },
+        {
           "title": "Breaking down \"Desert Dream\"",
-          "content": "\"Desert Dream\" is a two-disk Amiga OCS/ECS demo released in April 1993 that took 1st place at The Gathering 1993. The credits list Laxity, Zeus, Vention, Airwalk, R.W.O, Blizzart and Dice. The group also released megademos: Megademo 5 (February 1989), Megademo 7 (September 1989) and Megademo VIII (February 1990)."
+          "content": "\"Desert Dream\" is a two-disk Amiga OCS/ECS demo released on 7 April 1993 that took 1st place at The Gathering 1993. The credits list Laxity (code and music), Zeus (code), R.W.O, Laxity, Blizzart and Airwalk (graphics), Vention (hidden parts) and Dice. Laxity's music drives the story sequence of scenes, while the second disk unlocks secret parts: one is easy to find, the other almost impossible. The group also released megademos: Megademo 5 (February 1989), Megademo 7 (September 1989) and Megademo VIII (February 1990)."
+        },
+        {
+          "title": "Legacy",
+          "content": "After \"Desert Dream\" Kefrens released several more works and disbanded in 1994; its members moved on to other groups. \"Desert Dream\" is still remixed and included in collections of Amiga classics, and its two-disk structure with hidden parts became an example of a narrative approach to demos. The Kefrens bars effect became a separate scene concept and appears in works by other authors. Kefrens' works are included in the UnExoticA archive and documented in the Demozoo and pouët.net databases."
         }
       ],
       "artifacts": [
@@ -2671,6 +2884,10 @@
             {
               "label": "Founded",
               "value": "1987, Denmark (until 1988 — The Starlight Project)"
+            },
+            {
+              "label": "Platform",
+              "value": "Amiga OCS/ECS"
             },
             {
               "label": "Key members",
@@ -2685,6 +2902,10 @@
               "value": "Desert Dream — 1st place at The Gathering 1993 (Amiga Demo)"
             },
             {
+              "label": "Hidden parts",
+              "value": "two parts, by Vention"
+            },
+            {
               "label": "Status",
               "value": "Disbanded in 1994"
             }
@@ -2697,10 +2918,10 @@
     },
     "demo-fairlight": {
       "title": "Fairlight",
-      "what": "A Swedish demogroup founded in 1987 on the Commodore 64; active on C64, Amiga and PC.",
-      "who": "Founded in April 1987 by Strider and Black Shadow (former West Coast Crackers members); the name was taken from the Fairlight CMI synthesizer; the group is still active.",
-      "hook": "On the C64 in 2024, the demo \"13:37\" took 1st place at X and won a Meteoriks in the Best Oldschool Production category.",
-      "why": "The group survived the move from C64 to Amiga and PC: its demos \"242\" (1993, with Virtual Dreams), \"Agenda Circling Forth\" (2010, with CNCD) and \"Number One/Another One\" (2018, with CNCD) show a continuing school and ongoing collaboration between groups.",
+      "what": "Fairlight (FLT) is a Swedish demogroup founded in 1987 on the Commodore 64; it works on C64, Amiga and PC. The group grew out of game cracking and over time became one of the most notable on the demoscene, remaining active in the 2020s. Its output includes demos, 64-kilobyte intros, music releases and works for old platforms.",
+      "who": "Founded in April 1987 by Strider and Black Shadow (former West Coast Crackers members); the name was taken from the Fairlight CMI synthesizer, which Strider saw in Jean-Michel Jarre's studio. Gollum joined almost immediately, and in July 1987 the members were Strider, Gollum, Black Shadow and Nighthawk. The first months went into cracking games, and in December 1987 Fairlight, together with Triad, held a copy party in Stockholm. In 2000 the group's PC demo division formed from members of the Razor 1911 demo division — Pantaloon, Graffik, Fireblade, Musik, Smash, Illuminator, Oyise and Case. The group is still active.",
+      "hook": "On the C64 in 2024, the demo \"13:37\" took 1st place at X and won a Meteoriks in the Best Oldschool Production category. Released in May 2024 on the Commodore 64, it became one of the most notable works of the group's later period. The demo was also nominated for a Meteoriks in the Best Direction category.",
+      "why": "The group survived the move from C64 to Amiga and PC: its demos \"242\" (1993, with Virtual Dreams), \"Agenda Circling Forth\" (2010, with CNCD) and \"Number One/Another One\" (2018, with CNCD) show the continuity of the school and ongoing collaboration between groups. Fairlight remains an example of the demoscene's longevity — from cracking intros on the C64 to modern PC demos and 64-kilobyte intros. It is precisely this line of collaboration between generations and groups that has made Fairlight a link between the C64 scene of the 1980s and the modern PC scene.",
       "links": [
         "Panic Room",
         "Commodore 64",
@@ -2715,8 +2936,16 @@
       ],
       "blocks": [
         {
+          "title": "From cracking to the demoscene",
+          "content": "Fairlight began on the Commodore 64 with game cracks: its founders Strider and Black Shadow came from West Coast Crackers, and in December 1987 the group, together with Triad, held a copy party in Stockholm. The team then moved to Amiga, SNES and PC. After a period of dormancy Fairlight returned to the PC scene in 1998. In February 2000 Fairlight's PC demo division formed from members of the Razor 1911 demo division, and in July of the same year the Fairlight Music Division appeared."
+        },
+        {
           "title": "The Fairlight school",
-          "content": "Fairlight started with cracks and demos on the Commodore 64, then moved to Amiga, SNES and PC. With Virtual Dreams it made the demo \"242\" (2nd place at Assembly 1993), with CNCD — \"Agenda Circling Forth\" (1st place at Breakpoint 2010) and \"Number One/Another One\" (1st place at Assembly 2018). For \"Agenda Circling Forth\" the group received Scene.org Awards in the Best Demo, Best Effects and Best Technical Achievement categories."
+          "content": "Fairlight began with cracks and demos on the Commodore 64, then moved to Amiga, SNES and PC. With Virtual Dreams it made the demo \"242\" (2nd place at Assembly 1993), with CNCD — \"Agenda Circling Forth\" (1st place at Breakpoint 2010) and \"Number One/Another One\" (1st place at Assembly 2018). For \"Agenda Circling Forth\" the group received Scene.org Awards in the Best Demo, Best Effects and Best Technical Achievement categories. Another achievement was the 64-kilobyte intro \"Panic Room\" (2008), which won Assembly 2008 and received a Scene.org Award in the Best 64K Intro category, while other notable works include \"Alabama Riot\" (2nd place at Deadline 2005) and \"14 And Life\" (2nd place at Deadline 2003)."
+        },
+        {
+          "title": "Awards and legacy",
+          "content": "Fairlight remains active in the 2020s and releases works both on C64 and on PC. In 2018 \"Number One/Another One\" brought it a Meteoriks in the Best High-End Demo category, and in 2024 \"13:37\" won a Meteoriks as Best Oldschool Production. Its 64-kilobyte intros and demos remain part of the contemporary scene, and the group itself preserves a link between generations of the demoscene."
         }
       ],
       "artifacts": [
@@ -2726,6 +2955,10 @@
             {
               "label": "Founded",
               "value": "April 1987, Sweden (C64)"
+            },
+            {
+              "label": "Name",
+              "value": "from the Fairlight CMI synthesizer"
             },
             {
               "label": "Founders",
@@ -2738,6 +2971,10 @@
             {
               "label": "Key works",
               "value": "\"242\" (1993, with Virtual Dreams), \"Panic Room\" (2008), \"Agenda Circling Forth\" (2010, with CNCD), \"Number One/Another One\" (2018, with CNCD), \"13:37\" (2024, C64)"
+            },
+            {
+              "label": "Key partners",
+              "value": "Virtual Dreams, CNCD"
             },
             {
               "label": "Awards",
@@ -2756,10 +2993,10 @@
     },
     "demo-the-party": {
       "title": "The Party",
-      "what": "An annual Danish demoparty held in late December from 1991 to 2002; 12 editions.",
-      "who": "Organised by the Amiga groups Crystal, The Silents and Anarchy; the first event took place on 26–28 December 1991 in Aars, the last in 2002.",
-      "hook": "At The Party 1992 in Aars, Spaceballs' \"State of the Art\" took 1st place in Amiga Demo; in 1991 the party welcomed 1252 people.",
-      "why": "The Party brought together Amiga, PC and C64 and became a model for winter demoparties: its 12 editions made Denmark one of the centres of the European demoscene.",
+      "what": "The Party is an annual Danish demoparty held in late December from 1991 to 2002; 12 editions. Its venues were exhibition centres in Aars, Herning and Fredericia, and the programme brought together demo, graphics, music and other competitions for Amiga, PC and Commodore 64. The party was open to several platforms at once: classic Amiga demos, PC intros and music works for the C64 competed side by side.",
+      "who": "Organised by the Amiga groups Crystal, The Silents and Anarchy; the first event took place on 26–28 December 1991 in Aars, the last in 2002. In 1992 the party ran on 27–29 December in Aars, in 1993–1994 in Herning, in 1995 in Fredericia, and from 1996 to 2002 again in Aars. Every edition had a subtitle: \"Part II, The Final\" (1992), \"You Can't Beat The Feeling!\" (1993), \"Don't Try This At Home\" (1994), \"5th Anniversary\" (1995), \"End of an Era\" (1996), \"Batteries not included\" (1997), \"Do you believe in life after christmas?\" (1998), \"Need we say more...\" (1999), \"Back to the roots\" (2000), \"Digitally Remastered\" (2001), \"Demos, Games, Party!\" (2002).",
+      "hook": "At The Party 1992 in Aars, Spaceballs' \"State of the Art\" took 1st place in Amiga Demo; in 1991 the party welcomed 1252 people, and the music competition was won by \"Overload\" by Mantronix and TIP. In the 1991 demo competition the winners were \"Odyssey\" by Alcatraz, \"Hard Wired\" by The Silents and \"Voyage\" by Razor 1911.",
+      "why": "The Party brought together Amiga, PC and C64 and became a model for winter demoparties: its 12 editions made Denmark one of the centres of the European demoscene. Its stable December calendar and broad set of competitions attracted both classic Amiga groups and the PC scene; a win here cemented a group's reputation. The series ended in 2002, but its editions remain part of demoscene history and are studied through archives. The party remained an important event for the scene until its very end.",
       "links": [
         "State of the Art",
         "Spaceballs",
@@ -2776,8 +3013,16 @@
       ],
       "blocks": [
         {
-          "title": "Format and venues",
-          "content": "The Party was held in late December: 12 editions from 1991 to 2002. The main venues were Messecenter Aars (1991, 1992, 1996–2002), MCH Messecenter Herning (1993–1994) and Dronning Margrethe Hallen in Fredericia (1995). The organisers were the Amiga groups Crystal, The Silents and Anarchy."
+          "title": "History and format",
+          "content": "The Party was held in late December: 12 editions from 1991 to 2002. The first gathering on 26–28 December 1991 in Aars was organised by Crystal, The Silents and Anarchy; it drew 1252 people, and the entrance fee was 100 Danish kroner. The programme included demo, graphics and music competitions; the demo competition was won by \"Odyssey\" by Alcatraz, \"Hard Wired\" by The Silents and \"Voyage\" by Razor 1911. Thereafter the party changed its subtitle every year — from \"Part II, The Final\" in 1992 to \"Demos, Games, Party!\" in 2002."
+        },
+        {
+          "title": "Venues and editions",
+          "content": "The main venues were Messecenter Aars (1991, 1992, 1996–2002), MCH Messecenter Herning (1993–1994) and Dronning Margrethe Hallen in Fredericia (1995). In 1992 Spaceballs' \"State of the Art\" won The Party 1992, in 1993 their \"9 Fingers\" took 4th place, and the 1991 winner was \"Odyssey\" by Alcatraz. In 1994 the party lasted four days — from 27 to 30 December. In different years the party hosted competitions for Amiga, PC and Commodore 64, and its venues changed as attendance grew."
+        },
+        {
+          "title": "Significance",
+          "content": "The Party was a model for winter demoparties: its December format and 12 editions made Denmark one of the centres of the European demoscene. Amiga, PC and C64 met at the party, and wins here cemented groups' reputations; after 2002 the series has been studied through the archives of theparty.dk, Demozoo and pouët.net. Every edition had its own subtitle — from \"Part II, The Final\" to \"Demos, Games, Party!\" — as recorded in the theparty.dk archive. Its materials are available to researchers through open archives."
         }
       ],
       "artifacts": [
@@ -2805,6 +3050,14 @@
               "value": "Annually in late December; 12 editions"
             },
             {
+              "label": "Debut",
+              "value": "26–28 December 1991, Aars, Denmark"
+            },
+            {
+              "label": "Entrance fee",
+              "value": "100 Danish kroner (1991)"
+            },
+            {
               "label": "Status",
               "value": "Series ended in 2002"
             }
@@ -2817,10 +3070,10 @@
     },
     "demo-the-gathering": {
       "title": "The Gathering",
-      "what": "An annual computer festival in Norway, known for demo competitions and LAN culture; since 1996 it has been held at Vikingskipet in Hamar.",
-      "who": "First held in 1992 in Lillestrøm; the organisers were Deadline and Crusaders, and since 1996 the party has been run by KANDU.",
-      "hook": "At The Gathering 1993, Kefrens' \"Desert Dream\" won, while Vikingskipet in Hamar has hosted the party since 1996 and by 1998 filled up to 5200 attendees.",
-      "why": "For the scene, TG is Norway's answer to Assembly: a five-day Easter gathering with demo compos, LAN gaming and concerts; in 2020–2022 the party was held online, in 2024 it was cancelled, and in 2025 it returned.",
+      "what": "The Gathering (TG) is an annual computer festival in Norway, known for demo competitions and LAN culture; since 1996 it has been held at Vikingskipet in Hamar. It is one of the country's largest computer events: besides demo compo, it hosts gaming tournaments, concerts and talks. The festival takes place at Easter, and its main venue is Vikingskipet in Hamar. The festival brings together demosceners, gamers and creative teams, and its programme includes talks, concerts and programming competitions.",
+      "who": "First held in 1992 in Lillestrøm; the organisers were Deadline and Crusaders, and since 1996 the party has been run by KANDU. The idea was proposed by Deadline members Vegard Skjefstad and Trond Michelsen, who invited Crusaders, one of Norway's most popular Amiga groups; the first TG at Skedsmohallen gathered 1100 people instead of the expected 800. In 1993 there were 1400 participants there, in 1994 at Rykkinnhallen — 1800, and in 1995 in Stavanger — about 500.",
+      "hook": "At The Gathering 1993, Kefrens' \"Desert Dream\" won, while Vikingskipet in Hamar has hosted the party since 1996 and by 1998 filled up to 5200 attendees. In 1996 there were about 2500 people at the venue; the organisation KANDU was created to run TG. The five-day gathering with demo compo, LAN gaming and concerts became Norway's answer to Assembly.",
+      "why": "For the scene, TG is Norway's answer to Assembly: a five-day Easter gathering with demo compos, LAN gaming and concerts; in 2020–2022 the party was held online, in 2024 it was cancelled, and in 2025 it returned. TG remains one of the most prominent points of Norwegian digital culture and a platform for new demo groups. Over the years TG has hosted electronic musicians, talks and modding competitions, and the event relies on about 500 volunteers. With KANDU's support the party has grown into the main event of the Norwegian scene.",
       "links": [
         "Desert Dream",
         "Wayfarer",
@@ -2837,7 +3090,15 @@
       "blocks": [
         {
           "title": "An Easter venue",
-          "content": "TG lasts five days at Easter; in 1992, 1100 people gathered at Skedsmohallen (Lillestrøm), in 1993 — 1400, in 1994 at Rykkinnhallen — 1800, and in 1995 in Stavanger — about 500. Since 1996 the party has been hosted by Vikingskipet in Hamar, where in 1996 there were about 2500 participants; by 1998 the hall filled up to 5200 people. In 2020–2022 TG was held online, in 2024 it was cancelled, and in 2025 it took place again."
+          "content": "TG lasts five days at Easter: in 1992, 1100 people gathered at Skedsmohallen (Lillestrøm), in 1993 — 1400, in 1994 at Rykkinnhallen — 1800, and in 1995 in Stavanger — about 500. The choice of Easter dates was simple: Norwegian schools are closed during that week, giving attendees free time. In 1994 the fire service banned indoor sleeping, and the organisers had to set up a large heated tent. Since 1996 the party has been hosted by Vikingskipet in Hamar, where in 1996 there were about 2500 participants, and by 1998 the hall filled up to 5200 people."
+        },
+        {
+          "title": "Recent history",
+          "content": "In 2020 TG was cancelled because of the COVID-19 pandemic and held online under the hashtag TG:Online; in 2021 and 2022 the party also took place online. In 2023 the event returned to Vikingskipet, in 2024 it was cancelled, and in 2025 it was held under the name RE:Start and sold out. After the 2024 cancellation, KANDU signed a three-year contract with Hamar Olympiske Anlegg. In 2025 the party was held under the name RE:Start, tickets sold out, and attendance was lower than in previous years despite excellent feedback."
+        },
+        {
+          "title": "Scene and culture",
+          "content": "TG hosts competitions in demos, music, graphics, animation, games and modding, as well as concerts and seminars; in 2016 electronic musician Kebu performed on stage. In the 1990s the party's focus shifted from demos towards gamer culture, but the demoscene survived: TG has a dedicated demo area and rewards authors of creative competition entries. The event is run by about 500 KANDU volunteers. TG winners include Spaceballs' \"Wayfarer\" (1992) and Kefrens' \"Desert Dream\" (1993), as well as Lemon's \"40k Intro\" (1993)."
         }
       ],
       "artifacts": [
@@ -2865,6 +3126,14 @@
               "value": "Wayfarer (1st place, 1992); Desert Dream (1st place, 1993)"
             },
             {
+              "label": "Debut",
+              "value": "15–19 April 1992, Lillestrøm"
+            },
+            {
+              "label": "Organisation",
+              "value": "KANDU (Kreativ Aktiv Norsk Dataungdom)"
+            },
+            {
               "label": "Status",
               "value": "Active; 2024 edition cancelled, 2025 return"
             }
@@ -2877,10 +3146,10 @@
     },
     "demo-breakpoint": {
       "title": "Breakpoint",
-      "what": "A German demoparty held annually at Easter in Bingen am Rhein from 2003 to 2010; the largest pure demoscene gathering of its time.",
-      "who": "Organised by volunteers in 2003 as the successor to Mekka & Symposium; the final party ran on 2–5 April 2010 and drew up to 1000 participants from more than 30 countries.",
-      "hook": "Breakpoint traditionally hosted the Scene.org Awards ceremony, and after its closure in 2011 the baton passed to Revision in Saarbrücken.",
-      "why": "It captures the heyday and generational change of the demoscene: a festival where deadlines, compos and world premieres brought sceners together from around the globe.",
+      "what": "Breakpoint was a German demoparty held annually at Easter in Bingen am Rhein from 2003 to 2010, growing out of the Mekka & Symposium tradition. Across eight editions it became the largest pure demoscene gathering of its time: a venue for compos, talks and world premieres that drew sceners from across Europe and overseas. Its audience included not only German but also Scandinavian, Polish, Spanish, Australian and Canadian sceners.",
+      "who": "The party was organised by volunteers, including former members of the Mekka & Symposium team together with organisers of other German demoparties — Dialogos, Evoke and Ultimate Meeting; the first event ran on 18–21 April 2003. Initially it was hosted by an abandoned military depot in Bingen near Frankfurt, and after the depot's demolition in 2005 by the city gym. Besides the competition programme, the party offered seminars, talks and live concerts of demoscene music. The final, eighth party took place on 2–5 April 2010 and drew up to 1000 participants from more than 30 countries.",
+      "hook": "From its first edition Breakpoint hosted the Scene.org Awards ceremony — the demoscene's main award — and remained its host until the very end. It was here that the first Scene.org Awards ceremony took place in 2003. In 2010, when the party's last day coincided with the launch of NASA's shuttle STS-131, the launch was streamed in the hall before the ceremony; soon afterwards Revision in Saarbrücken took over.",
+      "why": "Breakpoint captures the heyday and generational change of the demoscene: a festival where deadlines, compos and world premieres brought sceners together from around the globe. Its history is a clear example of how a volunteer gathering grows into an event backed by sponsors such as ATI, Intel and Nvidia, and then gives way to a new generation of organisers and a new venue. For today's reader Breakpoint is a convenient reference point for studying the demoscene of the new millennium.",
       "links": [
         "Revision",
         "Mekka & Symposium",
@@ -2896,11 +3165,15 @@
       "blocks": [
         {
           "title": "History and format",
-          "content": "Breakpoint grew out of the Mekka & Symposium tradition and from 2003 took the Easter slot in Bingen am Rhein. Besides major compos for PC, Amiga and C64, it offered talks and meetings, and in 2010 the eighth party was the last: the organisers cited volunteer fatigue and a generational shift. After the closure, Revision continued the tradition, starting in 2011 in Saarbrücken."
+          "content": "Breakpoint grew out of Mekka & Symposium — a German party held in Fallingbostel from 1996 to 2002 and closed after internal tensions within its team. Together with organisers of Dialogos, Evoke and Ultimate Meeting, several former members announced a new gathering; it took place at Easter 2003 in an abandoned military depot. Besides major compos for PC, Amiga and C64, it offered talks and meetings, and in 2010 the eighth party was the last: the organisers cited volunteer fatigue and a generational shift. Legends grew around the party's atmosphere: a burst heating pipe in the old depot and the jungle decorations of 2006 became part of its image."
         },
         {
-          "title": "Awards and scale",
-          "content": "Breakpoint traditionally hosted the Scene.org Awards ceremony, an international award for the year's best works. The hall held up to 1000 participants from more than 30 countries, and compos were shown on a large screen; in 2010 the party ran from 2 to 5 April."
+          "title": "Venue and sponsors",
+          "content": "After the old military depot was demolished, Breakpoint 2005 moved to the Bingen city gym, while 2006 was remembered for its jungle decorations and a live concert by Welle:Erdball. From 2004 the main sponsor was ATI, in 2007 Intel took over, and in 2008 Nvidia paid for two 1080p projectors and a 70 m² screen. In 2009 there was no major sponsor, but the party survived on donations and supporter tickets. The edition mottos — from \"The Code Inside\" in 2004 to \"Like There's No Tomorrow\" in 2010 — set the theme of each gathering."
+        },
+        {
+          "title": "Legacy",
+          "content": "In 2010 Breakpoint was remembered for record attendance and the last Scene.org Awards ceremony — an international award for the best works of the year; compos were shown on a large screen. Its traditions were continued by Revision, which first ran at Easter 2011 in Saarbrücken, organised mainly by former Breakpoint organisers. The party's legacy is not only awards and premieres: it established the format of a pure scene gathering and kept the Easter slot of the German demoscene alive. Many former participants later worked on Revision and other German parties, and the Breakpoint experience shaped the modern format of European scene gatherings."
         }
       ],
       "artifacts": [
@@ -2929,7 +3202,15 @@
             },
             {
               "label": "Role",
-              "value": "traditional host of the Scene.org Awards"
+              "value": "traditional host of the Scene.org Awards (2003–2010)"
+            },
+            {
+              "label": "Sponsors",
+              "value": "ATI (from 2004), Intel (2007), Nvidia (2008)"
+            },
+            {
+              "label": "Format",
+              "value": "compos for PC, Amiga and C64, talks and concerts"
             }
           ],
           "source": "Wikipedia \"Breakpoint (demoparty)\"; Academic Kids \"Breakpoint demo party\"; pouët.net, party 450",
@@ -2940,10 +3221,10 @@
     },
     "demo-plazma": {
       "title": "Plasma",
-      "what": "A classic demoscene effect: a real-time animated image in which shifted and distorted colour waves create the illusion of fluid motion.",
-      "who": "Widely used by demoscene programmers in the early 1990s in demos and intros; it was built with sine tables and software rendering.",
-      "hook": "The simplest plasma is computed as a sum of sines over pixel coordinates, and animation often comes for free: the buffer is calculated once, then a 256-colour palette is shifted every frame.",
-      "why": "It shows the essence of the demoscene: a striking effect born from a few sines and a limited palette, without complex 3D graphics.",
+      "what": "Plasma is a classic demoscene effect: a real-time animated image in which shifted and distorted colour waves create the illusion of fluid motion. It is one of the most recognisable techniques of the VGA era, where expressiveness comes from simple mathematics and a palette rather than complex three-dimensional graphics. The effect scales easily from a full-screen picture to a small window and serves as an instructive example of software rendering.",
+      "who": "It was widely used by demoscene programmers in the early 1990s in demos and intros; it was built with sine tables and software rendering. The effect appeared in works for various platforms, including VGA demos, as well as in ASCII graphics through the AAlib library and in programs such as Fractint; its write-up also entered print literature — PC Magazin, issue 10/1998, PC Underground section. One of the best-known examples is the plasma on the faces of a rotating cube in the demo Second Reality by Future Crew (1993). Over time plasma moved into textbooks and tutorials on the demoscene and computer graphics.",
+      "hook": "The simplest plasma is computed as a sum of sines over pixel coordinates: the sine value from −1 to 1 is scaled into the range 0–255 and coloured with a palette. Animation often comes for free: the buffer is calculated once, then a 256-colour palette is shifted every frame, and in old video adapters such palette rotation was performed in hardware. This approach saved CPU cycles on machines with limited memory and weak video chips.",
+      "why": "Plasma shows the essence of the demoscene: a striking effect born from a few sines and a limited palette, without complex 3D graphics. It is easy to understand and reproduce: by changing wave sizes, centres and functions, a programmer obtains ever more complex patterns step by step, and it has long been a classic exercise in software rendering. It remains popular both in modern demos and in creative programming.",
       "links": [
         "sine wave",
         "palette",
@@ -2957,12 +3238,16 @@
       ],
       "blocks": [
         {
-          "title": "How the effect works",
-          "content": "A plasma is assembled from the sum of sine functions of pixel coordinates; the parameters of waves and centres are tuned by hand, and the result is coloured with a palette. The palette-looping variant is cheap for old machines: the buffer is calculated once, then only the colours change on each frame. Fractal plasma uses the diamond-square algorithm and transitions resembling fractal structures."
+          "title": "Mathematics of waves",
+          "content": "A plasma is assembled from a sum of sine functions of pixel coordinates: for example, a sine along X and a sine along Y, plus the sine of the distance to a point or to the screen centre. The sine value is multiplied by 128 and 128 is added, producing a colour index from 0 to 255; dividing the coordinate by 8 or 16 adjusts the wave size. The parameters of waves and centres are tuned by hand, and the result is coloured with a palette. By combining different frequencies, sizes and centres, plasma turns a simple grid of pixels into an intricate smooth pattern."
         },
         {
-          "title": "Where it appeared",
-          "content": "In the early 1990s plasma became a ubiquitous technique in demos and intros: it looked good on VGA and was easy to implement with sine tables. One well-known example is the plasma on the faces of a rotating cube in the demo Second Reality by Future Crew."
+          "title": "Animation and palette",
+          "content": "The palette-looping variant is cheap for old machines: the buffer with computed sines is built once, then only the colours change on each frame, and the palette must be closed, with no discontinuity at the junction of the last and first colours. In palettised mode video adapters could rotate the palette automatically, so the plasma had to be drawn only once. An alternative is RGB plasma, where sines involving time are recalculated every frame separately for R, G and B: it is slower but changes the shape, not just the colour. The RGB variant requires more computation, but it can change the shape of the waves over time rather than merely recolouring a static buffer."
+        },
+        {
+          "title": "Variants and legacy",
+          "content": "Fractal plasma uses the diamond-square algorithm and transitions resembling fractal structures; monochrome ASCII variants also occur, for example through the AAlib library. In the early 1990s plasma became a ubiquitous technique in demos and intros — it looked good on VGA and was easy to implement with sine tables, and its write-ups entered computer graphics teaching materials. Plasma also often appears in screensavers, music visualisations and demonstrations of the capabilities of older computers."
         }
       ],
       "artifacts": [
@@ -2992,6 +3277,14 @@
             {
               "label": "Genre",
               "value": "demos and intros"
+            },
+            {
+              "label": "Example",
+              "value": "plasma on the faces of a cube in Second Reality (Future Crew, 1993)"
+            },
+            {
+              "label": "Implementations",
+              "value": "palettised (256 colours), RGB and ASCII (AAlib)"
             }
           ],
           "source": "zxc.wiki \"Plasma (Demoszene)\"; Lode's Computer Graphics Tutorial, \"Plasma\"",
@@ -3002,10 +3295,10 @@
     },
     "demo-ogon": {
       "title": "Fire",
-      "what": "A classic demoscene effect: animated fire generated from a heat array and a palette, without heavy graphics.",
-      "who": "The effect is described as a demoscene classic; in the DOOM port for PlayStation 1 the developers found spare CPU cycles and added fire to the intro and gameplay.",
-      "hook": "Each pixel stores heat from 0 to 36: a constant white source sits at the bottom, heat rises with random decay, and the palette maps the number to a colour from white through yellow and orange to red and black.",
-      "why": "It shows the elegance of procedural graphics: a few lines of code, one array and a palette produce convincing animation, much like a cellular automaton.",
+      "what": "Fire is a classic demoscene effect: animated flames generated from a heat array and a palette, without heavy graphics or complex calculations. It is procedural real-time animation in which a few lines of code and one colour table produce convincing flame motion on screen. A palette and a heat array do without textures, sprites or expensive operations, so the fire worked well even on weak hardware.",
+      "who": "The effect is described as a demoscene classic, and its best-known implementation appeared in the DOOM port for PlayStation 1: the developers found spare CPU cycles and added fire to the intro and gameplay. The algorithm was analysed and published by Fabien Sanglard on 28 December 2018, building on Samuel Villarreal's reverse-engineering of the Nintendo 64 version. Samuel Villarreal had earlier reverse-engineered the Nintendo 64 version, and Sanglard simplified and optimised the code, publishing a cleaned-up variant.",
+      "hook": "Each pixel stores heat from 0 to 36: a constant white source sits at the bottom, heat rises with random decay, and the palette maps the number to a colour — from white through yellow and orange to red and black. The simplest transfer with a decay of one gives a flat, boring gradient, so the step and offset of the transfer are made random. The model resembles a cellular automaton: each pixel's state depends on its lower neighbour and a random value.",
+      "why": "It shows the elegance of procedural graphics: a few lines of code, one array and a palette produce convincing animation, much like a cellular automaton. The effect is valuable as a teaching example: it explains how a simple transfer rule and a colour table give rise to a complex living picture, and how the same technique returns to games and demos years later. Moreover, the effect demonstrates how hardware limitations turn into an expressive artistic means.",
       "links": [
         "DOOM",
         "palette",
@@ -3020,11 +3313,15 @@
       "blocks": [
         {
           "title": "Algorithm",
-          "content": "The screen is represented by an array of values from 0 to 36, where 36 is the white source in the bottom row and 0 is black. On every frame heat is transferred to the pixel above with random decay, and the palette maps the values to colours from white through yellow, orange and red to black. Changing the offset during transfer can simulate wind."
+          "content": "The screen is represented by an array of values from 0 to 36, where 36 is the white source in the bottom row and 0 is black; the bottom row is never updated. On every frame heat is transferred to the pixel above with random decay of one, and a random left-right offset adds natural irregularity to the flames. Changing the offset during transfer can simulate wind. The random value is taken modulo 3 and determines both the decay and the horizontal offset, so the flame flickers and never repeats from frame to frame. Heat never leaves the bottom row: it remains a constant fire generator throughout the animation."
         },
         {
           "title": "In DOOM for PlayStation",
-          "content": "In the DOOM port for PlayStation 1 the developers had enough spare CPU cycles to enable animated fire both in the intro and in gameplay. The effect echoes classic demoscene tricks and the water ripple that programmers of the 1990s wrote as a programming exercise."
+          "content": "In the DOOM port for PlayStation 1 the developers had enough spare CPU cycles to enable animated fire both in the intro and in gameplay. The effect echoes classic demoscene tricks and the water ripple that programmers of the 1990s wrote as a programming exercise. The Final DOOM port for PSX is regarded as one of the most faithful conversions: alpha blending of coloured sectors improved not only the picture but also gameplay navigation, and reverberation used the console's audio processor. Fire in the intro and on gameplay screens became visible proof that the developers still had spare performance."
+        },
+        {
+          "title": "Implementations and write-ups",
+          "content": "After the write-up was published, the effect became a popular teaching example: the repository filipedeschamps/doom-fire-algorithm gathered dozens of implementations in JavaScript, including Canvas, WebAssembly, PixiJS and terminal versions, as well as ports for Android and Lua. They all repeat one idea — a heat table and a palette — and show how a simple cellular automaton adds up to a recognisable flame. The repository is maintained as a playground of experiments: contributors submit their own versions via pull request, and ready examples run directly in the browser. Thanks to its compactness, the algorithm adapts easily to tables, Canvas, WebAssembly and even terminal and embedded platforms."
         }
       ],
       "artifacts": [
@@ -3050,6 +3347,10 @@
             {
               "label": "Documentation",
               "value": "Fabien Sanglard's write-up, 2018"
+            },
+            {
+              "label": "Repository",
+              "value": "filipedeschamps/doom-fire-algorithm — playground of effect implementations"
             }
           ],
           "source": "Fabien Sanglard, \"How DOOM fire was done\"; GitHub filipedeschamps/doom-fire-algorithm",
@@ -3060,10 +3361,10 @@
     },
     "demo-commodore-128": {
       "title": "Commodore 128",
-      "what": "The Commodore 128 (C128) home computer — the successor to the C64, combining three operating modes and two different 8-bit processors.",
-      "who": "Introduced in January 1985 at the Winter CES in Las Vegas and produced until 1989; its launch price in the United States was 300 dollars.",
-      "hook": "C128 mode runs the MOS 8502 at 2 MHz with BASIC 7.0, C64 mode provides compatibility with older programs, and the Z80A gives access to CP/M Plus 3.0; there is also an 80-column VDC mode.",
-      "why": "An important step by Commodore from the gaming C64 towards an office machine: a rare example of a computer with two processors and three operating systems that left its mark on the C128 demoscene.",
+      "what": "The Commodore 128 (C128) is Commodore's home computer, the successor to the C64 and the company's last mass-market 8-bit machine. It combined three operating modes — its own C128, C64-compatible and CP/M — and two different 8-bit processors, which made it both a gaming and an office computer. With 128 KB of RAM, a numeric keypad and an 80-column text mode, it aspired to be a home and office workstation.",
+      "who": "Introduced in January 1985 at the Winter CES in Las Vegas and produced until 1989; its launch price was 300 dollars in the United States, 269 pounds in the United Kingdom and 1198 marks in West Germany. The machine was developed by a team led by Bil Herd in roughly five months, and in three variants (C128, C128D and C128D-CR) Commodore sold about four million units worldwide. As peripherals and software arrived, the machine quickly found buyers in Western Europe and the United States, although its sales lagged noticeably behind the market leaders.",
+      "hook": "C128 mode runs the MOS 8502 at up to 2 MHz with BASIC 7.0, C64 mode provides compatibility with older programs (switch with the GO64 command or by holding the C= key at startup), and the Z80A gives access to CP/M Plus 3.0; there is also an 80-column VDC mode. In addition, the machine received a numeric keypad, a built-in reset and more free memory than the C64.",
+      "why": "An important step by Commodore from the gaming C64 towards an office machine: a rare example of a computer with two processors and three operating systems that left its mark on the C128 demoscene. It shows how manufacturers of the 1980s sought a compromise between compatibility, professional tasks and price. Hence its cultural significance: the machine joined two worlds — the gaming 8-bit scene and office applications.",
       "links": [
         "Commodore 64",
         "MOS 8502",
@@ -3078,11 +3379,15 @@
       "blocks": [
         {
           "title": "Three modes and two processors",
-          "content": "The main MOS 8502 processor (about 1.02 or 2.04 MHz) handles C128 and C64 modes, while the Zilog Z80A (2.04 MHz) is enabled for CP/M Plus 3.0. The 40-column mode uses the VIC-IIe, the 80-column mode uses a separate VDC 8563 with 640×200 resolution; sound is provided by the SID 6581. Base memory is 128 KB, expandable to 640 KB."
+          "content": "The main MOS 8502 processor (about 1.02 or 2.04 MHz) handles C128 and C64 modes, while the Zilog Z80A (2.04 MHz) is enabled for CP/M Plus 3.0. The 40-column mode uses the VIC-IIe with up to 320×200 resolution and 8 sprites, the 80-column mode uses a separate VDC 8563 with 640×200 resolution (up to 640×400 interlaced); sound is provided by the SID 6581. Base memory is 128 KB, expandable to 640 KB, and the C128 has a numeric keypad, a built-in reset button and a machine code monitor. In addition, two CIA 6526 controllers handle input and output, and memory can be expanded with both internal and external modules."
         },
         {
           "title": "Models and fate",
-          "content": "In 1986 came the desktop C128D with a built-in disk drive and detachable keyboard, and in 1987 the C128D-CR in a metal case. Despite C64 compatibility and three modes, the computer displaced neither the PC nor the Amiga and left the production line in 1989."
+          "content": "In 1986 came the desktop C128D with a built-in 1571 disk drive and detachable keyboard, and in 1987 the C128D-CR in a metal case, produced among other things to meet strict FCC requirements. Despite C64 compatibility and three modes, the computer displaced neither the PC nor the Amiga and left the production line in 1989; the successor Commodore 256 never entered series production. The desktop models received a detachable keyboard and automatic booting from floppy, but this did not save the platform from leaving the market."
+        },
+        {
+          "title": "Operating systems and significance",
+          "content": "Three operating systems — BASIC 2.0 in C64 mode, BASIC 7.0 in C128 mode and CP/M Plus 3.0 — made the machine universal: it ran games, office programs and CP/M software. The dual-processor architecture sharing the C64 chipset remained a rare engineering solution, and the C128 itself became Commodore's last mass-market 8-bit computer. That is why the retro community values the C128 for its unusual architecture, and its programs and demos are still studied today."
         }
       ],
       "artifacts": [
@@ -3112,6 +3417,14 @@
             {
               "label": "Price",
               "value": "300 US dollars (1985)"
+            },
+            {
+              "label": "Models",
+              "value": "C128 (1985), C128D (1986), C128D-CR (1987)"
+            },
+            {
+              "label": "Sales",
+              "value": "about four million units worldwide"
             }
           ],
           "source": "C64-Wiki \"Commodore 128\"; zxc.wiki \"Commodore 128\"",
@@ -3122,10 +3435,10 @@
     },
     "demo-sid-6581": {
       "title": "SID 6581",
-      "what": "SID 6581 (Sound Interface Device) is the MOS Technology sound chip built into the Commodore 64 and C128 that turned a home computer into a musical synthesizer.",
-      "who": "Created by Bob Yannes at MOS Technology and launched with the first C64 in 1982; it was manufactured in NMOS form with a 12 V supply.",
-      "hook": "The original 6581 had a flawed volume register: by rapidly changing its four bits, programmers played 4-bit digital samples; in the 8580 (1987, 9 V) this trick no longer worked without modification.",
-      "why": "Three voices, four waveforms, ADSR, a filter, ring modulation and oscillator sync made the SID the benchmark of 8-bit sound and the main instrument of demoscene musicians.",
+      "what": "SID 6581 (Sound Interface Device) is the MOS Technology sound chip built into the Commodore 64 and C128 that turned a home computer into a real musical synthesizer. It combined digital generators and an analogue filter and came close in capability to professional studio equipment of its time. It is the combination of digital precision and analogue sound that made it one of the most recognisable voices of 1980s home computers.",
+      "who": "Created by Bob Yannes at MOS Technology in 1981 and launched with the first C64 in 1982; it was manufactured in NMOS form with a 12 V supply. Yannes intended a true subtractive synthesis chip unlike the sound devices of other home computers; he later co-founded Ensoniq, which produced the Mirage sampler and the ESQ-1 synthesizer. The production 6581 was made roughly until 1985, after which it was replaced by the 6581R3, R4 and R4AR revisions. Before the SID, other home computers rarely had a full synthesizer on a single crystal.",
+      "hook": "The original 6581 had a flawed volume register: by rapidly changing its four bits, programmers played 4-bit digital samples, including digitised speech in games such as Ghostbusters and Arkanoid. In the 8580 (1987, 9 V) this trick no longer worked without modification, and in the 6581 the variation in filter parameters made every chip sound unique. This trick is known as the sample bug.",
+      "why": "Three voices, four waveforms, ADSR, a filter, ring modulation and sync made the SID the benchmark of 8-bit sound and the main instrument of demoscene musicians. It gave rise to chiptune, the High Voltage SID Collection archive and a whole school of composers — from Rob Hubbard and Martin Galway to Jeroen Tel; even today SID emulation does not deliver an absolutely identical result. Its sound is instantly recognisable and remains a benchmark of chiptune aesthetics today, and its scores are still rereleased at concerts.",
       "links": [
         "Commodore 64",
         "Commodore 128",
@@ -3141,11 +3454,15 @@
       "blocks": [
         {
           "title": "Chip architecture",
-          "content": "The SID contains three independent generators with four waveforms — triangle, sawtooth, pulse and noise — plus ADSR envelope generators, ring modulation and oscillator sync. Its programmable analogue filter can act as low-pass, band-pass and high-pass, and all 32 registers are mapped from $D400 (54272)."
+          "content": "The SID contains three independent generators with four waveforms — triangle, sawtooth, pulse with variable width and noise — plus ADSR envelope generators, ring modulation and oscillator sync. The frequency range is from 0 to 4 kHz, the amplitude modulators provide up to 48 dB, and master volume has 16 steps. Its programmable analogue filter can act as low-pass, band-pass, high-pass and notch, and all 32 registers are mapped from $D400 (54272). Among them are two analogue-to-digital converters for reading paddle positions, a random number generator and an input for an external signal."
         },
         {
           "title": "6581 versus 8580",
-          "content": "Early 6581 chips ran on 12 V and varied in filter parameters; later the 8580 appeared on 9 V with a cleaner sound. The chips are not interchangeable without circuit changes; the High Voltage SID Collection stores tens of thousands of SID tunes. The volume-register flaw built into the 6581 became the basis for sample playback."
+          "content": "Early 6581 chips ran on 12 V and varied in filter parameters; later the 8580 appeared on 9 V with a cleaner and more predictable sound. The chips are not interchangeable without circuit changes, and a simple swap can damage them or other components because of the different supply voltages. The High Voltage SID Collection stores more than 60 thousand SID tunes, and today original chips are replaced by emulators such as SwinSID and SIDFX, including for stereo sound. HVSC entries are still being added, and listeners use players such as SIDPLAY."
+        },
+        {
+          "title": "Legacy in music and hardware",
+          "content": "The SID was built not only into the C64 and C128 but also into the early VC 10; the C64-II and the metal-case C128DCR already used the 8580. The volume-register flaw built into the 6581 became the basis for sample playback, and the chip itself became the hero of numerous demos, games and concerts. Its full capabilities are still studied from the MOS 6581 preliminary datasheet of October 1982 and from HVSC archives. Researchers and musicians compare the behaviour of revisions using datasheets and measurements, while the community keeps releasing new tunes."
         }
       ],
       "artifacts": [
@@ -3175,6 +3492,10 @@
             {
               "label": "Registers",
               "value": "32 registers, base $D400 (54272)"
+            },
+            {
+              "label": "Archive",
+              "value": "High Voltage SID Collection — more than 60 thousand tunes"
             }
           ],
           "source": "C64-Wiki \"SID\"; commodore-64.eu \"The C64 SID chip: MOS 6581 & 8580\"; Internet Archive, MOS 6581 datasheet (October 1982)",
