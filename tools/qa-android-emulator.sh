@@ -79,6 +79,8 @@ restart_app() {
 }
 
 cleanup_mobile_qa() {
+  adb logcat -d -t 600 > dist/android-emulator/logcat-on-exit.txt 2>/dev/null || true
+  adb exec-out screencap -p > dist/android-emulator/emulator-exit.png 2>/dev/null || true
   adb shell wm density reset >/dev/null 2>&1 || true
   adb shell wm size reset >/dev/null 2>&1 || true
   adb forward --remove tcp:9222 >/dev/null 2>&1 || true

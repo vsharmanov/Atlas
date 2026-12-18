@@ -104,12 +104,44 @@ async function connectCdp() {
 
 function makeEvaluate(send) {
   return async (expression) => {
-    const result = await send('Runtime.evaluate', { expression, returnByValue: true, awaitPromise: true, userGesture: true });
+    let result;
+    try {
+      result = await send('Runtime.evaluate', { expression, returnByValue: true, awaitPromise: true, userGesture: true });
+    } catch (error) {
+      const snippet = expression.replace(/\s+/g, ' ').slice(0, 90);
+      throw new Error(`${error.message} [${snippet}]`);
+    }
     if (result.exceptionDetails) {
       throw new Error(result.exceptionDetails.exception?.description || result.exceptionDetails.text || JSON.stringify(result.exceptionDetails));
     }
     return result.result?.value;
   };
+}
+
+const session = { socket: null, send: null, evaluate: null };
+
+async function openSession() {
+  if (session.socket) {
+    try { session.socket.close(); } catch { /* ignore */ }
+  }
+  const { socket, send } = await connectCdp();
+  session.socket = socket;
+  session.send = send;
+  session.evaluate = makeEvaluate(send);
+}
+
+async function evaluateWithReconnect(expression) {
+  try {
+    return await session.evaluate(expression);
+  } catch (error) {
+    const message = String((error && error.message) || error);
+    if (!/CDP timeout|CDP websocket/.test(message)) throw error;
+    console.log(`CDP reconnect after: ${message}`);
+    await delay(1000);
+    await openSession();
+    await waitApp(session.evaluate);
+    return await session.evaluate(expression);
+  }
 }
 
 async function waitApp(evaluate) {
@@ -305,13 +337,13 @@ async function run() {
   if (!['compact', 'medium', 'expanded'].includes(scenario)) {
     throw new Error(`Unknown scenario: ${scenario}`);
   }
-  const { socket, send } = await connectCdp();
-  const evaluate = makeEvaluate(send);
-  await waitApp(evaluate);
+  await openSession();
+  await waitApp(session.evaluate);
+  const evaluate = evaluateWithReconnect;
   if (scenario === 'compact') await scenarioCompact(evaluate);
   else if (scenario === 'medium') await scenarioMedium(evaluate);
   else await scenarioExpanded(evaluate);
-  try { socket.close(); } catch { /* ignore */ }
+  try { session.socket?.close(); } catch { /* ignore */ }
 }
 
 let exitCode = 1;
