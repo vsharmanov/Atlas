@@ -59,6 +59,7 @@ const groups = [
     platform: 'Android',
     checks: [
       { label: 'AAB', test: (name) => name.toLowerCase().endsWith('.aab') },
+      { label: 'APK', test: (name) => name.toLowerCase().endsWith('.apk') },
       { label: 'SHA256SUMS-android-release.txt', test: (name) => name === 'SHA256SUMS-android-release.txt' }
     ]
   },

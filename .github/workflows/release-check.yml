@@ -8,7 +8,7 @@ on:
         required: true
         type: string
       allow_incomplete:
-        description: 'Allow incomplete release (for old releases without Android/iOS assets)'
+        description: 'Allow incomplete release (for old releases without Android APK/AAB or iOS assets)'
         required: false
         default: false
         type: boolean
