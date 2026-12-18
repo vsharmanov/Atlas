@@ -10,6 +10,7 @@ import ChapterView from './components/ChapterView';
 import ArticleReader from './components/ArticleReader';
 import SearchOverlay from './components/SearchOverlay';
 import SettingsModal from './components/SettingsModal';
+import BookmarksView from './components/BookmarksView';
 
 const bundledVolumes = volumesData as unknown as Volume[];
 const STORAGE = {
@@ -98,6 +99,7 @@ function saveSet(key: string, set: Set<string>) {
 
 type View =
   | { name: 'home' }
+  | { name: 'bookmarks' }
   | { name: 'volume'; vol: number }
   | { name: 'chapter'; vol: number; chapter: number };
 
@@ -323,6 +325,12 @@ export default function App() {
     pushNav({ view: { name: 'home' }, reader: null, readerHistory: [], readerBaseDepth: 0, searchOpen: false, settingsOpen: false });
   };
 
+  const openBookmarks = () => {
+    const v = view();
+    if (v.name === 'bookmarks' && !reader() && !searchOpen() && !settingsOpen()) return;
+    pushNav({ view: { name: 'bookmarks' }, reader: null, readerHistory: [], readerBaseDepth: 0, searchOpen: false, settingsOpen: false });
+  };
+
   const openArticle = (volIndex: number, articleId: string, pushHistory = false) => {
     const volume = volumes()[volIndex];
     const card = volume?.cards.find((c) => c.id === articleId);
@@ -381,7 +389,7 @@ export default function App() {
 
   const volumeCtx = () => {
     const v = view();
-    if (v.name === 'home') return null;
+    if (v.name === 'home' || v.name === 'bookmarks') return null;
     return {
       volume: volumes()[v.vol],
       index: v.vol,
@@ -543,6 +551,11 @@ export default function App() {
         openSearch();
         return;
       }
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'b' && readerCtx()) {
+        e.preventDefault();
+        toggleBookmark(readerCtx()!.article.id);
+        return;
+      }
       if (e.altKey && e.key === 'ArrowLeft' && reader() && readerHistory().length > 0) {
         e.preventDefault();
         backInReader();
@@ -582,7 +595,23 @@ export default function App() {
       </header>
 
       <main id="main">
-        <Show when={volumeCtx()} keyed fallback={<Shelf volumes={volumes()} read={readIds()} lang={lang()} theme={resolvedTheme()} onOpen={openVolume} />}>
+        <Show
+          when={volumeCtx()}
+          keyed
+          fallback={
+            <Show
+              when={view().name === 'bookmarks'}
+              fallback={<Shelf volumes={volumes()} read={readIds()} lang={lang()} theme={resolvedTheme()} onOpen={openVolume} />}
+            >
+              <BookmarksView
+                volumes={volumes()}
+                bookmarks={bookmarkIds()}
+                lang={lang()}
+                onOpenArticle={(vi, id) => openArticle(vi, id)}
+              />
+            </Show>
+          }
+        >
           {(ctx) => (
             <Show
               when={ctx.chapter !== null}
@@ -672,6 +701,45 @@ export default function App() {
           onClose={() => closeSettings()}
         />
       </Show>
+
+      <nav class="bottom-nav" aria-label={t(lang(), 'navigation')}>
+        <button
+          type="button"
+          classList={{ active: view().name === 'home' && !reader() && !searchOpen() && !settingsOpen() }}
+          aria-current={view().name === 'home' ? 'page' : undefined}
+          onClick={goHome}
+        >
+          <span class="bn-icon" aria-hidden="true">▤</span>
+          <span>{t(lang(), 'shelfNav')}</span>
+        </button>
+        <button
+          type="button"
+          classList={{ active: searchOpen() }}
+          aria-expanded={searchOpen()}
+          onClick={openSearch}
+        >
+          <span class="bn-icon" aria-hidden="true">⌕</span>
+          <span>{t(lang(), 'search')}</span>
+        </button>
+        <button
+          type="button"
+          classList={{ active: view().name === 'bookmarks' && !reader() }}
+          aria-current={view().name === 'bookmarks' ? 'page' : undefined}
+          onClick={openBookmarks}
+        >
+          <span class="bn-icon" aria-hidden="true">★</span>
+          <span>{t(lang(), 'bookmarksTitle')}</span>
+        </button>
+        <button
+          type="button"
+          classList={{ active: settingsOpen() }}
+          aria-expanded={settingsOpen()}
+          onClick={openSettings}
+        >
+          <span class="bn-icon" aria-hidden="true">⚙</span>
+          <span>{t(lang(), 'settings')}</span>
+        </button>
+      </nav>
     </div>
   );
 }
