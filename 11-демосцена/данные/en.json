@@ -147,33 +147,39 @@
     },
     "demo-second-reality": {
       "title": "Second Reality",
-      "what": "An MS-DOS demo shown by Future Crew at Assembly 1993: a set of 2D and 3D effects synchronised with music.",
-      "who": "30 July 1993, Assembly 1993 (Helsinki), Finnish group Future Crew; the demo was originally titled Unreal ][ – The 2nd Reality. First place in PC Demo; public release — October 1993.",
-      "hook": "In August 2013, for the demo's 20th anniversary, Future Crew released the source code and data on GitHub under the Unlicense — anyone can build the legend themselves.",
-      "why": "A benchmark of the PC era: it set the top bar in 1993, and its ports and remakes still command respect decades later.",
+      "what": "Second Reality is a demo for the IBM PC under MS-DOS, created by the Finnish group Future Crew and first shown at the Assembly 1993 demoparty in Helsinki. It is a complete show of two- and three-dimensional effects synchronised with tracker music: a sequence of scenes, vector and raster graphics, image scaling and warping, and Moiré patterns. The work took 1st place in the PC Demo competition and is considered one of the most famous demos of the IBM PC era.",
+      "who": "The demo was presented by Future Crew — a Finnish group from Helsinki founded in 1986 as a Commodore 64 collective and working on PC since 1988; its members included Abyss, Gore, Psi, Purple, Skaven, Trug, Wildfire and others. The credits of Second Reality list Trug (code, 3D graphics and animation), Abyss (additional design), Purple Motion and Skaven (music). The premiere took place on 30 July 1993 at Assembly 1993 — a demoparty first held in 1992 thanks to Future Crew, Complex and Rebels; the work was originally titled Unreal ][ – The 2nd Reality, and the public release came out in October 1993.",
+      "hook": "In August 2013, for the demo's 20th anniversary, Future Crew published the source code and data of Second Reality on GitHub under the Unlicense (public domain). The legendary work became available for building, study and porting: the mtuomi/SecondReality repository contains not only the sources but also the demo data — a rare case where a substantial part of demoscene heritage is fully opened.",
+      "why": "Second Reality is a benchmark of the technical and artistic level of early 1990s PC demos: it showed that an IBM PC with VGA and Sound Blaster could deliver a spectacle rivalling the best Amiga works. Almost all graphical techniques were not new individually, but the quality of execution and synchronisation with music made the work a model for the scene; Future Crew members later founded Remedy Entertainment (Max Payne, Control), Futuremark (3DMark) and Bugbear Entertainment.",
       "links": [
         "Future Crew",
         "Assembly",
-        "VGA",
-        "Scream Tracker."
+        "Unreal",
+        "Scream Tracker",
+        "VGA"
       ],
       "sources": [
         "Wikipedia «Second Reality»",
-        "Demozoo, production 108"
+        "Demozoo, production 108",
+        "GitHub — SecondReality"
       ],
       "blocks": [
         {
           "title": "Technical breakdown",
-          "content": "Effects include real-time 3D graphics, image scaling and warping, and Moiré patterns; the tight synchronisation with music was uncommon in 1993. The demo targeted an Intel 80486 (and ran on an 80386), with VGA and a Sound Blaster Pro or Gravis Ultrasound."
+          "content": "The demo was written for MS-DOS: it targeted the Intel 80486 (and ran on the 80386), using VGA and Sound Blaster Pro or Gravis Ultrasound sound cards. The techniques included three-dimensional graphics in real time, image scaling and warping, Moiré patterns, vector and raster scenes. The key distinction was tight synchronisation of effects with the music track: picture and sound are perceived as a single work rather than a set of tricks. Unlike intros with a hard size limit, the PC Demo competition imposed no data size limit, which allowed long scenes and large tracker music modules. The predecessor of Second Reality was the demo Unreal, released in July 1992 and winner of the first Assembly."
         },
         {
-          "title": "Primary source and source code",
-          "content": "The premiere took place at Assembly 1993. In August 2013, for the demo's 20th anniversary, Future Crew released the source code and data on GitHub under the Unlicense — the work can be built independently."
+          "title": "Music and sound",
+          "content": "The soundtrack was written by Purple Motion and Skaven — members of Future Crew and authors of the tracker editor Scream Tracker (Scream Tracker 3 was released in 1994). The demo supported Sound Blaster Pro and Gravis Ultrasound; the music and effects are tightly tied to the scenes, which makes watching it resemble a music video. It is precisely the combination of tracker music, graphics and choreography of scenes that is most often named as the reason for Second Reality's success."
+        },
+        {
+          "title": "Legacy and open source",
+          "content": "At Assembly 1993 Second Reality took 1st place in the PC Demo competition. The demo was remixed and ported, its techniques are analysed in demoscene materials, and the work itself remains an entry point for getting to know classic PC demos. In August 2013, for its 20th anniversary, Future Crew published the source code and data on GitHub under the Unlicense: the mtuomi/SecondReality repository lets you build the original and study its design — from code to data format."
         }
       ],
       "artifacts": [
         {
-          "caption": "Fact sheet of the work: platform, group, premiere, compo and open source.",
+          "caption": "Fact sheet of the work: platform, group, premiere, compo, participants, hardware and open source.",
           "rows": [
             {
               "label": "Platform",
@@ -200,11 +206,19 @@
               "value": "October 1993"
             },
             {
+              "label": "Participants",
+              "value": "Trug, Abyss, Purple Motion, Skaven"
+            },
+            {
+              "label": "Hardware",
+              "value": "Intel 80486 (runs on 80386), VGA, Sound Blaster Pro / Gravis Ultrasound"
+            },
+            {
               "label": "Source code",
               "value": "released in August 2013 under the Unlicense"
             }
           ],
-          "source": "Wikipedia «Second Reality»; Demozoo, production 108",
+          "source": "Wikipedia «Second Reality»; Demozoo, production 108; GitHub — SecondReality",
           "author": "Atlas team",
           "license": "Atlas original work"
         }
