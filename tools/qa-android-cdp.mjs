@@ -314,16 +314,24 @@ async function scenarioExpanded(evaluate) {
   })()`));
   record('Expanded: reader opens as docked master-detail panel', docked.open && docked.docked && docked.mainMarginRight > 100 && docked.bodyOverflow !== 'hidden' && docked.ariaModal === null, docked);
 
+  await evaluate(`(() => {
+    const input = document.querySelector('.filter-input');
+    if (!input) return false;
+    input.value = 'Second Reality';
+    input.dispatchEvent(new Event('input', { bubbles: true }));
+    return true;
+  })()`);
+  await delay(600);
   const switchTitle = parseJson(await evaluate(`(() => {
-    const cards = [...document.querySelectorAll('main .article-card:not(.stub)')];
     const before = document.querySelector('.reader h2')?.textContent?.trim() || '';
-    const target = cards.find((c) => (c.querySelector('h4')?.textContent?.trim() || '') !== before);
+    const cards = [...document.querySelectorAll('main .article-card:not(.stub)')];
+    const target = cards.find((c) => (c.querySelector('h4')?.textContent?.trim() || '') === 'Second Reality');
     target?.click();
-    return JSON.stringify({ hasTarget: !!target, before, targetTitle: target?.querySelector('h4')?.textContent?.trim() || '' });
+    return JSON.stringify({ hasTarget: !!target, before, targetTitle: target?.querySelector('h4')?.textContent?.trim() || '', visible: cards.map((c) => (c.querySelector('h4')?.textContent?.trim() || '')).slice(0, 5) });
   })()`));
-  await delay(550);
+  await delay(600);
   const afterSwitch = parseJson(await evaluate(`JSON.stringify({ title: document.querySelector('.reader h2')?.textContent?.trim() || '', docked: document.querySelector('.reader-backdrop')?.classList.contains('docked') || false })`));
-  record('Expanded: clicking list article switches reader pane', switchTitle.hasTarget && afterSwitch.docked && afterSwitch.title === switchTitle.targetTitle && afterSwitch.title !== switchTitle.before, { switchTitle, afterSwitch });
+  record('Expanded: clicking list article switches reader pane', switchTitle.hasTarget && afterSwitch.docked && afterSwitch.title === 'Second Reality' && afterSwitch.title !== switchTitle.before, { switchTitle, afterSwitch });
 
   const closed = await androidBack(
     evaluate,
