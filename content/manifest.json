@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "version": "2026-12-18",
-  "checksum": "f7167e0f371878c86dd299603dd336fccaeabacb63c0d065e385a187063f546c",
+  "checksum": "fc98976238b0bebc22417f8ba6290dc9c10f85ea87f27a8bf4287604fe2383ae",
   "file": "atlas-content-2026-12-18.json",
-  "createdAt": "2026-12-18T09:08:55.281Z",
+  "createdAt": "2026-12-18T15:01:47.946Z",
   "volumes": 11,
   "articles": 5032,
-  "filled": 140
+  "filled": 160
 }

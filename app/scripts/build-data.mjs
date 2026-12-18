@@ -364,7 +364,7 @@ const total = volumes.reduce((sum, v) => sum + v.cards.length, 0);
 const filled = volumes.reduce((sum, v) => sum + v.cards.filter((c) => c.status !== 'stub').length, 0);
 if (volumes.length !== 11) throw new Error(`Ожидалось 11 томов, получено ${volumes.length}`);
 if (total !== 5032) throw new Error(`Ожидалось 5032 статьи, получено ${total}`);
-if (filled !== 140) throw new Error(`Ожидалось 140 заполненных статей (110 образцов + 30 статей P0-транша тома 11), получено ${filled}`);
+if (filled !== 160) throw new Error(`Ожидалось 160 заполненных статей (110 образцов + 50 статей P0-транша тома 11), получено ${filled}`);
 
 const outDir = path.join(appRoot, 'src', 'data');
 fs.mkdirSync(outDir, { recursive: true });

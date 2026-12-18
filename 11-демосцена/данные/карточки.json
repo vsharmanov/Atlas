@@ -3,7 +3,7 @@
   "title": "Компо",
   "version": 1,
   "total": 555,
-  "filled": 40,
+  "filled": 60,
   "cards": [
     {
       "id": "demo-dutch-breeze",
@@ -27,7 +27,82 @@
       "category": "Демо и интро",
       "group": "Amiga и C64",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Jesus on E's — знаковое демо-трекмо британской группы LSD для Amiga OCS/ECS, выпущенное в октябре 1992 года: длинный рейв-микс с анимацией и синхронными эффектами, разбитый на два дисковых образа.",
+      "who": "Релиз представили на пати Digital Symposium 1992 в конкурсе Amiga demo (место не присуждено); музыку написал Echo (Грэм Грей).",
+      "hook": "Необычно долгое для своего времени произведение — около получаса непрерывной музыки и повторяющихся анимаций, уместившихся на двух дискетах Amiga.",
+      "why": "Демо стало одним из ранних образцов «музыкального видео» на демосцене и до сих пор считается классикой Amiga-эпохи, а его саундтрек сохранился отдельными Protracker-модулями.",
+      "links": [
+        "LSD",
+        "Digital Symposium 1992",
+        "Amiga OCS/ECS",
+        "Echo (Грэм Грей)",
+        "Protracker",
+        "демо-трекмо"
+      ],
+      "sources": [
+        {
+          "text": "Pouët.net — Jesus on E's (LSD)",
+          "kind": "primary",
+          "url": "https://www.pouet.net/prod.php?which=5265"
+        },
+        {
+          "text": "Scene.org — архивный образ lsd-jesusoneas-a.dms",
+          "kind": "secondary",
+          "url": "https://files.scene.org/view/parties/1992/digital_symposium92/amiga/demo/lsd-jesusoneas-a.dms"
+        },
+        {
+          "text": "ExoticA — Jesus On E's",
+          "kind": "secondary",
+          "url": "https://www.exotica.org.uk/wiki/Jesus_On_E%27s"
+        }
+      ],
+      "words": 90,
+      "type": "demo",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Как устроено демо",
+          "content": "Jesus on E's — не набор отдельных эффектов, а непрерывный трекмо: музыкальный поток идёт почти без пауз, а экранные сцены (простые эффекты, спрайты, чёрно-белая анимация) сменяются в такт. Графика во многих частях состоит из заранее подготовленных анимаций и простых эффектов, что позволяло держать длинный микс на ограниченной памяти Amiga и хранить его на двух дискетах. Саундтрек собран из Protracker-модулей Echo (Грэм Грей), а архивные DMS-образы занимают 670 417 и 766 437 байт."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: Jesus on E's",
+          "rows": [
+            {
+              "label": "Дата выхода",
+              "value": "октябрь 1992"
+            },
+            {
+              "label": "Группа",
+              "value": "LSD"
+            },
+            {
+              "label": "Платформа",
+              "value": "Amiga OCS/ECS"
+            },
+            {
+              "label": "Пати и компо",
+              "value": "Digital Symposium 1992, конкурс Amiga demo"
+            },
+            {
+              "label": "Результат",
+              "value": "место не присуждено"
+            },
+            {
+              "label": "Объём",
+              "value": "2 DMS-образа: 670 417 и 766 437 байт"
+            }
+          ],
+          "source": "Pouët.net — страница релиза; Scene.org — архивные образы; ExoticA — карточка произведения",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-18",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-state-of-the-art",
@@ -107,7 +182,82 @@
       "category": "Демо и интро",
       "group": "Amiga и C64",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "9 Fingers — демо норвежской Spaceballs, выпущенное 29 декабря 1993 года на The Party 1993. Двухдисковая работа для Amiga OCS/ECS заняла 4-е место в Amiga demo, продолжив State of the Art.",
+      "who": "Spaceballs сделали демо: код — Lone Starr, музыка — Travolta, в титрах также Major Asshole, President Screw, TMB Designs и Vinnie. Работа развивает танцевальную тему State of the Art.",
+      "hook": "Название 9 Fingers родилось, когда Lone Starr сломал палец и доделывал код девятью пальцами. Демо стало классикой Amiga, несмотря на 4-е место.",
+      "why": "9 Fingers развило идею State of the Art: полигональные фигуры, предрассчитанная анимация и трек Travolta сделали демо узнаваемым на Amiga 500. Это пример «клипового» подхода в демосцене.",
+      "links": [
+        "Spaceballs",
+        "State of the Art (демо)",
+        "The Party (демопати)",
+        "Amiga OCS/ECS",
+        "Трекмо",
+        "Lone Starr"
+      ],
+      "sources": [
+        {
+          "text": "9 Fingers на pouët.net",
+          "kind": "primary",
+          "url": "https://www.pouet.net/prod.php?which=100"
+        },
+        {
+          "text": "9 Fingers — Kestra Bitworld (janeway)",
+          "kind": "secondary",
+          "url": "https://janeway.exotica.org.uk/release.php?id=1060"
+        },
+        {
+          "text": "WHDLoad-установщик 9 Fingers (Spaceballs)",
+          "kind": "secondary",
+          "url": "https://whdload.de/demos/Spaceballs_9fingers.html"
+        }
+      ],
+      "words": 109,
+      "type": "demo",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Техническая суть",
+          "content": "Трекмо на Amiga OCS/ECS с предрассчитанной векторной анимацией: танцующие фигуры используют больше битпланов, чем в State of the Art, и синхронизированы с треком Travolta. Демо занимает 2 диска; WHDLoad-версия требует 1 МБ ChipMem и 0.5 МБ OtherMem."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: 9 Fingers",
+          "rows": [
+            {
+              "label": "Дата",
+              "value": "29 декабря 1993"
+            },
+            {
+              "label": "Группа",
+              "value": "Spaceballs (Норвегия)"
+            },
+            {
+              "label": "Платформа",
+              "value": "Amiga OCS/ECS"
+            },
+            {
+              "label": "Компо и место",
+              "value": "The Party 1993, Amiga demo — 4-е место"
+            },
+            {
+              "label": "Объём",
+              "value": "2 диска"
+            },
+            {
+              "label": "Железо",
+              "value": "1 МБ ChipMem + 0.5 МБ OtherMem (WHDLoad)"
+            }
+          ],
+          "source": "Pouët.net (prod.php?which=100), Kestra Bitworld (Janeway, id=1060), WHDLoad",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-18",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-wayfarer",
@@ -123,7 +273,82 @@
       "category": "Демо и интро",
       "group": "Amiga и C64",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Desert Dream — демо датской группы Kefrens, выпущенное в апреле 1993 года на The Gathering 1993. Двухдисковая работа для Amiga 500 (OCS/ECS) длительностью около 15 минут победила в конкурсе Amiga demo.",
+      "who": "Авторы — кодер и композитор Laxity, кодер Zeus, графики Airwalk, Blizzart и R.W.O.; скрытую часть программировал Vention. Это одна из самых известных работ Kefrens.",
+      "hook": "В демо есть секретная часть: на втором диске её открывали одновременным нажатием кнопок мыши и джойстика, а WHDLoad запускает её отдельной опцией.",
+      "why": "Desert Dream — эталон синхронизации эффектов с музыкой на Amiga OCS/ECS и классика платформы. Трёхмерное векторное интро, дот-эффекты и саундтрек Laxity считаются образцом Amiga-демо.",
+      "links": [
+        "Kefrens",
+        "Amiga 500",
+        "Amiga OCS/ECS",
+        "The Gathering (демопати)",
+        "Laxity",
+        "Трекмо"
+      ],
+      "sources": [
+        {
+          "text": "Desert Dream на pouët.net",
+          "kind": "primary",
+          "url": "https://www.pouet.net/prod.php?which=1483"
+        },
+        {
+          "text": "Amiga Scene: Desert Dream — Microzeit",
+          "kind": "secondary",
+          "url": "https://microzeit.com/en-us/blogs/news/amiga-scene-desert-dream"
+        },
+        {
+          "text": "WHDLoad-установщик Desert Dream (Kefrens)",
+          "kind": "secondary",
+          "url": "https://whdload.de/demos/Kefrens_DesertDream.html"
+        }
+      ],
+      "words": 101,
+      "type": "demo",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Техническая суть",
+          "content": "Трекмо для Amiga 500/OCS-ECS: связный поток векторных и точечных эффектов под единый саундтрек Laxity, открывающийся трёхмерным векторным интро о древних кефренах и пирамидах. Демо занимает 2 диска и содержит скрытую часть; WHDLoad-патч исправляет тайминги и работает при 512 КБ ChipMem и 512 КБ OtherMem."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: Desert Dream",
+          "rows": [
+            {
+              "label": "Дата",
+              "value": "апрель 1993"
+            },
+            {
+              "label": "Группа",
+              "value": "Kefrens (Дания)"
+            },
+            {
+              "label": "Платформа",
+              "value": "Amiga OCS/ECS (Amiga 500)"
+            },
+            {
+              "label": "Компо и место",
+              "value": "The Gathering 1993, Amiga demo — 1-е место"
+            },
+            {
+              "label": "Объём",
+              "value": "2 диска, около 15 минут"
+            },
+            {
+              "label": "Железо",
+              "value": "512 КБ ChipMem + 512 КБ OtherMem (WHDLoad)"
+            }
+          ],
+          "source": "Pouët.net (prod.php?which=1483), Microzeit — Amiga Scene: Desert Dream, WHDLoad",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-18",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-odyssey",
@@ -139,7 +364,82 @@
       "category": "Демо и интро",
       "group": "Amiga и C64",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Hardwired — демо Crionics и The Silents, выпущенное в декабре 1991 года на The Party 1991. Работа для Amiga OCS/ECS заняла 2-е место в Amiga demo, но стала одним из самых известных демо платформы.",
+      "who": "Crionics и The Silents сделали демо совместно: код — Deftronic, Murphy, Saxs, The Spy и Guzzler, музыка — Jesper Kyd. Позже Кюд прославился саундтреками к Hitman и Assassin's Creed.",
+      "hook": "Несмотря на 2-е место на The Party 1991, Hardwired часто называют одним из самых влиятельных Amiga-демо; его музыку написал Jesper Kyd.",
+      "why": "Hardwired показало уровень Amiga OCS/ECS в 1991 году и повлияло на следующие демо сочетанием кинематографичного дизайна, плотной графики и сильного саундтрека. Оно остаётся классикой платформы.",
+      "links": [
+        "Crionics",
+        "The Silents",
+        "The Party (демопати)",
+        "Amiga OCS/ECS",
+        "Jesper Kyd",
+        "Демосцена"
+      ],
+      "sources": [
+        {
+          "text": "Hardwired на pouët.net",
+          "kind": "primary",
+          "url": "https://www.pouet.net/prod.php?which=981"
+        },
+        {
+          "text": "WHDLoad-установщик Hardwired (Crionics & Silents)",
+          "kind": "secondary",
+          "url": "https://whdload.de/demos/CrionicsSilents_Hardwired.html"
+        },
+        {
+          "text": "ExoticA Wiki — The Silents",
+          "kind": "secondary",
+          "url": "https://www.exotica.org.uk/wiki/The_Silents"
+        }
+      ],
+      "words": 109,
+      "type": "demo",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Техническая суть",
+          "content": "Демо для Amiga OCS/ECS, собранное Crionics и The Silents: плотная последовательность эффектов под единый саундтрек Jesper Kyd. Среди приёмов — пикселизированные векторы, glenz-векторы и детализированная растровая графика; WHDLoad-патч исправляет работу на ускоренных машинах и требует 1 МБ ChipMem и 0.5 МБ OtherMem."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: Hardwired",
+          "rows": [
+            {
+              "label": "Дата",
+              "value": "декабрь 1991"
+            },
+            {
+              "label": "Группа",
+              "value": "Crionics & The Silents"
+            },
+            {
+              "label": "Платформа",
+              "value": "Amiga OCS/ECS"
+            },
+            {
+              "label": "Компо и место",
+              "value": "The Party 1991, Amiga demo — 2-е место"
+            },
+            {
+              "label": "Музыка",
+              "value": "Jesper Kyd"
+            },
+            {
+              "label": "Железо",
+              "value": "1 МБ ChipMem + 0.5 МБ OtherMem (WHDLoad)"
+            }
+          ],
+          "source": "Pouët.net (prod.php?which=981), WHDLoad, ExoticA Wiki: The Silents",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-18",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-mental-hangover",
@@ -147,7 +447,87 @@
       "category": "Демо и интро",
       "group": "Amiga и C64",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Mental Hangover — трекмо Scoopex, выпущенное в апреле 1990 года на Swedish Elite Easter Conference 1990. Работа для Amiga OCS/ECS заняла 1-е место в Amiga demo и изменила формат: на смену мегадемо пришёл непрерывный трекмо.",
+      "who": "Код написал Slayer, графику — Reward, музыку «Madness Took Me» — Uncle Tom. Релиз Scoopex стал поворотной точкой в истории Amiga-сцены.",
+      "hook": "Mental Hangover считается первым трекмо: данные непрерывно подгружались с диска, а музыка Uncle Tom «Madness Took Me» была вдохновлена аркадой Marble Madness.",
+      "why": "Демо задало стандарт трекмо на несколько лет: зритель смотрел единое непрерывное представление, а не набор частей. Его также часто называют одной из первых демо с продуманным «дизайном».",
+      "links": [
+        "Scoopex",
+        "Трекмо",
+        "Amiga OCS/ECS",
+        "Slayer",
+        "Uncle Tom",
+        "Swedish Elite Easter Conference"
+      ],
+      "sources": [
+        {
+          "text": "Mental Hangover на pouët.net",
+          "kind": "primary",
+          "url": "https://www.pouet.net/prod.php?which=1472"
+        },
+        {
+          "text": "Scoopex — Mental Hangover (официальный сайт)",
+          "kind": "secondary",
+          "url": "https://scoopex1988.org/article-mental-hangover.html"
+        },
+        {
+          "text": "WHDLoad-установщик Mental Hangover (Scoopex)",
+          "kind": "secondary",
+          "url": "https://whdload.de/demos/Scoopex_MentalHangover.html"
+        },
+        {
+          "text": "Kestra Bitworld (janeway) — Mental Hangover",
+          "kind": "secondary",
+          "url": "https://janeway.exotica.org.uk/release.php?id=1032"
+        }
+      ],
+      "words": 105,
+      "type": "demo",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Техническая суть",
+          "content": "Трекмо на Amiga OCS/ECS с непрерывной подгрузкой данных с диска (trackloading): это позволило связать эффекты и музыку без повторяющегося загрузчика. В демо использованы векторная и растровая графика, скроллеры и трек «Madness Took Me»; WHDLoad-версия занимает 1 диск, исправляет ошибки доступа к памяти и требует 512 КБ ChipMem."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: Mental Hangover",
+          "rows": [
+            {
+              "label": "Дата",
+              "value": "апрель 1990"
+            },
+            {
+              "label": "Группа",
+              "value": "Scoopex"
+            },
+            {
+              "label": "Платформа",
+              "value": "Amiga OCS/ECS"
+            },
+            {
+              "label": "Компо и место",
+              "value": "Swedish Elite Easter Conference 1990, Amiga demo — 1-е место"
+            },
+            {
+              "label": "Объём",
+              "value": "1 диск (трекмо)"
+            },
+            {
+              "label": "Железо",
+              "value": "512 КБ ChipMem; 1 МБ FastMem для preload (WHDLoad)"
+            }
+          ],
+          "source": "Pouët.net (prod.php?which=1472), Scoopex (scoopex1988.org), WHDLoad",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-18",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-buddha",
@@ -320,7 +700,81 @@
       "category": "Демо и интро",
       "group": "PC-эпоха",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Unreal — демо финской группы Future Crew, выпущенное в июле 1992 года на Assembly 1992. Работа для IBM PC под MS-DOS стала одним из первых больших мегадемо на PC и победила в конкурсе PC demo.",
+      "who": "Автор — финская группа Future Crew; в работе участвовали Abyss (графика), Skaven и Purple Motion (музыка). Демо стало визитной карточкой коллектива.",
+      "hook": "Unreal победило на первой Assembly в 1992 году; следующая работа Future Crew, Second Reality, в разработке носила название Unreal ][.",
+      "why": "Демо показывает, как PC-сцена догоняла Amiga по зрелищности: векторные шары, плазма, скроллеры и 3D-сцены соединены в общее шоу. Это важная веха на пути к Second Reality.",
+      "links": [
+        "Future Crew",
+        "Second Reality",
+        "Assembly (демопати)",
+        "Демосцена",
+        "MS-DOS"
+      ],
+      "sources": [
+        {
+          "text": "Unreal на pouët.net",
+          "kind": "primary",
+          "url": "https://www.pouet.net/prod.php?which=1274"
+        },
+        {
+          "text": "Unreal — Assembly Archive 1992",
+          "kind": "secondary",
+          "url": "https://archive.assembly.org/1992/pc-demo/unreal-by-future-crew"
+        },
+        {
+          "text": "Unreal — Internet Archive",
+          "kind": "secondary",
+          "url": "https://archive.org/details/demoscene_Unreal-FutureCrew"
+        }
+      ],
+      "words": 102,
+      "type": "demo",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Техническая суть",
+          "content": "Многопартовая демонстрация под MS-DOS: последовательность эффектов, среди которых векторные объекты, плазма, скроллеры и трёхмерные сцены. Более поздняя версия v1.1 исправляла совместимость и содержала сокращённый скроллер по сравнению с v1.0; архивная копия unreal11.zip занимает около 1,3 МБ."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: Unreal",
+          "rows": [
+            {
+              "label": "Дата",
+              "value": "июль 1992"
+            },
+            {
+              "label": "Группа",
+              "value": "Future Crew (Финляндия)"
+            },
+            {
+              "label": "Платформа",
+              "value": "IBM PC, MS-DOS"
+            },
+            {
+              "label": "Компо и место",
+              "value": "Assembly 1992, PC demo — 1-е место"
+            },
+            {
+              "label": "Объём",
+              "value": "около 1,3 МБ (архивная копия)"
+            },
+            {
+              "label": "Музыка",
+              "value": "Skaven, Purple Motion"
+            }
+          ],
+          "source": "Pouët.net (prod.php?which=1274), Assembly Archive 1992, Internet Archive",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-18",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-panic",
@@ -408,7 +862,82 @@
       "category": "Демо и интро",
       "group": "PC-эпоха",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "fr-025: the.popular.demo — демо немецкой группы Farbrausch для Windows, выпущенное в апреле 2003 года: музыкальный ролик с персонажной анимацией, вокалом и электронным саундтреком.",
+      "who": "Над ним работали fiver (fiver2) — режиссура и визуал, chaos — код, wayfinder — музыка, giZmo — дизайн персонажей; на Breakpoint 2003 демо заняло 1-е место в конкурсе PC demo.",
+      "hook": "Название оказалось пророческим: помимо 1-го места на Breakpoint 2003 демо получило приз зрительских симпатий Scene.org Awards 2003 и три номинации — лучшая демо, эффекты и саундтрек.",
+      "why": "Это одна из вершин Farbrausch и заметная веха демосцены 2000-х: кинематографичная режиссура, персонажная анимация и собственный инструментарий .werkkzeug1, а также яркий стиль, повлиявший на последующие работы.",
+      "links": [
+        "Farbrausch",
+        "Breakpoint 2003",
+        "Scene.org Awards 2003",
+        ".werkkzeug1",
+        "fiver2",
+        "wayfinder"
+      ],
+      "sources": [
+        {
+          "text": "Pouët.net — fr-025: the.popular.demo (Farbrausch)",
+          "kind": "primary",
+          "url": "https://www.pouet.net/prod.php?which=9450"
+        },
+        {
+          "text": "Scene.org — архив fr-025-final2.zip",
+          "kind": "secondary",
+          "url": "https://files.scene.org/view/demos/groups/farb-rausch/fr-025-final2.zip"
+        },
+        {
+          "text": "Wikipedia — Farbrausch",
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Farbrausch"
+        }
+      ],
+      "words": 105,
+      "type": "demo",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Технология и композиция",
+          "content": "Демо собрано в собственном инструментарии Farbrausch (werkkzeug1): сцены, персонажи и анимация выстроены в единый таймлайн, а музыка синтезируется и сводится под картинку. Режиссура fiver2 строит ролик как музыкальный клип с персонажами, вокалом (Майк Мэй) и сменой планов. Финальная версия fr-025-final2.zip занимает 8,21 МБ и добавляет выбор разрешения, оконный режим, мультисэмплинг и адаптацию под соотношение сторон 16:10."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: fr-025: the.popular.demo",
+          "rows": [
+            {
+              "label": "Дата выхода",
+              "value": "апрель 2003"
+            },
+            {
+              "label": "Группа",
+              "value": "Farbrausch (Германия)"
+            },
+            {
+              "label": "Платформа",
+              "value": "Windows, demo"
+            },
+            {
+              "label": "Пати и компо",
+              "value": "Breakpoint 2003, PC demo"
+            },
+            {
+              "label": "Результат",
+              "value": "1-е место; приз зрительских симпатий Scene.org Awards 2003 (номинации: лучшая демо, эффекты, саундтрек)"
+            },
+            {
+              "label": "Объём",
+              "value": "final-версия — 8,21 МБ (fr-025-final2.zip)"
+            }
+          ],
+          "source": "Pouët.net — страница релиза; Scene.org — архив final-версии; Wikipedia — Farbrausch",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-18",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-fr-030-candytron",
@@ -416,7 +945,81 @@
       "category": "Демо и интро",
       "group": "PC-эпоха",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "fr-030: candytron — 64-килобайтное интро Farbrausch для Windows, вышедшее в апреле 2003 года на Breakpoint 2003; трёхмерное интро с текстурами, моделями, анимацией и синтезированным вокалом.",
+      "who": "Показано на Breakpoint 2003, где заняло 2-е место в конкурсе PC 64k; авторы — chaos и ryg (код), kb (код и музыка), giZmo (графика).",
+      "hook": "Конкурсная версия была недоделанной: последнюю правку отправили за 10 минут до конкурса, а окончательную версию с новым содержимым выпустили примерно через 3 месяца; но интро всё равно получило Scene.org Awards 2003 за лучшее 64k интро.",
+      "why": "Candytron показывает зрелость 64-килобайтных интро начала 2000-х: трёхмерные модели, текстурный генератор, постобработка, синтез речи и музыка умещаются в 64 КБ, финальная версия весит 69 633 байта.",
+      "links": [
+        "Farbrausch",
+        "Breakpoint 2003",
+        "Scene.org Awards 2003",
+        "64k intro",
+        "fr-025: the.popular.demo"
+      ],
+      "sources": [
+        {
+          "text": "Pouët.net — fr-030: candytron (Farbrausch)",
+          "kind": "primary",
+          "url": "https://www.pouet.net/prod.php?which=9424"
+        },
+        {
+          "text": "Scene.org — архив fr-030_candytron_final.zip",
+          "kind": "secondary",
+          "url": "https://files.scene.org/view/demos/groups/farb-rausch/fr-030_candytron_final.zip"
+        },
+        {
+          "text": "Wikipedia — Farbrausch",
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Farbrausch"
+        }
+      ],
+      "words": 110,
+      "type": "demo",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Версии и устройство",
+          "content": "У интро две заметно разные версии: конкурсная (апрель 2003) и final 1.01, вышедшая примерно через 3 месяца после пати и получившая почти полностью новое содержимое. По readme финальной версии минимальные требования — Pentium II 400 МГц, видеокарта уровня TNT2, 256 МБ ОЗУ и DirectX 9.0; архив fr-030_candytron_final.zip занимает 69 633 байта (68 КБ), а exe — 64 КБ."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: fr-030: candytron",
+          "rows": [
+            {
+              "label": "Дата выхода",
+              "value": "апрель 2003"
+            },
+            {
+              "label": "Группа",
+              "value": "Farbrausch (Германия)"
+            },
+            {
+              "label": "Платформа и тип",
+              "value": "Windows, 64k intro"
+            },
+            {
+              "label": "Пати и результат",
+              "value": "Breakpoint 2003, PC 64k — 2-е место; Scene.org Awards 2003 — лучшее 64k интро"
+            },
+            {
+              "label": "Объём",
+              "value": "финальный архив 69 633 байта (68 КБ); exe 64 КБ"
+            },
+            {
+              "label": "Железо",
+              "value": "Pentium II 400 МГц, TNT2, 256 МБ ОЗУ, DirectX 9.0"
+            }
+          ],
+          "source": "Pouët.net — страница релиза; Scene.org — архив и readme; Wikipedia — Farbrausch",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-18",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-fr-041-debris",
@@ -424,7 +1027,87 @@
       "category": "Демо и интро",
       "group": "PC-эпоха",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "fr-041: debris. — 256-килобайтное демо Farbrausch для Windows, выпущенное в апреле 2007 года: футуристический городской рейс с процедурными моделями и текстурами, снятый единым кинематографическим полётом камеры.",
+      "who": "Показано на Breakpoint 2007, где заняло 1-е место в конкурсе PC demo; визуал и режиссура — fiver2 (theunitedstatesofamerica), код — chaos и ryg, музыка — ronny, синтезатор — kb, звук — wayfinder.",
+      "hook": "При категории 256 КБ исполняемый файл занимает 177 КБ; демо возглавило всеобщий рейтинг Pouët и получило приз Scene.org Awards 2007 за лучшую режиссуру.",
+      "why": "Это эталон технической зрелости Farbrausch: движок werkkzeug3/kkrieger с новой системой освещения и материалов, теневыми объёмами и процедурной генерацией контента; демо стало вехой демосцены 2007 года.",
+      "links": [
+        "Farbrausch",
+        "Breakpoint 2007",
+        "Scene.org Awards 2007",
+        "werkkzeug3",
+        ".kkrieger",
+        "fiver2"
+      ],
+      "sources": [
+        {
+          "text": "Pouët.net — fr-041: debris. (Farbrausch)",
+          "kind": "primary",
+          "url": "https://www.pouet.net/prod.php?which=30244"
+        },
+        {
+          "text": "Scene.org — архив fr-041_debris.zip",
+          "kind": "secondary",
+          "url": "https://files.scene.org/view/parties/2007/breakpoint07/demo/fr-041_debris.zip"
+        },
+        {
+          "text": "Wikipedia — Farbrausch",
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Farbrausch"
+        }
+      ],
+      "words": 106,
+      "type": "demo",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Движок и рендер",
+          "content": "В основе лежит движок werkkzeug3/kkrieger с новой системой освещения и материалов; модели и текстуры генерируются процедурно, а тени считаются через теневые объёмы, из-за чего демо требовательно к процессору. Минимальные требования из readme: Pentium 4 2 ГГц или Athlon 2000+ с SSE, 512 МБ ОЗУ, видеокарта с PS 2.0 и 128 МБ видеопамяти, DirectX 9.0c; архив fr-041_debris.zip весит 183 462 байта (179,16 КБ), exe — 177 КБ."
+        },
+        {
+          "id": "direction",
+          "title": "Режиссура и звук",
+          "content": "Фильм смонтирован как непрерывный пролёт камеры через разрушающийся город; визуал и режиссура — fiver2 (theunitedstatesofamerica), код — chaos, ryg и tron, музыка — ronny, синтезатор — kb, звуковые эффекты — wayfinder, дополнительная графика — giZMo."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: fr-041: debris.",
+          "rows": [
+            {
+              "label": "Дата выхода",
+              "value": "апрель 2007"
+            },
+            {
+              "label": "Группа",
+              "value": "Farbrausch (Германия)"
+            },
+            {
+              "label": "Платформа и тип",
+              "value": "Windows, 256k demo"
+            },
+            {
+              "label": "Пати и результат",
+              "value": "Breakpoint 2007, PC demo — 1-е место; Scene.org Awards 2007: приз за лучшую режиссуру, номинации «лучшая демо», «лучшие эффекты», «приз зрительских симпатий»"
+            },
+            {
+              "label": "Объём",
+              "value": "архив 183 462 байта (179,16 КБ); exe 177 КБ"
+            },
+            {
+              "label": "Железо",
+              "value": "Pentium 4 2 ГГц / Athlon 2000+ (SSE), 512 МБ ОЗУ, PS 2.0 видеокарта с 128 МБ VRAM, DirectX 9.0c"
+            }
+          ],
+          "source": "Pouët.net — страница релиза; Scene.org — архив и readme; Wikipedia — Farbrausch",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-18",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-fr-029-dopplerdefekt",
@@ -432,7 +1115,81 @@
       "category": "Демо и интро",
       "group": "PC-эпоха",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "fr-029: dopplerdefekt — 64-килобайтное интро немецкой группы Farbrausch для Windows, выпущенное в декабре 2002 года и показанное на пати The Ultimate Meeting 2002.",
+      "who": "Авторы — kb (код), ryg (код и графика), cp (графика) и wayfinder (музыка); на The Ultimate Meeting 2002 интро заняло 1-е место в конкурсе PC 64k.",
+      "hook": "В file_id.diz авторы шутят, что «настоящее 3D» в 64 КБ обойдётся в 48 КБ, — и действительно упаковали exe до 46,5 КБ; для просмотра нужны красно-синие очки (анаглифное стерео).",
+      "why": "Это ранний пример стереоскопического анаглифного 3D в демосцене и компактное доказательство силы процедурной графики Farbrausch: интро номинировалось на Scene.org Awards 2002 в категории «самая оригинальная концепция».",
+      "links": [
+        "Farbrausch",
+        "The Ultimate Meeting 2002",
+        "Scene.org Awards 2002",
+        "анаглифное 3D",
+        "64k intro"
+      ],
+      "sources": [
+        {
+          "text": "Pouët.net — fr-029: dopplerdefekt (Farbrausch)",
+          "kind": "primary",
+          "url": "https://www.pouet.net/prod.php?which=8367"
+        },
+        {
+          "text": "Scene.org — архив fr029.zip",
+          "kind": "secondary",
+          "url": "https://files.scene.org/view/parties/2002/tum02/in64/fr029.zip"
+        },
+        {
+          "text": "Wikipedia — Farbrausch",
+          "kind": "secondary",
+          "url": "https://en.wikipedia.org/wiki/Farbrausch"
+        }
+      ],
+      "words": 104,
+      "type": "demo",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Технология и эффект",
+          "content": "Интро целиком построено вокруг анаглифного стереоэффекта: красно-синие очки превращают плоскую картинку в объёмную сцену, а название отсылает к эффекту Допплера. Вся программа весит 64 КБ (zip-архив fr029.zip — 48 973 байта, exe — 46,5 КБ; в архиве также readme и file_id.diz), а требования из readme — Duron 650 МГц, GeForce2 GTS и 64 МБ памяти."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: fr-029: dopplerdefekt",
+          "rows": [
+            {
+              "label": "Дата выхода",
+              "value": "декабрь 2002"
+            },
+            {
+              "label": "Группа",
+              "value": "Farbrausch (Германия)"
+            },
+            {
+              "label": "Платформа и тип",
+              "value": "Windows, 64k intro"
+            },
+            {
+              "label": "Пати и результат",
+              "value": "The Ultimate Meeting 2002, PC 64k — 1-е место; номинация Scene.org Awards 2002 «самая оригинальная концепция»"
+            },
+            {
+              "label": "Объём",
+              "value": "архив 48 973 байта; exe 46,5 КБ"
+            },
+            {
+              "label": "Железо",
+              "value": "Duron 650 МГц, GeForce2 GTS, 64 МБ памяти; просмотр в красно-синих очках"
+            }
+          ],
+          "source": "Pouët.net — страница релиза; Scene.org — архив и file_id.diz; Wikipedia — Farbrausch",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-18",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-fr-075-passing-on",
@@ -973,7 +1730,77 @@
       "category": "Группы",
       "group": "1980-е и Amiga",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Норвежская Amiga-демогруппа из Халдена, известная демо с векторной анимацией и монтажом под музыку; старейшая действующая демогруппа Норвегии.",
+      "who": "Основана в 1988 году Дарком Хелметом (Rune Winsevik); первым в том же году присоединился Lone Starr, позже — Major Asshole, Yoghurt и Vinnie.",
+      "hook": "«State of the Art» (декабрь 1992) победило на The Party 1992, уместилось на одной дискете и работало на Amiga 500.",
+      "why": "Задало стандарт Amiga-демо как цельного музыкального клипа и повлияло на сцену; кадры показывали по MTV, а группу связывают с «9 Fingers» (1993) и «Wayfarer» (1992).",
+      "links": [
+        "State of the Art",
+        "9 Fingers",
+        "Wayfarer",
+        "The Party",
+        "Amiga OCS/ECS"
+      ],
+      "sources": [
+        {
+          "text": "pouët.net, профиль группы Spaceballs (group 68)",
+          "kind": "primary",
+          "url": "https://www.pouet.net/groups.php?which=68"
+        },
+        {
+          "text": "Demozoo, профиль группы Spaceballs (архив)",
+          "kind": "secondary",
+          "url": "https://web.archive.org/web/20241230095951/https://demozoo.org/groups/3/"
+        },
+        {
+          "text": "Wikipedia, «Spaceballs (demogroup)» (архив)",
+          "kind": "secondary",
+          "url": "https://web.archive.org/web/20251219065420/https://en.wikipedia.org/wiki/Spaceballs_(demogroup)"
+        }
+      ],
+      "words": 85,
+      "type": "group",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Разбор «State of the Art»",
+          "content": "«State of the Art» построено на векторной анимации: движения танцовщиц оцифровали и перевели в векторы, а кадры из музыкальных клипов и заставки фильма о Джеймсе Бонде воспроизвели геометрическими фигурами. Для эффектов авторы задействовали возможности чипсета Amiga и память расширительного порта. Музыка — трек Travolta «Condom Corruption»."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: Spaceballs",
+          "rows": [
+            {
+              "label": "Основание",
+              "value": "1988, Халден, Норвегия"
+            },
+            {
+              "label": "Ключевые участники",
+              "value": "Dark Helmet, Lone Starr, Major Asshole, Yoghurt, Vinnie, TMB Designs"
+            },
+            {
+              "label": "Ключевые работы",
+              "value": "Wayfarer (1992), State of the Art (1992), 9 Fingers (1993)"
+            },
+            {
+              "label": "Победы",
+              "value": "Wayfarer — 1-е место на The Gathering 1992; State of the Art — 1-е место на The Party 1992; 9 Fingers — 4-е место на The Party 1993"
+            },
+            {
+              "label": "Статус",
+              "value": "Старейшая действующая демогруппа Норвегии"
+            }
+          ],
+          "source": "pouët.net (профиль группы); Demozoo (архив); Wikipedia (архив)",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-18",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-kefrens",
@@ -981,7 +1808,77 @@
       "category": "Группы",
       "group": "1980-е и Amiga",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Датская Amiga-демогруппа, известная двухдисковым демо «Desert Dream» и серией «Megademo» конца 1980-х.",
+      "who": "Основана в 1987 году как The Starlight Project (Razmo, Metallion, Mellica), в 1988 году переименована в Kefrens; распалась в 1994 году.",
+      "hook": "«Desert Dream» (апрель 1993) заняло 1-е место на The Gathering 1993; в титрах работы — Laxity, Zeus, Vention, Airwalk, R.W.O, Blizzart и Dice.",
+      "why": "Группа соединила сюжетное демо с синхронизацией под музыку Laxity; «Desert Dream» до сих пор ремикшируют, а эффект Kefrens bars стал отдельным понятием сцены.",
+      "links": [
+        "Desert Dream",
+        "Kefrens bars",
+        "мегадемо",
+        "The Gathering",
+        "Amiga OCS/ECS"
+      ],
+      "sources": [
+        {
+          "text": "pouët.net, профиль группы Kefrens (group 199)",
+          "kind": "primary",
+          "url": "https://www.pouet.net/groups.php?which=199"
+        },
+        {
+          "text": "Demozoo, профиль группы Kefrens (архив)",
+          "kind": "secondary",
+          "url": "https://web.archive.org/web/20260103045826/https://demozoo.org/groups/658/"
+        },
+        {
+          "text": "ExoticA, «Kefrens» (архив)",
+          "kind": "secondary",
+          "url": "https://web.archive.org/web/20250210065520/https://www.exotica.org.uk/wiki/Kefrens"
+        }
+      ],
+      "words": 79,
+      "type": "group",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Разбор «Desert Dream»",
+          "content": "«Desert Dream» — двухдисковое Amiga OCS/ECS-демо, вышедшее в апреле 1993 года и занявшее 1-е место на The Gathering 1993. В титрах указаны Laxity, Zeus, Vention, Airwalk, R.W.O, Blizzart и Dice. Группа также выпускала мегадемо: Megademo 5 (февраль 1989), Megademo 7 (сентябрь 1989) и Megademo VIII (февраль 1990)."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: Kefrens",
+          "rows": [
+            {
+              "label": "Основание",
+              "value": "1987, Дания (до 1988 — The Starlight Project)"
+            },
+            {
+              "label": "Ключевые участники",
+              "value": "Razmo, Metallion, Mellica, Laxity, Zeus, Vention, Airwalk, R.W.O, Blizzart, Dice"
+            },
+            {
+              "label": "Ключевые работы",
+              "value": "Megademo 5 (1989), Megademo 7 (1989), Megademo VIII (1990), Guardian Dragon (1991), Guardian Dragon 2 (1992), Desert Dream (1993)"
+            },
+            {
+              "label": "Главный успех",
+              "value": "Desert Dream — 1-е место на The Gathering 1993 (Amiga Demo)"
+            },
+            {
+              "label": "Статус",
+              "value": "Распалась в 1994 году"
+            }
+          ],
+          "source": "pouët.net (профиль группы); Demozoo (архив); ExoticA (архив)",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-18",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-crusaders",
@@ -1069,7 +1966,81 @@
       "category": "Группы",
       "group": "1980-е и Amiga",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Шведская демогруппа, основанная в 1987 году на Commodore 64; работает на C64, Amiga и PC.",
+      "who": "Основана в апреле 1987 года Strider и Black Shadow (бывшие участники West Coast Crackers); название взято у синтезатора Fairlight CMI; группа активна до сих пор.",
+      "hook": "На C64 в 2024 году демо «13:37» заняло 1-е место на X и получило Meteoriks в номинации Best Oldschool Production.",
+      "why": "Группа пережила переход с C64 на Amiga и PC: её демо «242» (1993, с Virtual Dreams), «Agenda Circling Forth» (2010, с CNCD) и «Number One/Another One» (2018, с CNCD) показывают преемственность школы и постоянное сотрудничество между группами.",
+      "links": [
+        "Panic Room",
+        "Commodore 64",
+        "Breakpoint",
+        "Assembly",
+        "Revision"
+      ],
+      "sources": [
+        {
+          "text": "pouët.net, профиль группы Fairlight (group 44)",
+          "kind": "primary",
+          "url": "https://www.pouet.net/groups.php?which=44"
+        },
+        {
+          "text": "Demozoo, профиль группы Fairlight (архив)",
+          "kind": "secondary",
+          "url": "https://web.archive.org/web/20251229074254/https://demozoo.org/groups/239/"
+        },
+        {
+          "text": "Wikipedia, «FairLight (group)» (архив)",
+          "kind": "secondary",
+          "url": "https://web.archive.org/web/20251218011729/https://en.wikipedia.org/wiki/Fairlight_(group)"
+        }
+      ],
+      "words": 97,
+      "type": "group",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Школа Fairlight",
+          "content": "Fairlight начинала с крэков и демо на Commodore 64, затем перешла на Amiga, SNES и PC. С Virtual Dreams сделано демо «242» (2-е место на Assembly 1993), с CNCD — «Agenda Circling Forth» (1-е место на Breakpoint 2010) и «Number One/Another One» (1-е место на Assembly 2018). За «Agenda Circling Forth» группа получила Scene.org Awards в категориях Best Demo, Best Effects и Best Technical Achievement."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: Fairlight",
+          "rows": [
+            {
+              "label": "Основание",
+              "value": "апрель 1987, Швеция (C64)"
+            },
+            {
+              "label": "Основатели",
+              "value": "Strider и Black Shadow (ex-West Coast Crackers)"
+            },
+            {
+              "label": "Платформы",
+              "value": "Commodore 64, Amiga, PC"
+            },
+            {
+              "label": "Ключевые работы",
+              "value": "«242» (1993, с Virtual Dreams), «Panic Room» (2008), «Agenda Circling Forth» (2010, с CNCD), «Number One/Another One» (2018, с CNCD), «13:37» (2024, C64)"
+            },
+            {
+              "label": "Награды",
+              "value": "Scene.org Awards: Best Demo, Best Effects, Best Technical Achievement («Agenda Circling Forth», 2010); Meteoriks: Best High-End Demo («Number One/Another One», 2018), Best Oldschool Production («13:37», 2024)"
+            },
+            {
+              "label": "Статус",
+              "value": "Действующая демогруппа"
+            }
+          ],
+          "source": "pouët.net (профиль группы); Demozoo (архив); Wikipedia (архив)",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-18",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-censor",
@@ -1693,7 +2664,91 @@
       "category": "Демопати",
       "group": "Классика",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Ежегодный датский демопати, проходивший в конце декабря с 1991 по 2002 год; 12 выпусков.",
+      "who": "Организован Amiga-группами Crystal, The Silents и Anarchy; первая встреча прошла 26–28 декабря 1991 года в Орсе, последняя — в 2002 году.",
+      "hook": "На The Party 1992 в Орсе «State of the Art» Spaceballs взяло 1-е место в Amiga Demo; в 1991 году пати приняло 1252 человека.",
+      "why": "The Party соединяло Amiga, PC и C64 и стало эталоном зимнего демопати: его 12 выпусков сделали Данию одним из центров европейской демосцены.",
+      "links": [
+        "State of the Art",
+        "Spaceballs",
+        "The Gathering",
+        "демопати",
+        "Amiga OCS/ECS"
+      ],
+      "sources": [
+        {
+          "text": "pouët.net, серия The Party",
+          "kind": "primary",
+          "url": "https://www.pouet.net/party.php?which=45"
+        },
+        {
+          "text": "pouët.net, State of the Art (prod 99)",
+          "kind": "secondary",
+          "url": "https://www.pouet.net/prod.php?which=99"
+        },
+        {
+          "text": "Demozoo, серия The Party (архив)",
+          "kind": "secondary",
+          "url": "https://web.archive.org/web/20251217231450/https://demozoo.org/parties/series/19/"
+        },
+        {
+          "text": "theparty.dk, официальный архив, Events",
+          "kind": "secondary",
+          "url": "https://theparty.dk/wiki/Events"
+        },
+        {
+          "text": "demoparty.net, The Party 1991",
+          "kind": "secondary",
+          "url": "https://www.demoparty.net/the-party/the-party-1991"
+        }
+      ],
+      "words": 81,
+      "type": "demoparty",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Формула и площадки",
+          "content": "The Party проводилось в конце декабря: 12 выпусков с 1991 по 2002 год. Основные площадки — Messecenter Aars (1991, 1992, 1996–2002), MCH Messecenter Herning (1993–1994) и Dronning Margrethe Hallen во Фредерисии (1995). Организаторами были Amiga-группы Crystal, The Silents и Anarchy."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: The Party",
+          "rows": [
+            {
+              "label": "Годы и место",
+              "value": "1991–2002, Дания: Орс (1991, 1992, 1996–2002), Хернинг (1993–1994), Фредерисия (1995)"
+            },
+            {
+              "label": "Организаторы",
+              "value": "Crystal, The Silents, Anarchy"
+            },
+            {
+              "label": "Масштаб",
+              "value": "1252 человека в 1991 году"
+            },
+            {
+              "label": "Ключевые работы",
+              "value": "State of the Art (1-е место, 1992)"
+            },
+            {
+              "label": "Периодичность",
+              "value": "Ежегодно в конце декабря; 12 выпусков"
+            },
+            {
+              "label": "Статус",
+              "value": "Серия завершена в 2002 году"
+            }
+          ],
+          "source": "pouët.net (серия); Demozoo (архив); theparty.dk (архив); demoparty.net",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-18",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-the-gathering",
@@ -1701,7 +2756,86 @@
       "category": "Демопати",
       "group": "Классика",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Ежегодный компьютерный фестиваль в Норвегии, известный демо-композициями и LAN-культурой; с 1996 года проходит в Vikingskipet в Хамаре.",
+      "who": "Впервые проведён в 1992 году в Лиллестрёме; организаторами выступили Deadline и Crusaders, а с 1996 года пати устраивает KANDU.",
+      "hook": "На The Gathering 1993 победило «Desert Dream» Kefrens, а Vikingskipet в Хамаре с 1996 года принимает пати и к 1998 году заполнялся до 5200 участников.",
+      "why": "Для сцены TG — норвежский аналог Assembly: пятидневная пасхальная встреча с демо-компо, LAN-игрой и концертами; в 2020–2022 годах пати прошло онлайн, в 2024 году было отменено, а в 2025 году вернулось.",
+      "links": [
+        "Desert Dream",
+        "Wayfarer",
+        "Assembly",
+        "Spaceballs",
+        "демопати"
+      ],
+      "sources": [
+        {
+          "text": "pouët.net, серия The Gathering",
+          "kind": "primary",
+          "url": "https://www.pouet.net/party.php?which=43"
+        },
+        {
+          "text": "Demozoo, серия The Gathering (архив)",
+          "kind": "secondary",
+          "url": "https://web.archive.org/web/20251217225524/https://demozoo.org/parties/series/11/"
+        },
+        {
+          "text": "The Gathering, официальный сайт, раздел «О пати»",
+          "kind": "secondary",
+          "url": "https://www.tg.no/about"
+        },
+        {
+          "text": "Wikipedia, «The Gathering (LAN party)» (архив)",
+          "kind": "secondary",
+          "url": "https://web.archive.org/web/20251117000123/https://en.wikipedia.org/wiki/The_Gathering_(LAN_party)"
+        }
+      ],
+      "words": 92,
+      "type": "demoparty",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Пасхальная площадка",
+          "content": "TG проходит пять дней на Пасху; в 1992 году в Skedsmohallen (Лиллестрём) собралось 1100 человек, в 1993-м — 1400, в 1994-м в Rykkinnhallen — 1800, а в 1995-м в Ставангере — около 500. С 1996 года пати принимает Vikingskipet в Хамаре, где в 1996 году было около 2500 участников; к 1998 году зал заполнялся до 5200 человек. В 2020–2022 годах TG прошло онлайн, в 2024 году отменено, в 2025 году состоялось вновь."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: The Gathering",
+          "rows": [
+            {
+              "label": "Основание",
+              "value": "1992, Лиллестрём, Норвегия"
+            },
+            {
+              "label": "Организаторы",
+              "value": "Deadline и Crusaders; с 1996 года — KANDU"
+            },
+            {
+              "label": "Место и даты",
+              "value": "Vikingskipet, Хамар (с 1996 года); ежегодно на Пасху, 5 дней"
+            },
+            {
+              "label": "Масштаб",
+              "value": "1100 участников в 1992 году; до 5200 в 1998 году"
+            },
+            {
+              "label": "Ключевые работы",
+              "value": "Wayfarer (1-е место, 1992); Desert Dream (1-е место, 1993)"
+            },
+            {
+              "label": "Статус",
+              "value": "Проводится; 2024 год отменён, 2025 год — возвращение"
+            }
+          ],
+          "source": "pouët.net (серия); Demozoo (архив); tg.no (официальный сайт); Wikipedia (архив)",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-18",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-evoke",
@@ -1725,7 +2859,86 @@
       "category": "Демопати",
       "group": "Классика",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Немецкая демопати, ежегодно проходившая на Пасху в Бингене-на-Рейне с 2003 по 2010 год; крупнейшая «чистая» встреча демосцены своего времени.",
+      "who": "Организована волонтёрами в 2003 году как преемница Mekka & Symposium; последняя пати прошла 2–5 апреля 2010 года и собрала до 1000 участников из более чем 30 стран.",
+      "hook": "Breakpoint традиционно принимала церемонию награждения Scene.org Awards, а после её закрытия в 2011 году эстафету подхватила Revision в Саарбрюкене.",
+      "why": "Показывает расцвет и смену поколений в демосцене: праздник, где дедлайны, компо и мировые премьеры собирали сценеров со всего мира.",
+      "links": [
+        "Revision",
+        "Mekka & Symposium",
+        "Scene.org Awards",
+        "демопати",
+        "Бинген-на-Рейне"
+      ],
+      "sources": [
+        {
+          "text": "Wikipedia, «Breakpoint (demoparty)»",
+          "kind": "primary",
+          "url": "https://en.wikipedia.org/wiki/Breakpoint_(demoparty)"
+        },
+        {
+          "text": "Academic Kids (энциклопедия на базе Википедии), «Breakpoint demo party»",
+          "kind": "secondary",
+          "url": "https://academickids.com/encyclopedia/index.php/Breakpoint_demo_party"
+        },
+        {
+          "text": "pouët.net, архив пати «Breakpoint» (выпуски 2003–2010)",
+          "kind": "secondary",
+          "url": "https://www.pouet.net/party.php?which=450"
+        }
+      ],
+      "words": 84,
+      "type": "demoparty",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "История и формат",
+          "content": "Breakpoint выросла из традиции Mekka & Symposium и с 2003 года заняла пасхальный слот в Бингене-на-Рейне. Помимо крупных компо для PC, Amiga и C64 здесь проводились лекции и встречи, а в 2010 году восьмая пати стала последней: организаторы сослались на усталость волонтёров и смену поколений. После закрытия традицию продолжила Revision, стартовавшая в 2011 году в Саарбрюкене."
+        },
+        {
+          "id": "awards",
+          "title": "Награды и масштаб",
+          "content": "Breakpoint традиционно принимала церемонию Scene.org Awards — международной награды за лучшие работы года. Зал вмещал до 1000 участников более чем из 30 стран, а компо показывали на большом экране; в 2010 году пати прошла со 2 по 5 апреля."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: Breakpoint",
+          "rows": [
+            {
+              "label": "Годы",
+              "value": "2003–2010, 8 выпусков"
+            },
+            {
+              "label": "Место",
+              "value": "Бинген-на-Рейне, Германия"
+            },
+            {
+              "label": "Время",
+              "value": "ежегодно на Пасху"
+            },
+            {
+              "label": "Масштаб",
+              "value": "до 1000 участников из более чем 30 стран (2010)"
+            },
+            {
+              "label": "Наследие",
+              "value": "эстафету подхватила Revision (2011, Саарбрюкене)"
+            },
+            {
+              "label": "Роль",
+              "value": "традиционный хозяин Scene.org Awards"
+            }
+          ],
+          "source": "Wikipedia «Breakpoint (demoparty)»; Academic Kids «Breakpoint demo party»; pouët.net, пати 450",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-18",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-revision",
@@ -2396,7 +3609,81 @@
       "category": "Эффекты",
       "group": "Классика",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Классический эффект демосцены: анимированная картинка в реальном времени, где смещённые и искажённые цветовые волны создают иллюзию жидкого движения.",
+      "who": "Активно использовался программистами демосцены в начале 1990-х в демо и интро; для построения применяли таблицы синусов и программный рендеринг.",
+      "hook": "Простейшую плазму считают как сумму синусоид по координатам пикселей, а анимацию часто получают бесплатно: буфер считается один раз, после чего каждый кадр сдвигается палитра из 256 цветов.",
+      "why": "Показывает суть демосцены: выразительный эффект рождается из нескольких синусов и ограниченной палитры, без сложной 3D-графики.",
+      "links": [
+        "синусоида",
+        "палитра",
+        "фрактал",
+        "демо",
+        "демосцена"
+      ],
+      "sources": [
+        {
+          "text": "zxc.wiki (зеркало немецкой Википедии), «Plasma (Demoszene)»",
+          "kind": "primary",
+          "url": "https://de.zxc.wiki/wiki/Plasma_(Demoszene)"
+        },
+        {
+          "text": "Lode's Computer Graphics Tutorial, «Plasma»",
+          "kind": "secondary",
+          "url": "https://lodev.org/cgtutor/plasma.html"
+        }
+      ],
+      "words": 79,
+      "type": "concept",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Как устроен эффект",
+          "content": "Плазму собирают из суммы синусоидальных функций координат пикселя; параметры волн и центров подбирают вручную, а результат раскрашивают палитрой. Вариант с циклическим сдвигом палитры дешёв для старых машин: буфер считается один раз, затем на каждом кадре меняются только цвета. Фрактальная плазма использует алгоритм diamond-square и переходы, напоминающие фрактальные структуры."
+        },
+        {
+          "id": "context",
+          "title": "Где встречалась",
+          "content": "В начале 1990-х плазма стала массовым приёмом в демо и интро: она хорошо смотрелась на VGA и легко реализовывалась через таблицы синусов. Один из известных примеров — плазма на гранях вращающегося куба в демо Second Reality группы Future Crew."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: плазма",
+          "rows": [
+            {
+              "label": "Тип",
+              "value": "графический эффект реального времени"
+            },
+            {
+              "label": "Период популярности",
+              "value": "начало 1990-х"
+            },
+            {
+              "label": "Математика",
+              "value": "сумма синусоид и таблицы синусов"
+            },
+            {
+              "label": "Анимация",
+              "value": "сдвиг палитры (256 цветов) или пересчёт каждый кадр"
+            },
+            {
+              "label": "Вариант",
+              "value": "фрактальная плазма (diamond-square)"
+            },
+            {
+              "label": "Жанр",
+              "value": "демо и интро"
+            }
+          ],
+          "source": "zxc.wiki «Plasma (Demoszene)»; Lode's Computer Graphics Tutorial, «Plasma»",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-18",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-ogon",
@@ -2404,7 +3691,77 @@
       "category": "Эффекты",
       "group": "Классика",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Классический эффект демосцены: анимированный огонь, который получают из массива «тепла» и палитры, без тяжёлой графики.",
+      "who": "Эффект описан как классика демосцены; в порте DOOM для PlayStation 1 разработчики нашли свободные циклы процессора и добавили огонь в интро и геймплей.",
+      "hook": "Каждый пиксель хранит «жару» от 0 до 36: снизу постоянный белый источник, вверх тепло поднимается со случайным затуханием, а палитра переводит число в цвет от белого через жёлтый и оранжевый к красному и чёрному.",
+      "why": "Показывает элегантность процедурной графики: несколько строк кода, один массив и палитра дают убедительную анимацию, аналог клеточного автомата.",
+      "links": [
+        "DOOM",
+        "палитра",
+        "клеточный автомат",
+        "демосцена",
+        "процедурная графика"
+      ],
+      "sources": [
+        {
+          "text": "Fabien Sanglard, «How DOOM fire was done» (28 декабря 2018)",
+          "kind": "primary",
+          "url": "https://www.fabiensanglard.net/doom_fire_psx/"
+        },
+        {
+          "text": "GitHub, filipedeschamps/doom-fire-algorithm — площадка реализаций эффекта огня из DOOM",
+          "kind": "secondary",
+          "url": "https://github.com/filipedeschamps/doom-fire-algorithm"
+        }
+      ],
+      "words": 89,
+      "type": "concept",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Алгоритм",
+          "content": "Экран задаётся массивом значений от 0 до 36, где 36 — белый «источник» в нижней строке, а 0 — чёрный. На каждом кадре тепло переносится на пиксель выше со случайным затуханием, а палитра переводит значения в цвета от белого через жёлтый, оранжевый и красный к чёрному. Меняя смещение при переносе, можно имитировать ветер."
+        },
+        {
+          "id": "doom",
+          "title": "В DOOM для PlayStation",
+          "content": "В порте DOOM для PlayStation 1 разработчикам хватило свободных циклов CPU, чтобы включить анимированный огонь и в интро, и в игровом процессе. Эффект перекликается с классическими трюками демосцены и с «водяной рябью», которую программисты 1990-х писали как упражнение."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: огонь",
+          "rows": [
+            {
+              "label": "Тип",
+              "value": "процедурный эффект реального времени"
+            },
+            {
+              "label": "Источник",
+              "value": "порт DOOM для PlayStation 1 (PSX)"
+            },
+            {
+              "label": "Палитра",
+              "value": "значения 0–36: белый → жёлтый → оранжевый → красный → чёрный"
+            },
+            {
+              "label": "Алгоритм",
+              "value": "перенос тепла вверх со случайным затуханием"
+            },
+            {
+              "label": "Документация",
+              "value": "разбор Fabien Sanglard, 2018"
+            }
+          ],
+          "source": "Fabien Sanglard «How DOOM fire was done»; GitHub filipedeschamps/doom-fire-algorithm",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-18",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-raster-bars",
@@ -3059,7 +4416,81 @@
       "category": "Платформы и железо",
       "group": "8–16 бит",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "Домашний компьютер Commodore 128 (C128) — преемник C64, совмещавший три режима работы и два разных 8-битных процессора.",
+      "who": "Представлен в январе 1985 года на Winter CES в Лас-Вегасе и выпускался до 1989 года; стартовая цена в США — 300 долларов.",
+      "hook": "В режиме C128 работают MOS 8502 на 2 МГц и BASIC 7.0, режим C64 обеспечивает совместимость со старыми программами, а Z80A открывает доступ к CP/M Plus 3.0; есть и 80-колоночный режим VDC.",
+      "why": "Важный шаг Commodore от игрового C64 к офисной машине: редкий пример компьютера с двумя процессорами и тремя ОС, оставивший след в демосцене C128.",
+      "links": [
+        "Commodore 64",
+        "MOS 8502",
+        "Zilog Z80A",
+        "CP/M",
+        "SID 6581"
+      ],
+      "sources": [
+        {
+          "text": "C64-Wiki, «Commodore 128»",
+          "kind": "primary",
+          "url": "https://www.c64-wiki.com/wiki/Commodore_128"
+        },
+        {
+          "text": "zxc.wiki (зеркало немецкой Википедии), «Commodore 128»",
+          "kind": "secondary",
+          "url": "https://de.zxc.wiki/wiki/Commodore_128"
+        }
+      ],
+      "words": 94,
+      "type": "concept",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Три режима и два процессора",
+          "content": "Основной процессор MOS 8502 (около 1,02 или 2,04 МГц) отвечает за режимы C128 и C64, а Zilog Z80A (2,04 МГц) включается для CP/M Plus 3.0. В 40-колоночном режиме работает VIC-IIe, в 80-колоночном — отдельный VDC 8563 с разрешением 640×200; звук обеспечивает SID 6581. Базовая память — 128 КБ с расширением до 640 КБ."
+        },
+        {
+          "id": "models",
+          "title": "Модели и судьба",
+          "content": "В 1986 году появилась настольная версия C128D со встроенным дисководом и съёмной клавиатурой, а в 1987-м — C128D-CR в металлическом корпусе. Несмотря на совместимость с C64 и три режима, компьютер не вытеснил ни PC, ни Amiga и сошёл с конвейера в 1989 году."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: Commodore 128",
+          "rows": [
+            {
+              "label": "Годы",
+              "value": "1985–1989"
+            },
+            {
+              "label": "Процессоры",
+              "value": "MOS 8502 (1,02/2,04 МГц) и Zilog Z80A (2,04 МГц)"
+            },
+            {
+              "label": "Память",
+              "value": "128 КБ RAM, расширение до 640 КБ"
+            },
+            {
+              "label": "Режимы",
+              "value": "C128 (BASIC 7.0), C64 (BASIC 2.0), CP/M Plus 3.0"
+            },
+            {
+              "label": "Видео",
+              "value": "VIC-IIe (40 колонок) и VDC 8563 (80 колонок, 640×200)"
+            },
+            {
+              "label": "Цена",
+              "value": "300 долларов США (1985)"
+            }
+          ],
+          "source": "C64-Wiki «Commodore 128»; zxc.wiki «Commodore 128»",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-18",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-vic-20",
@@ -3399,7 +4830,86 @@
       "category": "Платформы и железо",
       "group": "8–16 бит",
       "priority": "P0",
-      "status": "stub"
+      "status": "verified",
+      "what": "SID 6581 (Sound Interface Device) — звуковой чип MOS Technology, встроенный в Commodore 64 и C128 и превративший домашний компьютер в музыкальный синтезатор.",
+      "who": "Создан Бобом Яннесом в MOS Technology и поступил в продажу с первым C64 в 1982 году; выпускался в NMOS-исполнении с питанием 12 В.",
+      "hook": "В оригинальном 6581 регистр громкости имел дефект: быстрым изменением его четырёх бит программисты воспроизводили 4-битные цифровые сэмплы; в 8580 (1987, 9 В) этот трюк перестал работать без доработки.",
+      "why": "Три голоса, четыре формы волны, ADSR, фильтр, кольцевая модуляция и синхронизация сделали SID эталоном 8-битного звука и главным инструментом музыкантов демосцены.",
+      "links": [
+        "Commodore 64",
+        "Commodore 128",
+        "MOS 8580",
+        "чиптюн",
+        "High Voltage SID Collection"
+      ],
+      "sources": [
+        {
+          "text": "C64-Wiki, «SID»",
+          "kind": "primary",
+          "url": "https://www.c64-wiki.com/wiki/SID"
+        },
+        {
+          "text": "commodore-64.eu, «The C64 SID chip: MOS 6581 & 8580»",
+          "kind": "secondary",
+          "url": "https://www.commodore-64.eu/sid-chip/"
+        },
+        {
+          "text": "Internet Archive, предварительный datasheet MOS 6581 (октябрь 1982)",
+          "kind": "secondary",
+          "url": "https://archive.org/details/mos_6581_sid_preliminary_october_1982"
+        }
+      ],
+      "words": 95,
+      "type": "concept",
+      "blocks": [
+        {
+          "id": "breakdown",
+          "title": "Устройство чипа",
+          "content": "SID содержит три независимых генератора с четырьмя формами волны — треугольной, пилообразной, импульсной и шумовой, — а также генераторы огибающей ADSR, кольцевую модуляцию и синхронизацию осцилляторов. Программируемый аналоговый фильтр умеет работать как ФНЧ, ПФ и ФВЧ, а все 32 регистра доступны с $D400 (54272)."
+        },
+        {
+          "id": "versions",
+          "title": "6581 против 8580",
+          "content": "Ранние 6581 питались от 12 В и отличались разбросом параметров фильтра, позже появился 8580 на 9 В с более чистым звуком. Чипы не взаимозаменяемы без изменений в схеме; коллекция High Voltage SID Collection хранит десятки тысяч мелодий для SID. Встроенный в 6581 дефект регистра громкости стал основой для воспроизведения сэмплов."
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "table",
+          "caption": "Паспорт: SID 6581",
+          "rows": [
+            {
+              "label": "Тип",
+              "value": "звуковой чип (Sound Interface Device)"
+            },
+            {
+              "label": "Разработчик",
+              "value": "MOS Technology, дизайнер Боб Яннес"
+            },
+            {
+              "label": "Годы выпуска",
+              "value": "с 1982; 6581 производился примерно в 1982–1985 годах"
+            },
+            {
+              "label": "Питание",
+              "value": "12 В (NMOS); у 8580 — 9 В"
+            },
+            {
+              "label": "Возможности",
+              "value": "3 голоса, 4 формы волны, ADSR, фильтр, кольцевая модуляция, синхронизация"
+            },
+            {
+              "label": "Регистры",
+              "value": "32 регистра, база $D400 (54272)"
+            }
+          ],
+          "source": "C64-Wiki «SID»; commodore-64.eu «The C64 SID chip: MOS 6581 & 8580»; Internet Archive, datasheet MOS 6581 (октябрь 1982)",
+          "author": "команда «Атлас»",
+          "license": "собственная работа «Атлас»",
+          "obtained": "2026-12-18",
+          "allowed": true
+        }
+      ]
     },
     {
       "id": "demo-paula",
