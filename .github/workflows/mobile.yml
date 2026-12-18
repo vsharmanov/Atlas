@@ -15,6 +15,8 @@ on:
       - 'app/vite.config.ts'
       - 'app/index.html'
       - '.github/workflows/mobile.yml'
+      - 'tools/qa-android-emulator.sh'
+      - 'tools/qa-android-cdp.mjs'
   pull_request:
     paths:
       - 'app/src/**'
@@ -25,6 +27,8 @@ on:
       - 'app/vite.config.ts'
       - 'app/index.html'
       - '.github/workflows/mobile.yml'
+      - 'tools/qa-android-emulator.sh'
+      - 'tools/qa-android-cdp.mjs'
 
 jobs:
   android:

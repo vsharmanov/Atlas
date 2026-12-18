@@ -12,6 +12,7 @@ if [ -z "$apk" ]; then
 fi
 
 echo "Installing $apk"
+adb shell settings put global hide_error_dialogs 1 || true
 adb install -r "$apk"
 adb shell am start -W -n ru.atlas.encyclopedia/.MainActivity
 sleep 8
@@ -41,5 +42,74 @@ if grep -qE 'FATAL EXCEPTION|AndroidRuntime' dist/android-emulator/logcat.txt; t
   exit 1
 fi
 
-adb shell am force-stop ru.atlas.encyclopedia
+forward_webview() {
+  local pid candidate i
+  pid="$(adb shell pidof ru.atlas.encyclopedia | tr -d '\r' | awk '{print $1}')"
+  if [ -z "$pid" ]; then
+    echo "App process not found for WebView CDP" >&2
+    return 1
+  fi
+  adb forward --remove tcp:9222 >/dev/null 2>&1 || true
+  local candidates="webview_devtools_remote_${pid}"
+  local scanned
+  scanned="$(adb shell cat /proc/net/unix 2>/dev/null | tr -d '\r' | grep -o 'webview_devtools_remote_[0-9]*' | sort -u || true)"
+  if [ -n "$scanned" ]; then
+    candidates="$candidates $scanned"
+  fi
+  for candidate in $candidates; do
+    adb forward tcp:9222 "localabstract:${candidate}" >/dev/null 2>&1 || continue
+    for i in $(seq 1 30); do
+      if curl -sf "http://127.0.0.1:9222/json" >/dev/null 2>&1; then
+        echo "WebView CDP socket: ${candidate}"
+        return 0
+      fi
+      sleep 0.5
+    done
+    adb forward --remove tcp:9222 >/dev/null 2>&1 || true
+  done
+  echo "WebView CDP socket not found" >&2
+  return 1
+}
+
+restart_app() {
+  adb shell am force-stop ru.atlas.encyclopedia >/dev/null 2>&1 || true
+  sleep 1
+  adb shell am start -W -n ru.atlas.encyclopedia/.MainActivity >/dev/null
+  sleep 6
+}
+
+cleanup_mobile_qa() {
+  adb shell wm density reset >/dev/null 2>&1 || true
+  adb shell wm size reset >/dev/null 2>&1 || true
+  adb forward --remove tcp:9222 >/dev/null 2>&1 || true
+  adb shell am force-stop ru.atlas.encyclopedia >/dev/null 2>&1 || true
+}
+trap cleanup_mobile_qa EXIT
+
+echo "Running compact CDP checks (phone density)"
+forward_webview
+node tools/qa-android-cdp.mjs compact --out dist/android-emulator/qa-android-compact.json
+adb exec-out screencap -p > dist/android-emulator/emulator-compact.png
+
+echo "Running medium CDP checks (wm density 240)"
+adb shell wm density 240
+restart_app
+forward_webview
+node tools/qa-android-cdp.mjs medium --out dist/android-emulator/qa-android-medium.json
+adb exec-out screencap -p > dist/android-emulator/emulator-medium.png
+
+echo "Running expanded CDP checks (wm density 160)"
+adb shell wm density 160
+restart_app
+forward_webview
+node tools/qa-android-cdp.mjs expanded --out dist/android-emulator/qa-android-expanded.json
+adb exec-out screencap -p > dist/android-emulator/emulator-expanded.png
+
+adb logcat -d -t 300 > dist/android-emulator/logcat-after-cdp.txt || true
+if grep -qE 'FATAL EXCEPTION|AndroidRuntime' dist/android-emulator/logcat-after-cdp.txt; then
+  echo "Fatal exception in logcat after CDP checks" >&2
+  grep -nE 'FATAL EXCEPTION|AndroidRuntime' dist/android-emulator/logcat-after-cdp.txt || true
+  exit 1
+fi
+
 echo "Android emulator smoke passed"
