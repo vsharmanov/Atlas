@@ -1,0 +1,43 @@
+name: Release check
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Release tag (e.g. v0.1.0)'
+        required: true
+        type: string
+      allow_incomplete:
+        description: 'Allow incomplete release (for old releases without Android/iOS assets)'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+env:
+  GIT_AUTHOR_NAME: vsharmanov
+  GIT_AUTHOR_EMAIL: v.v.sharmanov@gmail.com
+  GIT_COMMITTER_NAME: vsharmanov
+  GIT_COMMITTER_EMAIL: v.v.sharmanov@gmail.com
+
+jobs:
+  release-assets:
+    name: Check GitHub Release assets (all platforms)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Check release assets
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          args=(--tag "${{ inputs.tag }}" --repo "${{ github.repository }}")
+          if [ "${{ inputs.allow_incomplete }}" = "true" ]; then
+            args+=(--allow-incomplete)
+          fi
+          node tools/check-release-assets.mjs "${args[@]}"

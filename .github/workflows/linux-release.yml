@@ -98,8 +98,15 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
-          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
-            gh release upload "$GITHUB_REF_NAME" dist/linux/* --clobber
-          else
-            gh release create "$GITHUB_REF_NAME" dist/linux/* --generate-notes
+          for i in 1 2 3 4 5 6; do
+            if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+              break
+            fi
+            gh release create "$GITHUB_REF_NAME" --generate-notes >/dev/null 2>&1 || true
+            sleep 2
+          done
+          if ! gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            echo "GitHub Release $GITHUB_REF_NAME was not created" >&2
+            exit 1
           fi
+          gh release upload "$GITHUB_REF_NAME" dist/linux/* --clobber
