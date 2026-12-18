@@ -1,0 +1,90 @@
+name: Web PWA
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'app/src/**'
+      - 'app/public/**'
+      - 'app/scripts/build-service-worker.mjs'
+      - 'app/index.html'
+      - 'app/package.json'
+      - 'app/package-lock.json'
+      - 'app/tsconfig.json'
+      - 'app/vite.config.ts'
+      - 'content/**'
+      - 'design/**'
+      - '*-*/данные/**'
+      - 'tools/en-coverage.mjs'
+      - '.github/workflows/web-release.yml'
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: web-pwa-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build web PWA
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - name: Install app dependencies
+        working-directory: app
+        run: npm ci
+      - name: Build web PWA
+        working-directory: app
+        run: npm run check
+      - name: Verify PWA artifacts
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s app/dist/index.html
+          test -s app/dist/manifest.webmanifest
+          test -s app/dist/sw.js
+          test -s app/dist/icons/icon-192.png
+          test -s app/dist/icons/icon-512.png
+          test -s app/dist/icons/apple-touch-icon.png
+          grep -q 'manifest.webmanifest' app/dist/index.html
+          if grep -q '__PRECACHE_ASSETS__\|__CACHE_VERSION__' app/dist/sw.js; then
+            echo "Service worker placeholders were not replaced" >&2
+            exit 1
+          fi
+          node -e "JSON.parse(require('fs').readFileSync('app/dist/manifest.webmanifest', 'utf8')); console.log('manifest OK')"
+      - name: Upload web PWA artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: atlas-web-pwa-${{ github.sha }}
+          path: app/dist
+          if-no-files-found: error
+      - name: Configure GitHub Pages
+        if: ${{ vars.WEB_PAGES_ENABLED == 'true' }}
+        uses: actions/configure-pages@v6
+      - name: Upload GitHub Pages artifact
+        if: ${{ vars.WEB_PAGES_ENABLED == 'true' }}
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: app/dist
+
+  deploy:
+    name: Deploy web PWA to GitHub Pages
+    needs: build
+    if: ${{ vars.WEB_PAGES_ENABLED == 'true' }}
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
