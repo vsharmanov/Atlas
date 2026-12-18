@@ -56,6 +56,34 @@ export default function ArticleReader(props: {
     `«${props.article.title}» — ${props.volume.title}, ${t(props.lang, 'volumeLabel').toLowerCase()} ${props.volume.num}. ${t(props.lang, 'brand')}.`;
   const linkText = () => `atlas://article/${props.volume.num}/${encodeURIComponent(props.article.id)}`;
 
+  const nativeShare = () => (window as unknown as { AtlasNative?: { share?: (text: string) => void } }).AtlasNative;
+  const canShare = () => typeof navigator.share === 'function' || typeof nativeShare()?.share === 'function';
+
+  const shareArticle = async () => {
+    const text = `${citationText()}\n${linkText()}`;
+    const bridge = nativeShare();
+    if (bridge && typeof bridge.share === 'function') {
+      try {
+        bridge.share(text);
+        return;
+      } catch {
+        /* fall through */
+      }
+    }
+    if (typeof navigator.share === 'function') {
+      try {
+        await navigator.share({ title: props.article.title, text });
+        setCopyNotice(t(props.lang, 'shared'));
+        if (copyTimer) window.clearTimeout(copyTimer);
+        copyTimer = window.setTimeout(() => setCopyNotice(''), 2500);
+        return;
+      } catch (err) {
+        if ((err as DOMException | undefined)?.name === 'AbortError') return;
+      }
+    }
+    await copyText(text, 'copiedLink');
+  };
+
   const copyText = async (text: string, okKey: UiKey) => {
     let ok = false;
     try {
@@ -275,6 +303,9 @@ export default function ArticleReader(props: {
             <div class="reader-share-actions">
               <button type="button" class="btn" onClick={() => copyText(citationText(), 'copiedCitation')}>{t(props.lang, 'copyCitation')}</button>
               <button type="button" class="btn" onClick={() => copyText(linkText(), 'copiedLink')}>{t(props.lang, 'copyLink')}</button>
+              <Show when={canShare()}>
+                <button type="button" class="btn" onClick={() => { void shareArticle(); }}>{t(props.lang, 'share')}</button>
+              </Show>
               <span class="copy-status" role="status" aria-live="polite">{copyNotice()}</span>
             </div>
             <button type="button" class="btn primary" onClick={() => props.onClose()}>← {t(props.lang, 'backToVolume')}</button>

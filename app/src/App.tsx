@@ -101,6 +101,26 @@ type View =
   | { name: 'volume'; vol: number }
   | { name: 'chapter'; vol: number; chapter: number };
 
+interface ReaderRef {
+  vol: number;
+  id: string;
+}
+
+interface NavSnapshot {
+  view: View;
+  reader: ReaderRef | null;
+  readerHistory: ReaderRef[];
+  searchOpen: boolean;
+  settingsOpen: boolean;
+  readerBaseDepth: number;
+}
+
+interface HistoryState {
+  atlas?: boolean;
+  depth?: number;
+  snapshot?: NavSnapshot;
+}
+
 export default function App() {
   const [view, setView] = createSignal<View>({ name: 'home' });
   const [volumes, setVolumes] = createSignal<Volume[]>(bundledVolumes);
@@ -132,6 +152,8 @@ export default function App() {
   let readerOpener: HTMLElement | null = null;
   let searchButton: HTMLButtonElement | undefined;
   let settingsButton: HTMLButtonElement | undefined;
+  let navDepth = 0;
+  let readerBase = 0;
 
   createEffect(() => {
     document.documentElement.lang = lang();
@@ -190,46 +212,115 @@ export default function App() {
     if (element && element.isConnected) queueMicrotask(() => element.focus());
   };
 
+  const snapshot = (): NavSnapshot => ({
+    view: view(),
+    reader: reader(),
+    readerHistory: readerHistory(),
+    searchOpen: searchOpen(),
+    settingsOpen: settingsOpen(),
+    readerBaseDepth: readerBase
+  });
+
+  const applySnapshot = (next: NavSnapshot, restore = true) => {
+    const prev = snapshot();
+    setView(next.view);
+    setReader(next.reader);
+    setReaderHistory(next.readerHistory);
+    setSearchOpen(next.searchOpen);
+    setSettingsOpen(next.settingsOpen);
+    readerBase = next.readerBaseDepth;
+    if (next.view.name !== prev.view.name) window.scrollTo(0, 0);
+    if (prev.settingsOpen && !next.settingsOpen) {
+      const opener = settingsOpener;
+      settingsOpener = null;
+      if (restore) restoreFocus(opener);
+    }
+    if (prev.searchOpen && !next.searchOpen) {
+      const opener = searchOpener;
+      searchOpener = null;
+      if (restore) restoreFocus(opener);
+    }
+    if (prev.reader && !next.reader) {
+      const opener = readerOpener;
+      readerOpener = null;
+      if (restore) restoreFocus(opener);
+    }
+  };
+
+  const writeHistory = (mode: 'push' | 'replace', depth: number) => {
+    const state: HistoryState = { atlas: true, depth, snapshot: snapshot() };
+    if (mode === 'push') history.pushState(state, '');
+    else history.replaceState(state, '');
+  };
+
+  const pushNav = (patch: Partial<NavSnapshot>) => {
+    applySnapshot({ ...snapshot(), ...patch });
+    navDepth += 1;
+    writeHistory('push', navDepth);
+  };
+
+  const replaceNav = (patch: Partial<NavSnapshot>, restore = false) => {
+    applySnapshot({ ...snapshot(), ...patch }, restore);
+    writeHistory('replace', navDepth);
+  };
+
+  const resetNav = (patch: Partial<NavSnapshot>) => {
+    applySnapshot({ ...snapshot(), ...patch });
+    navDepth = 0;
+    readerBase = 0;
+    writeHistory('replace', 0);
+  };
+
+  const navBack = () => {
+    if (navDepth > 0) history.back();
+  };
+
   const openSearch = () => {
     if (searchOpen()) return;
     const active = document.activeElement;
     searchOpener = active instanceof HTMLElement && active !== document.body ? active : searchButton || null;
-    setSearchOpen(true);
+    pushNav({ searchOpen: true });
   };
 
-  const closeSearch = (restore = true) => {
+  const closeSearch = () => {
+    if (!searchOpen()) return;
+    if (navDepth > 0) { history.back(); return; }
     setSearchOpen(false);
     const opener = searchOpener;
     searchOpener = null;
-    if (restore) restoreFocus(opener);
+    restoreFocus(opener);
+    writeHistory('replace', 0);
   };
 
   const openSettings = () => {
     if (settingsOpen()) return;
     const active = document.activeElement;
     settingsOpener = active instanceof HTMLElement && active !== document.body ? active : settingsButton || null;
-    setSettingsOpen(true);
+    pushNav({ settingsOpen: true });
   };
 
-  const closeSettings = (restore = true) => {
+  const closeSettings = () => {
+    if (!settingsOpen()) return;
+    if (navDepth > 0) { history.back(); return; }
     setSettingsOpen(false);
     const opener = settingsOpener;
     settingsOpener = null;
-    if (restore) restoreFocus(opener);
+    restoreFocus(opener);
+    writeHistory('replace', 0);
   };
 
   const openVolume = (index: number) => {
-    setReader(null);
-    setReaderHistory([]);
-    setView({ name: 'volume', vol: index });
-    window.scrollTo(0, 0);
+    pushNav({ view: { name: 'volume', vol: index }, reader: null, readerHistory: [], readerBaseDepth: 0, searchOpen: false, settingsOpen: false });
+  };
+
+  const openChapter = (vol: number, chapter: number) => {
+    pushNav({ view: { name: 'chapter', vol, chapter }, reader: null, readerHistory: [], readerBaseDepth: 0 });
   };
 
   const goHome = () => {
-    setReader(null);
-    setReaderHistory([]);
-    setView({ name: 'home' });
-    window.scrollTo(0, 0);
+    const v = view();
+    if (v.name === 'home' && !reader() && !searchOpen() && !settingsOpen()) return;
+    pushNav({ view: { name: 'home' }, reader: null, readerHistory: [], readerBaseDepth: 0, searchOpen: false, settingsOpen: false });
   };
 
   const openArticle = (volIndex: number, articleId: string, pushHistory = false) => {
@@ -238,40 +329,54 @@ export default function App() {
     if (!card || card.status === 'stub') return;
     const current = reader();
     if (current && current.vol === volIndex && current.id === articleId) return;
-    if (current && pushHistory) {
-      setReaderHistory((stack) => [...stack, current]);
-    } else {
-      setReaderHistory([]);
-      if (!current) {
-        const active = document.activeElement;
-        readerOpener = active instanceof HTMLElement && active !== document.body ? active : null;
-      }
-    }
     markRead(articleId);
-    setReader({ vol: volIndex, id: articleId });
+    if (current) {
+      pushNav(pushHistory
+        ? { reader: { vol: volIndex, id: articleId }, readerHistory: [...readerHistory(), current] }
+        : { reader: { vol: volIndex, id: articleId }, readerHistory: [] });
+    } else {
+      const active = document.activeElement;
+      readerOpener = active instanceof HTMLElement && active !== document.body ? active : null;
+      readerBase = navDepth;
+      pushNav({ reader: { vol: volIndex, id: articleId }, readerHistory: [], readerBaseDepth: readerBase });
+    }
+  };
+
+  const openArticleFromSearch = (volIndex: number, articleId: string) => {
+    const volume = volumes()[volIndex];
+    const card = volume?.cards.find((c) => c.id === articleId);
+    if (!card || card.status === 'stub') return;
+    markRead(articleId);
+    replaceNav({ searchOpen: false, view: { name: 'volume', vol: volIndex }, reader: null, readerHistory: [], readerBaseDepth: 0 }, false);
+    readerBase = navDepth;
+    pushNav({ reader: { vol: volIndex, id: articleId }, readerHistory: [], readerBaseDepth: readerBase });
   };
 
   const backInReader = () => {
-    let history = readerHistory();
-    while (history.length > 0) {
-      const prev = history[history.length - 1];
-      history = history.slice(0, -1);
-      setReaderHistory(history);
+    if (!reader()) return;
+    if (readerHistory().length > 0 && navDepth > readerBase) {
+      const prev = readerHistory()[readerHistory().length - 1];
       const card = volumes()[prev.vol]?.cards.find((c) => c.id === prev.id);
-      if (card && card.status !== 'stub') {
-        markRead(prev.id);
-        setReader(prev);
-        return;
-      }
+      if (card && card.status !== 'stub') markRead(prev.id);
+      history.back();
+      return;
     }
+    closeReader();
   };
 
   const closeReader = () => {
+    if (!reader()) return;
+    const steps = navDepth - readerBase;
+    if (steps > 0) {
+      history.go(-steps);
+      return;
+    }
     setReader(null);
     setReaderHistory([]);
     const opener = readerOpener;
     readerOpener = null;
     restoreFocus(opener);
+    writeHistory('replace', 0);
   };
 
   const volumeCtx = () => {
@@ -335,10 +440,7 @@ export default function App() {
     setVolumes(pack.volumes);
     setContentInfo(buildContentInfo(pack.volumes, pack.version));
     setContentPackActive(true);
-    setView({ name: 'home' });
-    setReader(null);
-    setReaderHistory([]);
-    window.scrollTo(0, 0);
+    resetNav({ view: { name: 'home' }, reader: null, readerHistory: [], readerBaseDepth: 0 });
   };
 
   const importContentPack = async (file: File) => {
@@ -366,11 +468,46 @@ export default function App() {
     });
     setContentPackActive(false);
     setContentNotice(t(lang(), 'contentPackRolledBack'));
-    setView({ name: 'home' });
-    setReader(null);
-    setReaderHistory([]);
-    window.scrollTo(0, 0);
+    resetNav({ view: { name: 'home' }, reader: null, readerHistory: [], readerBaseDepth: 0 });
   };
+
+  onMount(() => {
+    writeHistory('replace', 0);
+    const onPop = (event: PopStateEvent) => {
+      const state = event.state as HistoryState | null;
+      if (!state?.atlas || !state.snapshot) return;
+      navDepth = state.depth ?? 0;
+      applySnapshot(state.snapshot);
+    };
+    window.addEventListener('popstate', onPop);
+    onCleanup(() => window.removeEventListener('popstate', onPop));
+  });
+
+  onMount(() => {
+    let start: { x: number; y: number; time: number } | null = null;
+    const onStart = (e: TouchEvent) => {
+      if (e.touches.length !== 1) { start = null; return; }
+      const touch = e.touches[0];
+      start = touch.clientX <= 24 ? { x: touch.clientX, y: touch.clientY, time: Date.now() } : null;
+    };
+    const onEnd = (e: TouchEvent) => {
+      if (!start) return;
+      const touch = e.changedTouches[0];
+      const dx = touch.clientX - start.x;
+      const dy = Math.abs(touch.clientY - start.y);
+      const dt = Date.now() - start.time;
+      start = null;
+      if (dx >= 64 && dy <= 80 && dt <= 1000 && (settingsOpen() || searchOpen() || reader() || view().name !== 'home')) {
+        navBack();
+      }
+    };
+    window.addEventListener('touchstart', onStart, { passive: true });
+    window.addEventListener('touchend', onEnd, { passive: true });
+    onCleanup(() => {
+      window.removeEventListener('touchstart', onStart);
+      window.removeEventListener('touchend', onEnd);
+    });
+  });
 
   onMount(() => {
     let cancelled = false;
@@ -457,8 +594,8 @@ export default function App() {
                   bookmarks={bookmarkIds()}
                   reduceMotion={reduceMotion()}
                   theme={resolvedTheme()}
-                  onBack={goHome}
-                  onOpenChapter={(chapterIndex) => { setView({ name: 'chapter', vol: ctx.index, chapter: chapterIndex }); window.scrollTo(0, 0); }}
+                  onBack={navBack}
+                  onOpenChapter={(chapterIndex) => openChapter(ctx.index, chapterIndex)}
                   onOpenArticle={(id) => openArticle(ctx.index, id)}
                 />
               }
@@ -470,8 +607,8 @@ export default function App() {
                 read={readIds()}
                 bookmarks={bookmarkIds()}
                 theme={resolvedTheme()}
-                onBack={() => { setView({ name: 'volume', vol: ctx.index }); window.scrollTo(0, 0); }}
-                onOpenChapter={(chapterIndex) => { setView({ name: 'chapter', vol: ctx.index, chapter: chapterIndex }); window.scrollTo(0, 0); }}
+                onBack={navBack}
+                onOpenChapter={(chapterIndex) => openChapter(ctx.index, chapterIndex)}
                 onOpenArticle={(id) => openArticle(ctx.index, id)}
               />
             </Show>
@@ -504,7 +641,7 @@ export default function App() {
           volumes={volumes()}
           lang={lang()}
           onClose={() => closeSearch()}
-          onOpenArticle={(vi, id) => { closeSearch(false); setView({ name: 'volume', vol: vi }); openArticle(vi, id); }}
+          onOpenArticle={(vi, id) => openArticleFromSearch(vi, id)}
         />
       </Show>
 
