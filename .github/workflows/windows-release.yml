@@ -3,9 +3,6 @@ name: Windows release
 on:
   workflow_dispatch:
   push:
-    branches: [main]
-    paths-ignore:
-      - '**/*.md'
     tags:
       - 'v*'
 
