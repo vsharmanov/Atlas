@@ -150,12 +150,6 @@ jobs:
           sudo udevadm control --reload-rules
           sudo udevadm trigger --name-match=kvm
           ls -l /dev/kvm
-      - name: Free disk space for Android emulator
-        shell: bash
-        run: |
-          df -h
-          sudo rm -rf /usr/share/dotnet /opt/hostedtoolcache/CodeQL || true
-          df -h
       - name: Smoke-test APK on Android emulator
         uses: reactivecircus/android-emulator-runner@v2.38.0
         with:
