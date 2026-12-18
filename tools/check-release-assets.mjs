@@ -9,12 +9,25 @@ const tag = argValue('--tag', positional || '');
 const repo = argValue('--repo', 'vsharmanov/Atlas');
 const token = process.env.GITHUB_TOKEN || process.env.GH_TOKEN || '';
 const allowIncomplete = args.includes('--allow-incomplete');
+const optionalPlatforms = new Set(
+  String(argValue('--allow-missing', '') || '')
+    .split(',')
+    .map((platform) => platform.trim().toLowerCase())
+    .filter(Boolean)
+);
 const waitSeconds = Math.max(0, Number(argValue('--wait', '0')) || 0);
 const intervalSeconds = Math.max(1, Number(argValue('--interval', '15')) || 15);
 
 if (!tag) {
-  console.error('Использование: node tools/check-release-assets.mjs --tag v0.1.0 [--repo owner/name] [--wait 1800] [--interval 15] [--allow-incomplete]');
+  console.error('Использование: node tools/check-release-assets.mjs --tag v0.1.0 [--repo owner/name] [--wait 1800] [--interval 15] [--allow-incomplete] [--allow-missing iOS]');
   process.exit(1);
+}
+
+for (const platform of optionalPlatforms) {
+  if (!['windows', 'linux', 'android', 'ios'].includes(platform)) {
+    console.error(`Неизвестная платформа для --allow-missing: ${platform}`);
+    process.exit(1);
+  }
 }
 
 const headers = {
@@ -63,6 +76,7 @@ const delay = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 function buildReport(assets) {
   const report = [];
   const missing = [];
+  const optionalMissing = [];
   for (const group of groups) {
     const results = group.checks.map((check) => ({
       label: check.label,
@@ -73,11 +87,14 @@ function buildReport(assets) {
       report.push(`PASS ${group.platform}: ${results.map((result) => result.label).join(', ')}`);
     } else {
       const present = results.filter((result) => result.found).map((result) => result.label);
-      report.push(`FAIL ${group.platform}: отсутствуют ${missingChecks.join(', ')}${present.length ? ` (есть: ${present.join(', ')})` : ''}`);
-      missing.push(`${group.platform}: ${missingChecks.join(', ')}`);
+      const platformOptional = optionalPlatforms.has(group.platform.toLowerCase());
+      report.push(`${platformOptional ? 'OPTIONAL' : 'FAIL'} ${group.platform}: отсутствуют ${missingChecks.join(', ')}${present.length ? ` (есть: ${present.join(', ')})` : ''}`);
+      const entry = `${group.platform}: ${missingChecks.join(', ')}`;
+      if (platformOptional) optionalMissing.push(entry);
+      else missing.push(entry);
     }
   }
-  return { report, missing };
+  return { report, missing, optionalMissing };
 }
 
 function printRelease(release, assets, report) {
@@ -109,11 +126,15 @@ async function main() {
 
     const release = await response.json();
     const assets = Array.isArray(release.assets) ? release.assets.map((asset) => asset.name) : [];
-    const { report, missing } = buildReport(assets);
+    const { report, missing, optionalMissing } = buildReport(assets);
 
     if (missing.length === 0) {
       printRelease(release, assets, report);
-      console.log(`РЕЗУЛЬТАТ: релиз ${tag} содержит ассеты всех платформ (Windows, Linux, Android, iOS).`);
+      if (optionalMissing.length) {
+        console.log(`РЕЗУЛЬТАТ: релиз ${tag} содержит все обязательные платформы; необязательные отсутствуют — ${optionalMissing.join('; ')}`);
+      } else {
+        console.log(`РЕЗУЛЬТАТ: релиз ${tag} содержит ассеты всех платформ (Windows, Linux, Android, iOS).`);
+      }
       return;
     }
 

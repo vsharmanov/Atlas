@@ -50,9 +50,13 @@ jobs:
           RELEASE_TAG: ${{ inputs.tag || github.ref_name }}
           ALLOW_INCOMPLETE: ${{ inputs.allow_incomplete }}
           WAIT_SECONDS: ${{ inputs.wait_seconds }}
+          IOS_SIGNING_ENABLED: ${{ vars.IOS_SIGNING_ENABLED }}
         run: |
           set -euo pipefail
           args=(--tag "$RELEASE_TAG" --repo "${{ github.repository }}")
+          if [ "$IOS_SIGNING_ENABLED" != "true" ]; then
+            args+=(--allow-missing iOS)
+          fi
           if [ "$ALLOW_INCOMPLETE" = "true" ]; then
             args+=(--allow-incomplete)
           fi

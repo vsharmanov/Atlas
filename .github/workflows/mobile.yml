@@ -427,7 +427,7 @@ jobs:
 
   ios-release:
     name: iOS release IPA (signed)
-    if: github.event_name == 'workflow_dispatch' || startsWith(github.ref, 'refs/tags/v')
+    if: ${{ (github.event_name == 'workflow_dispatch' || startsWith(github.ref, 'refs/tags/v')) && vars.IOS_SIGNING_ENABLED == 'true' }}
     runs-on: macos-latest
     permissions:
       contents: write
