@@ -374,6 +374,11 @@ jobs:
         env:
           CI: "true"
         run: npx tauri android build --ci --aab --target aarch64
+      - name: Build signed Android release APK
+        working-directory: app
+        env:
+          CI: "true"
+        run: npx tauri android build --ci --apk --target aarch64
       - name: Collect Android release artifacts
         shell: bash
         run: |
@@ -385,7 +390,13 @@ jobs:
             printf '%s\n' "${aabs[@]}" >&2
             exit 1
           fi
-          for f in "${aabs[@]}"; do
+          mapfile -t apks < <(find app/src-tauri -type f -name 'app-*-release.apk' ! -name '*-unsigned.apk' ! -name '*intermediary*')
+          if [ "${#apks[@]}" -ne 1 ]; then
+            echo "Expected exactly one release APK, found ${#apks[@]}" >&2
+            printf '%s\n' "${apks[@]}" >&2
+            exit 1
+          fi
+          for f in "${aabs[@]}" "${apks[@]}"; do
             cp "$f" dist/android-release/
           done
           ls -l dist/android-release
@@ -408,6 +419,20 @@ jobs:
           fi
           cat "$RUNNER_TEMP/jarsigner.out"
           echo "AAB signature verified: $aab"
+      - name: Verify Android APK signature
+        shell: bash
+        run: |
+          set -euo pipefail
+          apk="$(find dist/android-release -maxdepth 1 -name '*.apk' | head -n 1)"
+          if [ -z "$apk" ]; then echo "APK not found for verification" >&2; exit 1; fi
+          apksigner="$(find "${ANDROID_HOME:-/usr/local/lib/android/sdk}/build-tools" -type f -name apksigner | sort -V | tail -n 1)"
+          if [ -z "$apksigner" ]; then echo "apksigner not found" >&2; exit 1; fi
+          if ! "$apksigner" verify --verbose --print-certs "$apk" > "$RUNNER_TEMP/apksigner.out" 2>&1; then
+            cat "$RUNNER_TEMP/apksigner.out" >&2
+            exit 1
+          fi
+          cat "$RUNNER_TEMP/apksigner.out"
+          echo "APK signature verified: $apk"
       - name: Upload Android release AAB
         uses: actions/upload-artifact@v7
         with:
@@ -432,7 +457,7 @@ jobs:
       - name: Remove Android signing material
         if: always()
         shell: bash
-        run: rm -f app/src-tauri/gen/android/keystore.properties "$RUNNER_TEMP/upload-keystore.jks" "$RUNNER_TEMP/jarsigner.out"
+        run: rm -f app/src-tauri/gen/android/keystore.properties "$RUNNER_TEMP/upload-keystore.jks" "$RUNNER_TEMP/jarsigner.out" "$RUNNER_TEMP/apksigner.out"
 
   ios-release:
     name: iOS release IPA (signed)
