@@ -80,9 +80,34 @@ function connectWs(wsUrl) {
   });
 }
 
-async function connectCdp() {
-  const deadline = Date.now() + TIMEOUT_MS;
+function liveWebViewSockets() {
+  try {
+    const unix = adb(['shell', 'cat', '/proc/net/unix']);
+    return [...new Set(unix.match(/webview_devtools_remote_\d+/g) || [])];
+  } catch {
+    return [];
+  }
+}
+
+function refreshAdbForward() {
+  for (const socket of liveWebViewSockets()) {
+    try { adb(['forward', '--remove', `tcp:${PORT}`]); } catch { /* ignore */ }
+    try {
+      adb(['forward', `tcp:${PORT}`, `localabstract:${socket}`]);
+      return socket;
+    } catch {
+      /* ignore */
+    }
+  }
+  return null;
+}
+
+async function connectCdp({ reconnect = false } = {}) {
+  const timeoutMs = reconnect ? 12000 : TIMEOUT_MS;
+  const deadline = Date.now() + timeoutMs;
   let lastError = '';
+  let lastRefresh = 0;
+  let missingSocket = 0;
   while (Date.now() < deadline) {
     try {
       const response = await fetch(`http://127.0.0.1:${PORT}/json`, { signal: AbortSignal.timeout(2000) });
@@ -96,6 +121,15 @@ async function connectCdp() {
       }
     } catch (error) {
       lastError = String(error);
+      if (reconnect && Date.now() - lastRefresh >= 1000) {
+        lastRefresh = Date.now();
+        if (!refreshAdbForward()) {
+          missingSocket++;
+          if (missingSocket >= 2) throw new Error(`WebView CDP socket not found: ${lastError}`);
+        } else {
+          missingSocket = 0;
+        }
+      }
     }
     await delay(500);
   }
@@ -120,11 +154,11 @@ function makeEvaluate(send) {
 
 const session = { socket: null, send: null, evaluate: null };
 
-async function openSession() {
+async function openSession(options = {}) {
   if (session.socket) {
     try { session.socket.close(); } catch { /* ignore */ }
   }
-  const { socket, send } = await connectCdp();
+  const { socket, send } = await connectCdp(options);
   session.socket = socket;
   session.send = send;
   session.evaluate = makeEvaluate(send);
@@ -138,7 +172,7 @@ async function evaluateWithReconnect(expression) {
     if (!/CDP timeout|CDP websocket/.test(message)) throw error;
     console.log(`CDP reconnect after: ${message}`);
     await delay(1000);
-    await openSession();
+    await openSession({ reconnect: true });
     await waitApp(session.evaluate);
     return await session.evaluate(expression);
   }

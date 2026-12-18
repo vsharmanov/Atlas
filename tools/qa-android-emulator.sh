@@ -79,7 +79,7 @@ restart_app() {
 }
 
 cleanup_mobile_qa() {
-  adb logcat -d -t 600 > dist/android-emulator/logcat-on-exit.txt 2>/dev/null || true
+  adb logcat -d -t 2000 > dist/android-emulator/logcat-on-exit.txt 2>/dev/null || true
   adb exec-out screencap -p > dist/android-emulator/emulator-exit.png 2>/dev/null || true
   adb shell wm density reset >/dev/null 2>&1 || true
   adb shell wm size reset >/dev/null 2>&1 || true
@@ -88,23 +88,51 @@ cleanup_mobile_qa() {
 }
 trap cleanup_mobile_qa EXIT
 
+run_cdp_scenario() {
+  local scenario="$1"
+  local out="dist/android-emulator/qa-android-${scenario}.json"
+  local attempt rc
+  for attempt in 1 2; do
+    if [ "$attempt" -gt 1 ]; then
+      echo "Retrying ${scenario} after CDP failure (attempt ${attempt})"
+      restart_app
+    fi
+    if ! forward_webview; then
+      echo "WebView CDP socket not found for ${scenario} (attempt ${attempt})" >&2
+      adb logcat -d -t 1500 > "dist/android-emulator/logcat-${scenario}-attempt${attempt}.txt" 2>/dev/null || true
+      if [ "$attempt" -eq 2 ]; then return 1; fi
+      continue
+    fi
+    set +e
+    node tools/qa-android-cdp.mjs "$scenario" --out "$out"
+    rc=$?
+    set -e
+    if [ "$rc" -eq 0 ]; then
+      return 0
+    fi
+    cp "$out" "dist/android-emulator/qa-android-${scenario}-attempt${attempt}.json" 2>/dev/null || true
+    adb logcat -d -t 1500 > "dist/android-emulator/logcat-${scenario}-attempt${attempt}.txt" 2>/dev/null || true
+    if [ "$attempt" -eq 2 ]; then
+      return "$rc"
+    fi
+    sleep 2
+  done
+}
+
 echo "Running compact CDP checks (phone density)"
-forward_webview
-node tools/qa-android-cdp.mjs compact --out dist/android-emulator/qa-android-compact.json
+run_cdp_scenario compact
 adb exec-out screencap -p > dist/android-emulator/emulator-compact.png
 
 echo "Running medium CDP checks (wm density 240)"
 adb shell wm density 240
 restart_app
-forward_webview
-node tools/qa-android-cdp.mjs medium --out dist/android-emulator/qa-android-medium.json
+run_cdp_scenario medium
 adb exec-out screencap -p > dist/android-emulator/emulator-medium.png
 
 echo "Running expanded CDP checks (wm density 160)"
 adb shell wm density 160
 restart_app
-forward_webview
-node tools/qa-android-cdp.mjs expanded --out dist/android-emulator/qa-android-expanded.json
+run_cdp_scenario expanded
 adb exec-out screencap -p > dist/android-emulator/emulator-expanded.png
 
 adb logcat -d -t 300 > dist/android-emulator/logcat-after-cdp.txt || true
