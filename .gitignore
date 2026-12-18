@@ -13,6 +13,13 @@ app/src-tauri/gen/apple/Pods/
 app/.vite/
 release/
 
+# Подпись мобильных сборок (не коммитить)
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
+keystore.properties
+
 # Системный мусор
 Thumbs.db
 desktop.ini
