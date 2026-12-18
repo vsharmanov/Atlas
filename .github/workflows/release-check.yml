@@ -12,9 +12,21 @@ on:
         required: false
         default: false
         type: boolean
+      wait_seconds:
+        description: 'Wait for assets to appear (seconds; 0 = do not wait)'
+        required: false
+        default: '0'
+        type: string
+  push:
+    tags:
+      - 'v*'
 
 permissions:
   contents: read
+
+concurrency:
+  group: release-check-${{ github.ref }}
+  cancel-in-progress: false
 
 env:
   GIT_AUTHOR_NAME: vsharmanov
@@ -26,6 +38,7 @@ jobs:
   release-assets:
     name: Check GitHub Release assets (all platforms)
     runs-on: ubuntu-latest
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -34,10 +47,18 @@ jobs:
       - name: Check release assets
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RELEASE_TAG: ${{ inputs.tag || github.ref_name }}
+          ALLOW_INCOMPLETE: ${{ inputs.allow_incomplete }}
+          WAIT_SECONDS: ${{ inputs.wait_seconds }}
         run: |
           set -euo pipefail
-          args=(--tag "${{ inputs.tag }}" --repo "${{ github.repository }}")
-          if [ "${{ inputs.allow_incomplete }}" = "true" ]; then
+          args=(--tag "$RELEASE_TAG" --repo "${{ github.repository }}")
+          if [ "$ALLOW_INCOMPLETE" = "true" ]; then
             args+=(--allow-incomplete)
+          fi
+          if [ "${{ github.event_name }}" = "push" ]; then
+            args+=(--wait 1800 --interval 15)
+          elif [ -n "$WAIT_SECONDS" ] && [ "$WAIT_SECONDS" != "0" ]; then
+            args+=(--wait "$WAIT_SECONDS" --interval 15)
           fi
           node tools/check-release-assets.mjs "${args[@]}"

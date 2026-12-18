@@ -9,9 +9,11 @@ const tag = argValue('--tag', positional || '');
 const repo = argValue('--repo', 'vsharmanov/Atlas');
 const token = process.env.GITHUB_TOKEN || process.env.GH_TOKEN || '';
 const allowIncomplete = args.includes('--allow-incomplete');
+const waitSeconds = Math.max(0, Number(argValue('--wait', '0')) || 0);
+const intervalSeconds = Math.max(1, Number(argValue('--interval', '15')) || 15);
 
 if (!tag) {
-  console.error('Использование: node tools/check-release-assets.mjs --tag v0.1.0 [--repo owner/name]');
+  console.error('Использование: node tools/check-release-assets.mjs --tag v0.1.0 [--repo owner/name] [--wait 1800] [--interval 15] [--allow-incomplete]');
   process.exit(1);
 }
 
@@ -56,23 +58,10 @@ const groups = [
   }
 ];
 
-async function main() {
-  const url = `https://api.github.com/repos/${repo}/releases/tags/${encodeURIComponent(tag)}`;
-  const response = await fetch(url, { headers });
-  if (response.status === 404) {
-    console.error(`Релиз ${tag} не найден в ${repo}`);
-    process.exit(1);
-  }
-  if (!response.ok) {
-    console.error(`GitHub API ответил ${response.status} для ${url}`);
-    process.exit(1);
-  }
-  const release = await response.json();
-  const assets = Array.isArray(release.assets) ? release.assets.map((asset) => asset.name) : [];
-  console.log(`Релиз ${tag} (${repo}): ${release.html_url || url}`);
-  console.log(`Ассетов: ${assets.length}`);
-  for (const name of assets) console.log(`  - ${name}`);
+const delay = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
+function buildReport(assets) {
+  const report = [];
   const missing = [];
   for (const group of groups) {
     const results = group.checks.map((check) => ({
@@ -81,23 +70,70 @@ async function main() {
     }));
     const missingChecks = results.filter((result) => !result.found).map((result) => result.label);
     if (missingChecks.length === 0) {
-      console.log(`PASS ${group.platform}: ${results.map((result) => result.label).join(', ')}`);
+      report.push(`PASS ${group.platform}: ${results.map((result) => result.label).join(', ')}`);
     } else {
       const present = results.filter((result) => result.found).map((result) => result.label);
-      console.log(`FAIL ${group.platform}: отсутствуют ${missingChecks.join(', ')}${present.length ? ` (есть: ${present.join(', ')})` : ''}`);
+      report.push(`FAIL ${group.platform}: отсутствуют ${missingChecks.join(', ')}${present.length ? ` (есть: ${present.join(', ')})` : ''}`);
       missing.push(`${group.platform}: ${missingChecks.join(', ')}`);
     }
   }
+  return { report, missing };
+}
 
-  if (missing.length > 0) {
-    console.error(`РЕЗУЛЬТАТ: релиз ${tag} неполный — ${missing.join('; ')}`);
-    if (allowIncomplete) {
-      console.error('ПРЕДУПРЕЖДЕНИЕ: неполный релиз допущен флагом --allow-incomplete (для старых релизов до настройки подписи Android/iOS).');
-      process.exit(0);
+function printRelease(release, assets, report) {
+  console.log(`Релиз ${tag} (${repo}): ${release.html_url || ''}`);
+  console.log(`Ассетов: ${assets.length}`);
+  for (const name of assets) console.log(`  - ${name}`);
+  for (const line of report) console.log(line);
+}
+
+async function main() {
+  const url = `https://api.github.com/repos/${repo}/releases/tags/${encodeURIComponent(tag)}`;
+  const deadline = Date.now() + waitSeconds * 1000;
+
+  while (true) {
+    const response = await fetch(url, { headers });
+    if (response.status === 404) {
+      if (Date.now() < deadline) {
+        console.log(`Релиз ${tag} ещё не создан — ожидаю появления (~${Math.ceil((deadline - Date.now()) / 1000)} с осталось)`);
+        await delay(intervalSeconds * 1000);
+        continue;
+      }
+      console.error(`Релиз ${tag} не найден в ${repo}`);
+      process.exit(1);
     }
+    if (!response.ok) {
+      console.error(`GitHub API ответил ${response.status} для ${url}`);
+      process.exit(1);
+    }
+
+    const release = await response.json();
+    const assets = Array.isArray(release.assets) ? release.assets.map((asset) => asset.name) : [];
+    const { report, missing } = buildReport(assets);
+
+    if (missing.length === 0) {
+      printRelease(release, assets, report);
+      console.log(`РЕЗУЛЬТАТ: релиз ${tag} содержит ассеты всех платформ (Windows, Linux, Android, iOS).`);
+      return;
+    }
+
+    if (allowIncomplete) {
+      printRelease(release, assets, report);
+      console.error(`РЕЗУЛЬТАТ: релиз ${tag} неполный — ${missing.join('; ')}`);
+      console.error('ПРЕДУПРЕЖДЕНИЕ: неполный релиз допущен флагом --allow-incomplete (для старых релизов до настройки подписи Android/iOS).');
+      return;
+    }
+
+    if (Date.now() < deadline) {
+      console.log(`Ожидание ассетов релиза ${tag}: пока отсутствуют — ${missing.join('; ')}; осталось ~${Math.ceil((deadline - Date.now()) / 1000)} с`);
+      await delay(intervalSeconds * 1000);
+      continue;
+    }
+
+    printRelease(release, assets, report);
+    console.error(`РЕЗУЛЬТАТ: релиз ${tag} неполный — ${missing.join('; ')}`);
     process.exit(2);
   }
-  console.log(`РЕЗУЛЬТАТ: релиз ${tag} содержит ассеты всех платформ (Windows, Linux, Android, iOS).`);
 }
 
 main().catch((error) => {
