@@ -13,6 +13,7 @@ export default function VolumeView(props: {
   lang: Lang;
   read: Set<string>;
   bookmarks: Set<string>;
+  activeArticleId?: string | null;
   reduceMotion: boolean;
   theme: ResolvedTheme;
   onBack: () => void;
@@ -240,6 +241,7 @@ export default function VolumeView(props: {
                   lang={props.lang}
                   read={props.read.has(card.id)}
                   bookmarked={props.bookmarks.has(card.id)}
+                  active={props.activeArticleId === card.id}
                   onOpen={() => props.onOpenArticle(card.id)}
                 />
               )}

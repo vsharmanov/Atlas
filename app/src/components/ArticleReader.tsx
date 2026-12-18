@@ -53,6 +53,16 @@ export default function ArticleReader(props: {
   onMount(() => closeBtn?.focus());
   onCleanup(() => { if (copyTimer) window.clearTimeout(copyTimer); });
 
+  const focusList = () => {
+    const active = document.querySelector<HTMLElement>('main .article-card.active, main .bookmark-open.active');
+    if (active) {
+      active.focus();
+      return;
+    }
+    const fallback = document.querySelector<HTMLElement>('main .article-card:not(:disabled), main .bookmark-open');
+    fallback?.focus();
+  };
+
   const citationText = () =>
     `«${props.article.title}» — ${props.volume.title}, ${t(props.lang, 'volumeLabel').toLowerCase()} ${props.volume.num}. ${t(props.lang, 'brand')}.`;
   const linkText = () => `atlas://article/${props.volume.num}/${encodeURIComponent(props.article.id)}`;
@@ -165,6 +175,9 @@ export default function ArticleReader(props: {
       <article ref={readerRef} class="reader" role="dialog" aria-modal={props.docked ? undefined : 'true'} aria-labelledby="reader-title" style={themeStyle(props.volume, props.theme)} onKeyDown={onKeyDown}>
         <div class="reader-bar">
           <button ref={closeBtn} type="button" class="btn" onClick={() => props.onClose()}>← {t(props.lang, 'backToVolume')}</button>
+          <Show when={props.docked}>
+            <button type="button" class="btn" onClick={() => focusList()}>{t(props.lang, 'toList')}</button>
+          </Show>
           <Show when={props.canGoBack}>
             <button type="button" class="btn" onClick={() => props.onBack()}>↩ {t(props.lang, 'backArticle')}</button>
           </Show>

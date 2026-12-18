@@ -9,6 +9,7 @@ export default function ArticleCard(props: {
   lang: Lang;
   read: boolean;
   bookmarked: boolean;
+  active?: boolean;
   onOpen: () => void;
 }) {
   const isStub = () => props.article.status === 'stub';
@@ -16,8 +17,10 @@ export default function ArticleCard(props: {
     <button
       type="button"
       class="article-card"
-      classList={{ stub: isStub(), read: props.read }}
+      classList={{ stub: isStub(), read: props.read, active: !!props.active }}
       disabled={isStub()}
+      data-article-id={props.article.id}
+      aria-current={props.active ? 'true' : undefined}
       onClick={() => props.onOpen()}
       aria-label={`${props.article.title}${isStub() ? ' — ' + t(props.lang, 'stub') : ''}`}
     >

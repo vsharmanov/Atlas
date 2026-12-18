@@ -12,6 +12,7 @@ export default function ChapterView(props: {
   lang: Lang;
   read: Set<string>;
   bookmarks: Set<string>;
+  activeArticleId?: string | null;
   theme: ResolvedTheme;
   onBack: () => void;
   onOpenChapter: (chapterIndex: number) => void;
@@ -92,6 +93,7 @@ export default function ChapterView(props: {
                   lang={props.lang}
                   read={props.read.has(card.id)}
                   bookmarked={props.bookmarks.has(card.id)}
+                  active={props.activeArticleId === card.id}
                   onOpen={() => props.onOpenArticle(card.id)}
                 />
               )}

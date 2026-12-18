@@ -13,6 +13,7 @@ export default function BookmarksView(props: {
   volumes: Volume[];
   bookmarks: Set<string>;
   lang: Lang;
+  activeArticleId?: string | null;
   onOpenArticle: (volIndex: number, articleId: string) => void;
   onRemoveBookmark: (articleId: string) => void;
 }) {
@@ -46,10 +47,13 @@ export default function BookmarksView(props: {
           <ul class="bookmarks-list">
             <For each={entries()}>
               {(entry) => (
-                <li class="bookmark-row">
+                <li class="bookmark-row" classList={{ active: props.activeArticleId === entry.card.id }}>
                   <button
                     type="button"
                     class="bookmark-open"
+                    classList={{ active: props.activeArticleId === entry.card.id }}
+                    aria-current={props.activeArticleId === entry.card.id ? 'true' : undefined}
+                    data-article-id={entry.card.id}
                     onClick={() => props.onOpenArticle(entry.vi, entry.card.id)}
                   >
                     <span class="bookmark-volume mono">

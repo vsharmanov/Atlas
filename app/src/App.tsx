@@ -216,8 +216,28 @@ export default function App() {
   };
 
   const restoreFocus = (element: HTMLElement | null) => {
-    if (element && element.isConnected) queueMicrotask(() => element.focus());
+    if (!element) return;
+    queueMicrotask(() => {
+      let target: HTMLElement | null = element.isConnected ? element : null;
+      if (!target) {
+        const articleId = element.getAttribute('data-article-id');
+        if (articleId) {
+          target = document.querySelector<HTMLElement>(`main [data-article-id="${articleId.replace(/"/g, '\\"')}"]`);
+        }
+      }
+      if (target && target.isConnected) target.focus();
+    });
   };
+
+  const sameView = (a: View, b: View) => {
+    if (a.name !== b.name) return false;
+    if (a.name === 'volume' && b.name === 'volume') return a.vol === b.vol;
+    if (a.name === 'chapter' && b.name === 'chapter') return a.vol === b.vol && a.chapter === b.chapter;
+    return true;
+  };
+
+  const sameReader = (a: ReaderRef | null, b: ReaderRef | null) =>
+    a === b || (!!a && !!b && a.vol === b.vol && a.id === b.id);
 
   const snapshot = (): NavSnapshot => ({
     view: view(),
@@ -230,8 +250,8 @@ export default function App() {
 
   const applySnapshot = (next: NavSnapshot, restore = true) => {
     const prev = snapshot();
-    setView(next.view);
-    setReader(next.reader);
+    if (!sameView(next.view, prev.view)) setView(next.view);
+    if (!sameReader(next.reader, prev.reader)) setReader(next.reader);
     setReaderHistory(next.readerHistory);
     setSearchOpen(next.searchOpen);
     setSettingsOpen(next.settingsOpen);
@@ -344,6 +364,10 @@ export default function App() {
     if (current && current.vol === volIndex && current.id === articleId) return;
     markRead(articleId);
     if (current) {
+      if (!pushHistory) {
+        const active = document.activeElement;
+        if (active instanceof HTMLElement && active.closest('main')) readerOpener = active;
+      }
       pushNav(pushHistory
         ? { reader: { vol: volIndex, id: articleId }, readerHistory: [...readerHistory(), current] }
         : { reader: { vol: volIndex, id: articleId }, readerHistory: [] });
@@ -621,6 +645,7 @@ export default function App() {
                 volumes={volumes()}
                 bookmarks={bookmarkIds()}
                 lang={lang()}
+                activeArticleId={reader()?.id ?? null}
                 onOpenArticle={(vi, id) => openArticle(vi, id)}
                 onRemoveBookmark={(id) => toggleBookmark(id)}
               />
@@ -636,6 +661,7 @@ export default function App() {
                   lang={lang()}
                   read={readIds()}
                   bookmarks={bookmarkIds()}
+                  activeArticleId={reader()?.id ?? null}
                   reduceMotion={reduceMotion()}
                   theme={resolvedTheme()}
                   onBack={navBack}
@@ -650,6 +676,7 @@ export default function App() {
                 lang={lang()}
                 read={readIds()}
                 bookmarks={bookmarkIds()}
+                activeArticleId={reader()?.id ?? null}
                 theme={resolvedTheme()}
                 onBack={navBack}
                 onOpenChapter={(chapterIndex) => openChapter(ctx.index, chapterIndex)}
