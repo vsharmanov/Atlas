@@ -20,10 +20,14 @@ export default function VirtualGrid<T>(props: {
   const [width, setWidth] = createSignal(0);
   const [height, setHeight] = createSignal(520);
   const [scrollTop, setScrollTop] = createSignal(0);
+  const [medium, setMedium] = createSignal(false);
   let viewport!: HTMLDivElement;
   let lastKey = '';
 
-  const columns = createMemo(() => Math.max(1, Math.floor((width() + gap()) / (minColumnWidth() + gap()))));
+  const columns = createMemo(() => {
+    const raw = Math.max(1, Math.floor((width() + gap()) / (minColumnWidth() + gap())));
+    return medium() ? Math.min(raw, 2) : raw;
+  });
   const rowHeight = () => itemHeight() + gap();
   const rows = createMemo(() => Math.ceil(props.items.length / columns()));
   const viewportRows = createMemo(() => Math.max(1, Math.ceil(height() / rowHeight())));
@@ -74,6 +78,15 @@ export default function VirtualGrid<T>(props: {
       if (viewport && lastKey) scrollPositions.set(lastKey, viewport.scrollTop);
       observer.disconnect();
     });
+  });
+
+  onMount(() => {
+    if (typeof window.matchMedia !== 'function') return;
+    const mq = window.matchMedia('(min-width: 600px) and (max-width: 1024px)');
+    setMedium(mq.matches);
+    const onChange = (event: MediaQueryListEvent) => setMedium(event.matches);
+    mq.addEventListener?.('change', onChange);
+    onCleanup(() => mq.removeEventListener?.('change', onChange));
   });
 
   return (

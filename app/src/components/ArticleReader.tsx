@@ -38,6 +38,7 @@ export default function ArticleReader(props: {
   volume: Volume;
   lang: Lang;
   theme: ResolvedTheme;
+  docked?: boolean;
   bookmarked: boolean;
   canGoBack: boolean;
   onBack: () => void;
@@ -115,7 +116,7 @@ export default function ArticleReader(props: {
   };
 
   const onKeyDown = (e: KeyboardEvent) => {
-    if (e.key !== 'Tab' || !readerRef) return;
+    if (props.docked || e.key !== 'Tab' || !readerRef) return;
     const focusable = Array.from(
       readerRef.querySelectorAll<HTMLElement>(
         'button:not(:disabled), input:not(:disabled), select:not(:disabled), a[href], [tabindex]:not([tabindex="-1"])'
@@ -156,8 +157,12 @@ export default function ArticleReader(props: {
   const hasExtended = () => blocks().length > 0 || artifacts().length > 0;
 
   return (
-    <div class="reader-backdrop" onClick={(e) => { if (e.target === e.currentTarget) props.onClose(); }}>
-      <article ref={readerRef} class="reader" role="dialog" aria-modal="true" aria-labelledby="reader-title" style={themeStyle(props.volume, props.theme)} onKeyDown={onKeyDown}>
+    <div
+      class="reader-backdrop"
+      classList={{ docked: !!props.docked }}
+      onClick={(e) => { if (!props.docked && e.target === e.currentTarget) props.onClose(); }}
+    >
+      <article ref={readerRef} class="reader" role="dialog" aria-modal={props.docked ? undefined : 'true'} aria-labelledby="reader-title" style={themeStyle(props.volume, props.theme)} onKeyDown={onKeyDown}>
         <div class="reader-bar">
           <button ref={closeBtn} type="button" class="btn" onClick={() => props.onClose()}>← {t(props.lang, 'backToVolume')}</button>
           <Show when={props.canGoBack}>

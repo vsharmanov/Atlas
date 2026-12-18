@@ -14,6 +14,7 @@ export default function BookmarksView(props: {
   bookmarks: Set<string>;
   lang: Lang;
   onOpenArticle: (volIndex: number, articleId: string) => void;
+  onRemoveBookmark: (articleId: string) => void;
 }) {
   const entries = createMemo<BookmarkEntry[]>(() => {
     const out: BookmarkEntry[] = [];
@@ -45,10 +46,10 @@ export default function BookmarksView(props: {
           <ul class="bookmarks-list">
             <For each={entries()}>
               {(entry) => (
-                <li>
+                <li class="bookmark-row">
                   <button
                     type="button"
-                    class="bookmark-row"
+                    class="bookmark-open"
                     onClick={() => props.onOpenArticle(entry.vi, entry.card.id)}
                   >
                     <span class="bookmark-volume mono">
@@ -59,6 +60,15 @@ export default function BookmarksView(props: {
                       <span>{entry.card.category}</span>
                       <span class={statusClass(entry.card.status)}>{statusText(entry.card.status)}</span>
                     </span>
+                  </button>
+                  <button
+                    type="button"
+                    class="bookmark-remove"
+                    aria-label={t(props.lang, 'bookmarkRemove')}
+                    title={t(props.lang, 'bookmarkRemove')}
+                    onClick={() => props.onRemoveBookmark(entry.card.id)}
+                  >
+                    ✕
                   </button>
                 </li>
               )}

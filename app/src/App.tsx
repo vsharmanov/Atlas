@@ -143,6 +143,11 @@ export default function App() {
   const [textScale, setTextScale] = createSignal<TextScale>(loadTextScale());
   const [themeMode, setThemeMode] = createSignal<ThemeMode>(loadThemeMode());
   const [systemDark, setSystemDark] = createSignal(prefersDark());
+  const [isWide, setIsWide] = createSignal(
+    typeof window !== 'undefined' && typeof window.matchMedia === 'function'
+      ? window.matchMedia('(min-width: 1025px)').matches
+      : false
+  );
   const resolvedTheme = (): ResolvedTheme => {
     const mode = themeMode();
     return mode === 'system' ? (systemDark() ? 'dark' : 'light') : mode;
@@ -185,7 +190,7 @@ export default function App() {
   });
 
   createEffect(() => {
-    document.body.style.overflow = reader() || searchOpen() || settingsOpen() ? 'hidden' : '';
+    document.body.style.overflow = ((reader() && !isWide()) || searchOpen() || settingsOpen()) ? 'hidden' : '';
   });
 
   const persistRead = (next: Set<string>) => {
@@ -545,6 +550,15 @@ export default function App() {
   });
 
   onMount(() => {
+    if (typeof window.matchMedia !== 'function') return;
+    const media = window.matchMedia('(min-width: 1025px)');
+    const onChange = (event: MediaQueryListEvent) => setIsWide(event.matches);
+    setIsWide(media.matches);
+    media.addEventListener?.('change', onChange);
+    onCleanup(() => media.removeEventListener?.('change', onChange));
+  });
+
+  onMount(() => {
     const onKey = (e: KeyboardEvent) => {
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
         e.preventDefault();
@@ -572,7 +586,7 @@ export default function App() {
   });
 
   return (
-    <div class="app">
+    <div class="app" classList={{ 'reader-docked': !!readerCtx() && isWide() }}>
       <a class="skip-link" href="#main">{t(lang(), 'skipToContent')}</a>
       <header class="topbar">
         <button type="button" class="brand" onClick={goHome} aria-label={t(lang(), 'homeAria')}>
@@ -608,6 +622,7 @@ export default function App() {
                 bookmarks={bookmarkIds()}
                 lang={lang()}
                 onOpenArticle={(vi, id) => openArticle(vi, id)}
+                onRemoveBookmark={(id) => toggleBookmark(id)}
               />
             </Show>
           }
@@ -652,6 +667,7 @@ export default function App() {
             volume={ctx.volume}
             lang={lang()}
             theme={resolvedTheme()}
+            docked={isWide()}
             bookmarked={bookmarkIds().has(ctx.article.id)}
             canGoBack={readerHistory().length > 0}
             onBack={() => backInReader()}
