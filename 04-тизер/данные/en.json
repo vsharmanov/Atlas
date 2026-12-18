@@ -151,7 +151,7 @@
       "title": "Pong",
       "what": "An arcade machine with two paddles and a ball.",
       "who": "1972, Atari, Nolan Bushnell and Allan Alcorn.",
-      "hook": "The first prototype was placed in a bar and a few days later was found jammed with coins: the coin-return mechanism had broken, not the game.",
+      "hook": "The first prototype was placed in a bar, and a few days later the machine stopped working: the coin mechanism had overflowed with coins, not the game.",
       "why": "It was with Pong that video games became a market in their own right: an ordinary machine in a bar made money without the developer's involvement. Its success showed that a game could earn steadily and gave rise to the arcade industry.",
       "links": [
         "Computer Space",
@@ -165,7 +165,7 @@
       "blocks": [
         {
           "title": "Features and legacy",
-          "content": "Pong consisted of two paddles, a ball and a score on screen, yet it turned video games into a sustainable business: the machine made money without the developer's involvement. The prototype in the bar was said to have broken down because its coin container overflowed."
+          "content": "Pong consisted of two paddles, a ball and a score on screen, yet it turned video games into a sustainable business: the machine made money without the developer's involvement. The prototype in the bar stopped working because its coin mechanism overflowed."
         }
       ],
       "artifacts": [
@@ -190,7 +190,7 @@
             },
             {
               "label": "Prototype",
-              "value": "the bar Andy Capp's Tavern"
+              "value": "Andy Capp's Tavern bar"
             },
             {
               "label": "Home version",
@@ -225,7 +225,7 @@
       "blocks": [
         {
           "title": "Promise vs. fact",
-          "content": "Released to tie in with Spielberg's film in five weeks, the game fell short of expectations: its limited time budget did not allow a full adventure project. Rumours of buried unsold cartridges were confirmed in 2014, when archaeologists and journalists found them at a landfill in New Mexico."
+          "content": "Made in five weeks to tie in with Spielberg's film, the game fell short of expectations: its limited time budget did not allow a full adventure project. Rumours of buried unsold cartridges were confirmed in 2014, when archaeologists and journalists found them at a landfill in New Mexico."
         }
       ],
       "artifacts": [
@@ -345,7 +345,7 @@
       "blocks": [
         {
           "title": "Features and legacy",
-          "content": "The first level, 1-1, works as hidden tutorial: the mushroom, the enemy and the pit teach the mechanics without words. The game set the platformer standard and made Mario Nintendo's mascot."
+          "content": "The first level, 1-1, works as a hidden tutorial: the mushroom, the enemy and the pit teach the mechanics without words. The game set the platformer standard and made Mario Nintendo's mascot."
         }
       ],
       "artifacts": [
@@ -614,7 +614,7 @@
             },
             {
               "label": "Sales",
-              "value": "over 300 million copies (2023)"
+              "value": "over 425 million copies (2026)"
             }
           ],
           "source": "Minecraft — Mojang articles — https://www.minecraft.net/en-us/article; Wikipedia: Minecraft — https://en.wikipedia.org/wiki/Minecraft",
@@ -627,8 +627,8 @@
       "title": "No Man's Sky",
       "what": "A space sandbox with procedural planets that became a symbol of broken promises.",
       "who": "August 2016, Hello Games, Sean Murray.",
-      "hook": "At its 2016 launch it had neither the promised multiplayer nor some features; by 2018 the NEXT update added co-op play and building, and subsequent free updates expanded the content.",
-      "why": "The best-known example that a failed launch can be fixed: years of free updates gave the game back its promised content. The story shows that trust can be rebuilt, but it costs years of work and reputation.",
+      "hook": "At its 2016 launch it had neither the promised multiplayer nor some features; the 2018 NEXT update added full multiplayer and expanded base building, and subsequent free updates expanded the content.",
+      "why": "The best-known example of a failed launch being fixed: years of free updates gave the game back its promised content. The story shows that trust can be rebuilt, but it costs years of work and reputation.",
       "links": [
         "Cyberpunk 2077",
         "Anthem",
@@ -641,7 +641,7 @@
       "blocks": [
         {
           "title": "Promise vs. fact",
-          "content": "At its 2016 launch the game lacked the promised multiplayer and some mechanics. The NEXT update in 2018 added co-op play and building, and subsequent free updates expanded the content; rebuilding trust took years."
+          "content": "At its 2016 launch the game lacked the promised multiplayer and some mechanics. The NEXT update in 2018 added full multiplayer and expanded base building, and subsequent free updates expanded the content; rebuilding trust took years."
         }
       ],
       "artifacts": [
@@ -666,7 +666,7 @@
             },
             {
               "label": "NEXT update",
-              "value": "2018: multiplayer and building"
+              "value": "2018: multiplayer and expanded base building"
             },
             {
               "label": "Model",

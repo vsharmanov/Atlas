@@ -110,7 +110,7 @@
       ],
       "artifacts": [
         {
-          "caption": "Node fact sheet: platform, dates, functions and first addresses.",
+          "caption": "Node fact sheet: platform, dates, functions and nodes.",
           "rows": [
             {
               "label": "Year",
@@ -394,7 +394,7 @@
     "net-http-1-1": {
       "title": "HTTP/1.1",
       "what": "An application-layer protocol for transferring hypertext; version 1.1 established persistent connections and the Host header.",
-      "who": "1997, RFC 2068/2616, IETF working group.",
+      "who": "1997 (RFC 2068; RFC 2616 — 1999), IETF working group.",
       "hook": "Before HTTP/1.1, browsers opened a separate connection for almost every resource; keep-alive and pipelining simplified loading, but request queuing remained — solved later by HTTP/2 and HTTP/3.",
       "why": "HTTP/1.1 became the basis of mass web traffic: caching and headers made it possible to serve millions of pages. At the same time, the problem of many connections per page emerged, which later led to HTTP/2.",
       "links": [
@@ -414,7 +414,7 @@
       ],
       "artifacts": [
         {
-          "caption": "Protocol fact sheet: versions, connections and headers.",
+          "caption": "Protocol fact sheet: versions, connections and successors.",
           "rows": [
             {
               "label": "RFC 2068",
@@ -438,7 +438,7 @@
             },
             {
               "label": "Pipelining",
-              "value": "pipelining without guaranteed response order"
+              "value": "pipelining with responses in request order (causes HOL blocking)"
             },
             {
               "label": "Successors",
@@ -454,7 +454,7 @@
     "net-bgp": {
       "title": "BGP",
       "what": "A routing protocol between autonomous systems, that is, between providers.",
-      "who": "1989, standard RFC 4271 (BGP-4 — 1994).",
+      "who": "1989, RFC 1105; BGP-4 — 1994, current standard RFC 4271 (2006).",
       "hook": "It trusts its neighbors: if a provider announces someone else's addresses as its own, traffic will go to it — and there is no verification in the base protocol.",
       "why": "BGP linked networks of different providers around the world, but it is built on trust: the base protocol does not verify others' route announcements. That is why a single error or malicious intent can send traffic the wrong way and disrupt other networks.",
       "links": [

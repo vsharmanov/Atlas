@@ -87,7 +87,7 @@
     "pc-altair-8800": {
       "title": "Altair 8800",
       "what": "The first mass-market home computer, sold as a build-it-yourself kit.",
-      "who": "January 1975, MITS, designed by Ed Roberts. Kit — $397, assembled — $621.",
+      "who": "January 1975 (the Popular Electronics issue appeared on December 19, 1974), MITS, designed by Ed Roberts. Kit — $439, assembled — $621.",
       "hook": "The base configuration had 256 bytes of memory, and programs had to be entered with toggle switches: there was no keyboard and no screen.",
       "why": "Shows the lowest starting point: minimal memory, manual input, an interface of lamps. Sets the benchmark for “before convenience”.",
       "links": [
@@ -102,7 +102,7 @@
       "blocks": [
         {
           "title": "What it could do",
-          "content": "In its base version the machine ran programs entered with toggle switches and stored them in 256 bytes of RAM. S-100 expansion boards could add memory, a serial port, a video terminal and a drive; it was for the Altair that Bill Gates and Paul Allen wrote Altair BASIC in 1975."
+          "content": "In its base version the machine ran programs entered with toggle switches and stored them in 256 bytes of RAM. S-100 expansion boards could add memory, a serial port, a video terminal and a drive; it was for the Altair that Bill Gates and Paul Allen wrote Altair BASIC in 1975. About 25,000 units were sold in total."
         }
       ],
       "artifacts": [
@@ -131,11 +131,11 @@
             },
             {
               "label": "Price",
-              "value": "$397 kit, $621 assembled"
+              "value": "$439 kit, $621 assembled"
             },
             {
               "label": "Year",
-              "value": "January 1975, MITS"
+              "value": "1975 (announced December 19, 1974), MITS"
             }
           ],
           "source": "Computer History Museum, catalog — https://www.computerhistory.org/collections/catalog/; Wikipedia “Altair 8800” — https://en.wikipedia.org/wiki/Altair_8800",
@@ -153,7 +153,6 @@
       "links": [
         "VisiCalc",
         "5.25″ floppy disk",
-        "25″",
         "Apple DOS."
       ],
       "sources": [
@@ -267,8 +266,8 @@
     },
     "pc-commodore-64": {
       "title": "Commodore 64",
-      "what": "The best-selling single-case computer in history.",
-      "who": "1982, Commodore, price $595.",
+      "what": "The best-selling single computer model in history.",
+      "who": "August 1982, Commodore, price $595.",
       "hook": "Inside was the SID chip, which could synthesize three voices with filters — on a home machine cheaper than many competitors.",
       "why": "An example of how cheap hardware and one brilliant part create cult status: sound here becomes a resource in its own right.",
       "links": [
@@ -333,7 +332,7 @@
       "title": "Compaq Portable",
       "what": "The first portable computer fully compatible with the IBM PC.",
       "who": "1983, Compaq, $3590.",
-      "hook": "The BIOS was rewritten from scratch by a team of engineers — and that is exactly what proved that cloning IBM was legal.",
+      "hook": "The BIOS was rewritten from scratch by a team of engineers — and this showed that a compatible clone could be built without copying IBM's code.",
       "why": "Shows that a compatible clone can be legal and create a new market: Compaq proved demand for portable IBM-compatible machines, though it cost noticeably more than a desktop IBM PC.",
       "links": [
         "IBM PC",

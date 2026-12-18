@@ -366,7 +366,7 @@
             },
             {
               "label": "Standard",
-              "value": "NIST SP 800-216 (2023), guidelines on disclosed vulnerabilities"
+              "value": "NIST SP 800-216 (2023), guidelines on vulnerability disclosure"
             },
             {
               "label": "Scoring",
@@ -448,7 +448,7 @@
       "title": "TLS 1.0",
       "what": "A web traffic encryption protocol that replaced SSL 3.0; the current version is TLS 1.3.",
       "who": "SSL 3.0 — 1996; TLS 1.0 — 1999, RFC 2246; TLS 1.3 — 2018, RFC 8446; TLS 1.0/1.1 were officially deprecated by RFC 8996 (2021).",
-      "hook": "In March 2021 the IETF officially prohibited the use of TLS 1.0 and 1.1 (RFC 8996); the modern standard is TLS 1.3 (RFC 8446, 2018).",
+      "hook": "In March 2021 the IETF officially deprecated TLS 1.0 and 1.1 (RFC 8996); the modern standard is TLS 1.3 (RFC 8446, 2018).",
       "why": "TLS is the basis for protecting web transactions; retiring outdated versions closes known weaknesses but requires updating old clients and servers.",
       "links": [
         "certificates",
@@ -504,7 +504,7 @@
     "sec-cherv-morrisa-1988": {
       "title": "Morris worm (1988)",
       "what": "The first mass network incident and the organisation created to respond to such events.",
-      "who": "2 November 1988; CERT/CC founded in 1988 at Carnegie Mellon University.",
+      "who": "2 November 1988; CERT/CC founded in November 1988 at Carnegie Mellon University.",
       "hook": "The incident showed that security is not a product but a process: response had to be done manually, by telephone, because no shared alert channel existed.",
       "why": "The incident showed that security is a process, not a product: time to notification becomes an important metric. It marked the beginning of incident detection and response practices (CERT/CC).",
       "links": [
@@ -544,7 +544,7 @@
             },
             {
               "label": "Response",
-              "value": "creation of CERT/CC in December 1988"
+              "value": "creation of CERT/CC in November 1988"
             },
             {
               "label": "Trial",
@@ -560,7 +560,7 @@
     "sec-heartbleed-2014": {
       "title": "Heartbleed (2014)",
       "what": "A vulnerability in a popular cryptography library that made servers return chunks of their memory.",
-      "who": "Discovered in 2014 (OpenSSL), affected a significant part of the internet.",
+      "who": "Disclosed on 7 April 2014; the vulnerable library was OpenSSL 1.0.1–1.0.1f, and it affected a significant part of the internet.",
       "hook": "The bug was in checking the response length — one line that no one had checked for years — and fixing it required mass certificate replacement.",
       "why": "Heartbleed clearly showed the cost of shared dependency: a bug in one library affects thousands of systems. The story became an argument for audits and patch management.",
       "links": [

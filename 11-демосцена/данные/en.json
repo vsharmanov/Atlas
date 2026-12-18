@@ -94,9 +94,9 @@
   "articles": {
     "demo-state-of-the-art": {
       "title": "State of the Art",
-      "what": "An Amiga demo built like a music video: vector animation and effects run in real time to tracker music.",
-      "who": "29 December 1992, The Party 1992 (Denmark), Norwegian group Spaceballs. First place in Amiga Demo.",
-      "hook": "The whole show runs on an Amiga with a 7.16 MHz processor and 512 kilobytes of memory — a machine weaker than a modern calculator.",
+      "what": "An Amiga demo built like a music video: vector animation and effects run in real time to tracker music by Travolta.",
+      "who": "29 December 1992, The Party 1992 (Aars, Denmark), Norwegian group Spaceballs. First place in Amiga Demo.",
+      "hook": "The whole show fits on a single Amiga floppy disk (880 KB) and runs in real time on an Amiga 500 (PAL, 7.09 MHz) with 1 MB of RAM — the stock 512 KB plus a 512 KB expansion.",
       "why": "Sets the ambitious bar of the Amiga era: here a demo is valued as a complete music video rather than a set of tricks, and synchronisation with music becomes a mandatory standard.",
       "links": [
         "Spaceballs",
@@ -111,7 +111,7 @@
       "blocks": [
         {
           "title": "Technical breakdown",
-          "content": "Vector animation and effects run in real time to tracker music on an Amiga with a 7.16 MHz processor and 512 KB of memory. The demo is valued as a complete music video rather than a set of tricks, and sets the standard of synchronisation with music for the Amiga era."
+          "content": "Footage of dancers was converted into vector data and played back in real time; to achieve the effects the group hacked the Amiga chipset and used memory from the expansion port (1 MB of RAM in total). The music is Travolta's track «Condom Corruption», written in Noisetracker/Protracker."
         }
       ],
       "artifacts": [
@@ -120,7 +120,7 @@
           "rows": [
             {
               "label": "Platform",
-              "value": "Amiga"
+              "value": "Amiga 500 (OCS)"
             },
             {
               "label": "Group",
@@ -128,7 +128,7 @@
             },
             {
               "label": "Premiere",
-              "value": "29 December 1992, The Party 1992, Denmark"
+              "value": "29 December 1992, The Party 1992, Aars, Denmark"
             },
             {
               "label": "Compo and place",
@@ -136,7 +136,7 @@
             },
             {
               "label": "Hardware",
-              "value": "Motorola 68000, 7.16 MHz, 512 KB RAM"
+              "value": "Motorola 68000, 7.09 MHz (PAL), 1 MB RAM (512 KB + 512 KB expansion)"
             }
           ],
           "source": "pouët.net, production 99; Demozoo, production 2",
@@ -148,8 +148,8 @@
     "demo-second-reality": {
       "title": "Second Reality",
       "what": "An MS-DOS demo shown by Future Crew at Assembly 1993: a set of 2D and 3D effects synchronised with music.",
-      "who": "30 July 1993, Assembly 1993 (Helsinki), Finnish group Future Crew. First place in PC Demo; public release — October 1993.",
-      "hook": "In 2013, for the demo's 20th anniversary, Future Crew released the source code and data on GitHub under the Unlicense — anyone can build the legend themselves.",
+      "who": "30 July 1993, Assembly 1993 (Helsinki), Finnish group Future Crew; the demo was originally titled Unreal ][ – The 2nd Reality. First place in PC Demo; public release — October 1993.",
+      "hook": "In August 2013, for the demo's 20th anniversary, Future Crew released the source code and data on GitHub under the Unlicense — anyone can build the legend themselves.",
       "why": "A benchmark of the PC era: it set the top bar in 1993, and its ports and remakes still command respect decades later.",
       "links": [
         "Future Crew",
@@ -164,11 +164,11 @@
       "blocks": [
         {
           "title": "Technical breakdown",
-          "content": "An MS-DOS demo: a set of 2D and 3D effects synchronised with tracker music. It ran on an IBM PC with VGA graphics and a Sound Blaster sound card; in 1993 this set the top bar for PC demos."
+          "content": "Effects include real-time 3D graphics, image scaling and warping, and Moiré patterns; the tight synchronisation with music was uncommon in 1993. The demo targeted an Intel 80486 (and ran on an 80386), with VGA and a Sound Blaster Pro or Gravis Ultrasound."
         },
         {
           "title": "Primary source and source code",
-          "content": "The premiere took place at Assembly 1993. For the demo's 20th anniversary, in 2013, Future Crew released the source code and data on GitHub under the Unlicense — the work can be built independently."
+          "content": "The premiere took place at Assembly 1993. In August 2013, for the demo's 20th anniversary, Future Crew released the source code and data on GitHub under the Unlicense — the work can be built independently."
         }
       ],
       "artifacts": [
@@ -201,7 +201,7 @@
             },
             {
               "label": "Source code",
-              "value": "released in 2013 under the Unlicense"
+              "value": "released in August 2013 under the Unlicense"
             }
           ],
           "source": "Wikipedia «Second Reality»; Demozoo, production 108",
@@ -213,7 +213,7 @@
     "demo-fr-08-the-product": {
       "title": "fr-08: .the .product",
       "what": "Farbrausch's 64-kilobyte intro: an eleven-minute 3D show with procedural textures and synthesised music.",
-      "who": "December 2000, The Party 2000 (Arhus, Denmark), German group Farbrausch. First place in PC 64K Intro.",
+      "who": "December 2000, The Party 2000 (Aars, Denmark), German group Farbrausch. First place in PC 64K Intro.",
       "hook": "All graphics and music are generated by code: textures are built by a procedural generator, sound by the group's own V2 synthesiser, and the executable is packed with a modified UPX.",
       "why": "Marks the beginning of the «64k era»: in this class the choice between ready-made data and procedural generation becomes decisive, and code packing stands out as a separate area of mastery.",
       "links": [
@@ -229,7 +229,7 @@
       "blocks": [
         {
           "title": "Technical breakdown",
-          "content": "The 3D show fits into 64 KB: textures are built by a procedural generator, music is synthesised by the group's own V2 synthesiser, and the executable is packed with a modified UPX. In this class the choice between ready-made data and procedural generation becomes decisive."
+          "content": "The show runs for about 11 minutes: complex scenes of procedural textures are built by code, music is played by the group's own MIDI synthesiser V2 (sequenced in Logic Audio), and the executable is packed with a modified UPX."
         }
       ],
       "artifacts": [
@@ -250,7 +250,7 @@
             },
             {
               "label": "Premiere",
-              "value": "December 2000, The Party 2000, Arhus, Denmark"
+              "value": "December 2000, The Party 2000, Aars, Denmark"
             },
             {
               "label": "Compo and place",
@@ -271,8 +271,8 @@
       "title": ".kkrieger",
       "what": "A first-person shooter packed entirely into 96 kilobytes.",
       "who": "April 2004, Breakpoint 2004, German group .theprodukkt (a Farbrausch division). First place in the 96k game compo; the game remained a beta.",
-      "hook": "The file contains no ready-made texture or model: geometry, textures and levels are created procedurally at launch, and the game's size is exactly 98,304 bytes.",
-      "why": "The high point of the procedural direction: a demo becomes a fully playable game and sets the standard for the «wild» compo, where the size limit matters more than the genre.",
+      "hook": "The file contains no ready-made texture or model: geometry, textures and levels are created procedurally at launch, and the executable file is 97,280 bytes (95 KiB).",
+      "why": "The high point of the procedural direction: a demo becomes a fully playable game and sets the standard for a compo where the size limit matters more than the genre.",
       "links": [
         "Farbrausch",
         "Breakpoint",
@@ -286,11 +286,11 @@
       "blocks": [
         {
           "title": "Procedural approach",
-          "content": "The file contains no ready-made textures or models: geometry, textures and levels are created procedurally at launch. The game became the high point of the procedural direction and showed that a demo can be a fully playable game."
+          "content": "Textures are stored as their creation history rather than pixels: the file holds only generator code and parameters; meshes are assembled from basic solids (boxes and cylinders) and deformed. This makes loading slow — all assets are reproduced at startup; by the authors' estimate, conventional storage would take 200–300 MB."
         },
         {
           "title": "Tools",
-          "content": "For .kkrieger and its demos Farbrausch built its own tool Werkkzeug; the .werkkzeug3 engine sources were released in 2012."
+          "content": "The game was made in .werkkzeug (an unreleased .werkkzeug3 version); music and sound are synthesised by V2 from a MIDI stream. In 2012 the source code of the .werkkzeug3 engine and the game was released (2-clause BSD or public domain)."
         }
       ],
       "artifacts": [
@@ -303,7 +303,7 @@
             },
             {
               "label": "Size",
-              "value": "96 KB (98,304 bytes)"
+              "value": "97,280 bytes (95 KiB); compo limit 96 KB"
             },
             {
               "label": "Group",
@@ -330,9 +330,9 @@
     },
     "demo-future-crew": {
       "title": "Future Crew",
-      "what": "A Finnish demogroup, author of Second Reality and co-organiser of Assembly.",
-      "who": "Founded in 1986 in Helsinki; active until the mid-1990s. Members include Abyss, Psi, Purple, Skaven, Trug.",
-      "hook": "Studio Remedy Entertainment, known for Max Payne and Control, grew out of Future Crew: the demoscene became a talent pool for the games industry.",
+      "what": "A Finnish demogroup, author of Second Reality and the Scream Tracker editor, and co-organiser of Assembly.",
+      "who": "Founded in 1986 in Helsinki as a C64 group, on PC since 1988; active until the mid-1990s. Members include Abyss, Gore, Psi, Purple, Skaven, Trug, Wildfire.",
+      "hook": "Remedy Entertainment (Max Payne, Control), Futuremark (3DMark), Bugbear Entertainment and Bitboys grew out of Future Crew: the demoscene became a talent pool for the games industry.",
       "why": "A key first-generation group: its members were at the origins of Assembly and the early PC parties, and demoscene experience later led to the founding of Remedy.",
       "links": [
         "Second Reality",
@@ -347,7 +347,7 @@
       "blocks": [
         {
           "title": "Contribution and legacy",
-          "content": "A key first-generation group: its members were at the origins of Assembly and the early PC parties. Studio Remedy Entertainment grew out of Future Crew — the demoscene became a talent pool for the games industry."
+          "content": "The group was at the origins of Assembly and the early PC parties and created the MOD music editor Scream Tracker (Scream Tracker 3 was released in 1994). Its members went on to found Remedy Entertainment, Futuremark and Bugbear Entertainment — the demoscene became a talent pool for the games industry."
         }
       ],
       "artifacts": [
@@ -364,7 +364,7 @@
             },
             {
               "label": "Members",
-              "value": "Abyss, Psi, Purple, Skaven, Trug"
+              "value": "Abyss, Gore, Psi, Purple, Skaven, Trug, Wildfire"
             },
             {
               "label": "Key work",
@@ -372,7 +372,7 @@
             },
             {
               "label": "Legacy",
-              "value": "studio Remedy Entertainment (Max Payne, Control)"
+              "value": "Remedy Entertainment (Max Payne, Control), Futuremark (3DMark), Bugbear Entertainment"
             }
           ],
           "source": "Wikipedia «Demoscene»; Wikipedia «Future Crew»",
@@ -385,7 +385,7 @@
       "title": "Farbrausch",
       "what": "A German demogroup famous for 64-kilobyte intros and procedural graphics.",
       "who": "Late 1990s – 2000s, Germany. Fame came with fr-08: .the .product (The Party 2000); then came fr-030: candytron, fr-041: debris and .kkrieger.",
-      "hook": "For .kkrieger and its demos the group built its own tool Werkkzeug, and released the .werkkzeug3 engine sources publicly in 2012.",
+      "hook": "For its demos and .kkrieger the group built its own tool .werkkzeug, and in 2012 it released the .werkkzeug3 and other demo-tool sources on GitHub.",
       "why": "A late iconic group: with minimal product size it achieves expressiveness, and its open tools advance related fields — packing and sound synthesis.",
       "links": [
         "fr-08: .the .product",
@@ -400,7 +400,7 @@
       "blocks": [
         {
           "title": "Contribution",
-          "content": "With minimal product size Farbrausch achieved high expressiveness, and its open tools advanced related fields — packing, procedural generation and sound synthesis."
+          "content": "fr-08 (2000) used procedural textures, its own MIDI synthesiser V2 and a modified UPX; fr-041: debris (2007) won a Scene.org Award for best direction; in 2012 the group released its demo-tool sources."
         }
       ],
       "artifacts": [
@@ -421,7 +421,7 @@
             },
             {
               "label": "Tools",
-              "value": "Werkkzeug, .werkkzeug3 (sources released in 2012)"
+              "value": ".werkkzeug, .werkkzeug3 (sources released in 2012)"
             },
             {
               "label": "Fields",
@@ -436,8 +436,8 @@
     },
     "demo-assembly": {
       "title": "Assembly",
-      "what": "An annual demoparty in Helsinki, one of the oldest and largest in the world.",
-      "who": "Since 1992, Helsinki, Finland. The first Assembly was organised by the demogroups Future Crew, Complex and Rebels.",
+      "what": "An annual demoparty in Finland (in Helsinki since 2014), one of the oldest and largest in the world and Finland's biggest computer event.",
+      "who": "Since 1992; the first Assembly was held on 24–26 July 1992 in Kauniainen, and since 2014 the party has been held in Helsinki. The first edition was organised by the demogroups Future Crew, Complex and Rebels.",
       "hook": "Assembly grew from a meeting of demosceners into the largest event of the scene: it hosted the premieres of Second Reality and many other legendary works.",
       "why": "A key party of the era: its deadline sets the rhythm of the demoscene, and a win here cements a group's status for a long time.",
       "links": [
@@ -453,7 +453,7 @@
       "blocks": [
         {
           "title": "Why it matters",
-          "content": "One of the oldest and largest demoparties in the world. The deadline sets the rhythm of the scene, and a win here cements a group's status for a long time; it was at Assembly that Second Reality and many other legendary works premiered."
+          "content": "Assembly hosted the premieres of Unreal (1992) and Second Reality (1993) by Future Crew. In 1999 the party moved to Helsinki Halli (over 5,000 attendees and 3,500 computers), and since 2014 it has been held at the Messukeskus expo centre; the main organisers are Pekka Aakko (Pehu) and Jussi Laakkonen (Abyss)."
         }
       ],
       "artifacts": [
@@ -462,7 +462,7 @@
           "rows": [
             {
               "label": "Location",
-              "value": "Helsinki, Finland"
+              "value": "Helsinki, Finland (first edition — Kauniainen)"
             },
             {
               "label": "Years",
@@ -489,8 +489,8 @@
     },
     "demo-revision": {
       "title": "Revision",
-      "what": "A demoparty in Saarbrücken, Germany, the largest «pure scene» party in the world.",
-      "who": "Since 2011, Saarbrücken. Successor to Breakpoint; since 2014 it hosts the Meteoriks awards.",
+      "what": "An annual Easter demoparty in Saarbrücken, Germany, the largest «pure scene» party in the world.",
+      "who": "Since 2011, Saarbrücken; around 800 attendees each year. Successor to Breakpoint (retaining much of its organising staff); since 2015 it has hosted the Meteoriks awards.",
       "hook": "Revision took over the baton from Breakpoint: when that party closed after 2010, the organising team moved the party to Saarbrücken and kept the annual rhythm.",
       "why": "A late party: its compos test a group's maturity — here demands on synchronisation and procedural effects grow, and the Meteoriks award firmly establishes the authority of its laureates.",
       "links": [
@@ -505,7 +505,7 @@
       "blocks": [
         {
           "title": "History and significance",
-          "content": "When Breakpoint closed after 2010, the organising team moved the party to Saarbrücken and kept the annual rhythm. Today Revision is the largest «pure scene» party: it tests the maturity of groups and hosts the Meteoriks awards."
+          "content": "Revision takes place at Easter; since 2022 remote «satellite» venues have joined it. The Meteoriks award for the best works of the previous year was first presented at Revision on 3 April 2015."
         }
       ],
       "artifacts": [
@@ -526,7 +526,7 @@
             },
             {
               "label": "Award",
-              "value": "Meteoriks (awarded since 2014)"
+              "value": "Meteoriks (awarded since 2015)"
             },
             {
               "label": "Format",
@@ -541,8 +541,8 @@
     },
     "demo-commodore-64": {
       "title": "Commodore 64",
-      "what": "A 1982 home computer with a 6510 processor, the SID sound chip and the VIC-II video controller.",
-      "who": "Commodore Business Machines, 1982.",
+      "what": "An 8-bit home computer introduced by Commodore in January 1982: MOS 6510 processor, 64 KB of RAM, the SID 6581 sound chip and the VIC-II video controller.",
+      "who": "Commodore International, January 1982; launch price $595, with 12.5–17 million units sold.",
       "hook": "The C64 became one of the main platforms of the demoscene and is still the subject of competitions.",
       "why": "Shows how limited hardware stimulates virtuoso tricks.",
       "links": [
@@ -557,7 +557,7 @@
       "blocks": [
         {
           "title": "Cult hardware",
-          "content": "Limited memory and unusual video chips forced authors to write programs close to the metal, which became a school of the demoscene."
+          "content": "The limited 64 KB of RAM and the custom VIC-II (sprites, raster tricks) and SID (3 voices, ADSR) chips forced authors to write close to the metal, which became a school of the demoscene."
         }
       ],
       "artifacts": [
@@ -570,7 +570,7 @@
             },
             {
               "label": "Processor",
-              "value": "MOS 6510"
+              "value": "MOS 6510, 0.985 MHz (PAL) / 1.023 MHz (NTSC)"
             },
             {
               "label": "Sound and graphics",
@@ -585,9 +585,9 @@
     },
     "demo-amiga-500": {
       "title": "Amiga 500",
-      "what": "A popular 1987 Amiga model with a Motorola 68000 processor and OCS chipsets.",
-      "who": "Commodore, 1987.",
-      "hook": "The Amiga 500 made the demoscene mainstream: its graphics and sound surpassed many PCs of the time.",
+      "what": "A popular Amiga model released by Commodore in 1987: Motorola 68000 processor, 512 KB of RAM (expandable to 1 MB) and the OCS chipset.",
+      "who": "Commodore, April 1987 (Europe), October 1987 (US and UK); $699 / £499.",
+      "hook": "The Amiga 500 became Commodore's best-selling model and made the demoscene mainstream: its colour graphics and sound surpassed many PCs of the time.",
       "why": "An icon of the Amiga era and one of the key demo platforms.",
       "links": [
         "Amiga 1200",
@@ -601,7 +601,7 @@
       "blocks": [
         {
           "title": "The scene's machine",
-          "content": "The Amiga 500 became an affordable platform with graphics and sound advanced for its time, and its limitations pushed authors towards unconventional techniques."
+          "content": "The OCS chipset provided a 4096-colour palette and 4-channel 8-bit Paula sound; affordability and a games library made the Amiga 500 a people's machine, while its limitations pushed demosceners towards unconventional techniques."
         }
       ],
       "artifacts": [
@@ -629,8 +629,8 @@
     },
     "demo-amiga-1200": {
       "title": "Amiga 1200",
-      "what": "A 1992 Amiga model with a 68020 processor and the AGA chipset.",
-      "who": "Commodore, 1992.",
+      "what": "An Amiga model launched by Commodore on 21 October 1992: Motorola 68EC020 processor, 2 MB of RAM and the AGA chipset.",
+      "who": "Commodore, 21 October 1992; priced at £399 / $599.",
       "hook": "The Amiga 1200 was the last mass-market Amiga platform with its own set of graphical improvements, AGA.",
       "why": "Shows the late evolution of the Amiga as a gaming and demoscene machine.",
       "links": [
@@ -645,7 +645,7 @@
       "blocks": [
         {
           "title": "The late Amiga",
-          "content": "AGA expanded the palette and graphical capabilities, and the 68020 added performance, allowing the Amiga scene to last longer."
+          "content": "AGA expanded the palette to 24 bits (16.7 million shades, up to 256 colours on screen) and added graphics modes, while the 68EC020 boosted performance; the A1200 architecture became the basis of the Amiga CD32 console (1993)."
         }
       ],
       "artifacts": [
@@ -658,7 +658,7 @@
             },
             {
               "label": "Processor",
-              "value": "Motorola 68020"
+              "value": "Motorola 68EC020"
             },
             {
               "label": "Chipset",
@@ -673,9 +673,9 @@
     },
     "demo-atari-st": {
       "title": "Atari ST",
-      "what": "A 1985 home computer on a Motorola 68000 processor with graphics and sound geared towards musicians.",
-      "who": "Atari Corporation, 1985.",
-      "hook": "The Atari ST was especially popular among musicians thanks to built-in MIDI.",
+      "what": "A 1985 home computer on a Motorola 68000 processor, popular among musicians thanks to built-in MIDI ports.",
+      "who": "Atari Corporation, 1985; the first 520ST appeared in mid-1985.",
+      "hook": "The letters ST stand for «Sixteen/Thirty-two»: a 16-bit external data bus with the 32-bit internal architecture of the 68000.",
       "why": "Shows an alternative branch of the 16-bit demoscene.",
       "links": [
         "Motorola 68000",
@@ -689,7 +689,7 @@
       "blocks": [
         {
           "title": "The musicians' machine",
-          "content": "The Atari ST became a platform for trackers and studio MIDI, and demogroups used its graphics and sound capabilities in their own way."
+          "content": "Built-in MIDI ports and a high-resolution monochrome monitor made the ST popular for sequencers and music notation; demogroups used its graphics and sound capabilities in their own way."
         }
       ],
       "artifacts": [
@@ -706,7 +706,7 @@
             },
             {
               "label": "Feature",
-              "value": "built-in MIDI"
+              "value": "built-in MIDI ports"
             }
           ],
           "source": "Wikipedia «Atari ST»; Wikipedia «Atari»",
@@ -717,8 +717,8 @@
     },
     "demo-zx-spectrum": {
       "title": "ZX Spectrum",
-      "what": "A British 1982 home computer on a Z80 processor that became a mass-market machine.",
-      "who": "Sinclair Research, 1982.",
+      "what": "A British 8-bit home computer released on 23 April 1982 with a Z80A processor (3.5 MHz).",
+      "who": "Sinclair Research, 23 April 1982; 16 KB (£125) and 48 KB (£175) versions, over 5 million units sold.",
       "hook": "The Spectrum got a whole generation programming and became one of the first platforms of the home scene.",
       "why": "A classic of the 8-bit era and an important platform of the European demoscene.",
       "links": [
@@ -733,7 +733,7 @@
       "blocks": [
         {
           "title": "The people's computer",
-          "content": "An affordable price and simple architecture made the Spectrum a mass machine; the demoscene used its screen and sound limitations as a creative challenge."
+          "content": "Low price, simple architecture and cheap cassette storage made the Spectrum a mass machine; the demoscene used its attribute graphics (one colour per 8×8 pixels) and 1-bit sound as a creative challenge."
         }
       ],
       "artifacts": [
@@ -746,7 +746,7 @@
             },
             {
               "label": "Processor",
-              "value": "Z80"
+              "value": "Z80A (3.5 MHz)"
             },
             {
               "label": "Manufacturer",
@@ -761,14 +761,14 @@
     },
     "demo-mos-6502": {
       "title": "MOS 6502",
-      "what": "An 8-bit microprocessor released by MOS Technology in 1975; the basis of many home computers.",
-      "who": "MOS Technology, 1975; used in the Apple II, Commodore 64 and NES.",
-      "hook": "The simple and cheap 6502 became the heart of several cult computers.",
+      "what": "An 8-bit microprocessor launched by MOS Technology in September 1975; running at around 1 MHz, it became the basis of many home computers.",
+      "who": "MOS Technology, September 1975; used in the Apple II, Atari 2600 and Atari 800, Commodore 64 (as the 6510) and NES (as the 2A03).",
+      "hook": "At launch the 6502 cost less than one-sixth of its rivals (Motorola 6800, Intel 8080) and became the heart of several cult computers.",
       "why": "Shows how a single processor shaped an entire era.",
       "links": [
         "Commodore 64",
-        "Commodore 64",
-        "Commodore"
+        "Apple II",
+        "Atari 800"
       ],
       "sources": [
         "Wikipedia «MOS Technology 6502»",
@@ -777,7 +777,7 @@
       "blocks": [
         {
           "title": "Heart of the 8-bit era",
-          "content": "Thanks to its low price and clear architecture, the 6502 found its way into dozens of machines and became the basis for programming close to the metal."
+          "content": "Low price, a clear architecture and backing from Commodore, which bought MOS Technology, made the 6502 the standard of dozens of machines — from the Apple II to the NES; a generation of programmers who worked close to the metal grew up on it."
         }
       ],
       "artifacts": [
@@ -794,7 +794,7 @@
             },
             {
               "label": "Used in",
-              "value": "Apple II, Commodore 64, NES"
+              "value": "Apple II, Atari 2600, Commodore 64, NES"
             }
           ],
           "source": "Wikipedia «MOS Technology 6502»; Wikipedia «Commodore 64»",
@@ -805,9 +805,9 @@
     },
     "demo-motorola-68000": {
       "title": "Motorola 68000",
-      "what": "A 16/32-bit microprocessor released in 1979; the basis of the Amiga and Atari ST.",
-      "who": "Motorola, 1979; used in the Macintosh, Amiga, Atari ST and game consoles.",
-      "hook": "The 68000 combined a 32-bit architecture with an affordable price and became the heart of several platforms.",
+      "what": "A 16/32-bit microprocessor introduced by Motorola in 1979; 32-bit registers and instructions with a 16-bit data bus, the basis of the Amiga, Atari ST and Macintosh.",
+      "who": "Motorola, 1979; used in the Macintosh, Amiga, Atari ST, Sega Mega Drive and arcade machines.",
+      "hook": "The 68000 combined a 32-bit instruction set and 24-bit addressing (16 MB) with a 16-bit data bus and an affordable price — making it the heart of several platforms.",
       "why": "A key processor of the 1980s and an important figure for the demoscene.",
       "links": [
         "Amiga 500",
@@ -821,7 +821,7 @@
       "blocks": [
         {
           "title": "Foundation of the 16-bit scene",
-          "content": "The 68000 became a common processor for several competing platforms, which made it easier to port demos and share techniques between scenes."
+          "content": "The same 68000 powered the Amiga, Atari ST, Macintosh and Sega Mega Drive, so code and techniques ported easily between platforms; in the Amiga and Atari ST it ran at around 7–8 MHz."
         }
       ],
       "artifacts": [
@@ -838,7 +838,7 @@
             },
             {
               "label": "Used in",
-              "value": "Amiga, Atari ST, Macintosh"
+              "value": "Amiga, Atari ST, Macintosh, Sega Mega Drive"
             }
           ],
           "source": "Wikipedia «Motorola 68000»; Wikipedia «Amiga»",
@@ -850,7 +850,7 @@
     "demo-demoscena": {
       "title": "Demoscene",
       "what": "A community of authors creating demos and intros — programs that show graphics and sound in real time.",
-      "who": "Formed in the 1980s from cracking groups; today it brings together festivals, groups and online archives.",
+      "who": "Formed in the 1980s from cracking groups; 1001 Crew and The Judges released the first standalone demos in 1986. Today it brings together festivals, groups and online archives.",
       "hook": "The demoscene exists outside the market: works are free, and the main reward is the audience's recognition at a demoparty.",
       "why": "Provides an alternative history of computer graphics: here procedural generation, compression and synchronisation were practised before mass-market games.",
       "links": [
@@ -867,7 +867,7 @@
       "blocks": [
         {
           "title": "The essence of the community",
-          "content": "The demoscene is not a genre of programs but a cultural practice: authors compete in expressiveness on limited hardware, and works are distributed for free."
+          "content": "Key formats are demos, intros (including 64K and 4K), graphics and music; works are judged by audiences at demoparties and preserved in archives such as pouët.net and scene.org."
         }
       ],
       "artifacts": [
@@ -898,7 +898,7 @@
       "what": "A program that shows procedural graphics and sound in real time, often synchronised with music.",
       "who": "The term took hold in the 1980s–1990s; classic examples are State of the Art (1992) and Second Reality (1993).",
       "hook": "A demo need not be a game: its goal is to make an impression and show the authors' skills.",
-      "why": "Shows that a computer can be used as a stage, and hardware limitations turned into an artistic language.",
+      "why": "Shows that a computer can be used as a stage and that hardware limitations can be turned into an artistic language.",
       "links": [
         "demoscene",
         "intro",
@@ -942,7 +942,7 @@
     "demo-intro": {
       "title": "intro",
       "what": "A short demo or splash screen; on the modern scene, a standalone work, often limited by file size.",
-      "who": "They arose as splash screens for cracked programs in the 1980s; later they became a separate genre.",
+      "who": "They arose as splash screens for cracked programs in the early 1980s (the first on the Apple II); later they became a separate genre.",
       "hook": "The name survives from crackers' splash screens, although today an intro is unrelated to cracking.",
       "why": "A minimal format in which a complete visual image must be conveyed in seconds and kilobytes.",
       "links": [
@@ -958,7 +958,7 @@
       "blocks": [
         {
           "title": "Short format",
-          "content": "An intro can last seconds or minutes; in limited classes the file size defines both the composition and the technical techniques."
+          "content": "Early intros were text screens; later came animated splash screens with music. An intro can last seconds or minutes, and in limited classes (64K, 4K, 1K, 256b) the file size defines both the composition and the technical techniques."
         }
       ],
       "artifacts": [
@@ -986,9 +986,9 @@
     },
     "demo-64k-intro": {
       "title": "64K intro",
-      "what": "A demo whose executable file does not exceed 64 kilobytes (65,536 bytes).",
+      "what": "An intro whose executable file does not exceed 64 kilobytes (65,536 bytes).",
       "who": "The class appeared in the early 1990s, when demos grew to many megabytes; the limit is inherited from the maximum size of a COM file.",
-      "hook": "To fit within the limit, groups compress the executable and generate textures, models and sound procedurally — which is why the 64k intro became a testing ground for algorithms that later came to games.",
+      "hook": "To fit within the limit, groups compress the executable and generate textures, models and sound procedurally — which is why the 64K intro became a testing ground for algorithms that later came to games.",
       "why": "A key compo class: the strict 64-kilobyte limit forces authors to choose between ready-made data and procedural generation for every element.",
       "links": [
         "fr-08: .the .product",
@@ -1003,7 +1003,7 @@
       "blocks": [
         {
           "title": "How to fit within the limit",
-          "content": "To fit into 64 KB, groups compress the executable and generate textures, models and sound procedurally. That is why the 64K intro became a testing ground for algorithms that later came to games."
+          "content": "Main techniques are executable compression with packers such as UPX and procedural generation of textures, models and music (synthesisers V2, 4klang). The benchmark of the class is fr-08: .the .product (2000)."
         }
       ],
       "artifacts": [
@@ -1041,7 +1041,7 @@
       "title": "4K intro",
       "what": "An intro whose executable file does not exceed 4 kilobytes.",
       "who": "The class spread with the growth of size coding in the 2000s; the limit requires procedural generation.",
-      "hook": "In 4 KB they fit not only an image but also synthesised music, because the data is generated by code.",
+      "hook": "A 4 KB intro holds not only an image but also synthesised music, because the data is generated by code.",
       "why": "A testing ground for extreme optimisation: every table, shader and note has to pay for itself within the limit.",
       "links": [
         "64K intro",

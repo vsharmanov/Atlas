@@ -64,7 +64,7 @@ node tools/cards-check.mjs
 node tools/check-source-links.mjs --report link-check-report.md
 ```
 
-EN-контент и отчёт покрытия: переводы хранятся в `<том>/данные/en.json` и подмешиваются при сборке данных; полноту проверяет `node tools/en-coverage.mjs` (входит в `npm run check`), отчёт — `content/EN-ПОКРЫТИЕ.md` и `content/en-coverage.json`.
+EN-контент и отчёт покрытия: переводы хранятся в `<том>/данные/en.json` и подмешиваются при сборке данных; полноту и факт-паритет чисел/дат/годов RU→EN проверяет `node tools/en-coverage.mjs` (входит в `npm run check`), отчёт — `content/EN-ПОКРЫТИЕ.md` и `content/en-coverage.json`. Редакторская вычитка всех 140 статей в RU и EN (2026-12-18) и правило полноты/достоверности в `СТАНДАРТ-КАРТОЧКИ.md` — отчёты `content/ВЫЧИТКА-RU-EN.md` и `content/vyichitka.json`.
 
 ## Документация проекта
 

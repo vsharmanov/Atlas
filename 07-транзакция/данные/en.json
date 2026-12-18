@@ -79,7 +79,7 @@
       "title": "IMS",
       "what": "IBM's hierarchical DBMS, created for the Apollo program.",
       "who": "1966–1968, IBM, with contributions from North American Aviation employees.",
-      "hook": "Data in it was a tree, not a table: to reach a record you had to know the entire path from the root — but it was faster than any table model.",
+      "hook": "Its data was a tree, not a table: to reach a record you had to know the entire path from the root — but access along a known path was very fast.",
       "why": "An early major DBMS: its rigid tree structure delivered high speed but allowed no flexible queries. The contrast with tabular models shows at what cost performance was achieved.",
       "links": [
         "Apollo",
@@ -122,7 +122,7 @@
             },
             {
               "label": "Transactions",
-              "value": "OLTP managed by TM/IMS"
+              "value": "OLTP managed by IMS TM"
             },
             {
               "label": "Status",
@@ -165,7 +165,7 @@
               "value": "1974–1979, IBM San Jose"
             },
             {
-              "label": "Leads",
+              "label": "Key contributors",
               "value": "Jim Gray, Ray Boyce, Don Chamberlin et al."
             },
             {
@@ -195,7 +195,7 @@
       "title": "Oracle v2",
       "what": "The first commercially successful relational DBMS.",
       "who": "1979, Relational Software (later Oracle), Larry Ellison.",
-      "hook": "The version was called 2 because 1 never existed: customers would not have bought the first product of an unknown company.",
+      "hook": "The version was called 2 because 1 was never released: customers would not have bought the first product of an unknown company.",
       "why": "The relational model proved its commercial viability: it generates profit, not just mentions in academic papers. With Oracle the technology left the laboratories for industry.",
       "links": [
         "System R",
@@ -209,7 +209,7 @@
       "blocks": [
         {
           "title": "Features and limitations",
-          "content": "Oracle V2 became the first commercially successful relational DBMS and showed that SQL could be sold to enterprise customers. The name V2 was a marketing move: V1 never existed."
+          "content": "Oracle V2 became the first commercially successful relational DBMS and showed that SQL could be sold to enterprise customers. The name V2 was a marketing move: V1 was never released."
         }
       ],
       "artifacts": [
@@ -218,7 +218,7 @@
           "rows": [
             {
               "label": "Company",
-              "value": "Relational Software (founded 1977), later Oracle"
+              "value": "Software Development Laboratories (1977), renamed Relational Software in 1979, later Oracle"
             },
             {
               "label": "Version",
@@ -329,7 +329,7 @@
       "blocks": [
         {
           "title": "Features and limitations",
-          "content": "MySQL gained mass adoption in the LAMP web stack thanks to its speed and simplicity. Early versions used non-transactional MyISAM by default, but since 5.5 InnoDB with transactions and MVCC has been the default; since 2026 Oracle has moved to calendar versioning."
+          "content": "MySQL gained mass adoption in the LAMP web stack thanks to its speed and simplicity. Early versions used non-transactional MyISAM by default, but since version 5.5 InnoDB with transactions and MVCC has been the default; since 2026 Oracle has moved to calendar versioning."
         }
       ],
       "artifacts": [
@@ -434,7 +434,7 @@
     "db-dynamo": {
       "title": "Dynamo",
       "what": "Amazon's distributed key-value store, which chose availability over consistency.",
-      "who": "2007, Amazon; paper — 2007.",
+      "who": "2007, Amazon; paper — SOSP 2007.",
       "hook": "The client sorts out version conflicts itself: the system never refuses a write, even if two copies tell different stories.",
       "why": "The architecture became the reference example of choosing **A + P**: the system always responds but sometimes shows stale data. Resolving version conflicts on the client makes this trade-off explicit.",
       "links": [
@@ -482,7 +482,7 @@
             },
             {
               "label": "Used by",
-              "value": "Amazon Web Services"
+              "value": "Amazon.com (core services)"
             }
           ],
           "source": "Amazon — Dynamo: Amazon's Highly Available Key-value Store (SOSP 2007) — https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf; Wikipedia, Dynamo (storage system) — https://en.wikipedia.org/wiki/Dynamo_(storage_system)",
@@ -496,7 +496,7 @@
       "what": "Google's globally distributed database with externally consistent transactions.",
       "who": "2012 (paper), Google.",
       "hook": "Consistency here rests on physics: the system waits for time to pass and only then commits a transaction — that is, it pays in latency for truth.",
-      "why": "Spanner is an example of choosing **C + P**: consistency here is global, but every write costs hundreds of milliseconds of latency. The system shows that distributed consistency can be bought with physics and time.",
+      "why": "Spanner is an example of choosing **C + P**: consistency here is global, but every write pays tens of milliseconds of latency — above all for waiting out the TrueTime confidence interval. The system shows that distributed consistency can be bought with physics and time.",
       "links": [
         "TrueTime",
         "Paxos",
@@ -555,7 +555,7 @@
       "title": "Relational model",
       "what": "The paper that proposed storing data in tables with relations instead of trees and networks.",
       "who": "1970, IBM, Edgar Codd.",
-      "hook": "Codd was a mathematician and described a database through relational algebra — that is, he proposed not a product but a descriptive language that took twenty years to implement.",
+      "hook": "Codd was a mathematician and described a database through relational algebra — that is, he proposed not a product but a descriptive language that DBMS work implemented over the next decade.",
       "why": "A turning point in the history of databases: tables, keys and declarative queries became the foundation of subsequent DBMS. A mathematical descriptive language proved more durable than any particular product.",
       "links": [
         "relational algebra",
@@ -646,7 +646,7 @@
             },
             {
               "label": "Later editions",
-              "value": "SQL:1999, SQL:2003, SQL:2011, SQL:2016, SQL:2023"
+              "value": "SQL:1999, SQL:2003, SQL:2006, SQL:2008, SQL:2011, SQL:2016, SQL:2023"
             },
             {
               "label": "Dialects",

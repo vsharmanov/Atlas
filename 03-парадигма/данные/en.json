@@ -89,7 +89,7 @@
     "pl-plankalkyul": {
       "title": "Plankalkül",
       "what": "The first designed high-level programming language.",
-      "who": "1942–1945, Konrad Zuse; fully published in 1972.",
+      "who": "1942–1945, Konrad Zuse; first published in 1948, fully in 1972.",
       "hook": "The language ran ahead of the computers it could have run on: its first compiler appeared only in 2000, 55 years later.",
       "why": "A language can exist before the machine: a program is written on paper and runs on nothing.",
       "links": [
@@ -104,7 +104,7 @@
       "blocks": [
         {
           "title": "Features and limitations",
-          "content": "Plankalkül ran ahead of computing hardware: the language was designed for future machines and published only in 1972. The first compiler implementation appeared only in 2000."
+          "content": "Plankalkül ran ahead of computing hardware: the language was designed for future machines, first published in 1948 and fully in 1972. The first compiler implementation appeared only in 2000."
         }
       ],
       "artifacts": [
@@ -117,7 +117,7 @@
             },
             {
               "label": "Dates",
-              "value": "1942–1945; published in 1972"
+              "value": "1942–1945; first published in 1948, fully in 1972"
             },
             {
               "label": "Paradigm",
@@ -273,7 +273,7 @@
       "title": "ALGOL 60",
       "what": "The language that set the syntax for almost all that followed.",
       "who": "1960, an international committee (Backus, Naur and others).",
-      "hook": "It gave the world BNF — a formal notation for grammar — a language that described itself mathematically.",
+      "hook": "It gave the world BNF — a formal notation for grammar — which the language used to describe its own syntax.",
       "why": "The language describes its own grammar mathematically, making it possible to specify the syntax of other languages formally.",
       "links": [
         "BNF",
@@ -373,7 +373,7 @@
               "value": "dense symbolic notation; one symbol is an array operation"
             },
             {
-              "label": "Contemporaries",
+              "label": "Successors",
               "value": "J, K, BQN"
             }
           ],
@@ -437,7 +437,7 @@
             },
             {
               "label": "Influence",
-              "value": "Smalltalk, C++, Simula"
+              "value": "Smalltalk, C++, BETA"
             }
           ],
           "source": "Wikipedia: Simula — https://en.wikipedia.org/wiki/Simula; Simula Common Base Language (CHM, PDF) — https://softwarepreservation.computerhistory.org/ALGOL/manual/Simula-CommonBaseLanguage.pdf",
@@ -660,7 +660,7 @@
       "blocks": [
         {
           "title": "Features and limitations",
-          "content": "INTERCAL requires the polite word PLEASE and punishes its excessive or insufficient use. The COME FROM statement, the mirror of GOTO, appeared in C-INTERCAL of the 1990s, and the grammar itself deliberately resists the programmer."
+          "content": "INTERCAL requires the polite word PLEASE and punishes its excessive or insufficient use. The COME FROM statement, the mirror of GOTO, appeared in C-INTERCAL in the 1990s, and the grammar itself deliberately resists the programmer."
         }
       ],
       "artifacts": [

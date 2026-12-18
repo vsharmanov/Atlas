@@ -17,6 +17,156 @@ const CYR = /[\u0400-\u04FF]/;
 const errors = [];
 const isNonEmpty = (value) => typeof value === 'string' && value.trim().length > 0;
 
+const NUM_PATTERN = String.raw`\d+(?:[ \u00a0]\d{3})*(?:[.,]\d+)?`;
+const RU_UNITS = String.raw`тыс\.?|тысяч[а-яё]*|млн\.?|миллион[а-яё]*|млрд\.?|миллиард[а-яё]*`;
+const EN_UNITS = String.raw`thousand|million|billion`;
+let parityErrorCount = 0;
+
+function parseNumberText(raw) {
+  const s = raw.replace(/\u00a0/g, ' ').replace(/\s+/g, '').trim();
+  if (/^\d{1,3}(,\d{3})+(\.\d+)?$/.test(s)) return Number(s.replace(/,/g, ''));
+  if (/^\d{1,3}(\.\d{3})+(,\d+)?$/.test(s)) return Number(s.replace(/\./g, '').replace(',', '.'));
+  if (/^\d+,\d+$/.test(s)) return Number(s.replace(',', '.'));
+  if (/^\d+\.\d+$/.test(s)) return Number(s);
+  return Number(s.replace(/[.,]/g, ''));
+}
+
+function ruMultiplier(unit) {
+  const lower = unit.toLowerCase();
+  if (lower.startsWith('млрд') || lower.startsWith('миллиард')) return 1e9;
+  if (lower.startsWith('млн') || lower.startsWith('миллион')) return 1e6;
+  return 1e3;
+}
+
+function expandRuMagnitudes(text) {
+  let out = text.replace(new RegExp(`(${NUM_PATTERN})\\s*[–—-]\\s*(${NUM_PATTERN})\\s*(${RU_UNITS})`, 'gi'), (m, a, b, unit) => {
+    const mult = ruMultiplier(unit);
+    return ` (${Math.round(parseNumberText(a) * mult)}) (${Math.round(parseNumberText(b) * mult)}) `;
+  });
+  out = out.replace(new RegExp(`(${NUM_PATTERN})\\s*(${RU_UNITS})`, 'gi'), (m, num, unit) => ` (${Math.round(parseNumberText(num) * ruMultiplier(unit))}) `);
+  return out;
+}
+
+function expandEnMagnitudes(text) {
+  let out = text.replace(new RegExp(`(\\d+(?:[ \\u00a0,]\\d{3})*(?:\\.\\d+)?)\\s*[–—-]\\s*(\\d+(?:[ \\u00a0,]\\d{3})*(?:\\.\\d+)?)\\s*(${EN_UNITS})`, 'gi'), (m, a, b, unit) => {
+    const lower = unit.toLowerCase();
+    const mult = lower === 'billion' ? 1e9 : lower === 'million' ? 1e6 : 1e3;
+    return ` (${Math.round(parseNumberText(a) * mult)}) (${Math.round(parseNumberText(b) * mult)}) `;
+  });
+  out = out.replace(new RegExp(`(\\d+(?:[ \\u00a0,]\\d{3})*(?:\\.\\d+)?)\\s*(${EN_UNITS})\\b`, 'gi'), (m, num, unit) => {
+    const lower = unit.toLowerCase();
+    const mult = lower === 'billion' ? 1e9 : lower === 'million' ? 1e6 : 1e3;
+    return ` (${Math.round(parseNumberText(num) * mult)}) `;
+  });
+  return out;
+}
+
+function preprocessRu(text) {
+  let out = expandRuMagnitudes(text);
+  out = out.replace(/(?<!\d)(\d{1,2})[./](\d{1,2})[./](\d{4}|\d{2})(?!\d)/g, (m, d, mo, y) => {
+    const day = Number(d), month = Number(mo);
+    if (day < 1 || day > 31 || month < 1 || month > 12) return m;
+    return ` (${d}) (${y}) `;
+  });
+  return out;
+}
+
+function variantsOf(raw) {
+  const token = raw.replace(/\u00a0/g, ' ').trim();
+  const noSpaces = token.replace(/\s+/g, '');
+  const set = new Set();
+  const trimDec = (s) => (s.includes('.') ? s.replace(/0+$/, '').replace(/\.$/, '') : s);
+  if (/^\d{1,3}(,\d{3})+(\.\d+)?$/.test(noSpaces)) {
+    set.add(trimDec(noSpaces.replace(/,/g, '')));
+    return [...set];
+  }
+  if (/^\d{1,3}(\.\d{3})+(,\d+)?$/.test(noSpaces)) {
+    set.add(trimDec(noSpaces.replace(/\./g, '').replace(',', '.')));
+    return [...set];
+  }
+  if (/^\d+,\d+$/.test(noSpaces)) {
+    const parts = noSpaces.split(',');
+    set.add(trimDec(`${parts[0]}.${parts[1]}`));
+    if (parts[0].length <= 3 && parts[1].length === 3) set.add(`${parts[0]}${parts[1]}`);
+    return [...set];
+  }
+  if (/^\d+(?:\.\d+)+$/.test(noSpaces)) {
+    const parts = noSpaces.split('.');
+    if (parts.length === 2 && parts[0].length <= 3 && parts[1].length === 3) {
+      set.add(`${parts[0]}${parts[1]}`);
+      set.add(trimDec(noSpaces));
+    } else {
+      set.add(trimDec(noSpaces));
+    }
+    return [...set];
+  }
+  set.add(noSpaces);
+  return [...set];
+}
+
+function numberTokens(text) {
+  const out = [];
+  const re = /\d+(?:[ \u00a0]\d{3})*(?:[.,]\d+)*/g;
+  let m;
+  while ((m = re.exec(text))) out.push({ raw: m[0], variants: variantsOf(m[0]) });
+  return out;
+}
+
+function yearsOf(text) {
+  return [...new Set(text.match(/(?<![$\d])(19\d{2}|20\d{2})(?!\d)/g) || [])].sort();
+}
+
+function parityText(parts) {
+  return parts.filter(Boolean).join(' ');
+}
+
+function ruParityText(card) {
+  const parts = [card.what, card.who, card.hook, card.why];
+  for (const block of card.blocks || []) parts.push(block.title, block.content || '');
+  for (const artifact of card.artifacts || []) {
+    parts.push(artifact.caption, artifact.author || '', artifact.license || '', artifact.content || '');
+    for (const row of artifact.rows || []) parts.push(row.label, row.value);
+  }
+  return parityText(parts);
+}
+
+function enParityText(en) {
+  const parts = [en.what, en.who, en.hook, en.why];
+  for (const block of en.blocks || []) parts.push(block.title || '', block.content || '');
+  for (const artifact of en.artifacts || []) {
+    parts.push(artifact.caption || '', artifact.author || '', artifact.license || '', artifact.content || '');
+    for (const row of artifact.rows || []) parts.push(row.label || '', row.value || '');
+  }
+  return parityText(parts);
+}
+
+function matchNumbers(ruTokens, enTokens) {
+  const pool = enTokens.map((t) => ({ ...t, used: false }));
+  const missing = [];
+  for (const rt of ruTokens) {
+    const hit = pool.find((et) => !et.used && et.variants.some((v) => rt.variants.includes(v)));
+    if (hit) hit.used = true;
+    else missing.push(rt.raw);
+  }
+  return missing;
+}
+
+function checkFactParity(card, where) {
+  if (!card.en) return;
+  const before = errors.length;
+  const ru = preprocessRu(ruParityText(card));
+  const en = expandEnMagnitudes(enParityText(card.en));
+  const missing = matchNumbers(numberTokens(ru), numberTokens(en));
+  if (missing.length) errors.push(`${where}: факт-паритет RU→EN — в EN отсутствуют числа/даты из RU: ${missing.join(', ')}`);
+  const ruY = yearsOf(ru);
+  const enY = yearsOf(en);
+  const missY = ruY.filter((y) => !enY.includes(y));
+  const extraY = enY.filter((y) => !ruY.includes(y));
+  if (missY.length) errors.push(`${where}: факт-паритет RU→EN — в EN отсутствуют годы из RU: ${missY.join(', ')}`);
+  if (extraY.length) errors.push(`${where}: факт-паритет RU↔EN — в EN есть годы, которых нет в RU: ${extraY.join(', ')}`);
+  parityErrorCount += errors.length - before;
+}
+
 function checkText(value, where, required = true) {
   if (value === undefined || value === null) {
     if (required) errors.push(`${where}: отсутствует текст`);
@@ -226,7 +376,10 @@ for (const volume of volumes) {
   const stubCards = volume.cards.filter((card) => card.status === 'stub');
   const translated = filledCards.filter((card) => card.en).length;
   const metaOk = checkVolumeMeta(volume, `${where}.en`);
-  for (const card of filledCards) checkArticle(card, `${where}.card[${card.id}]`);
+  for (const card of filledCards) {
+    checkArticle(card, `${where}.card[${card.id}]`);
+    checkFactParity(card, `${where}.card[${card.id}]`);
+  }
   if (volume.en) scanCyrillic(volume.en, `${where}.en`);
   for (const card of filledCards) {
     if (card.en) scanCyrillic(card.en, `${where}.card[${card.id}].en`);
@@ -258,7 +411,7 @@ const ok = errors.length === 0;
 const report = {
   schema: 1,
   source: 'app/src/data/volumes.json',
-  rule: 'Каждая заполненная статья либо переведена целиком (title, what, who, hook, why, links, sources, blocks, artifacts), либо не имеет EN (fallback RU с пометкой); частичный перевод недопустим. Заглушки EN не имеют.',
+  rule: 'Каждая заполненная статья либо переведена целиком (title, what, who, hook, why, links, sources, blocks, artifacts), либо не имеет EN (fallback RU с пометкой); частичный перевод недопустим. Заглушки EN не имеют. Факт-паритет: все числа, даты и годы из RU-текста (поля, блоки, артефакты) присутствуют в EN-переводе; новых годов в EN быть не должно.',
   totals: {
     volumes: volumes.length,
     articles: volumeReports.reduce((sum, item) => sum + item.articles, 0),
@@ -266,7 +419,8 @@ const report = {
     translated: translatedTotal,
     partial: filledTotal - translatedTotal,
     fallbackStubs: stubTotal,
-    volumeMetaOk: volumeReports.filter((item) => item.metaOk).length
+    volumeMetaOk: volumeReports.filter((item) => item.metaOk).length,
+    factParityErrors: parityErrorCount
   },
   ok,
   errors,
@@ -280,9 +434,9 @@ const mdLines = [
   '',
   'Отчёт формируется скриптом `tools/en-coverage.mjs` из `app/src/data/volumes.json`; запускается в `npm run check` (`npm run en`).',
   '',
-  'Правило: каждая заполненная статья переведена целиком (`title`, `what`, `who`, `hook`, `why`, `links`, `sources`, `blocks`, `artifacts`), либо показывается русский оригинал с пометкой RU (fallback); частичный перевод запрещён. Заглушки на английский не переводятся и показываются на русском с пометкой RU.',
+  'Правило: каждая заполненная статья переведена целиком (`title`, `what`, `who`, `hook`, `why`, `links`, `sources`, `blocks`, `artifacts`), либо показывается русский оригинал с пометкой RU (fallback); частичный перевод запрещён. Заглушки на английский не переводятся и показываются на русском с пометкой RU. Факт-паритет: все числа, даты и годы из RU-текста присутствуют в EN-переводе; новых годов в EN нет (числа-слова вроде «2D/3D» и «20th» в RU-тексте словами допустимы только как перевод RU-слов).',
   '',
-  `**Итог:** переведено ${translatedTotal} из ${filledTotal} заполненных статей; частичных переводов — ${filledTotal - translatedTotal}; заглушек с fallback RU — ${stubTotal}; метаданные томов — ${volumeReports.filter((item) => item.metaOk).length} из ${volumes.length}; проверка — ${ok ? 'OK' : 'ОШИБКИ'}.`,
+  `**Итог:** переведено ${translatedTotal} из ${filledTotal} заполненных статей; частичных переводов — ${filledTotal - translatedTotal}; заглушек с fallback RU — ${stubTotal}; метаданные томов — ${volumeReports.filter((item) => item.metaOk).length} из ${volumes.length}; ошибок факт-паритета чисел/дат RU↔EN — ${parityErrorCount}; проверка — ${ok ? 'OK' : 'ОШИБКИ'}.`,
   '',
   '| Том | Заполнено | Переведено | Частично | Заглушки (RU-fallback) | Главы | Маршруты | Категории | Эффекты стенда | Метаданные |',
   '|---|---:|---:|---:|---:|---:|---:|---:|---:|---|',
@@ -297,7 +451,7 @@ fs.writeFileSync(reportMdPath, mdLines.join('\n'), 'utf8');
 for (const item of volumeReports) {
   console.log(`том ${item.num}: статьи ${item.translated}/${item.filled}, главы ${item.chapters}, маршруты ${item.routes}, категории ${item.categories}, эффекты стенда ${item.standEffects}, метаданные ${item.metaOk ? 'OK' : 'НЕТ'}`);
 }
-console.log(`EN-покрытие: ${translatedTotal}/${filledTotal} заполненных статей, частичных ${filledTotal - translatedTotal}, заглушек RU-fallback ${stubTotal}, ошибок ${errors.length}`);
+console.log(`EN-покрытие: ${translatedTotal}/${filledTotal} заполненных статей, частичных ${filledTotal - translatedTotal}, заглушек RU-fallback ${stubTotal}, ошибок факт-паритета ${parityErrorCount}, всего ошибок ${errors.length}`);
 if (!ok) {
   for (const message of errors.slice(0, 40)) console.error(`ERROR ${message}`);
   if (errors.length > 40) console.error(`… ещё ${errors.length - 40} ошибок`);

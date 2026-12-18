@@ -32,7 +32,7 @@
             },
             {
               "label": "Транзакции",
-              "value": "OLTP под управлением TM/IMS"
+              "value": "OLTP под управлением IMS TM"
             },
             {
               "label": "Статус",
@@ -66,7 +66,7 @@
               "value": "1974–1979, IBM San Jose"
             },
             {
-              "label": "Руководители",
+              "label": "Ключевые участники",
               "value": "Джим Грей, Рэй Бойс, Дон Чемберлин и др."
             },
             {
@@ -110,7 +110,7 @@
           "rows": [
             {
               "label": "Компания",
-              "value": "Relational Software (основана 1977), позже Oracle"
+              "value": "Software Development Laboratories (1977), с 1979 Relational Software, позже Oracle"
             },
             {
               "label": "Версия",
@@ -148,7 +148,7 @@
         {
           "id": "profile",
           "title": "Особенности и ограничения",
-          "content": "Oracle V2 стала первой коммерчески успешной реляционной СУБД и показала, что SQL можно продавать корпоративным заказчикам. Название «V2» было маркетинговым ходом: версии V1 не существовало."
+          "content": "Oracle V2 стала первой коммерчески успешной реляционной СУБД и показала, что SQL можно продавать корпоративным заказчикам. Название «V2» было маркетинговым ходом: версия V1 не была выпущена."
         }
       ]
     },
@@ -250,7 +250,7 @@
         {
           "id": "profile",
           "title": "Особенности и ограничения",
-          "content": "MySQL получила массовость в веб-стеке LAMP благодаря скорости и простоте. Ранняя версия по умолчанию использовала MyISAM без транзакций, но с 5.5 года по умолчанию работает InnoDB с транзакциями и MVCC; с 2026 года Oracle перешла на календарное версионирование."
+          "content": "MySQL получила массовость в веб-стеке LAMP благодаря скорости и простоте. Ранняя версия по умолчанию использовала MyISAM без транзакций, но с версии 5.5 по умолчанию работает InnoDB с транзакциями и MVCC; с 2026 года Oracle перешла на календарное версионирование."
         }
       ]
     },
@@ -274,7 +274,7 @@
               "value": "широкие разреженные таблицы: row key, column family, timestamp"
             },
             {
-              "label": "Резервирование",
+              "label": "Хранение",
               "value": "GFS / Colossus"
             },
             {
@@ -338,7 +338,7 @@
             },
             {
               "label": "Потребитель",
-              "value": "Amazon Web Services"
+              "value": "Amazon.com (ключевые сервисы)"
             }
           ],
           "source": "Amazon — Dynamo: Amazon's Highly Available Key-value Store (SOSP 2007) — https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf; Wikipedia «Dynamo (storage system)» — https://en.wikipedia.org/wiki/Dynamo_(storage_system)",
@@ -475,7 +475,7 @@
             },
             {
               "label": "Следующие редакции",
-              "value": "SQL:1999, SQL:2003, SQL:2011, SQL:2016, SQL:2023"
+              "value": "SQL:1999, SQL:2003, SQL:2006, SQL:2008, SQL:2011, SQL:2016, SQL:2023"
             },
             {
               "label": "Диалекты",
@@ -483,7 +483,7 @@
             },
             {
               "label": "Переносимость",
-              "value": "высокая на уровне SQL-92, ниже дляvendor-расширений"
+              "value": "высокая на уровне SQL-92, ниже для vendor-расширений"
             }
           ],
           "source": "ISO/IEC 9075:1992 — Information technology — Database languages — SQL — https://www.iso.org/standard/16659.html; Wikipedia «SQL» — https://en.wikipedia.org/wiki/SQL",

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "app/src/data/volumes.json",
-  "rule": "Каждая заполненная статья либо переведена целиком (title, what, who, hook, why, links, sources, blocks, artifacts), либо не имеет EN (fallback RU с пометкой); частичный перевод недопустим. Заглушки EN не имеют.",
+  "rule": "Каждая заполненная статья либо переведена целиком (title, what, who, hook, why, links, sources, blocks, artifacts), либо не имеет EN (fallback RU с пометкой); частичный перевод недопустим. Заглушки EN не имеют. Факт-паритет: все числа, даты и годы из RU-текста (поля, блоки, артефакты) присутствуют в EN-переводе; новых годов в EN быть не должно.",
   "totals": {
     "volumes": 11,
     "articles": 5032,
@@ -9,7 +9,8 @@
     "translated": 140,
     "partial": 0,
     "fallbackStubs": 4892,
-    "volumeMetaOk": 11
+    "volumeMetaOk": 11,
+    "factParityErrors": 0
   },
   "ok": true,
   "errors": [],

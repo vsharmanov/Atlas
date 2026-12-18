@@ -193,7 +193,7 @@
     "stor-lto-9": {
       "title": "LTO-9",
       "what": "The standard for tape cartridges used in archives.",
-      "who": "2000, the LTO Program consortium; LTO-9 — 2021; LTO-10 — 2025 specification (30 TB native, 40 TB announced in 2026).",
+      "who": "2000, the LTO Program consortium; LTO-9 — 2021; LTO-10 — 2025 specification (30 TB native; 40 TB announced in November 2025, shipping in 2026).",
       "hook": "Tape remains the cheapest way to store petabytes: LTO-9 offers 18 TB native, and LTO-10 in 2025–2026 offers 30–40 TB native per cartridge, but accessing a single file takes minutes.",
       "why": "Cold archive: maximum durability at minimum convenience.",
       "links": [
@@ -237,7 +237,7 @@
             },
             {
               "label": "LTO-10 40 TB",
-              "value": "2026 announcement: 40 TB native / 100 TB compressed"
+              "value": "announced November 2025, shipping 2026: 40 TB native / 100 TB compressed"
             },
             {
               "label": "File system",
@@ -317,7 +317,7 @@
     "stor-3-5": {
       "title": "3.5″",
       "what": "A flexible magnetic disk in a rigid housing.",
-      "who": "1981, Sony; 90 mm format; the 1.44 MB (HD) capacity became widespread in the 1980s–1990s.",
+      "who": "1981, Sony; 90 mm format; the 1.44 MB (HD) capacity became widespread from the late 1980s through the 1990s.",
       "hook": "Its capacity barely grew: 1.44 MB remained the limit for twenty years, because compatibility mattered more than volume.",
       "why": "A mass-market medium: cheap and convenient, but with catastrophically small capacity.",
       "links": [

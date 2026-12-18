@@ -198,7 +198,7 @@
       "title": "AlexNet",
       "what": "The network that won ImageNet by a wide margin and launched the deep learning era.",
       "who": "2012, University of Toronto, Alex Krizhevsky, Ilya Sutskever, Geoffrey Hinton.",
-      "hook": "The breakthrough came not from the architecture but from two graphics cards: GPU training accelerated the process roughly dozens of times.",
+      "hook": "Two graphics cards drove much of the breakthrough: GPU training accelerated the process dozens of times.",
       "why": "AlexNet marked a turning point: computation became the main resource for training, and data became the fuel of progress. Its success on GPUs showed that hardware scale could change an entire field.",
       "links": [
         "ImageNet",
@@ -406,7 +406,7 @@
             },
             {
               "label": "Match",
-              "value": "Lee Sedol — AlphaGo, March 2016, 4:1"
+              "value": "AlphaGo — Lee Sedol, March 2016, 4:1"
             },
             {
               "label": "Game",
@@ -495,7 +495,7 @@
       "title": "backpropagation",
       "what": "A method for training multilayer networks that made modern deep AI possible.",
       "who": "1986, David Rumelhart, Geoffrey Hinton, Ronald Williams (the idea dates back to the 1970s).",
-      "hook": "The formula reveals how much each weight is to blame for the network's error — but it works only on smooth functions, so its popularity depended on the choice of activations.",
+      "hook": "The formula reveals how much each weight is to blame for the network's error — but it works only on differentiable functions, so its popularity depended on the choice of activations.",
       "why": "The method made multilayer networks possible: as the number of layers grows, quality rises but interpretability falls. This trade-off defined the development of deep learning.",
       "links": [
         "gradient descent",
@@ -509,7 +509,7 @@
       "blocks": [
         {
           "title": "Capabilities and limitations",
-          "content": "Backpropagation computes the error gradient for each weight in a single backward pass and makes training deep networks computationally feasible. The method requires smooth functions and large data; more layers improve quality but reduce interpretability."
+          "content": "Backpropagation computes the error gradient for each weight in a single backward pass and makes training deep networks computationally feasible. The method requires differentiable functions and large data; more layers improve quality but reduce interpretability."
         }
       ],
       "artifacts": [
@@ -607,8 +607,8 @@
       "title": "MYCIN (1972)",
       "what": "An expert system for diagnosing blood infections.",
       "who": "1972–1976, Stanford, Edward Shortliffe.",
-      "hook": "In tests it made diagnoses as good as doctors, but it was never deployed: doctors did not trust a conclusion that could not be explained and feared liability.",
-      "why": "MYCIN showed that high diagnostic quality alone does not guarantee adoption. Doctors' refusal to trust inexplicable conclusions became an early lesson on the importance of interpretability.",
+      "hook": "In tests it made diagnoses at the level of doctors and could explain its chain of reasoning, but it was never deployed in clinical practice: unclear legal liability, time-consuming manual data entry and lack of connection to hospital systems stood in the way.",
+      "why": "MYCIN showed that high diagnostic quality alone does not guarantee adoption. Its ability to explain its chain of reasoning did not remove legal and organizational barriers — an early lesson that interpretability is necessary but not sufficient.",
       "links": [
         "expert systems",
         "interpretability",
@@ -621,7 +621,7 @@
       "blocks": [
         {
           "title": "Features and limitations",
-          "content": "MYCIN showed that a rule-based system could make diagnoses at the level of doctors and explain its chain of reasoning. The project was not deployed because of legal liability, distrust of unexplained conclusions and the difficulty of integrating it into clinical practice."
+          "content": "MYCIN showed that a rule-based system could make diagnoses at the level of doctors and explain its chain of reasoning. The project was not deployed because of unclear legal liability, manual data entry, lack of integration with hospital systems and operation on a shared research mainframe."
         }
       ],
       "artifacts": [

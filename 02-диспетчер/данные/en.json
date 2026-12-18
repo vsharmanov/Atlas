@@ -421,7 +421,7 @@
             },
             {
               "label": "Legacy",
-              "value": "prototype of MS-DOS"
+              "value": "conceptual model for MS-DOS"
             }
           ],
           "source": "Computer History Museum, CP/M source code — https://computerhistory.org/blog/early-digital-research-cpm-source-code/; Wikipedia “CP/M” — https://en.wikipedia.org/wiki/CP/M",
@@ -619,7 +619,6 @@
       "links": [
         "FASM",
         "1.44 MB floppy disk",
-        "44 MB",
         "KolibriOS."
       ],
       "sources": [
