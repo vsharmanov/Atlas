@@ -41,7 +41,7 @@ mustExist("app/package-lock.json", "npm lockfile");
 mustExist("app/src/data/volumes.json", "Данные приложения");
 mustExist("content/atlas-content-2026-12-17.json", "Контент-пакет");
 
-const windowsPathRe = /(?:^|[\s"'`])(?:[A-Za-z]:[\\/]|\\\\)/;
+const windowsPathRe = /(?:^|[\s"'`])(?:[A-Za-z]:[\\/]|\\{2,}[A-Za-z0-9._-]+\\+)/;
 const runtimeDirs = ["app/src", "app/scripts", "app/src-tauri/src"];
 const runtimeFiles = [];
 for (const dir of runtimeDirs) {
