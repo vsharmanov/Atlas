@@ -19,6 +19,7 @@ export default function SettingsModal(props: {
   appVersion: string;
   articleCount: number;
   filledCount: number;
+  enArticleCount: number;
   artifactCount: number;
   readCount: number;
   bookmarkCount: number;
@@ -80,6 +81,11 @@ export default function SettingsModal(props: {
             <button type="button" class="btn" classList={{ on: props.lang === 'en' }} aria-pressed={props.lang === 'en'} onClick={() => props.setLang('en')}>EN</button>
           </div>
           <p class="hint">{t(props.lang, 'languageNote')}</p>
+          <p class="hint">
+            {t(props.lang, 'enCoverageNote')
+              .replace('{translated}', String(props.enArticleCount))
+              .replace('{filled}', String(props.filledCount))}
+          </p>
         </div>
 
         <div class="settings-group">

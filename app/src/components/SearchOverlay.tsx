@@ -2,12 +2,14 @@ import { For, Show, createEffect, createMemo, createSignal, onMount } from 'soli
 import type { Volume } from '../types';
 import type { Lang } from '../i18n';
 import { t } from '../i18n';
+import { articleFallback, articleField, articleTitle, categoryLabelFor, localizedCategory, volumeTitle } from '../content';
 import { statusClass } from '../lib';
 
 interface IndexEntry {
   vi: number;
   card: Volume['cards'][number];
-  title: string;
+  titleRu: string;
+  titleEn: string;
   haystack: string;
 }
 
@@ -57,9 +59,14 @@ export default function SearchOverlay(props: {
     for (let vi = 0; vi < props.volumes.length; vi++) {
       const volume = props.volumes[vi];
       for (const card of volume.cards) {
-        const title = card.title.toLowerCase();
-        const haystack = `${title} ${card.category} ${card.group} ${card.what} ${card.who} ${card.hook} ${card.why}`.toLowerCase();
-        out.push({ vi, card, title, haystack });
+        const titleRu = card.title.toLowerCase();
+        const titleEn = card.en?.title ? card.en.title.toLowerCase() : '';
+        const ru = `${titleRu} ${card.category} ${card.group} ${card.what} ${card.who} ${card.hook} ${card.why}`.toLowerCase();
+        const categoryEn = volume.en?.categories?.[card.category] || '';
+        const en = card.en
+          ? `${titleEn} ${categoryEn} ${card.en.what} ${card.en.who} ${card.en.hook} ${card.en.why}`.toLowerCase()
+          : categoryEn.toLowerCase();
+        out.push({ vi, card, titleRu, titleEn, haystack: `${ru} ${en}` });
       }
     }
     return out;
@@ -70,31 +77,36 @@ export default function SearchOverlay(props: {
     for (const volume of props.volumes) {
       for (const card of volume.cards) seen.add(card.category);
     }
-    return [...seen].sort((a, b) => a.localeCompare(b, 'ru'));
+    const locale = props.lang === 'ru' ? 'ru' : 'en';
+    return [...seen].sort((a, b) => categoryLabelFor(a, props.volumes, props.lang).localeCompare(categoryLabelFor(b, props.volumes, props.lang), locale));
   });
 
   const matches = createMemo(() => {
     const query = q().trim().toLowerCase();
     if (query.length < 2) return [];
     const tokens = query.split(/\s+/).filter(Boolean);
+    const isEn = props.lang === 'en';
     const out: SearchResult[] = [];
     for (const entry of index()) {
       if (volFilter() && props.volumes[entry.vi].num !== volFilter()) continue;
       if (catFilter() && entry.card.category !== catFilter()) continue;
       if (statusFilter() && entry.card.status !== statusFilter()) continue;
       if (!tokens.every((tok) => entry.haystack.includes(tok))) continue;
+      const title = isEn && entry.titleEn ? entry.titleEn : entry.titleRu;
       let score = 0;
-      if (entry.title === query) score += 100;
-      else if (entry.title.startsWith(query)) score += 60;
-      else if (entry.title.includes(query)) score += 30;
+      if (title === query) score += 100;
+      else if (title.startsWith(query)) score += 60;
+      else if (title.includes(query)) score += 30;
       for (const tok of tokens) {
-        if (entry.title.startsWith(tok)) score += 15;
-        else if (entry.title.includes(tok)) score += 8;
+        if (title.startsWith(tok)) score += 15;
+        else if (title.includes(tok)) score += 8;
       }
+      if (isEn) score += entry.titleEn ? 6 : -3;
       if (entry.card.status !== 'stub') score += 5;
       out.push({ vi: entry.vi, card: entry.card, score });
     }
-    out.sort((a, b) => b.score - a.score || a.card.title.localeCompare(b.card.title, 'ru'));
+    const locale = isEn ? 'en' : 'ru';
+    out.sort((a, b) => b.score - a.score || articleTitle(a.card, props.lang).localeCompare(articleTitle(b.card, props.lang), locale));
     return out;
   });
 
@@ -183,7 +195,7 @@ export default function SearchOverlay(props: {
           >
             <option value="">{t(props.lang, 'allVolumes')}</option>
             <For each={props.volumes}>
-              {(v) => <option value={v.num}>{v.num} · {v.title}</option>}
+              {(v) => <option value={v.num}>{v.num} · {volumeTitle(v, props.lang)}</option>}
             </For>
           </select>
           <select
@@ -194,7 +206,7 @@ export default function SearchOverlay(props: {
           >
             <option value="">{t(props.lang, 'searchAllCategories')}</option>
             <For each={categories()}>
-              {(category) => <option value={category}>{category}</option>}
+              {(category) => <option value={category}>{categoryLabelFor(category, props.volumes, props.lang)}</option>}
             </For>
           </select>
           <select
@@ -237,12 +249,17 @@ export default function SearchOverlay(props: {
                   >
                     <span class="search-result-top">
                       <span class="mono">{t(props.lang, 'volumeLabel')} {props.volumes[r.vi].num}</span>
-                      <span>{r.card.category}</span>
+                      <span>{localizedCategory(props.volumes[r.vi], r.card.category, props.lang)}</span>
                       <span class={statusClass(r.card.status)}>{statusText(r.card.status)}</span>
                     </span>
-                    <b>{r.card.title}</b>
+                    <b>
+                      {articleTitle(r.card, props.lang)}
+                      <Show when={articleFallback(r.card, props.lang)}>
+                        {' '}<span class="lang-chip" title={t(props.lang, 'ruOriginal')} aria-label={t(props.lang, 'ruOriginal')}>{t(props.lang, 'ruChip')}</span>
+                      </Show>
+                    </b>
                     <Show when={r.card.status !== 'stub'}>
-                      <small>{r.card.hook || r.card.what}</small>
+                      <small>{articleField(r.card, 'hook', props.lang) || articleField(r.card, 'what', props.lang)}</small>
                     </Show>
                   </button>
                 )}

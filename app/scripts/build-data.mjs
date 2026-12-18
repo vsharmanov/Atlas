@@ -170,6 +170,18 @@ function loadPilotMeta(volumeDir, cards) {
   return { chapters, routes, standMeta, version: pilot.version || 1, updated: pilot.updated || '' };
 }
 
+function loadEn(volumeDir) {
+  const enPath = path.join(projectRoot, volumeDir, 'данные', 'en.json');
+  if (!fs.existsSync(enPath)) return null;
+  try {
+    const data = JSON.parse(fs.readFileSync(enPath, 'utf8'));
+    if (!data || data.schema !== 1) throw new Error('ожидается schema: 1');
+    return data;
+  } catch (err) {
+    throw new Error(`${volumeDir}: ошибка чтения данные/en.json — ${err.message}`);
+  }
+}
+
 function loadStandMeta(volumeDir) {
   const standPath = path.join(projectRoot, volumeDir, 'данные', 'стенд.json');
   if (!fs.existsSync(standPath)) return null;
@@ -311,6 +323,16 @@ const volumes = rawVolumes.map((v) => {
       ...(artifactList.length ? { artifacts: artifactList } : {})
     };
   });
+  const en = loadEn(v.dir);
+  if (en) {
+    if (!en.articles || typeof en.articles !== 'object') throw new Error(`${v.dir}: en.json без раздела articles`);
+    for (const id of Object.keys(en.articles)) {
+      const card = cards.find((c) => c.id === id);
+      if (!card) throw new Error(`${v.dir}: en.json содержит неизвестную статью «${id}»`);
+      if (card.status === 'stub') throw new Error(`${v.dir}: en.json содержит заглушку «${id}»`);
+      card.en = en.articles[id];
+    }
+  }
   const pilot = loadPilotMeta(v.dir, cards);
   const standMeta = pilot?.standMeta || loadStandMeta(v.dir);
   const chapters = pilot ? pilot.chapters : fallbackChapters(v.chapters, cards);
@@ -333,7 +355,8 @@ const volumes = rawVolumes.map((v) => {
     artifactHint: artifactHints[v.num] || '',
     theme: baseTheme,
     themes,
-    cards
+    cards,
+    ...(en?.volume ? { en: en.volume } : {})
   };
 });
 
@@ -349,13 +372,15 @@ fs.writeFileSync(path.join(outDir, 'volumes.json'), JSON.stringify(volumes), 'ut
 
 const appPkg = JSON.parse(fs.readFileSync(path.join(appRoot, 'package.json'), 'utf8'));
 const artifactCards = volumes.reduce((sum, v) => sum + v.cards.filter((c) => Array.isArray(c.artifacts) && c.artifacts.length > 0).length, 0);
+const enArticles = volumes.reduce((sum, v) => sum + v.cards.filter((c) => c.status !== 'stub' && c.en).length, 0);
 const meta = {
   appVersion: appPkg.version || '0.1.0',
-  contentVersion: '2026-12-17',
+  contentVersion: '2026-12-18',
   volumes: volumes.length,
   articles: total,
   filled,
-  artifactCards
+  artifactCards,
+  enArticles
 };
 fs.writeFileSync(path.join(outDir, 'meta.json'), JSON.stringify(meta, null, 2) + '\n', 'utf8');
 
@@ -388,5 +413,5 @@ const tokensDir = path.join(projectRoot, 'design', 'tokens');
 fs.mkdirSync(tokensDir, { recursive: true });
 fs.writeFileSync(path.join(tokensDir, 'volumes.json'), JSON.stringify(tokens, null, 2) + '\n', 'utf8');
 
-console.log(`volumes.json: ${volumes.length} томов, ${total} статей, ${filled} заполнено`);
+console.log(`volumes.json: ${volumes.length} томов, ${total} статей, ${filled} заполнено, ${enArticles} переведено на EN`);
 console.log(`tokens: design/tokens/volumes.json (${volumes.length} томов)`);

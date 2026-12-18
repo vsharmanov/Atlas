@@ -1,0 +1,727 @@
+{
+  "schema": 1,
+  "volume": {
+    "title": "TRILEMMA",
+    "subtitle": "encyclopedia of game consoles and platforms",
+    "one": "The history of consoles as choosing two out of three: cheap, powerful, on time.",
+    "metaphor": "A 1990s electronics storefront",
+    "stand": "Build a Console",
+    "artifactHint": "Photo/diagram of the console, menu/BIOS screen or render, specification table (CPU/GPU, RAM, media, resolution, sound, ports, price, sales), revisions and peripherals.",
+    "categories": {
+      "Аксессуары": "Accessories",
+      "Компании и люди": "Companies and People",
+      "Консоли": "Consoles",
+      "Провалы": "Failures",
+      "Чипы": "Chips",
+      "Эксклюзивы и систем-селлеры": "Exclusives and System Sellers"
+    },
+    "chapters": {
+      "chapter-1": {
+        "title": "Before Consoles",
+        "summary": "From Magnavox Odyssey and Atari 2600 to the market."
+      },
+      "chapter-2": {
+        "title": "The 8-bit Era",
+        "summary": "NES/Famicom and the first system sellers."
+      },
+      "chapter-3": {
+        "title": "Sixteen Bits",
+        "summary": "Super NES, Mega Drive and 16-bit chips."
+      },
+      "chapter-4": {
+        "title": "Thirty-Two and Sixty-Four",
+        "summary": "PlayStation, Nintendo 64 and 3D."
+      },
+      "chapter-5": {
+        "title": "DVD and Online",
+        "summary": "PlayStation 2, Xbox and the network era."
+      },
+      "chapter-6": {
+        "title": "HD, Motion and Gestures",
+        "summary": "Xbox 360, PlayStation 3 and Wii."
+      },
+      "chapter-7": {
+        "title": "Hybrids and Mobile",
+        "summary": "Game Boy, Switch and generations 8–9."
+      },
+      "chapter-8": {
+        "title": "Legacy and Emulation",
+        "summary": "The retro revival, services and people."
+      }
+    },
+    "routes": {
+      "nintendo-pobedila": {
+        "title": "Why Nintendo Won Without Being the Most Powerful",
+        "summary": "NES, Game Boy, Wii and Nintendo."
+      },
+      "cena-odnoj-oshibki": {
+        "title": "The Cost of One Mistake: The 32/64 Generation",
+        "summary": "PlayStation, PS2 and PS3 in the market."
+      },
+      "kartridzh-k-cifre": {
+        "title": "From Cartridge to Digital",
+        "summary": "How media and game delivery changed."
+      },
+      "posle-konca-podderzhki": {
+        "title": "How a Console Lives After Support Ends",
+        "summary": "Retro, emulation and legacy."
+      }
+    },
+    "standMeta": {
+      "title": "Build a Console",
+      "summary": "Three sliders: price, power and release year. The stand shows an estimated market share and the layout for publishers; figures are illustrative.",
+      "effects": {}
+    }
+  },
+  "articles": {
+    "cn-magnavox-odyssey": {
+      "title": "Magnavox Odyssey",
+      "what": "The first commercial home video game console.",
+      "who": "1972, Magnavox, Ralph Baer.",
+      "hook": "The console had no processor at all — only discrete logic — and the \"games\" were defined by transparent overlays placed on the TV screen.",
+      "why": "The first commercial home console: simple electronics and an affordable price let it claim an empty niche in time. It is with Odyssey that the history of home video games begins.",
+      "links": [
+        "Pong",
+        "television",
+        "overlay films."
+      ],
+      "sources": [
+        "Wikipedia, \"Magnavox Odyssey\"",
+        "Computer History Museum, catalog"
+      ],
+      "blocks": [
+        {
+          "title": "Features and Legacy",
+          "content": "Odyssey had no processor: game objects were drawn by electronics, and the field was defined by a film placed over the TV screen. It was the first commercial home console, opening the market for consumer video games."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Console fact sheet: year, architecture and controls.",
+          "rows": [
+            {
+              "label": "Year",
+              "value": "1972"
+            },
+            {
+              "label": "Manufacturer",
+              "value": "Magnavox"
+            },
+            {
+              "label": "Designer",
+              "value": "Ralph Baer"
+            },
+            {
+              "label": "Architecture",
+              "value": "discrete logic, no processor"
+            },
+            {
+              "label": "Controls",
+              "value": "two analog controllers"
+            },
+            {
+              "label": "Add-ons",
+              "value": "transparent screen overlays"
+            },
+            {
+              "label": "Price",
+              "value": "$99.95"
+            },
+            {
+              "label": "Sales",
+              "value": "about 350,000 (estimate)"
+            }
+          ],
+          "source": "Wikipedia \"Magnavox Odyssey\" — https://en.wikipedia.org/wiki/Magnavox_Odyssey; Computer History Museum, catalog — https://www.computerhistory.org/collections/catalog/?q=Magnavox+Odyssey",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "cn-atari-2600": {
+      "title": "Atari 2600",
+      "what": "A cartridge console that set the format of home gaming for a decade.",
+      "who": "September 1977, Atari, $199.",
+      "hook": "At first Atari did not allow third-party developers; programmers who left the company founded Activision in 1979, and the flood of third-party cartridges became one of the causes of the 1983 crisis.",
+      "why": "An example of how platform openness can backfire: third-party developers drove rapid growth, but the lack of quality control and overproduction led to the market crash of 1983.",
+      "links": [
+        "crash of 1983",
+        "Activision",
+        "cartridges."
+      ],
+      "sources": [
+        "Wikipedia \"Atari 2600\"",
+        "Computer History Museum, catalog"
+      ],
+      "blocks": [
+        {
+          "title": "Promise vs. Reality",
+          "content": "Platform openness drove rapid growth: programmers who left Atari founded Activision in 1979, and third-party publishers filled the shelves. But the flood of low-quality games and cartridge overproduction became one of the causes of the 1983 video game crash."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Console fact sheet: processor, memory, media and units sold.",
+          "rows": [
+            {
+              "label": "Date",
+              "value": "September 1977"
+            },
+            {
+              "label": "Manufacturer",
+              "value": "Atari"
+            },
+            {
+              "label": "Processor",
+              "value": "MOS 6507, 1.19 MHz"
+            },
+            {
+              "label": "RAM",
+              "value": "128 bytes"
+            },
+            {
+              "label": "Video",
+              "value": "TIA, 160×192, sprites"
+            },
+            {
+              "label": "Media",
+              "value": "2–4 KB cartridges"
+            },
+            {
+              "label": "Price",
+              "value": "$199"
+            },
+            {
+              "label": "Sales",
+              "value": "about 30 million"
+            }
+          ],
+          "source": "Wikipedia \"Atari 2600\" — https://en.wikipedia.org/wiki/Atari_2600; Computer History Museum, catalog — https://www.computerhistory.org/collections/catalog/?q=Atari+2600",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "cn-nes-famicom": {
+      "title": "NES / Famicom",
+      "what": "The console that restored the market after the 1983 crash.",
+      "who": "July 15, 1983 (Japan), October 18, 1985 (US), Nintendo, $179.99.",
+      "hook": "The 10NES chip blocked unlicensed cartridges, and licensed NES cartridges were manufactured at Nintendo's facilities — this is how the platform-control model was born.",
+      "why": "A turning point: to restore trust in the market after the crash, Nintendo introduced strict quality control and licensing. Controversial as it was, this model revived the industry and set the rules for the platforms that followed.",
+      "links": [
+        "Seal of Quality",
+        "10NES",
+        "Super Mario Bros."
+      ],
+      "sources": [
+        "Wikipedia \"Nintendo Entertainment System\"",
+        "Atari Games v. Nintendo — court documents"
+      ],
+      "blocks": [
+        {
+          "title": "Promise vs. Reality",
+          "content": "After the 1983 crash, Nintendo restored retailer confidence through quality control and licensing: NES cartridges were manufactured at Nintendo's facilities, and the 10NES chip blocked unlicensed cartridges. The model restored the market but gave Nintendo enormous power over publishers."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Console fact sheet: dates, processor, memory and sales.",
+          "rows": [
+            {
+              "label": "Famicom (Japan)",
+              "value": "July 15, 1983"
+            },
+            {
+              "label": "NES (US)",
+              "value": "October 18, 1985 (test launch)"
+            },
+            {
+              "label": "Manufacturer",
+              "value": "Nintendo"
+            },
+            {
+              "label": "Processor",
+              "value": "Ricoh 2A03, 1.79 MHz (NTSC)"
+            },
+            {
+              "label": "RAM",
+              "value": "2 KB RAM, 2 KB VRAM"
+            },
+            {
+              "label": "Video",
+              "value": "256×240, 54 colors"
+            },
+            {
+              "label": "Sales",
+              "value": "61.91 million NES/Famicom"
+            },
+            {
+              "label": "License",
+              "value": "10NES lockout chip"
+            }
+          ],
+          "source": "Wikipedia \"Nintendo Entertainment System\" — https://en.wikipedia.org/wiki/Nintendo_Entertainment_System; Atari Games v. Nintendo — court documents — https://law.justia.com/cases/federal/appellate-courts/F2/975/832/",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "cn-playstation": {
+      "title": "PlayStation",
+      "what": "The CD console that changed the market leader.",
+      "who": "December 3, 1994 (Japan), September 9, 1995 (US), Sony, $299.",
+      "hook": "Sony entered the market after its split with Nintendo over the CD add-on project for the SNES and bet on the CD-ROM: cheap media lowered the cost of releasing games for publishers.",
+      "why": "A demonstration that media can matter no less than the processor: CD-ROM made games cheaper to produce and attracted more publishers, ensuring a broad library and a change of market leader.",
+      "links": [
+        "CD-ROM",
+        "Square",
+        "Final Fantasy VII."
+      ],
+      "sources": [
+        "Sony Interactive Entertainment, history",
+        "Wikipedia \"PlayStation\""
+      ],
+      "blocks": [
+        {
+          "title": "Promise vs. Reality",
+          "content": "Sony entered the market after its split with Nintendo over the CD add-on project for the SNES and bet on the CD-ROM. Cheap media lowered publishers' costs of releasing games and helped PlayStation become the leader of its generation."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Console fact sheet: dates, processor, media and sales.",
+          "rows": [
+            {
+              "label": "Japan",
+              "value": "December 3, 1994"
+            },
+            {
+              "label": "US",
+              "value": "September 9, 1995"
+            },
+            {
+              "label": "Manufacturer",
+              "value": "Sony"
+            },
+            {
+              "label": "Processor",
+              "value": "R3000A, 33.3 MHz"
+            },
+            {
+              "label": "RAM",
+              "value": "2 MB RAM, 1 MB VRAM"
+            },
+            {
+              "label": "Media",
+              "value": "CD-ROM"
+            },
+            {
+              "label": "Price",
+              "value": "$299 (US)"
+            },
+            {
+              "label": "Sales",
+              "value": "102.49 million"
+            }
+          ],
+          "source": "Sony Interactive Entertainment, history — https://www.sie.com/en/corporate/history.html; Wikipedia \"PlayStation\" — https://en.wikipedia.org/wiki/PlayStation_(console)",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "cn-playstation-2": {
+      "title": "PlayStation 2",
+      "what": "The best-selling console in history.",
+      "who": "March 4, 2000 (Japan), Sony, $299.",
+      "hook": "People bought it as a DVD player: at launch it was the cheapest DVD player on the market, and games came as a bonus.",
+      "why": "A classic \"Trojan horse\": the console was bought primarily as an inexpensive DVD player, with games as a pleasant extra. That is exactly what delivered the record 160 million consoles sold.",
+      "links": [
+        "DVD",
+        "backward compatibility",
+        "PS1."
+      ],
+      "sources": [
+        "Sony — PlayStation 2 sales data",
+        "Wikipedia \"PlayStation 2\""
+      ],
+      "blocks": [
+        {
+          "title": "Promise vs. Reality",
+          "content": "At launch the PS2 was one of the most affordable DVD players, so it was bought not only for games. Backward compatibility with the PlayStation and a huge library delivered more than 160 million consoles sold — a record the original Switch approached by 2026 (157.2 million)."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Console fact sheet: dates, architecture, DVD and sales.",
+          "rows": [
+            {
+              "label": "Japan",
+              "value": "March 4, 2000"
+            },
+            {
+              "label": "US",
+              "value": "October 26, 2000"
+            },
+            {
+              "label": "Manufacturer",
+              "value": "Sony"
+            },
+            {
+              "label": "Processor",
+              "value": "Emotion Engine, 294.9 MHz"
+            },
+            {
+              "label": "RAM",
+              "value": "32 MB RDRAM"
+            },
+            {
+              "label": "Media",
+              "value": "DVD-ROM and CD-ROM"
+            },
+            {
+              "label": "Backward compatibility",
+              "value": "PlayStation games"
+            },
+            {
+              "label": "Sales",
+              "value": "more than 160 million (Sony, 2012)"
+            }
+          ],
+          "source": "Sony — PlayStation 2 sales data — https://www.sie.com/en/corporate/history.html; Wikipedia \"PlayStation 2\" — https://en.wikipedia.org/wiki/PlayStation_2",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "cn-xbox-360": {
+      "title": "Xbox 360",
+      "what": "The console that began the HD era and the online generation.",
+      "who": "2005, Microsoft, $299.99 / $399.99.",
+      "hook": "At launch each console cost Microsoft about $126 more than buyers paid, and the widespread failure (the \"Red Ring of Death\") cost more than a billion dollars extra.",
+      "why": "A textbook example of selling at a loss: each console cost Microsoft more than its price, and the money came back through games and the Xbox Live subscription. The model became the standard for game consoles, though it requires a large user base.",
+      "links": [
+        "Xbox Live",
+        "RROD",
+        "HD."
+      ],
+      "sources": [
+        "Omdia (formerly iSuppli)",
+        "Wikipedia \"Xbox 360\""
+      ],
+      "blocks": [
+        {
+          "title": "Promise vs. Reality",
+          "content": "Microsoft sold the console below cost, expecting to recover the money on games and Xbox Live. The widespread \"Red Ring of Death\" failure forced an extended warranty and more than $1 billion in spending, but the online service and game library made the platform a success."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Console fact sheet: dates, hardware, online and failures.",
+          "rows": [
+            {
+              "label": "Date",
+              "value": "November 22, 2005 (US)"
+            },
+            {
+              "label": "Manufacturer",
+              "value": "Microsoft"
+            },
+            {
+              "label": "Processor",
+              "value": "Xenon, 3 cores at 3.2 GHz"
+            },
+            {
+              "label": "RAM",
+              "value": "512 MB GDDR3"
+            },
+            {
+              "label": "Media",
+              "value": "DVD"
+            },
+            {
+              "label": "Launch prices",
+              "value": "$299.99 / $399.99"
+            },
+            {
+              "label": "Sales",
+              "value": "about 84 million"
+            },
+            {
+              "label": "Issue",
+              "value": "widespread \"Red Ring of Death\" failure"
+            }
+          ],
+          "source": "Omdia (formerly iSuppli) — https://omdia.tech.informa.com/; Wikipedia \"Xbox 360\" — https://en.wikipedia.org/wiki/Xbox_360",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "cn-playstation-3": {
+      "title": "PlayStation 3",
+      "what": "The most expensive console of its generation and the best-known example of a loss-making launch.",
+      "who": "2006, Sony, $499 / $599.",
+      "hook": "The $599 version was estimated to cost $840 to build — meaning Sony lost about $241 on every console sold, and about $307 on the $499 version.",
+      "why": "A clear example of an unfavorable trade-off between power and price: high manufacturing cost made the launch loss-making, and the more affordable Wii won the generation. The story shows how costly a bet on technology at the expense of price can be.",
+      "links": [
+        "Cell",
+        "Blu-ray",
+        "Wii."
+      ],
+      "sources": [
+        "Sony Interactive Entertainment — history",
+        "Ars Technica — analysis of the PS3 launch (2006)"
+      ],
+      "blocks": [
+        {
+          "title": "Promise vs. Reality",
+          "content": "The PS3 carried Blu-ray and the Cell processor, but launched at $499–599 and sold at a loss. The more affordable Wii won the generation, and the PS3 only caught up with its rivals after price cuts and strong exclusives."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Console fact sheet: dates, prices, architecture and sales.",
+          "rows": [
+            {
+              "label": "Japan",
+              "value": "November 11, 2006"
+            },
+            {
+              "label": "US",
+              "value": "November 17, 2006"
+            },
+            {
+              "label": "Manufacturer",
+              "value": "Sony"
+            },
+            {
+              "label": "Processor",
+              "value": "Cell, 3.2 GHz"
+            },
+            {
+              "label": "RAM",
+              "value": "256 MB XDR + 256 MB GDDR3"
+            },
+            {
+              "label": "Media",
+              "value": "Blu-ray"
+            },
+            {
+              "label": "Launch price",
+              "value": "$499 / $599"
+            },
+            {
+              "label": "Sales",
+              "value": "about 87.4 million"
+            }
+          ],
+          "source": "Sony Interactive Entertainment — history — https://www.sie.com/en/corporate/history.html; Ars Technica — analysis of the PS3 launch (2006) — https://arstechnica.com/gaming/2006/11/8239/",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "cn-wii": {
+      "title": "Wii",
+      "what": "A motion-controlled console that won its generation with weak hardware.",
+      "who": "November 19, 2006, Nintendo, $249.99.",
+      "hook": "It was roughly ten times weaker than its competitors in graphics — and sold 101.6 million units, because it was bought by families that games had not interested before.",
+      "why": "It proved that victory comes not from a specs race but from choosing the right audience: a bet on simplicity and motion controls attracted families who had not played before. The generation was won by the console with the weakest graphics.",
+      "links": [
+        "Wii Remote",
+        "Wii Sports",
+        "casual."
+      ],
+      "sources": [
+        "Nintendo IR, hardware sales",
+        "Wikipedia \"Wii\""
+      ],
+      "blocks": [
+        {
+          "title": "Promise vs. Reality",
+          "content": "The Wii lagged behind its competitors in graphics but offered intuitive motion controls and remained cheap. The bet on families and the casual audience made it the sales leader of its generation."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Console fact sheet: date, price, controls and sales.",
+          "rows": [
+            {
+              "label": "Date",
+              "value": "November 19, 2006"
+            },
+            {
+              "label": "Manufacturer",
+              "value": "Nintendo"
+            },
+            {
+              "label": "Processor",
+              "value": "Broadway, 729 MHz"
+            },
+            {
+              "label": "RAM",
+              "value": "88 MB"
+            },
+            {
+              "label": "Storage",
+              "value": "512 MB flash memory"
+            },
+            {
+              "label": "Video",
+              "value": "up to 480p"
+            },
+            {
+              "label": "Controls",
+              "value": "Wii Remote with accelerometer"
+            },
+            {
+              "label": "Sales",
+              "value": "101.63 million"
+            }
+          ],
+          "source": "Nintendo IR, hardware sales — https://www.nintendo.co.jp/ir/en/finance/hard_soft/; Wikipedia \"Wii\" — https://en.wikipedia.org/wiki/Wii",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "cn-game-boy": {
+      "title": "Game Boy",
+      "what": "A battery-powered handheld console with a green screen.",
+      "who": "April 21, 1989 (Japan), Nintendo, $89.95.",
+      "hook": "It had a weak screen with no backlight, yet sold 118.7 million units: Western bundles included Tetris, and the batteries lasted dozens of hours.",
+      "why": "It showed that in the handheld segment what matters is not specs but battery life and a good set of games. The weak screen did not stop the Game Boy from becoming one of the most popular consoles in history.",
+      "links": [
+        "Tetris",
+        "cartridges",
+        "handheld."
+      ],
+      "sources": [
+        "Nintendo IR, hardware sales",
+        "Wikipedia \"Game Boy\""
+      ],
+      "blocks": [
+        {
+          "title": "Promise vs. Reality",
+          "content": "The Game Boy had no backlight and no color screen, but ran for dozens of hours on ordinary batteries and was inexpensive. Western bundles included Tetris, which made the console a mass-market hit."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Console fact sheet: date, hardware, battery life and sales.",
+          "rows": [
+            {
+              "label": "Japan",
+              "value": "April 21, 1989"
+            },
+            {
+              "label": "Manufacturer",
+              "value": "Nintendo"
+            },
+            {
+              "label": "Processor",
+              "value": "Sharp LR35902, 4.19 MHz"
+            },
+            {
+              "label": "RAM",
+              "value": "8 KB"
+            },
+            {
+              "label": "Screen",
+              "value": "160×144, 4 shades of green"
+            },
+            {
+              "label": "Power",
+              "value": "4×AA, about 30 hours"
+            },
+            {
+              "label": "US price",
+              "value": "$89.95"
+            },
+            {
+              "label": "Sales",
+              "value": "118.69 million"
+            }
+          ],
+          "source": "Nintendo IR, hardware sales — https://www.nintendo.co.jp/ir/en/finance/hard_soft/; Wikipedia \"Game Boy\" — https://en.wikipedia.org/wiki/Game_Boy",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "cn-nintendo": {
+      "title": "Nintendo",
+      "what": "A Japanese company founded in 1889 as a playing card maker that became one of the world leaders in video games.",
+      "who": "September 23, 1889, Fusajiro Yamauchi, Kyoto; the modern Nintendo Co., Ltd. was registered in November 1947. President — Shuntaro Furukawa.",
+      "hook": "By September 30, 2026, Switch 2 had sold 26.35 million units, and the original Switch 157.2 million; both figures come from Nintendo's financial reports.",
+      "why": "Nintendo's history shows how a company from the playing card market came to set the standards for home and handheld games — from NES and Game Boy to the hybrid Switch and Switch 2. Current console sales and financial reports make it one of the industry's major players.",
+      "links": [
+        "Tegra X1",
+        "Switch 2",
+        "hybrid."
+      ],
+      "sources": [
+        "Nintendo — Company Profile",
+        "Nintendo — Financial Results FY2026 (May 8, 2026)",
+        "Gematsu — Switch 2 sales top 26.35 million (November 2026)"
+      ],
+      "blocks": [
+        {
+          "title": "The Company Today",
+          "content": "Nintendo began with hanafuda playing cards in Kyoto and, in the second half of the 20th century, became one of the leaders of the video game industry. Its modern portfolio includes the Switch and Switch 2 consoles and the Mario, The Legend of Zelda, Pokémon and Animal Crossing franchises; for the fiscal year ended March 31, 2026, Nintendo reported revenue of 2,313.0 billion yen and operating profit of 360.1 billion yen."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Company fact sheet: history, management and current figures.",
+          "rows": [
+            {
+              "label": "Founded",
+              "value": "September 23, 1889, Kyoto"
+            },
+            {
+              "label": "Founder",
+              "value": "Fusajiro Yamauchi"
+            },
+            {
+              "label": "Company registration",
+              "value": "November 1947"
+            },
+            {
+              "label": "Headquarters",
+              "value": "Kyoto, Japan"
+            },
+            {
+              "label": "President",
+              "value": "Shuntaro Furukawa"
+            },
+            {
+              "label": "Employees",
+              "value": "8,964 (September 2026)"
+            },
+            {
+              "label": "Revenue FY2026",
+              "value": "2,313.0 billion yen (+98.6%)"
+            },
+            {
+              "label": "Operating profit FY2026",
+              "value": "360.1 billion yen"
+            },
+            {
+              "label": "Switch 2",
+              "value": "launched June 5, 2025; 26.35 million sold by September 30, 2026"
+            },
+            {
+              "label": "Switch (original)",
+              "value": "157.2 million sold by September 30, 2026"
+            }
+          ],
+          "source": "Nintendo — Company Profile — https://www.nintendo.co.jp/corporate/en/outline/index.html; Nintendo — Financial Results FY2026 (May 8, 2026) — https://www.nintendo.co.jp/ir/pdf/2026/260508_4e.pdf; Gematsu — Switch 2 sales top 26.35 million (November 2026) — https://www.gematsu.com/2026/11/switch-2-worldwide-sales-top-26-35-million-switch-tops-157-20-million",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    }
+  }
+}

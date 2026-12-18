@@ -2,6 +2,7 @@ import { For } from 'solid-js';
 import type { ResolvedTheme, Volume } from '../types';
 import type { Lang } from '../i18n';
 import { t } from '../i18n';
+import { volumeSubtitle, volumeTitle } from '../content';
 import { themeStyle } from '../lib';
 
 export default function Shelf(props: {
@@ -39,12 +40,12 @@ export default function Shelf(props: {
                 class={`cover num-${v.num}`}
                 style={themeStyle(v, props.theme)}
                 onClick={() => props.onOpen(i())}
-                aria-label={`${t(props.lang, 'open')}: ${v.title} — ${v.subtitle}`}
+                aria-label={`${t(props.lang, 'open')}: ${volumeTitle(v, props.lang)} — ${volumeSubtitle(v, props.lang)}`}
               >
                 <span class="cover-num">{t(props.lang, 'volumeUpper')} {v.num}</span>
                 <span class="cover-body">
-                  <span class="cover-title">{v.title}</span>
-                  <span class="cover-sub">{v.subtitle}</span>
+                  <span class="cover-title">{volumeTitle(v, props.lang)}</span>
+                  <span class="cover-sub">{volumeSubtitle(v, props.lang)}</span>
                 </span>
                 <span class="cover-meta">
                   <span>{v.total} {t(props.lang, 'articlesLabel')} · {v.filled} {t(props.lang, 'readyCount')}</span>

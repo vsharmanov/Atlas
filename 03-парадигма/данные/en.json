@@ -1,0 +1,702 @@
+{
+  "schema": 1,
+  "volume": {
+    "title": "PARADIGM",
+    "subtitle": "encyclopedia of programming languages",
+    "one": "A programming language is a way to express intent: between expressiveness and the entry barrier.",
+    "metaphor": "Syntax laboratory",
+    "stand": "One intent — 50 languages",
+    "artifactHint": "Code sample (canonical program and characteristic idiom), paradigm and typing, memory/compilation model, table of versions and implementations, block of features and capabilities.",
+    "categories": {
+      "Катастрофы": "Disasters",
+      "Конструкции": "Constructs",
+      "Концепты": "Concepts",
+      "Персоналии": "People",
+      "Языки": "Languages"
+    },
+    "chapters": {
+      "chapter-1": {
+        "title": "Before languages",
+        "summary": "From Plankalkül and FORTRAN to the first languages."
+      },
+      "chapter-2": {
+        "title": "Formulas and lists",
+        "summary": "LISP, APL and early languages of the 1970s–1980s."
+      },
+      "chapter-3": {
+        "title": "Structure and types",
+        "summary": "Pascal, C, modules and abstractions."
+      },
+      "chapter-4": {
+        "title": "Objects and modules",
+        "summary": "Smalltalk, C++ and modern languages."
+      },
+      "chapter-5": {
+        "title": "Scripts and the web",
+        "summary": "Languages for applied tasks and DSLs."
+      },
+      "chapter-6": {
+        "title": "Safety and systems",
+        "summary": "Esoterica and unexpected solutions."
+      },
+      "chapter-7": {
+        "title": "The functional wave",
+        "summary": "Concepts that outlive languages."
+      },
+      "chapter-8": {
+        "title": "Legacy and the death of languages",
+        "summary": "People, standards and disasters."
+      }
+    },
+    "routes": {
+      "neznakomyj-kod": {
+        "title": "How to read unfamiliar code",
+        "summary": "Core paradigms in 15 minutes."
+      },
+      "pohozhi-na-c": {
+        "title": "Why all languages look like C",
+        "summary": "Shared roots of syntax."
+      },
+      "funkcionalnoe-myshlenie": {
+        "title": "Functional thinking: why it is not just for mathematicians",
+        "summary": "LISP, APL and the legacy of ideas."
+      },
+      "ischezli-no-pobedili": {
+        "title": "Languages that vanished but won",
+        "summary": "Ideas that outlived their creators."
+      }
+    },
+    "standMeta": {
+      "title": "One intent — 50 languages",
+      "summary": "Choose a task and a language — the code changes, and beneath it you see a short note on the price of expressiveness.",
+      "effects": {
+        "hello": {
+          "title": "Say hello",
+          "description": "A minimal program that prints a string."
+        },
+        "sum": {
+          "title": "Add numbers",
+          "description": "The sum of a sequence's elements."
+        },
+        "sort": {
+          "title": "Sort a list",
+          "description": "Order the values."
+        }
+      }
+    }
+  },
+  "articles": {
+    "pl-plankalkyul": {
+      "title": "Plankalkül",
+      "what": "The first designed high-level programming language.",
+      "who": "1942–1945, Konrad Zuse; fully published in 1972.",
+      "hook": "The language ran ahead of the computers it could have run on: its first compiler appeared only in 2000, 55 years later.",
+      "why": "A language can exist before the machine: a program is written on paper and runs on nothing.",
+      "links": [
+        "Z3",
+        "data structures",
+        "assignment."
+      ],
+      "sources": [
+        "Wikipedia: Plankalkül",
+        "Konrad Zuse Internet Archive"
+      ],
+      "blocks": [
+        {
+          "title": "Features and limitations",
+          "content": "Plankalkül ran ahead of computing hardware: the language was designed for future machines and published only in 1972. The first compiler implementation appeared only in 2000."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Language profile: author, dates and features.",
+          "rows": [
+            {
+              "label": "Author",
+              "value": "Konrad Zuse"
+            },
+            {
+              "label": "Dates",
+              "value": "1942–1945; published in 1972"
+            },
+            {
+              "label": "Paradigm",
+              "value": "imperative, high-level"
+            },
+            {
+              "label": "Data structures",
+              "value": "arrays, records, lists"
+            },
+            {
+              "label": "First compiler",
+              "value": "2000"
+            },
+            {
+              "label": "Legacy",
+              "value": "the first high-level language design"
+            }
+          ],
+          "source": "Wikipedia: Plankalkül — https://en.wikipedia.org/wiki/Plankalk%C3%BCl; Konrad Zuse Internet Archive — https://zuse.zib.de/",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "pl-fortran": {
+      "title": "FORTRAN",
+      "what": "The first commercially successful high-level language with an optimizing compiler.",
+      "who": "1957, IBM, John Backus.",
+      "hook": "Customers did not believe that generated code could match hand-written assembly, and the first thing they checked was exactly that, not convenience.",
+      "why": "With the compiler, what is written begins to execute without human involvement.",
+      "links": [
+        "IBM 704",
+        "formula notation",
+        "optimization."
+      ],
+      "sources": [
+        "IBM, history of FORTRAN",
+        "Computer History Museum, catalog"
+      ],
+      "blocks": [
+        {
+          "title": "Features and limitations",
+          "content": "FORTRAN proved that an optimizing compiler could generate code comparable to hand-written assembly. Arrays and formulas made the language the mainstay of numerical computing for decades."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Language profile: origins, versions and applications.",
+          "rows": [
+            {
+              "label": "Year",
+              "value": "1957"
+            },
+            {
+              "label": "Authors",
+              "value": "IBM, John Backus and team"
+            },
+            {
+              "label": "Platform",
+              "value": "IBM 704"
+            },
+            {
+              "label": "Paradigm",
+              "value": "imperative, procedural"
+            },
+            {
+              "label": "Standards",
+              "value": "FORTRAN 77, Fortran 90/95/2003/2008/2018/2023"
+            },
+            {
+              "label": "Applications",
+              "value": "scientific computing and HPC"
+            }
+          ],
+          "source": "IBM, history of FORTRAN — https://www.ibm.com/history/fortran; Computer History Museum, catalog — https://www.computerhistory.org/collections/catalog/?q=FORTRAN",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        },
+        {
+          "caption": "Hello, world! in modern Fortran.",
+          "content": "program hello\n  print *, 'Hello, world!'\nend program hello",
+          "source": "IBM, history of FORTRAN — https://www.ibm.com/history/fortran; Computer History Museum, catalog — https://www.computerhistory.org/collections/catalog/?q=FORTRAN",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "pl-lisp": {
+      "title": "LISP",
+      "what": "A symbolic computation language with lists, recursion and garbage collection.",
+      "who": "1958, MIT, John McCarthy.",
+      "hook": "Code and data are written the same way — so a program can generate a program, and that was built in from the start.",
+      "why": "It shows that a program can generate a program: metaprogramming, at once the most powerful and the riskiest technique.",
+      "links": [
+        "lambda calculus",
+        "GC",
+        "Scheme",
+        "Clojure."
+      ],
+      "sources": [
+        "Wikipedia: Lisp",
+        "McCarthy, 'Recursive Functions of Symbolic Expressions…' (1960)"
+      ],
+      "blocks": [
+        {
+          "title": "Features and limitations",
+          "content": "LISP represents code and data as lists, so a program can generate and restructure itself. Garbage collection and recursion became its hallmarks; the price is an unusual syntax and a historical fragmentation of dialects."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Language profile: origins, properties and dialects.",
+          "rows": [
+            {
+              "label": "Year",
+              "value": "1958"
+            },
+            {
+              "label": "Author",
+              "value": "John McCarthy, MIT"
+            },
+            {
+              "label": "Paradigm",
+              "value": "functional, symbolic computation"
+            },
+            {
+              "label": "Memory",
+              "value": "automatic garbage collection"
+            },
+            {
+              "label": "Code and data",
+              "value": "the same S-expressions"
+            },
+            {
+              "label": "Dialects",
+              "value": "Common Lisp, Scheme, Clojure"
+            }
+          ],
+          "source": "Wikipedia: Lisp — https://en.wikipedia.org/wiki/Lisp_(programming_language); McCarthy, 'Recursive Functions of Symbolic Expressions…' (1960) — https://dl.acm.org/doi/10.1145/367177.367199",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        },
+        {
+          "caption": "Factorial in LISP.",
+          "content": "(defun fact (n)\n  (if (<= n 1) 1 (* n (fact (- n 1)))))",
+          "source": "Wikipedia: Lisp — https://en.wikipedia.org/wiki/Lisp_(programming_language); McCarthy, 'Recursive Functions of Symbolic Expressions…' (1960) — https://dl.acm.org/doi/10.1145/367177.367199",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "pl-algol-60": {
+      "title": "ALGOL 60",
+      "what": "The language that set the syntax for almost all that followed.",
+      "who": "1960, an international committee (Backus, Naur and others).",
+      "hook": "It gave the world BNF — a formal notation for grammar — a language that described itself mathematically.",
+      "why": "The language describes its own grammar mathematically, making it possible to specify the syntax of other languages formally.",
+      "links": [
+        "BNF",
+        "block structure",
+        "Pascal",
+        "C."
+      ],
+      "sources": [
+        "ALGOL 60 report (CACM, 1960)",
+        "Wikipedia: ALGOL 60"
+      ],
+      "blocks": [
+        {
+          "title": "Features and limitations",
+          "content": "ALGOL 60 introduced block structure, recursion and a formal BNF specification of syntax. The language did not achieve mass commercial success, but its constructs became a model for Pascal, C and later languages."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Language profile: standard, grammar and influence.",
+          "rows": [
+            {
+              "label": "Year",
+              "value": "1960"
+            },
+            {
+              "label": "Authors",
+              "value": "international committee (Backus, Naur and others)"
+            },
+            {
+              "label": "Grammar",
+              "value": "BNF"
+            },
+            {
+              "label": "Paradigm",
+              "value": "imperative, block structure"
+            },
+            {
+              "label": "Parameter passing",
+              "value": "by value and by name"
+            },
+            {
+              "label": "Influence",
+              "value": "Pascal, C, Modula"
+            }
+          ],
+          "source": "ALGOL 60 report (CACM, 1960) — https://dl.acm.org/doi/10.1145/367236.367262; Wikipedia: ALGOL 60 — https://en.wikipedia.org/wiki/ALGOL_60",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "pl-apl": {
+      "title": "APL",
+      "what": "An array language with extremely dense notation.",
+      "who": "1962 (Iverson's book), APL\\360 — 1966, IBM.",
+      "hook": "A single symbol replaces a loop, and a program is often one line — impossible to read without a special keyboard.",
+      "why": "Maximum expressiveness with minimum means: one short line replaces a whole loop.",
+      "links": [
+        "J",
+        "K",
+        "BQN",
+        "arrays."
+      ],
+      "sources": [
+        "SIGAPL, APL chronology",
+        "Wikipedia: APL"
+      ],
+      "blocks": [
+        {
+          "title": "Features and limitations",
+          "content": "APL replaces loops with array operations and lets an algorithm be written in a few symbols. The notation requires a special keyboard or layout, and the density of the code makes it hard for an unprepared reader."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Language profile: author, notation and implementation.",
+          "rows": [
+            {
+              "label": "Author",
+              "value": "Kenneth Iverson"
+            },
+            {
+              "label": "Book",
+              "value": "A Programming Language (1962)"
+            },
+            {
+              "label": "APL\\360",
+              "value": "1966, IBM"
+            },
+            {
+              "label": "Paradigm",
+              "value": "array-oriented, functional"
+            },
+            {
+              "label": "Feature",
+              "value": "dense symbolic notation; one symbol is an array operation"
+            },
+            {
+              "label": "Contemporaries",
+              "value": "J, K, BQN"
+            }
+          ],
+          "source": "SIGAPL, APL chronology — https://www.sigapl.org/; Wikipedia: APL — https://en.wikipedia.org/wiki/APL_(programming_language)",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        },
+        {
+          "caption": "Hello, world! in APL.",
+          "content": "⎕←'Hello, world!'",
+          "source": "SIGAPL, APL chronology — https://www.sigapl.org/; Wikipedia: APL — https://en.wikipedia.org/wiki/APL_(programming_language)",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "pl-simula-67": {
+      "title": "Simula 67",
+      "what": "The first object-oriented language.",
+      "who": "1967, Norwegian Computing Center, Ole-Johan Dahl and Kristen Nygaard.",
+      "hook": "Classes were invented to simulate ships and queues — OOP was born as a modelling tool, not an 'architecture'.",
+      "why": "Classes bring modelling of the world into programming, making such models cheaper to build.",
+      "links": [
+        "ALGOL 60",
+        "Smalltalk",
+        "C++."
+      ],
+      "sources": [
+        "Wikipedia: Simula",
+        "Simula Common Base Language (CHM, PDF)"
+      ],
+      "blocks": [
+        {
+          "title": "Features and limitations",
+          "content": "Simula 67 introduced classes and objects for simulating queues and ships, not for abstract architecture. The ideas of classes and inheritance later became the basis of Smalltalk and C++."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Language profile: authors, paradigm and legacy.",
+          "rows": [
+            {
+              "label": "Year",
+              "value": "1967"
+            },
+            {
+              "label": "Authors",
+              "value": "Ole-Johan Dahl, Kristen Nygaard"
+            },
+            {
+              "label": "Organization",
+              "value": "Norwegian Computing Center, Oslo"
+            },
+            {
+              "label": "Paradigm",
+              "value": "object-oriented, simulation"
+            },
+            {
+              "label": "Key ideas",
+              "value": "classes, objects, inheritance, simulation"
+            },
+            {
+              "label": "Influence",
+              "value": "Smalltalk, C++, Simula"
+            }
+          ],
+          "source": "Wikipedia: Simula — https://en.wikipedia.org/wiki/Simula; Simula Common Base Language (CHM, PDF) — https://softwarepreservation.computerhistory.org/ALGOL/manual/Simula-CommonBaseLanguage.pdf",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "pl-c": {
+      "title": "C",
+      "what": "The language Unix was written in, and the ancestor of most system code.",
+      "who": "1972, Bell Labs, Dennis Ritchie.",
+      "hook": "It grew out of B — an untyped language — and types were added so the compiler could complain about errors, not to protect memory.",
+      "why": "Direct memory access gives maximum speed at the cost of minimum safety — for years to come.",
+      "links": [
+        "BCPL",
+        "B",
+        "Unix",
+        "C++."
+      ],
+      "sources": [
+        "Wikipedia: C (programming language)",
+        "Dennis Ritchie, 'The Development of the C Language'"
+      ],
+      "blocks": [
+        {
+          "title": "Features and limitations",
+          "content": "C gives direct access to memory and minimal abstraction over the machine, which is why Unix and OS kernels are written in it. The downside is manual memory management and the high cost of mistakes."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Language profile: origins, standards and features.",
+          "rows": [
+            {
+              "label": "Year",
+              "value": "1972"
+            },
+            {
+              "label": "Author",
+              "value": "Dennis Ritchie, Bell Labs"
+            },
+            {
+              "label": "Predecessors",
+              "value": "B, BCPL"
+            },
+            {
+              "label": "Standards",
+              "value": "ANSI C (1989), C99, C11, C17, C23 (2024)"
+            },
+            {
+              "label": "Paradigm",
+              "value": "procedural, static typing"
+            },
+            {
+              "label": "Applications",
+              "value": "operating systems, embedded systems, compilers"
+            }
+          ],
+          "source": "Wikipedia: C (programming language) — https://en.wikipedia.org/wiki/C_(programming_language); Dennis Ritchie, 'The Development of the C Language' — https://www.nokia.com/bell-labs/about/dennis-m-ritchie/chist.html",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        },
+        {
+          "caption": "Hello, world! in C.",
+          "content": "#include <stdio.h>\nint main(void) {\n  puts(\"Hello, world!\");\n  return 0;\n}",
+          "source": "Wikipedia: C (programming language) — https://en.wikipedia.org/wiki/C_(programming_language); Dennis Ritchie, 'The Development of the C Language' — https://www.nokia.com/bell-labs/about/dennis-m-ritchie/chist.html",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "pl-smalltalk": {
+      "title": "Smalltalk",
+      "what": "A language and environment where 'everything is an object'.",
+      "who": "1972–1980, Xerox PARC, Alan Kay and team.",
+      "hook": "Smalltalk had no code files in the usual sense: the system lived as an image that you edited from the inside.",
+      "why": "A live environment changes the approach to saving and debugging: code is edited right inside the running system.",
+      "links": [
+        "Simula",
+        "Self",
+        "Objective-C",
+        "Morphic."
+      ],
+      "sources": [
+        "Xerox PARC — official site",
+        "Wikipedia: Smalltalk"
+      ],
+      "blocks": [
+        {
+          "title": "Features and limitations",
+          "content": "In Smalltalk everything is an object and development happens inside a live system: code is changed in a running image. This speeds up prototyping but complicates versioning and integration with external tools."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Language profile: environment, object model and implementations.",
+          "rows": [
+            {
+              "label": "Years",
+              "value": "1972–1980, Xerox PARC"
+            },
+            {
+              "label": "Author",
+              "value": "Alan Kay and team"
+            },
+            {
+              "label": "Paradigm",
+              "value": "object-oriented"
+            },
+            {
+              "label": "Environment",
+              "value": "live Smalltalk image"
+            },
+            {
+              "label": "Publication",
+              "value": "Smalltalk-80"
+            },
+            {
+              "label": "Modern implementations",
+              "value": "Squeak, Pharo, VisualWorks"
+            }
+          ],
+          "source": "Xerox PARC — official site — https://www.parc.com/; Wikipedia: Smalltalk — https://en.wikipedia.org/wiki/Smalltalk",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        },
+        {
+          "caption": "Printing a string in Smalltalk.",
+          "content": "Transcript show: 'Hello, world!'; cr.",
+          "source": "Xerox PARC — official site — https://www.parc.com/; Wikipedia: Smalltalk — https://en.wikipedia.org/wiki/Smalltalk",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "pl-rust": {
+      "title": "Rust",
+      "what": "A systems language with ownership and borrowing instead of garbage collection.",
+      "who": "2010 (first release), 1.0 — 2015, Mozilla Research, Graydon Hoare.",
+      "hook": "The compiler refuses to build a program you consider correct — and that is the whole point: errors are caught before launch, at the cost of a learning curve.",
+      "why": "It combines safety and speed without a garbage collector, but takes a long time to master.",
+      "links": [
+        "C++",
+        "ownership",
+        "borrow checker",
+        "Linux."
+      ],
+      "sources": [
+        "rust-lang.org",
+        "Wikipedia: Rust"
+      ],
+      "blocks": [
+        {
+          "title": "Features and limitations",
+          "content": "The Rust compiler checks ownership and reference lifetimes before the program runs, so the program needs no garbage collector and crashes less often from races. The price is a steep learning curve and constraints when designing interrelated structures."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Language profile: versions, memory model and features.",
+          "rows": [
+            {
+              "label": "First release",
+              "value": "2010"
+            },
+            {
+              "label": "Version 1.0",
+              "value": "2015"
+            },
+            {
+              "label": "Organization",
+              "value": "Mozilla Research; Rust Foundation"
+            },
+            {
+              "label": "Author",
+              "value": "Graydon Hoare"
+            },
+            {
+              "label": "Memory model",
+              "value": "ownership and borrowing, no garbage collection"
+            },
+            {
+              "label": "Edition",
+              "value": "Rust 2024 (since 2025)"
+            },
+            {
+              "label": "Current version",
+              "value": "1.100.0 (November 2026)"
+            }
+          ],
+          "source": "rust-lang.org — https://www.rust-lang.org/; Wikipedia: Rust — https://en.wikipedia.org/wiki/Rust_(programming_language)",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        },
+        {
+          "caption": "Hello, world! in Rust.",
+          "content": "fn main() {\n    println!(\"Hello, world!\");\n}",
+          "source": "rust-lang.org — https://www.rust-lang.org/; Wikipedia: Rust — https://en.wikipedia.org/wiki/Rust_(programming_language)",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "pl-intercal": {
+      "title": "INTERCAL",
+      "what": "The first deliberately esoteric language, a parody of all existing ones.",
+      "who": "1972, Princeton, Don Woods and James Lyon.",
+      "hook": "The COME FROM statement, the mirror of GOTO, appeared in C-INTERCAL in the 1990s, while the mandatory word PLEASE punishes the programmer for using it too often or too rarely.",
+      "why": "A deliberately resistant language: results come through persistence, not speed of writing.",
+      "links": [
+        "Brainfuck",
+        "Malbolge",
+        "esoterica."
+      ],
+      "sources": [
+        "INTERCAL specification",
+        "esolangs.org — INTERCAL"
+      ],
+      "blocks": [
+        {
+          "title": "Features and limitations",
+          "content": "INTERCAL requires the polite word PLEASE and punishes its excessive or insufficient use. The COME FROM statement, the mirror of GOTO, appeared in C-INTERCAL of the 1990s, and the grammar itself deliberately resists the programmer."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Language profile: authors, playful restrictions and implementation.",
+          "rows": [
+            {
+              "label": "Year",
+              "value": "1972"
+            },
+            {
+              "label": "Authors",
+              "value": "Don Woods and James Lyon, Princeton"
+            },
+            {
+              "label": "Purpose",
+              "value": "a deliberately esoteric parody"
+            },
+            {
+              "label": "Key statements",
+              "value": "COME FROM, PLEASE"
+            },
+            {
+              "label": "Implementation",
+              "value": "C-INTERCAL"
+            },
+            {
+              "label": "Influence",
+              "value": "esoteric languages such as Brainfuck and Malbolge"
+            }
+          ],
+          "source": "INTERCAL specification — https://www.muppetlabs.com/~breadbox/intercal-man/; esolangs.org — INTERCAL — https://esolangs.org/wiki/INTERCAL",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    }
+  }
+}

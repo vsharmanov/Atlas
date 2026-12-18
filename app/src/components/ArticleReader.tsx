@@ -2,6 +2,7 @@ import { For, Show, createSignal, onCleanup, onMount } from 'solid-js';
 import type { Artifact, Article, ResolvedTheme, TableRow, Volume } from '../types';
 import type { Lang, UiKey } from '../i18n';
 import { t } from '../i18n';
+import { articleTitle, localizeArticle, volumeArtifactHint, volumeTitle } from '../content';
 import { statusClass, themeStyle } from '../lib';
 
 const norm = (s: string) => s.toLowerCase().replace(/ё/g, 'е').replace(/[«»"'`.,:;!?()[\]{}—–-]/g, ' ').replace(/\s+/g, ' ').trim();
@@ -50,6 +51,7 @@ export default function ArticleReader(props: {
   let readerRef: HTMLElement | undefined;
   let copyTimer: number | undefined;
   const [copyNotice, setCopyNotice] = createSignal('');
+  const view = () => localizeArticle(props.article, props.volume, props.lang);
   onMount(() => closeBtn?.focus());
   onCleanup(() => { if (copyTimer) window.clearTimeout(copyTimer); });
 
@@ -64,7 +66,7 @@ export default function ArticleReader(props: {
   };
 
   const citationText = () =>
-    `«${props.article.title}» — ${props.volume.title}, ${t(props.lang, 'volumeLabel').toLowerCase()} ${props.volume.num}. ${t(props.lang, 'brand')}.`;
+    `«${view().title}» — ${volumeTitle(props.volume, props.lang)}, ${t(props.lang, 'volumeLabel').toLowerCase()} ${props.volume.num}. ${t(props.lang, 'brand')}.`;
   const linkText = () => `atlas://article/${props.volume.num}/${encodeURIComponent(props.article.id)}`;
 
   const nativeShare = () => (window as unknown as { AtlasNative?: { share?: (text: string) => void } }).AtlasNative;
@@ -162,8 +164,8 @@ export default function ArticleReader(props: {
     return key ? t(props.lang, key) : artifact.type;
   };
 
-  const blocks = () => props.article.blocks || [];
-  const artifacts = () => props.article.artifacts || [];
+  const blocks = () => view().blocks;
+  const artifacts = () => view().artifacts;
   const hasExtended = () => blocks().length > 0 || artifacts().length > 0;
 
   return (
@@ -181,7 +183,7 @@ export default function ArticleReader(props: {
           <Show when={props.canGoBack}>
             <button type="button" class="btn" onClick={() => props.onBack()}>↩ {t(props.lang, 'backArticle')}</button>
           </Show>
-          <span class="reader-context">{t(props.lang, 'volumeLabel')} {props.volume.num} · {props.article.category}</span>
+          <span class="reader-context">{t(props.lang, 'volumeLabel')} {props.volume.num} · {view().category}</span>
           <div class="reader-actions">
             <button type="button" class="btn" aria-pressed={props.bookmarked} onClick={() => props.onToggleBookmark()}>
               {props.bookmarked ? `★ ${t(props.lang, 'bookmarked')}` : `☆ ${t(props.lang, 'bookmark')}`}
@@ -190,38 +192,44 @@ export default function ArticleReader(props: {
           </div>
         </div>
         <div class="reader-inner">
+          <Show when={view().fallback}>
+            <p class="lang-note" role="note">
+              <span class="lang-chip">{t(props.lang, 'ruChip')}</span>
+              <span>{t(props.lang, 'articleFallbackNote')}</span>
+            </p>
+          </Show>
           <div class="reader-kicker">
             <span class={statusClass(props.article.status)}>{statusText()}</span>
-            <span>{t(props.lang, 'volumeLabel')} {props.volume.num} · {props.article.category}</span>
+            <span>{t(props.lang, 'volumeLabel')} {props.volume.num} · {view().category}</span>
             <Show when={props.article.type}>
               <span class="reader-type">{t(props.lang, 'typeLabel')}: {props.article.type}</span>
             </Show>
           </div>
-          <h2 id="reader-title">{props.article.title}</h2>
+          <h2 id="reader-title">{view().title}</h2>
           <p class="hook-label">{t(props.lang, 'hook')}</p>
-          <p class="lede">{props.article.hook}</p>
+          <p class="lede">{view().hook}</p>
           <dl class="reader-dl">
-            <div><dt>{t(props.lang, 'what')}</dt><dd>{props.article.what}</dd></div>
-            <div><dt>{t(props.lang, 'who')}</dt><dd>{props.article.who}</dd></div>
-            <div><dt>{t(props.lang, 'why')}</dt><dd>{props.article.why}</dd></div>
+            <div><dt>{t(props.lang, 'what')}</dt><dd>{view().what}</dd></div>
+            <div><dt>{t(props.lang, 'who')}</dt><dd>{view().who}</dd></div>
+            <div><dt>{t(props.lang, 'why')}</dt><dd>{view().why}</dd></div>
           </dl>
 
-          <Show when={props.article.links.length > 0}>
+          <Show when={view().links.length > 0}>
             <section class="reader-section">
               <h3>{t(props.lang, 'links')}</h3>
               <div class="chips">
-                <For each={props.article.links}>
+                <For each={view().links}>
                   {(link) => {
-                    const target = resolveLink(link);
+                    const target = resolveLink(link.source);
                     return (
                       <button
                         type="button"
                         class="chip"
                         disabled={!target || target.status === 'stub'}
-                        title={target ? target.title : t(props.lang, 'relatedMissing')}
+                        title={target ? articleTitle(target, props.lang) : t(props.lang, 'relatedMissing')}
                         onClick={() => { if (target && target.status !== 'stub') props.onOpenArticle(target.id); }}
                       >
-                        {link}
+                        {link.label}
                       </button>
                     );
                   }}
@@ -235,7 +243,7 @@ export default function ArticleReader(props: {
             fallback={
               <section class="artifact-block" aria-labelledby="artifacts-heading">
                 <h3 id="artifacts-heading">{t(props.lang, 'artifacts')}</h3>
-                <p class="artifact-hint">{props.volume.artifactHint}</p>
+                <p class="artifact-hint">{volumeArtifactHint(props.volume, props.lang)}</p>
                 <p class="artifact-note">{t(props.lang, 'artifactsNote')}</p>
               </section>
             }
@@ -304,7 +312,7 @@ export default function ArticleReader(props: {
           <section class="reader-section sources">
             <h3>{t(props.lang, 'sources')}</h3>
             <ul>
-              <For each={props.article.sources}>
+              <For each={view().sources}>
                 {(source) => (
                   <li>
                     <Show when={source.url} fallback={source.text}>

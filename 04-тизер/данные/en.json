@@ -1,0 +1,687 @@
+{
+  "schema": 1,
+  "volume": {
+    "title": "TEASER",
+    "subtitle": "encyclopedia of video games and the industry",
+    "one": "The history of video games as a history of promises: between the first trailer and what the player actually got.",
+    "metaphor": "A glossy magazine with VHS inserts",
+    "stand": "Promise vs. delivery",
+    "artifactHint": "A licensed key visual or an original photo/frame, a table (genre, platforms, developer, publisher, year, versions), a 'Promise vs. fact' block, controls and features.",
+    "categories": {
+      "Жанры": "Genres",
+      "Игры": "Games",
+      "Механики": "Mechanics",
+      "Платформы": "Platforms",
+      "Провалы": "Failures",
+      "Студии и люди": "Studios and people"
+    },
+    "chapters": {
+      "chapter-1": {
+        "title": "Before trailers",
+        "summary": "1962–1985: Spacewar!, Pong and the first hits."
+      },
+      "chapter-2": {
+        "title": "The birth of hype",
+        "summary": "1986–1995: Doom and the era of big promises."
+      },
+      "chapter-3": {
+        "title": "The era of big presentations",
+        "summary": "1996–2010: Half-Life, World of Warcraft and Minecraft."
+      },
+      "chapter-4": {
+        "title": "Crowdfunding and early access",
+        "summary": "2011–2026: new ways to promise and deliver."
+      },
+      "chapter-5": {
+        "title": "Crunch and production",
+        "summary": "Studios and people who make games."
+      },
+      "chapter-6": {
+        "title": "Failures and comebacks",
+        "summary": "Notable failures and second chances."
+      },
+      "chapter-7": {
+        "title": "Indies and the new sincerity",
+        "summary": "Mechanics and small teams."
+      },
+      "chapter-8": {
+        "title": "What remains",
+        "summary": "People and the industry's leading figures."
+      }
+    },
+    "routes": {
+      "desyat-trejlerov": {
+        "title": "Ten trailers that changed the industry",
+        "summary": "From Spacewar! to No Man's Sky."
+      },
+      "plohoj-start": {
+        "title": "How a game survives a bad launch",
+        "summary": "Failures and comebacks."
+      },
+      "korobka-k-cifre": {
+        "title": "From a box in a store to a digital release",
+        "summary": "How game delivery has changed."
+      },
+      "indi-bum": {
+        "title": "The indie boom: why small teams came to matter",
+        "summary": "Small teams and their hits."
+      }
+    },
+    "standMeta": {
+      "title": "Promise vs. delivery",
+      "summary": "Compare two shares — what was shown and what shipped. Without 'failure/success' verdicts: only shares and the comparison stage.",
+      "effects": {
+        "trailer": {
+          "title": "Trailer",
+          "description": "A promotional video and a promise."
+        },
+        "gameplay": {
+          "title": "Gameplay",
+          "description": "The gameplay that was shown."
+        },
+        "release": {
+          "title": "Release",
+          "description": "The final build."
+        }
+      }
+    }
+  },
+  "articles": {
+    "gm-spacewar": {
+      "title": "Spacewar!",
+      "what": "One of the first true video games: two ships fire at each other near a star.",
+      "who": "1962, MIT, Steve Russell and students on a PDP-1.",
+      "hook": "The game was never sold: it spread to university machines together with its source code, and the first tournament for it was held in 1972.",
+      "why": "The starting point of video games: an experiment with no market, genre or mass audience showed that a computer could be a playing ground. Its free distribution with source code became an example of early hacker culture.",
+      "links": [
+        "PDP-1",
+        "hacker culture",
+        "Computer Space."
+      ],
+      "sources": [
+        "Computer History Museum, catalog",
+        "Wikipedia: Spacewar!"
+      ],
+      "blocks": [
+        {
+          "title": "Features and legacy",
+          "content": "Spacewar! used the PDP-1 vector display and the physics of attraction to a star. The game was never sold: it was copied with its source code to other PDP-1s, making it the first example of open distribution of game code."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Game profile: platform, authors, genre and distribution method.",
+          "rows": [
+            {
+              "label": "Year",
+              "value": "1962"
+            },
+            {
+              "label": "Platform",
+              "value": "DEC PDP-1"
+            },
+            {
+              "label": "Authors",
+              "value": "Steve Russell, Martin Graetz, Wayne Wiitanen and others, MIT"
+            },
+            {
+              "label": "Genre",
+              "value": "space shooter"
+            },
+            {
+              "label": "Players",
+              "value": "2"
+            },
+            {
+              "label": "Distribution",
+              "value": "open source, never sold"
+            },
+            {
+              "label": "Legacy",
+              "value": "one of the first widely distributed video games"
+            }
+          ],
+          "source": "Computer History Museum, catalog — https://www.computerhistory.org/collections/catalog/?q=Spacewar; Wikipedia: Spacewar! — https://en.wikipedia.org/wiki/Spacewar!",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "gm-pong": {
+      "title": "Pong",
+      "what": "An arcade machine with two paddles and a ball.",
+      "who": "1972, Atari, Nolan Bushnell and Allan Alcorn.",
+      "hook": "The first prototype was placed in a bar and a few days later was found jammed with coins: the coin-return mechanism had broken, not the game.",
+      "why": "It was with Pong that video games became a market in their own right: an ordinary machine in a bar made money without the developer's involvement. Its success showed that a game could earn steadily and gave rise to the arcade industry.",
+      "links": [
+        "Computer Space",
+        "Magnavox Odyssey",
+        "arcades."
+      ],
+      "sources": [
+        "Atari — official site",
+        "Wikipedia: Pong"
+      ],
+      "blocks": [
+        {
+          "title": "Features and legacy",
+          "content": "Pong consisted of two paddles, a ball and a score on screen, yet it turned video games into a sustainable business: the machine made money without the developer's involvement. The prototype in the bar was said to have broken down because its coin container overflowed."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Game profile: year, authors, platform and commercial result.",
+          "rows": [
+            {
+              "label": "Year",
+              "value": "1972"
+            },
+            {
+              "label": "Authors",
+              "value": "Nolan Bushnell, Allan Alcorn, Atari"
+            },
+            {
+              "label": "Platform",
+              "value": "arcade machine"
+            },
+            {
+              "label": "Genre",
+              "value": "arcade, table tennis"
+            },
+            {
+              "label": "Prototype",
+              "value": "the bar Andy Capp's Tavern"
+            },
+            {
+              "label": "Home version",
+              "value": "1975, Home Pong"
+            },
+            {
+              "label": "Legacy",
+              "value": "the first mass-market arcade hit"
+            }
+          ],
+          "source": "Atari — official site — https://atari.com/; Wikipedia: Pong — https://en.wikipedia.org/wiki/Pong",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "gm-e-t": {
+      "title": "E.T",
+      "what": "A movie tie-in game made in five weeks.",
+      "who": "1982, Atari, Howard Scott Warshaw, Atari 2600.",
+      "hook": "About 5 million cartridges were printed, roughly 1.5 million were sold, and the rest was, by legend, buried in the New Mexico desert — and the 2014 excavations confirmed it.",
+      "why": "A classic example of the gap between expectations and results: the film's big name and five weeks of development turned into a failure often linked to the 1983 market crash. It is also the best-known symbol of unsold cartridges buried in the desert.",
+      "links": [
+        "1983 crash",
+        "licensed games",
+        "Atari."
+      ],
+      "sources": [
+        "Wikipedia: Atari video game burial",
+        "The New Yorker, 2014"
+      ],
+      "blocks": [
+        {
+          "title": "Promise vs. fact",
+          "content": "Released to tie in with Spielberg's film in five weeks, the game fell short of expectations: its limited time budget did not allow a full adventure project. Rumours of buried unsold cartridges were confirmed in 2014, when archaeologists and journalists found them at a landfill in New Mexico."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Game profile: development, print run and confirmed burial.",
+          "rows": [
+            {
+              "label": "Year",
+              "value": "December 1982"
+            },
+            {
+              "label": "Platform",
+              "value": "Atari 2600"
+            },
+            {
+              "label": "Developer",
+              "value": "Atari"
+            },
+            {
+              "label": "Author",
+              "value": "Howard Scott Warshaw"
+            },
+            {
+              "label": "Development time",
+              "value": "about 5 weeks"
+            },
+            {
+              "label": "Print run",
+              "value": "about 5 million cartridges"
+            },
+            {
+              "label": "Burial",
+              "value": "confirmed by excavations in Alamogordo in 2014"
+            }
+          ],
+          "source": "Wikipedia: Atari video game burial — https://en.wikipedia.org/wiki/Atari_video_game_burial; The New Yorker, 2014 — https://www.newyorker.com/business/currency/excavating-the-video-game-industrys-past",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "gm-tetris": {
+      "title": "Tetris",
+      "what": "A puzzle game with falling pieces and the game that sold a handheld console.",
+      "who": "1984, Alexey Pajitnov, Elektronika-60; Game Boy bundle — 1989.",
+      "hook": "The game was born in the USSR in 1984, and Western market rights went through the state association Elorg; the Game Boy version became one of the decade's best-selling games.",
+      "why": "A game perfectly suited to the portable format: a short session fits into a few minutes and needs no long concentration. Paired with the Game Boy, it showed that a puzzle and autonomy matter more than graphical power.",
+      "links": [
+        "Game Boy",
+        "Elorg",
+        "puzzle games."
+      ],
+      "sources": [
+        "Encyclopaedia Britannica: Tetris",
+        "Wikipedia: Tetris"
+      ],
+      "blocks": [
+        {
+          "title": "Features and legacy",
+          "content": "Falling tetrominoes demanded instant planning and fitted into a short session. The 1989 Game Boy bundle made Tetris the defining game of the handheld console and one of the most widely replicated game brands."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Game profile: author, platforms and rights.",
+          "rows": [
+            {
+              "label": "Year",
+              "value": "1984"
+            },
+            {
+              "label": "Author",
+              "value": "Alexey Pajitnov"
+            },
+            {
+              "label": "First platform",
+              "value": "Elektronika-60"
+            },
+            {
+              "label": "Hit platform",
+              "value": "Game Boy (1989)"
+            },
+            {
+              "label": "Western rights",
+              "value": "through the foreign trade association Elorg"
+            },
+            {
+              "label": "Genre",
+              "value": "puzzle, falling pieces"
+            },
+            {
+              "label": "Game Boy version sales",
+              "value": "about 35 million copies"
+            }
+          ],
+          "source": "Encyclopaedia Britannica: Tetris — https://www.britannica.com/topic/Tetris; Wikipedia: Tetris — https://en.wikipedia.org/wiki/Tetris",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "gm-super-mario-bros": {
+      "title": "Super Mario Bros",
+      "what": "The platformer that sold a console.",
+      "who": "13 September 1985 (Japan), Nintendo, Shigeru Miyamoto.",
+      "hook": "The first level is designed so the player learns to jump without reading a single word of instructions.",
+      "why": "A game people bought a console for: its success made the Famicom and NES the backbone of Nintendo and showed that one vivid hero could sell a platform. Mario became the benchmark mascot the industry measured itself against for decades.",
+      "links": [
+        "Famicom/NES",
+        "Donkey Kong",
+        "platformers."
+      ],
+      "sources": [
+        "Nintendo — official site",
+        "Wikipedia: Super Mario Bros."
+      ],
+      "blocks": [
+        {
+          "title": "Features and legacy",
+          "content": "The first level, 1-1, works as hidden tutorial: the mushroom, the enemy and the pit teach the mechanics without words. The game set the platformer standard and made Mario Nintendo's mascot."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Game profile: date, authors, platform and first-level design.",
+          "rows": [
+            {
+              "label": "Date",
+              "value": "13 September 1985 (Japan)"
+            },
+            {
+              "label": "Platform",
+              "value": "Famicom / NES"
+            },
+            {
+              "label": "Authors",
+              "value": "Shigeru Miyamoto, Takashi Tezuka"
+            },
+            {
+              "label": "Genre",
+              "value": "platformer"
+            },
+            {
+              "label": "First level",
+              "value": "teaches jumping without text instructions"
+            },
+            {
+              "label": "Sales",
+              "value": "over 40 million copies including bundles"
+            }
+          ],
+          "source": "Nintendo — official site — https://www.nintendo.com/; Wikipedia: Super Mario Bros. — https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "gm-doom": {
+      "title": "Doom",
+      "what": "A first-person shooter distributed on a shareware model.",
+      "who": "10 December 1993, id Software.",
+      "hook": "Doom's first episode was given away free while the full game was sold separately: the shareware model gave the game millions of installs and produced the term 'doom clone' for shooters.",
+      "why": "DOOM turned shareware into an exemplary distribution scheme: the free first episode introduced the game, and those who wanted more paid. Its success showed that a demo could be not an expense but the main sales channel.",
+      "links": [
+        "shareware",
+        "mods",
+        "Quake."
+      ],
+      "sources": [
+        "id Software — official site",
+        "Wikipedia: Doom (1993)"
+      ],
+      "blocks": [
+        {
+          "title": "Distribution model",
+          "content": "Doom's first episode was distributed free over BBSs and on floppy disks, while the full version was bought separately. This model gave the game millions of installs and showed that a demo could work as the main sales channel."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Game profile: date, engine and distribution model.",
+          "rows": [
+            {
+              "label": "Date",
+              "value": "10 December 1993"
+            },
+            {
+              "label": "Developer",
+              "value": "id Software"
+            },
+            {
+              "label": "Platform",
+              "value": "MS-DOS"
+            },
+            {
+              "label": "Model",
+              "value": "shareware: first episode free, full version paid"
+            },
+            {
+              "label": "Engine",
+              "value": "id Tech 1 (BSP, sectors)"
+            },
+            {
+              "label": "Genre",
+              "value": "first-person shooter"
+            },
+            {
+              "label": "Influence",
+              "value": "the term 'doom clone' for 1990s FPS games"
+            }
+          ],
+          "source": "id Software — official site — https://www.idsoftware.com/; Wikipedia: Doom (1993) — https://en.wikipedia.org/wiki/Doom_(1993_video_game)",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "gm-half-life": {
+      "title": "Half-Life",
+      "what": "A shooter that told its story without cutscenes.",
+      "who": "19 November 1998, Valve, on the Quake engine.",
+      "hook": "The entire game runs in first person without a single cutscene: the plot is delivered through the environment and scripts, not video.",
+      "why": "Half-Life showed that a game's story could be told without cutscenes — through the environment, scripts and what happens before your eyes. This technique became a benchmark for narrative shooters but made production more complex and expensive.",
+      "links": [
+        "Quake",
+        "Steam",
+        "immersive sim."
+      ],
+      "sources": [
+        "Steam — Half-Life",
+        "Wikipedia: Half-Life"
+      ],
+      "blocks": [
+        {
+          "title": "Features and legacy",
+          "content": "Half-Life never interrupted the action with cutscenes: the plot came through scenes, dialogue and the environment of the Black Mesa research facility. The technique became a benchmark for narrative shooters, though it complicated production and staging."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Game profile: date, engine and narrative method.",
+          "rows": [
+            {
+              "label": "Date",
+              "value": "19 November 1998"
+            },
+            {
+              "label": "Developer",
+              "value": "Valve"
+            },
+            {
+              "label": "Engine",
+              "value": "GoldSrc (based on Quake)"
+            },
+            {
+              "label": "Platform",
+              "value": "Windows"
+            },
+            {
+              "label": "Genre",
+              "value": "first-person shooter"
+            },
+            {
+              "label": "Narrative",
+              "value": "no cutscenes, through scripts and the environment"
+            },
+            {
+              "label": "Protagonist",
+              "value": "Gordon Freeman"
+            }
+          ],
+          "source": "Steam — Half-Life — https://store.steampowered.com/app/70/Half-Life/; Wikipedia: Half-Life — https://en.wikipedia.org/wiki/Half-Life_(video_game)",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "gm-world-of-warcraft": {
+      "title": "World of Warcraft",
+      "what": "A subscription MMO, the most successful in the genre's history.",
+      "who": "23 November 2004, Blizzard.",
+      "hook": "The peak was about 12 million subscribers in 2010: more than the population of many countries, all paid for monthly.",
+      "why": "WoW cemented the 'game as a service' model: developers earned money not from a box sold but from a monthly subscription. Millions of subscribers showed that an online world could live for years and bring steady income.",
+      "links": [
+        "subscription",
+        "raids",
+        "guilds."
+      ],
+      "sources": [
+        "World of Warcraft — official site",
+        "Wikipedia: World of Warcraft"
+      ],
+      "blocks": [
+        {
+          "title": "Features and legacy",
+          "content": "WoW cemented the 'game as a service' model: revenue came not only from box sales but from the subscription, while updates and expansions kept players for years. The peak of about 12 million subscribers in 2010 remains a benchmark for the genre."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Game profile: date, payment model and peak figures.",
+          "rows": [
+            {
+              "label": "Date",
+              "value": "23 November 2004"
+            },
+            {
+              "label": "Developer",
+              "value": "Blizzard Entertainment"
+            },
+            {
+              "label": "Genre",
+              "value": "MMORPG"
+            },
+            {
+              "label": "Model",
+              "value": "monthly subscription + expansions"
+            },
+            {
+              "label": "Peak subscribers",
+              "value": "about 12 million (2010)"
+            },
+            {
+              "label": "Platforms",
+              "value": "Windows, macOS"
+            },
+            {
+              "label": "Status",
+              "value": "active project"
+            }
+          ],
+          "source": "World of Warcraft — official site — https://worldofwarcraft.blizzard.com/en-us/; Wikipedia: World of Warcraft — https://en.wikipedia.org/wiki/World_of_Warcraft",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "gm-minecraft": {
+      "title": "Minecraft",
+      "what": "A sandbox sold in early access before it became a 'proper' game.",
+      "who": "Alpha in 2009, release on 18 November 2011, Mojang, Markus Persson.",
+      "hook": "People paid for an unfinished game and decided for themselves what it would become; in 2014 Microsoft bought Mojang for $2.5 billion.",
+      "why": "Minecraft showed the power of early access and user content: people paid for an unfinished game and determined what it would become. The experience became a benchmark for independent developers and platforms such as Roblox.",
+      "links": [
+        "early access",
+        "mods",
+        "Roblox."
+      ],
+      "sources": [
+        "Minecraft — Mojang articles",
+        "Wikipedia: Minecraft"
+      ],
+      "blocks": [
+        {
+          "title": "Features and legacy",
+          "content": "Minecraft was sold in early access: players paid for an unfinished game and took part in its development. The sandbox with a procedural world and mods became a model for independent developers and platforms such as Roblox."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Game profile: early access, release and ownership.",
+          "rows": [
+            {
+              "label": "Alpha",
+              "value": "2009"
+            },
+            {
+              "label": "Release",
+              "value": "18 November 2011"
+            },
+            {
+              "label": "Developer",
+              "value": "Mojang"
+            },
+            {
+              "label": "Author",
+              "value": "Markus Persson (Notch)"
+            },
+            {
+              "label": "Microsoft acquisition",
+              "value": "2014, $2.5 billion"
+            },
+            {
+              "label": "Platforms",
+              "value": "Windows, macOS, Linux, consoles, mobile"
+            },
+            {
+              "label": "Sales",
+              "value": "over 300 million copies (2023)"
+            }
+          ],
+          "source": "Minecraft — Mojang articles — https://www.minecraft.net/en-us/article; Wikipedia: Minecraft — https://en.wikipedia.org/wiki/Minecraft",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "gm-no-man-s-sky": {
+      "title": "No Man's Sky",
+      "what": "A space sandbox with procedural planets that became a symbol of broken promises.",
+      "who": "August 2016, Hello Games, Sean Murray.",
+      "hook": "At its 2016 launch it had neither the promised multiplayer nor some features; by 2018 the NEXT update added co-op play and building, and subsequent free updates expanded the content.",
+      "why": "The best-known example that a failed launch can be fixed: years of free updates gave the game back its promised content. The story shows that trust can be rebuilt, but it costs years of work and reputation.",
+      "links": [
+        "Cyberpunk 2077",
+        "Anthem",
+        "Hello Games."
+      ],
+      "sources": [
+        "Hello Games — official site",
+        "Wikipedia: No Man's Sky"
+      ],
+      "blocks": [
+        {
+          "title": "Promise vs. fact",
+          "content": "At its 2016 launch the game lacked the promised multiplayer and some mechanics. The NEXT update in 2018 added co-op play and building, and subsequent free updates expanded the content; rebuilding trust took years."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Game profile: launch promises and subsequent updates.",
+          "rows": [
+            {
+              "label": "Date",
+              "value": "August 2016"
+            },
+            {
+              "label": "Developer",
+              "value": "Hello Games"
+            },
+            {
+              "label": "Author",
+              "value": "Sean Murray"
+            },
+            {
+              "label": "Platforms",
+              "value": "PC, PlayStation 4, later Xbox and Nintendo Switch"
+            },
+            {
+              "label": "NEXT update",
+              "value": "2018: multiplayer and building"
+            },
+            {
+              "label": "Model",
+              "value": "free major updates"
+            },
+            {
+              "label": "Genre",
+              "value": "space sandbox with procedural planets"
+            }
+          ],
+          "source": "Hello Games — official site — https://www.hellogames.org/; Wikipedia: No Man's Sky — https://en.wikipedia.org/wiki/No_Man%27s_Sky",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    }
+  }
+}

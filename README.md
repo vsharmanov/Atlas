@@ -64,6 +64,8 @@ node tools/cards-check.mjs
 node tools/check-source-links.mjs --report link-check-report.md
 ```
 
+EN-контент и отчёт покрытия: переводы хранятся в `<том>/данные/en.json` и подмешиваются при сборке данных; полноту проверяет `node tools/en-coverage.mjs` (входит в `npm run check`), отчёт — `content/EN-ПОКРЫТИЕ.md` и `content/en-coverage.json`.
+
 ## Документация проекта
 
 | Документ | Что содержит | Когда обновлять |
@@ -93,7 +95,7 @@ node tools/check-source-links.mjs --report link-check-report.md
 ```powershell
 cd app
 npm install
-npm run check   # data + contrast + typecheck + build
+npm run check   # data + en + contrast + typecheck + build
 npm run dev     # http://localhost:5173
 ```
 

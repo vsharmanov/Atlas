@@ -1,0 +1,667 @@
+{
+  "schema": 1,
+  "volume": {
+    "title": "TRANSACTION",
+    "subtitle": "encyclopedia of databases and consistency",
+    "one": "How systems store facts that belong to others and promise not to lie.",
+    "metaphor": "Book vault",
+    "stand": "Run a transaction",
+    "artifactHint": "Schema/ER diagram or data model, an example SQL query or console session, guarantees table (ACID/isolation/replication/scaling), version and license.",
+    "categories": {
+      "Инциденты": "Incidents",
+      "Люди": "People",
+      "Механизмы": "Mechanisms",
+      "Модели данных": "Data models",
+      "Стандарты": "Standards",
+      "СУБД": "DBMS",
+      "Языки запросов": "Query languages"
+    },
+    "chapters": {
+      "chapter-1": {
+        "title": "Before databases",
+        "summary": "Hierarchical and network DBMS."
+      },
+      "chapter-2": {
+        "title": "Relational model",
+        "summary": "System R, Oracle and the relational revolution."
+      },
+      "chapter-3": {
+        "title": "Transactions",
+        "summary": "ACID and the transaction log."
+      },
+      "chapter-4": {
+        "title": "SQL and optimization",
+        "summary": "Query languages, standards and plans."
+      },
+      "chapter-5": {
+        "title": "NoSQL",
+        "summary": "BigTable, Dynamo and specialized DBMS."
+      },
+      "chapter-6": {
+        "title": "Distributed systems",
+        "summary": "Replication, sharding and incidents."
+      },
+      "chapter-7": {
+        "title": "Time and consistency",
+        "summary": "Ordering of events and trade-offs."
+      },
+      "chapter-8": {
+        "title": "Cloud databases",
+        "summary": "People, teams and cloud operations."
+      }
+    },
+    "routes": {
+      "bank-ne-teryaet": {
+        "title": "How a bank avoids losing money between accounts",
+        "summary": "Transactions and the log."
+      },
+      "cap-dva-iz-treh": {
+        "title": "Why CAP is a choice of two, not three",
+        "summary": "Consistency and distribution."
+      },
+      "sql-za-15-minut": {
+        "title": "SQL in 15 minutes for those who have never written a query",
+        "summary": "Model, language and examples."
+      },
+      "kuda-dvizhutsya-bd": {
+        "title": "Where databases are heading: cloud and distribution",
+        "summary": "NoSQL, Spanner and the cloud."
+      }
+    },
+    "standMeta": {
+      "title": "Run a transaction",
+      "summary": "Steps begin → update → commit / rollback with a transaction log. You can see what happens to data when rolling back before commit.",
+      "effects": {}
+    }
+  },
+  "articles": {
+    "db-ims": {
+      "title": "IMS",
+      "what": "IBM's hierarchical DBMS, created for the Apollo program.",
+      "who": "1966–1968, IBM, with contributions from North American Aviation employees.",
+      "hook": "Data in it was a tree, not a table: to reach a record you had to know the entire path from the root — but it was faster than any table model.",
+      "why": "An early major DBMS: its rigid tree structure delivered high speed but allowed no flexible queries. The contrast with tabular models shows at what cost performance was achieved.",
+      "links": [
+        "Apollo",
+        "hierarchical model",
+        "DL/I."
+      ],
+      "sources": [
+        "IBM — IMS documentation",
+        "Wikipedia, Information Management System"
+      ],
+      "blocks": [
+        {
+          "title": "Features and limitations",
+          "content": "IMS stores records as a tree: fast access to descendants is achieved by navigating from the root, but arbitrary join queries are difficult. The DBMS was created for Apollo and still runs in high-load transactional systems."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "DBMS profile: history, data model and query language.",
+          "rows": [
+            {
+              "label": "Development",
+              "value": "1966–1968, IBM"
+            },
+            {
+              "label": "Customer",
+              "value": "Apollo program (NASA)"
+            },
+            {
+              "label": "Model",
+              "value": "hierarchical"
+            },
+            {
+              "label": "Language",
+              "value": "DL/I"
+            },
+            {
+              "label": "Platform",
+              "value": "System/360, later z/OS"
+            },
+            {
+              "label": "Transactions",
+              "value": "OLTP managed by TM/IMS"
+            },
+            {
+              "label": "Status",
+              "value": "used in banking and insurance"
+            }
+          ],
+          "source": "IBM — IMS documentation — https://www.ibm.com/docs/en/ims/15.5.0; Wikipedia, Information Management System — https://en.wikipedia.org/wiki/Information_Management_System",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "db-system-r": {
+      "title": "System R",
+      "what": "A research prototype of a relational DBMS where SQL first appeared.",
+      "who": "1974–1979, IBM San Jose; SQL was proposed by Don Chamberlin and Ray Boyce.",
+      "hook": "This is where the query optimizer was invented: the system decided for itself how to execute a query instead of following the programmer's instructions.",
+      "why": "Here the query optimizer first appeared, choosing an execution plan on its own. Its arrival showed that performance concerns could be shifted from the programmer to the system.",
+      "links": [
+        "SQL",
+        "Oracle",
+        "query planner."
+      ],
+      "sources": [
+        "IBM — history of relational databases",
+        "Chamberlin et al., A History and Evaluation of System R"
+      ],
+      "blocks": [
+        {
+          "title": "Features and limitations",
+          "content": "System R showed that declarative SQL can be executed efficiently by an optimizer that chooses join order and indexes itself. The project became the basis of IBM's commercial relational DBMS."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Project profile: years, contribution and limitations.",
+          "rows": [
+            {
+              "label": "Years",
+              "value": "1974–1979, IBM San Jose"
+            },
+            {
+              "label": "Leads",
+              "value": "Jim Gray, Ray Boyce, Don Chamberlin et al."
+            },
+            {
+              "label": "Contribution",
+              "value": "SQL, query optimizer, transactions"
+            },
+            {
+              "label": "Model",
+              "value": "relational"
+            },
+            {
+              "label": "Prototype",
+              "value": "SQL/DS and DB2 grew out of the research"
+            },
+            {
+              "label": "Publication",
+              "value": "1976, ACM TODS"
+            }
+          ],
+          "source": "IBM — history of relational databases — https://www.ibm.com/history/relational-database; Chamberlin et al., A History and Evaluation of System R — https://dl.acm.org/doi/10.1145/320455.320457",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "db-oracle-v2": {
+      "title": "Oracle v2",
+      "what": "The first commercially successful relational DBMS.",
+      "who": "1979, Relational Software (later Oracle), Larry Ellison.",
+      "hook": "The version was called 2 because 1 never existed: customers would not have bought the first product of an unknown company.",
+      "why": "The relational model proved its commercial viability: it generates profit, not just mentions in academic papers. With Oracle the technology left the laboratories for industry.",
+      "links": [
+        "System R",
+        "SQL",
+        "Oracle."
+      ],
+      "sources": [
+        "Oracle — company history and profile",
+        "Wikipedia, Oracle Database"
+      ],
+      "blocks": [
+        {
+          "title": "Features and limitations",
+          "content": "Oracle V2 became the first commercially successful relational DBMS and showed that SQL could be sold to enterprise customers. The name V2 was a marketing move: V1 never existed."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "DBMS profile: company, version and historical context.",
+          "rows": [
+            {
+              "label": "Company",
+              "value": "Relational Software (founded 1977), later Oracle"
+            },
+            {
+              "label": "Version",
+              "value": "Oracle V2, 1979"
+            },
+            {
+              "label": "Model",
+              "value": "relational"
+            },
+            {
+              "label": "Language",
+              "value": "SQL"
+            },
+            {
+              "label": "First platform",
+              "value": "PDP-11 under RSX-11"
+            },
+            {
+              "label": "Founders",
+              "value": "Larry Ellison, Bob Miner, Ed Oates"
+            },
+            {
+              "label": "Distinction",
+              "value": "a commercial product, not a research prototype"
+            }
+          ],
+          "source": "Oracle — company history and profile — https://www.oracle.com/corporate/; Wikipedia, Oracle Database — https://en.wikipedia.org/wiki/Oracle_Database",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "db-postgresql": {
+      "title": "PostgreSQL",
+      "what": "An open-source object-relational DBMS that grew out of the POSTGRES project at the University of California, Berkeley.",
+      "who": "1986 — POSTGRES (Berkeley); 1996 — renamed PostgreSQL; current version — 19.0 (19 November 2026).",
+      "hook": "In November 2026 PostgreSQL 19 was released — a new major version appears roughly once a year and is supported for 5 years.",
+      "why": "Its main feature is extensibility: you can add your own types and indexes, but this comes at the price of configuration complexity. Its academic origin explains both the breadth of capabilities and its demands on the administrator.",
+      "links": [
+        "POSTGRES",
+        "MVCC",
+        "extensions."
+      ],
+      "sources": [
+        "PostgreSQL — Versioning Policy",
+        "PostgreSQL — Release Notes"
+      ],
+      "blocks": [
+        {
+          "title": "Features and limitations",
+          "content": "PostgreSQL is an object-relational DBMS with MVCC, extensible types and a rich set of indexes. It grew out of Michael Stonebraker's academic POSTGRES and requires the administrator to understand its settings, but supports a wide range of workloads."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "DBMS profile: history, version and key properties.",
+          "rows": [
+            {
+              "label": "Project",
+              "value": "POSTGRES, 1986, University of California, Berkeley"
+            },
+            {
+              "label": "Renaming",
+              "value": "1996, PostgreSQL"
+            },
+            {
+              "label": "Current version",
+              "value": "PostgreSQL 19 (19 November 2026)"
+            },
+            {
+              "label": "License",
+              "value": "PostgreSQL License"
+            },
+            {
+              "label": "Guarantees",
+              "value": "ACID, MVCC, SSI serializability"
+            },
+            {
+              "label": "Extensibility",
+              "value": "custom types, indexes, extensions"
+            },
+            {
+              "label": "Version support",
+              "value": "5 years for each major branch"
+            }
+          ],
+          "source": "PostgreSQL — Versioning Policy — https://www.postgresql.org/support/versioning/; PostgreSQL — Release Notes — https://www.postgresql.org/docs/release/",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "db-mysql": {
+      "title": "MySQL",
+      "what": "A mass-market relational DBMS for the web.",
+      "who": "1995, MySQL AB, Michael Widenius and David Axmark; owned by Oracle since 2010. Current branches as of 2026: 26.10 Innovation and 9.7 / 8.4 LTS.",
+      "hook": "For a long time it ran by default on a non-transactional storage engine (MyISAM) — sites were faster but quietly lost data on failure.",
+      "why": "MySQL clearly illustrates the trade-off between speed and reliability at the storage-engine level. The choice of non-transactional MyISAM long shaped the look of web applications.",
+      "links": [
+        "MyISAM",
+        "InnoDB",
+        "LAMP."
+      ],
+      "sources": [
+        "MySQL 26.10 Reference Manual — Releases: Innovation and LTS",
+        "Oracle MySQL Blog — July 2026 GA Releases"
+      ],
+      "blocks": [
+        {
+          "title": "Features and limitations",
+          "content": "MySQL gained mass adoption in the LAMP web stack thanks to its speed and simplicity. Early versions used non-transactional MyISAM by default, but since 5.5 InnoDB with transactions and MVCC has been the default; since 2026 Oracle has moved to calendar versioning."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "DBMS profile: history, versions and guarantees.",
+          "rows": [
+            {
+              "label": "Created",
+              "value": "1995, MySQL AB"
+            },
+            {
+              "label": "Founders",
+              "value": "Michael Widenius and David Axmark"
+            },
+            {
+              "label": "Owner",
+              "value": "Oracle (since 2010)"
+            },
+            {
+              "label": "Default storage engine",
+              "value": "InnoDB since MySQL 5.5 (2010)"
+            },
+            {
+              "label": "Current branches (2026)",
+              "value": "MySQL 26.10 Innovation (20 October 2026), 9.7 LTS and 8.4 LTS"
+            },
+            {
+              "label": "License",
+              "value": "GPLv2 and commercial"
+            },
+            {
+              "label": "Development model",
+              "value": "calendar versions YY.M.P since 2026"
+            }
+          ],
+          "source": "MySQL 26.10 Reference Manual — Releases: Innovation and LTS — https://dev.mysql.com/doc/refman/26.10/en/mysql-releases.html; Oracle MySQL Blog — July 2026 GA Releases — https://blogs.oracle.com/mysql/mysql-july-2026-ga-releases-now-available",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "db-bigtable": {
+      "title": "BigTable",
+      "what": "Google's distributed storage system for very large tables.",
+      "who": "2006 (paper), Google.",
+      "hook": "It is not a relational database: rows, columns and time, no joins — but at a scale of thousands of machines.",
+      "why": "BigTable showed the path of horizontal scaling at the cost of giving up relational rigor. Google's paper became a reference point for many distributed stores.",
+      "links": [
+        "GFS",
+        "HBase",
+        "Dynamo."
+      ],
+      "sources": [
+        "Google Research — Bigtable: A Distributed Storage System for Structured Data",
+        "Wikipedia, Bigtable"
+      ],
+      "blocks": [
+        {
+          "title": "Features and limitations",
+          "content": "Bigtable does not support relational joins: queries are built on row keys and ranges, and the schema changes flexibly across columns. This model provides horizontal scale but moves join logic into the application."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "System profile: paper, model and influence.",
+          "rows": [
+            {
+              "label": "Paper",
+              "value": "2006, OSDI, Google"
+            },
+            {
+              "label": "Authors",
+              "value": "Fay Chang et al."
+            },
+            {
+              "label": "Model",
+              "value": "wide sparse tables: row key, column family, timestamp"
+            },
+            {
+              "label": "Storage",
+              "value": "GFS / Colossus"
+            },
+            {
+              "label": "Scale",
+              "value": "thousands of servers"
+            },
+            {
+              "label": "Service",
+              "value": "Google Cloud Bigtable (2015)"
+            },
+            {
+              "label": "Influence",
+              "value": "HBase, Cassandra and other NoSQL stores"
+            }
+          ],
+          "source": "Google Research — Bigtable: A Distributed Storage System for Structured Data — https://research.google/pubs/pub27898/; Wikipedia, Bigtable — https://en.wikipedia.org/wiki/Bigtable",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "db-dynamo": {
+      "title": "Dynamo",
+      "what": "Amazon's distributed key-value store, which chose availability over consistency.",
+      "who": "2007, Amazon; paper — 2007.",
+      "hook": "The client sorts out version conflicts itself: the system never refuses a write, even if two copies tell different stories.",
+      "why": "The architecture became the reference example of choosing **A + P**: the system always responds but sometimes shows stale data. Resolving version conflicts on the client makes this trade-off explicit.",
+      "links": [
+        "Cassandra",
+        "Riak",
+        "eventual consistency."
+      ],
+      "sources": [
+        "Amazon — Dynamo: Amazon's Highly Available Key-value Store (SOSP 2007)",
+        "Wikipedia, Dynamo (storage system)"
+      ],
+      "blocks": [
+        {
+          "title": "Features and limitations",
+          "content": "Dynamo chooses availability: the system accepts writes even with competing versions, and the conflict is resolved by the client or application. This ensures fault tolerance and low latency but requires explicit merge logic."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "System profile: paper, architecture and trade-offs.",
+          "rows": [
+            {
+              "label": "Paper",
+              "value": "2007, SOSP, Amazon"
+            },
+            {
+              "label": "Model",
+              "value": "key-value"
+            },
+            {
+              "label": "Consistency",
+              "value": "eventual consistency"
+            },
+            {
+              "label": "Mechanisms",
+              "value": "consistent hashing, vector clocks, hinted handoff"
+            },
+            {
+              "label": "Choice",
+              "value": "AP per CAP"
+            },
+            {
+              "label": "Influence",
+              "value": "Cassandra, Riak, DynamoDB"
+            },
+            {
+              "label": "Used by",
+              "value": "Amazon Web Services"
+            }
+          ],
+          "source": "Amazon — Dynamo: Amazon's Highly Available Key-value Store (SOSP 2007) — https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf; Wikipedia, Dynamo (storage system) — https://en.wikipedia.org/wiki/Dynamo_(storage_system)",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "db-spanner": {
+      "title": "Spanner",
+      "what": "Google's globally distributed database with externally consistent transactions.",
+      "who": "2012 (paper), Google.",
+      "hook": "Consistency here rests on physics: the system waits for time to pass and only then commits a transaction — that is, it pays in latency for truth.",
+      "why": "Spanner is an example of choosing **C + P**: consistency here is global, but every write costs hundreds of milliseconds of latency. The system shows that distributed consistency can be bought with physics and time.",
+      "links": [
+        "TrueTime",
+        "Paxos",
+        "NewSQL."
+      ],
+      "sources": [
+        "Google Research — Spanner: Google's Globally Distributed Database",
+        "Wikipedia, Spanner (database)"
+      ],
+      "blocks": [
+        {
+          "title": "Features and limitations",
+          "content": "Spanner uses TrueTime to order transactions globally: the system waits for the confidence interval to elapse and only then commits the result. This gives strict consistency, but every write pays a latency that depends on geography."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "System profile: time synchronization, consensus and guarantees.",
+          "rows": [
+            {
+              "label": "Paper",
+              "value": "2012, OSDI, Google"
+            },
+            {
+              "label": "Model",
+              "value": "distributed relational DBMS"
+            },
+            {
+              "label": "Clocks",
+              "value": "TrueTime API with a confidence interval"
+            },
+            {
+              "label": "Consensus",
+              "value": "Paxos on replica groups"
+            },
+            {
+              "label": "Guarantee",
+              "value": "externally consistent transactions"
+            },
+            {
+              "label": "Service",
+              "value": "Google Cloud Spanner (2017)"
+            },
+            {
+              "label": "Trade-off",
+              "value": "CP: consistency at the cost of latency"
+            }
+          ],
+          "source": "Google Research — Spanner: Google's Globally Distributed Database — https://research.google/pubs/spanner-googles-globally-distributed-database-2/; Wikipedia, Spanner (database) — https://en.wikipedia.org/wiki/Spanner_(database)",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "db-relyacionnaya": {
+      "title": "Relational model",
+      "what": "The paper that proposed storing data in tables with relations instead of trees and networks.",
+      "who": "1970, IBM, Edgar Codd.",
+      "hook": "Codd was a mathematician and described a database through relational algebra — that is, he proposed not a product but a descriptive language that took twenty years to implement.",
+      "why": "A turning point in the history of databases: tables, keys and declarative queries became the foundation of subsequent DBMS. A mathematical descriptive language proved more durable than any particular product.",
+      "links": [
+        "relational algebra",
+        "System R",
+        "normalization."
+      ],
+      "sources": [
+        "Codd, A Relational Model of Data for Large Shared Data Banks (1970)",
+        "ACM Turing Award — Edgar F. Codd"
+      ],
+      "blocks": [
+        {
+          "title": "Features and limitations",
+          "content": "Codd proposed storing data in sets of relations independent of physical order, replacing trees and networks with tables. Declarative queries and normalization simplified maintenance but required query optimizers."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Model profile: author, publication and key concepts.",
+          "rows": [
+            {
+              "label": "Author",
+              "value": "Edgar Codd"
+            },
+            {
+              "label": "Publication",
+              "value": "1970, Communications of the ACM"
+            },
+            {
+              "label": "Model",
+              "value": "relations (tables), tuples, domains"
+            },
+            {
+              "label": "Mathematical basis",
+              "value": "relational algebra and calculus"
+            },
+            {
+              "label": "Keys",
+              "value": "primary and foreign keys"
+            },
+            {
+              "label": "Influence",
+              "value": "System R, SQL, Oracle, PostgreSQL"
+            }
+          ],
+          "source": "Codd, A Relational Model of Data for Large Shared Data Banks (1970) — https://dl.acm.org/doi/10.1145/362384.362685; ACM Turing Award — Edgar F. Codd — https://amturing.acm.org/award_winners/codd_1000892.cfm",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "db-sql-92": {
+      "title": "SQL-92",
+      "what": "A query language standard that established SQL as the common language of databases.",
+      "who": "1992, ANSI/ISO.",
+      "hook": "The standard fixed behavior but not performance: two servers given the same query can answer in a millisecond or in a minute.",
+      "why": "A common language standard lowered the cost of creating new DBMS and simplified application portability, but performance and failure behavior still remain the responsibility of each implementation.",
+      "links": [
+        "SQL",
+        "ANSI",
+        "dialects."
+      ],
+      "sources": [
+        "ISO/IEC 9075:1992 — Information technology — Database languages — SQL",
+        "Wikipedia, SQL"
+      ],
+      "blocks": [
+        {
+          "title": "Features and limitations",
+          "content": "SQL-92 established a common syntax and semantics for queries, allowing applications to move between DBMS. The standard does not address performance and consistency in distributed systems: these properties depend on the implementation."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Standard profile: number, dates and evolution.",
+          "rows": [
+            {
+              "label": "Standard",
+              "value": "ANSI X3.135-1992 / ISO/IEC 9075:1992"
+            },
+            {
+              "label": "Year",
+              "value": "1992"
+            },
+            {
+              "label": "Key innovations",
+              "value": "integrity, views, transactions, JOINs"
+            },
+            {
+              "label": "Later editions",
+              "value": "SQL:1999, SQL:2003, SQL:2011, SQL:2016, SQL:2023"
+            },
+            {
+              "label": "Dialects",
+              "value": "PostgreSQL, Oracle, SQL Server, MySQL"
+            },
+            {
+              "label": "Portability",
+              "value": "high at the SQL-92 level, lower for vendor extensions"
+            }
+          ],
+          "source": "ISO/IEC 9075:1992 — Information technology — Database languages — SQL — https://www.iso.org/standard/16659.html; Wikipedia, SQL — https://en.wikipedia.org/wiki/SQL",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    }
+  }
+}

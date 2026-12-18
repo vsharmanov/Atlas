@@ -1,0 +1,1973 @@
+{
+  "schema": 1,
+  "volume": {
+    "title": "COMPO",
+    "subtitle": "encyclopedia of the demoscene",
+    "one": "The demoscene: how art is born from a strict byte limit and underpowered hardware.",
+    "metaphor": "Live demo screen",
+    "stand": "Demo window",
+    "artifactHint": "An original frame/render or permitted footage with a caption (group, platform, year), a table (platform, size limit, group, year, compo/place), a technical breakdown of an effect.",
+    "categories": {
+      "Группы": "Groups",
+      "Демо и интро": "Demos and intros",
+      "Демопати": "Demoparties",
+      "Инструменты": "Tools",
+      "Музыка и форматы": "Music and formats",
+      "Наследие и влияние": "Legacy and influence",
+      "Персоналии": "People",
+      "Платформы и железо": "Platforms and hardware",
+      "Площадки, медиа и награды": "Venues, media and awards",
+      "Понятия и жанры": "Concepts and genres",
+      "Эффекты": "Effects"
+    },
+    "chapters": {
+      "origins": {
+        "title": "Cracktros and origins (1980s)",
+        "summary": "Crackers' splash screens, the first standalone intros and the groups of the 1980s: how competition over a fancy intro screen became a scene of its own."
+      },
+      "amiga-c64": {
+        "title": "Amiga and C64",
+        "summary": "Spaceballs, Kefrens and State of the Art: megademos on 8–16-bit machines and tricks with copper and raster hardware."
+      },
+      "pc-era": {
+        "title": "The PC era",
+        "summary": "Future Crew, Second Reality, Assembly, VGA and Sound Blaster: the personal computer becomes the demoscene's main stage."
+      },
+      "64k-4k": {
+        "title": "64k and 4k",
+        "summary": "Farbrausch, fr-08 and .kkrieger: how a 3D show, a game and an entire style fit into 64 or 96 kilobytes."
+      },
+      "effects": {
+        "title": "Effects and techniques",
+        "summary": "Plasma, tunnel, rotozoomer, voxel space, raymarching and shaders: the vocabulary of visual techniques and tools of the demoscene."
+      },
+      "parties": {
+        "title": "Demoparties and culture",
+        "summary": "Assembly, The Party, Breakpoint, Revision and the modern scene: deadlines, compos, votepacks, greetings and professional groups."
+      },
+      "russia": {
+        "title": "Russia and the world",
+        "summary": "The Russian-speaking scene, Chaos Constructions, DiHalt and the names of groups that grew up around home demoparties."
+      },
+      "legacy": {
+        "title": "Legacy",
+        "summary": "Games and studios, museums and recognition, the Demozoo and scene.org archives: how the demoscene influenced the industry and keeps itself alive."
+      }
+    },
+    "routes": {
+      "route-intro-10": {
+        "title": "What is a demo: 10 works for a first introduction",
+        "summary": "Ten tried-and-tested sample articles: from Cracktro and 64K intro to Second Reality, .kkrieger and Revision."
+      },
+      "route-64k": {
+        "title": "How to fit into 64 kilobytes",
+        "summary": "A route through size limits: 64K intro, fr-08, .kkrieger, Farbrausch and packing tools."
+      },
+      "route-parties": {
+        "title": "Demoparties: how to get in and what to expect",
+        "summary": "Key parties and their place in the scene's calendar: from Assembly and Revision to Breakpoint, The Party and Chaos Constructions."
+      },
+      "route-russia": {
+        "title": "The Russian-speaking scene: names and works",
+        "summary": "Demoparties and groups of the Russian-speaking scene: Chaos Constructions, DiHalt, CAFePARTY, The Sands, Quite and Brain Control."
+      }
+    },
+    "standMeta": {
+      "title": "Demo window",
+      "summary": "A real Canvas render: plasma, tunnel and a starfield. Shows how an effect is born from code and screen constraints.",
+      "effects": {
+        "plasma": {
+          "title": "Plasma",
+          "description": "Interference of sine waves in every pixel — a demoscene classic and a quick way to see procedural graphics."
+        },
+        "tunnel": {
+          "title": "Tunnel",
+          "description": "A pseudo-3D tunnel in polar coordinates: a checkerboard texture and perspective compression."
+        },
+        "stars": {
+          "title": "Stars",
+          "description": "A starfield with perspective projection: points fly out from the centre of the screen."
+        }
+      }
+    }
+  },
+  "articles": {
+    "demo-state-of-the-art": {
+      "title": "State of the Art",
+      "what": "An Amiga demo built like a music video: vector animation and effects run in real time to tracker music.",
+      "who": "29 December 1992, The Party 1992 (Denmark), Norwegian group Spaceballs. First place in Amiga Demo.",
+      "hook": "The whole show runs on an Amiga with a 7.16 MHz processor and 512 kilobytes of memory — a machine weaker than a modern calculator.",
+      "why": "Sets the ambitious bar of the Amiga era: here a demo is valued as a complete music video rather than a set of tricks, and synchronisation with music becomes a mandatory standard.",
+      "links": [
+        "Spaceballs",
+        "The Party",
+        "Amiga OCS/ECS",
+        "tracker music."
+      ],
+      "sources": [
+        "pouët.net, production 99",
+        "Demozoo, production 2"
+      ],
+      "blocks": [
+        {
+          "title": "Technical breakdown",
+          "content": "Vector animation and effects run in real time to tracker music on an Amiga with a 7.16 MHz processor and 512 KB of memory. The demo is valued as a complete music video rather than a set of tricks, and sets the standard of synchronisation with music for the Amiga era."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Fact sheet of an Amiga demo built like a music video.",
+          "rows": [
+            {
+              "label": "Platform",
+              "value": "Amiga"
+            },
+            {
+              "label": "Group",
+              "value": "Spaceballs (Norway)"
+            },
+            {
+              "label": "Premiere",
+              "value": "29 December 1992, The Party 1992, Denmark"
+            },
+            {
+              "label": "Compo and place",
+              "value": "Amiga Demo — 1st place"
+            },
+            {
+              "label": "Hardware",
+              "value": "Motorola 68000, 7.16 MHz, 512 KB RAM"
+            }
+          ],
+          "source": "pouët.net, production 99; Demozoo, production 2",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-second-reality": {
+      "title": "Second Reality",
+      "what": "An MS-DOS demo shown by Future Crew at Assembly 1993: a set of 2D and 3D effects synchronised with music.",
+      "who": "30 July 1993, Assembly 1993 (Helsinki), Finnish group Future Crew. First place in PC Demo; public release — October 1993.",
+      "hook": "In 2013, for the demo's 20th anniversary, Future Crew released the source code and data on GitHub under the Unlicense — anyone can build the legend themselves.",
+      "why": "A benchmark of the PC era: it set the top bar in 1993, and its ports and remakes still command respect decades later.",
+      "links": [
+        "Future Crew",
+        "Assembly",
+        "VGA",
+        "Scream Tracker."
+      ],
+      "sources": [
+        "Wikipedia «Second Reality»",
+        "Demozoo, production 108"
+      ],
+      "blocks": [
+        {
+          "title": "Technical breakdown",
+          "content": "An MS-DOS demo: a set of 2D and 3D effects synchronised with tracker music. It ran on an IBM PC with VGA graphics and a Sound Blaster sound card; in 1993 this set the top bar for PC demos."
+        },
+        {
+          "title": "Primary source and source code",
+          "content": "The premiere took place at Assembly 1993. For the demo's 20th anniversary, in 2013, Future Crew released the source code and data on GitHub under the Unlicense — the work can be built independently."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Fact sheet of the work: platform, group, premiere, compo and open source.",
+          "rows": [
+            {
+              "label": "Platform",
+              "value": "IBM PC / MS-DOS"
+            },
+            {
+              "label": "Format",
+              "value": "PC Demo (no size limit)"
+            },
+            {
+              "label": "Group",
+              "value": "Future Crew (Finland)"
+            },
+            {
+              "label": "Premiere",
+              "value": "30 July 1993, Assembly 1993, Helsinki"
+            },
+            {
+              "label": "Compo and place",
+              "value": "PC Demo — 1st place"
+            },
+            {
+              "label": "Public release",
+              "value": "October 1993"
+            },
+            {
+              "label": "Source code",
+              "value": "released in 2013 under the Unlicense"
+            }
+          ],
+          "source": "Wikipedia «Second Reality»; Demozoo, production 108",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-fr-08-the-product": {
+      "title": "fr-08: .the .product",
+      "what": "Farbrausch's 64-kilobyte intro: an eleven-minute 3D show with procedural textures and synthesised music.",
+      "who": "December 2000, The Party 2000 (Arhus, Denmark), German group Farbrausch. First place in PC 64K Intro.",
+      "hook": "All graphics and music are generated by code: textures are built by a procedural generator, sound by the group's own V2 synthesiser, and the executable is packed with a modified UPX.",
+      "why": "Marks the beginning of the «64k era»: in this class the choice between ready-made data and procedural generation becomes decisive, and code packing stands out as a separate area of mastery.",
+      "links": [
+        "Farbrausch",
+        "64K intro",
+        "procedural generation",
+        "UPX."
+      ],
+      "sources": [
+        "Wikipedia «Farbrausch»",
+        "Demozoo, production 10103"
+      ],
+      "blocks": [
+        {
+          "title": "Technical breakdown",
+          "content": "The 3D show fits into 64 KB: textures are built by a procedural generator, music is synthesised by the group's own V2 synthesiser, and the executable is packed with a modified UPX. In this class the choice between ready-made data and procedural generation becomes decisive."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Fact sheet of the 64-kilobyte intro and its place in the history of the class.",
+          "rows": [
+            {
+              "label": "Platform",
+              "value": "IBM PC"
+            },
+            {
+              "label": "Size limit",
+              "value": "64 KB (65,536 bytes)"
+            },
+            {
+              "label": "Group",
+              "value": "Farbrausch (Germany)"
+            },
+            {
+              "label": "Premiere",
+              "value": "December 2000, The Party 2000, Arhus, Denmark"
+            },
+            {
+              "label": "Compo and place",
+              "value": "PC 64K Intro — 1st place"
+            },
+            {
+              "label": "Running time",
+              "value": "about 11 minutes"
+            }
+          ],
+          "source": "Wikipedia «Farbrausch»; Demozoo, production 10103",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-kkrieger": {
+      "title": ".kkrieger",
+      "what": "A first-person shooter packed entirely into 96 kilobytes.",
+      "who": "April 2004, Breakpoint 2004, German group .theprodukkt (a Farbrausch division). First place in the 96k game compo; the game remained a beta.",
+      "hook": "The file contains no ready-made texture or model: geometry, textures and levels are created procedurally at launch, and the game's size is exactly 98,304 bytes.",
+      "why": "The high point of the procedural direction: a demo becomes a fully playable game and sets the standard for the «wild» compo, where the size limit matters more than the genre.",
+      "links": [
+        "Farbrausch",
+        "Breakpoint",
+        "procedural generation",
+        ".werkkzeug3."
+      ],
+      "sources": [
+        "Wikipedia «.kkrieger»",
+        "scene.org, Breakpoint 2004 archive"
+      ],
+      "blocks": [
+        {
+          "title": "Procedural approach",
+          "content": "The file contains no ready-made textures or models: geometry, textures and levels are created procedurally at launch. The game became the high point of the procedural direction and showed that a demo can be a fully playable game."
+        },
+        {
+          "title": "Tools",
+          "content": "For .kkrieger and its demos Farbrausch built its own tool Werkkzeug; the .werkkzeug3 engine sources were released in 2012."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Fact sheet of the procedural shooter .kkrieger.",
+          "rows": [
+            {
+              "label": "Platform",
+              "value": "IBM PC"
+            },
+            {
+              "label": "Size",
+              "value": "96 KB (98,304 bytes)"
+            },
+            {
+              "label": "Group",
+              "value": ".theprodukkt (Farbrausch division)"
+            },
+            {
+              "label": "Premiere",
+              "value": "April 2004, Breakpoint 2004"
+            },
+            {
+              "label": "Compo and place",
+              "value": "96k game — 1st place"
+            },
+            {
+              "label": "Release status",
+              "value": "beta"
+            }
+          ],
+          "source": "Wikipedia «.kkrieger»; scene.org, Breakpoint 2004 archive (kkrieger-beta.zip)",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-future-crew": {
+      "title": "Future Crew",
+      "what": "A Finnish demogroup, author of Second Reality and co-organiser of Assembly.",
+      "who": "Founded in 1986 in Helsinki; active until the mid-1990s. Members include Abyss, Psi, Purple, Skaven, Trug.",
+      "hook": "Studio Remedy Entertainment, known for Max Payne and Control, grew out of Future Crew: the demoscene became a talent pool for the games industry.",
+      "why": "A key first-generation group: its members were at the origins of Assembly and the early PC parties, and demoscene experience later led to the founding of Remedy.",
+      "links": [
+        "Second Reality",
+        "Assembly",
+        "Remedy Entertainment",
+        "Skaven."
+      ],
+      "sources": [
+        "Wikipedia «Demoscene»",
+        "Wikipedia «Future Crew»"
+      ],
+      "blocks": [
+        {
+          "title": "Contribution and legacy",
+          "content": "A key first-generation group: its members were at the origins of Assembly and the early PC parties. Studio Remedy Entertainment grew out of Future Crew — the demoscene became a talent pool for the games industry."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Profile of the demogroup Future Crew: years, members and legacy.",
+          "rows": [
+            {
+              "label": "Country and city",
+              "value": "Finland, Helsinki"
+            },
+            {
+              "label": "Active years",
+              "value": "founded in 1986; active until the mid-1990s"
+            },
+            {
+              "label": "Members",
+              "value": "Abyss, Psi, Purple, Skaven, Trug"
+            },
+            {
+              "label": "Key work",
+              "value": "Second Reality (1993)"
+            },
+            {
+              "label": "Legacy",
+              "value": "studio Remedy Entertainment (Max Payne, Control)"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Wikipedia «Future Crew»",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-farbrausch": {
+      "title": "Farbrausch",
+      "what": "A German demogroup famous for 64-kilobyte intros and procedural graphics.",
+      "who": "Late 1990s – 2000s, Germany. Fame came with fr-08: .the .product (The Party 2000); then came fr-030: candytron, fr-041: debris and .kkrieger.",
+      "hook": "For .kkrieger and its demos the group built its own tool Werkkzeug, and released the .werkkzeug3 engine sources publicly in 2012.",
+      "why": "A late iconic group: with minimal product size it achieves expressiveness, and its open tools advance related fields — packing and sound synthesis.",
+      "links": [
+        "fr-08: .the .product",
+        ".kkrieger",
+        "64K intro",
+        "Farbrausch Werkkzeug."
+      ],
+      "sources": [
+        "Wikipedia «Farbrausch»",
+        "Wikipedia «.kkrieger»"
+      ],
+      "blocks": [
+        {
+          "title": "Contribution",
+          "content": "With minimal product size Farbrausch achieved high expressiveness, and its open tools advanced related fields — packing, procedural generation and sound synthesis."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Profile of the demogroup Farbrausch: works and tools.",
+          "rows": [
+            {
+              "label": "Country",
+              "value": "Germany"
+            },
+            {
+              "label": "Active years",
+              "value": "late 1990s – 2000s"
+            },
+            {
+              "label": "Key works",
+              "value": "fr-08: .the .product, fr-030: candytron, fr-041: debris, .kkrieger"
+            },
+            {
+              "label": "Tools",
+              "value": "Werkkzeug, .werkkzeug3 (sources released in 2012)"
+            },
+            {
+              "label": "Fields",
+              "value": "64K intro, procedural graphics, packing and sound synthesis"
+            }
+          ],
+          "source": "Wikipedia «Farbrausch»; Wikipedia «.kkrieger»",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-assembly": {
+      "title": "Assembly",
+      "what": "An annual demoparty in Helsinki, one of the oldest and largest in the world.",
+      "who": "Since 1992, Helsinki, Finland. The first Assembly was organised by the demogroups Future Crew, Complex and Rebels.",
+      "hook": "Assembly grew from a meeting of demosceners into the largest event of the scene: it hosted the premieres of Second Reality and many other legendary works.",
+      "why": "A key party of the era: its deadline sets the rhythm of the demoscene, and a win here cements a group's status for a long time.",
+      "links": [
+        "Future Crew",
+        "Second Reality",
+        "The Party",
+        "Breakpoint."
+      ],
+      "sources": [
+        "Wikipedia «Assembly (demoparty)»",
+        "assembly.org — official website"
+      ],
+      "blocks": [
+        {
+          "title": "Why it matters",
+          "content": "One of the oldest and largest demoparties in the world. The deadline sets the rhythm of the scene, and a win here cements a group's status for a long time; it was at Assembly that Second Reality and many other legendary works premiered."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Key facts about the Assembly demoparty.",
+          "rows": [
+            {
+              "label": "Location",
+              "value": "Helsinki, Finland"
+            },
+            {
+              "label": "Years",
+              "value": "since 1992"
+            },
+            {
+              "label": "Organisers",
+              "value": "Future Crew, Complex, Rebels"
+            },
+            {
+              "label": "Format",
+              "value": "annual demoparty"
+            },
+            {
+              "label": "Key premieres",
+              "value": "Second Reality (1993) and other works"
+            }
+          ],
+          "source": "Wikipedia «Assembly (demoparty)»; official website assembly.org",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-revision": {
+      "title": "Revision",
+      "what": "A demoparty in Saarbrücken, Germany, the largest «pure scene» party in the world.",
+      "who": "Since 2011, Saarbrücken. Successor to Breakpoint; since 2014 it hosts the Meteoriks awards.",
+      "hook": "Revision took over the baton from Breakpoint: when that party closed after 2010, the organising team moved the party to Saarbrücken and kept the annual rhythm.",
+      "why": "A late party: its compos test a group's maturity — here demands on synchronisation and procedural effects grow, and the Meteoriks award firmly establishes the authority of its laureates.",
+      "links": [
+        "Breakpoint",
+        "Meteoriks",
+        "Saarbrücken."
+      ],
+      "sources": [
+        "Wikipedia «Revision (demoparty)»",
+        "revision-party.net — official website"
+      ],
+      "blocks": [
+        {
+          "title": "History and significance",
+          "content": "When Breakpoint closed after 2010, the organising team moved the party to Saarbrücken and kept the annual rhythm. Today Revision is the largest «pure scene» party: it tests the maturity of groups and hosts the Meteoriks awards."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Key facts about the Revision demoparty.",
+          "rows": [
+            {
+              "label": "Location",
+              "value": "Saarbrücken, Germany"
+            },
+            {
+              "label": "Years",
+              "value": "since 2011"
+            },
+            {
+              "label": "Status",
+              "value": "successor to Breakpoint"
+            },
+            {
+              "label": "Award",
+              "value": "Meteoriks (awarded since 2014)"
+            },
+            {
+              "label": "Format",
+              "value": "annual «pure scene» demoparty"
+            }
+          ],
+          "source": "Wikipedia «Revision (demoparty)»; official website revision-party.net",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-commodore-64": {
+      "title": "Commodore 64",
+      "what": "A 1982 home computer with a 6510 processor, the SID sound chip and the VIC-II video controller.",
+      "who": "Commodore Business Machines, 1982.",
+      "hook": "The C64 became one of the main platforms of the demoscene and is still the subject of competitions.",
+      "why": "Shows how limited hardware stimulates virtuoso tricks.",
+      "links": [
+        "SID 6581",
+        "MOS 6502",
+        "Amiga 500"
+      ],
+      "sources": [
+        "Wikipedia «Commodore 64»",
+        "C64-Wiki"
+      ],
+      "blocks": [
+        {
+          "title": "Cult hardware",
+          "content": "Limited memory and unusual video chips forced authors to write programs close to the metal, which became a school of the demoscene."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Fact sheet: Commodore 64",
+          "rows": [
+            {
+              "label": "Year",
+              "value": "1982"
+            },
+            {
+              "label": "Processor",
+              "value": "MOS 6510"
+            },
+            {
+              "label": "Sound and graphics",
+              "value": "SID 6581, VIC-II"
+            }
+          ],
+          "source": "Wikipedia «Commodore 64»; C64-Wiki",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-amiga-500": {
+      "title": "Amiga 500",
+      "what": "A popular 1987 Amiga model with a Motorola 68000 processor and OCS chipsets.",
+      "who": "Commodore, 1987.",
+      "hook": "The Amiga 500 made the demoscene mainstream: its graphics and sound surpassed many PCs of the time.",
+      "why": "An icon of the Amiga era and one of the key demo platforms.",
+      "links": [
+        "Amiga 1200",
+        "Amiga OCS/ECS",
+        "Motorola 68000"
+      ],
+      "sources": [
+        "Wikipedia «Amiga 500»",
+        "Wikipedia «Amiga»"
+      ],
+      "blocks": [
+        {
+          "title": "The scene's machine",
+          "content": "The Amiga 500 became an affordable platform with graphics and sound advanced for its time, and its limitations pushed authors towards unconventional techniques."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Fact sheet: Amiga 500",
+          "rows": [
+            {
+              "label": "Year",
+              "value": "1987"
+            },
+            {
+              "label": "Processor",
+              "value": "Motorola 68000"
+            },
+            {
+              "label": "Chipset",
+              "value": "OCS"
+            }
+          ],
+          "source": "Wikipedia «Amiga 500»; Wikipedia «Amiga»",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-amiga-1200": {
+      "title": "Amiga 1200",
+      "what": "A 1992 Amiga model with a 68020 processor and the AGA chipset.",
+      "who": "Commodore, 1992.",
+      "hook": "The Amiga 1200 was the last mass-market Amiga platform with its own set of graphical improvements, AGA.",
+      "why": "Shows the late evolution of the Amiga as a gaming and demoscene machine.",
+      "links": [
+        "Amiga 500",
+        "Amiga OCS/ECS",
+        "Motorola 68000"
+      ],
+      "sources": [
+        "Wikipedia «Amiga 1200»",
+        "Wikipedia «Amiga»"
+      ],
+      "blocks": [
+        {
+          "title": "The late Amiga",
+          "content": "AGA expanded the palette and graphical capabilities, and the 68020 added performance, allowing the Amiga scene to last longer."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Fact sheet: Amiga 1200",
+          "rows": [
+            {
+              "label": "Year",
+              "value": "1992"
+            },
+            {
+              "label": "Processor",
+              "value": "Motorola 68020"
+            },
+            {
+              "label": "Chipset",
+              "value": "AGA"
+            }
+          ],
+          "source": "Wikipedia «Amiga 1200»; Wikipedia «Amiga»",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-atari-st": {
+      "title": "Atari ST",
+      "what": "A 1985 home computer on a Motorola 68000 processor with graphics and sound geared towards musicians.",
+      "who": "Atari Corporation, 1985.",
+      "hook": "The Atari ST was especially popular among musicians thanks to built-in MIDI.",
+      "why": "Shows an alternative branch of the 16-bit demoscene.",
+      "links": [
+        "Motorola 68000",
+        "Amiga 500",
+        "Commodore 64"
+      ],
+      "sources": [
+        "Wikipedia «Atari ST»",
+        "Wikipedia «Atari»"
+      ],
+      "blocks": [
+        {
+          "title": "The musicians' machine",
+          "content": "The Atari ST became a platform for trackers and studio MIDI, and demogroups used its graphics and sound capabilities in their own way."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Fact sheet: Atari ST",
+          "rows": [
+            {
+              "label": "Year",
+              "value": "1985"
+            },
+            {
+              "label": "Processor",
+              "value": "Motorola 68000"
+            },
+            {
+              "label": "Feature",
+              "value": "built-in MIDI"
+            }
+          ],
+          "source": "Wikipedia «Atari ST»; Wikipedia «Atari»",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-zx-spectrum": {
+      "title": "ZX Spectrum",
+      "what": "A British 1982 home computer on a Z80 processor that became a mass-market machine.",
+      "who": "Sinclair Research, 1982.",
+      "hook": "The Spectrum got a whole generation programming and became one of the first platforms of the home scene.",
+      "why": "A classic of the 8-bit era and an important platform of the European demoscene.",
+      "links": [
+        "Commodore 64",
+        "MOS 6502",
+        "Sinclair Research"
+      ],
+      "sources": [
+        "Wikipedia «ZX Spectrum»",
+        "Wikipedia «Sinclair Research»"
+      ],
+      "blocks": [
+        {
+          "title": "The people's computer",
+          "content": "An affordable price and simple architecture made the Spectrum a mass machine; the demoscene used its screen and sound limitations as a creative challenge."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Fact sheet: ZX Spectrum",
+          "rows": [
+            {
+              "label": "Year",
+              "value": "1982"
+            },
+            {
+              "label": "Processor",
+              "value": "Z80"
+            },
+            {
+              "label": "Manufacturer",
+              "value": "Sinclair Research"
+            }
+          ],
+          "source": "Wikipedia «ZX Spectrum»; Wikipedia «Sinclair Research»",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-mos-6502": {
+      "title": "MOS 6502",
+      "what": "An 8-bit microprocessor released by MOS Technology in 1975; the basis of many home computers.",
+      "who": "MOS Technology, 1975; used in the Apple II, Commodore 64 and NES.",
+      "hook": "The simple and cheap 6502 became the heart of several cult computers.",
+      "why": "Shows how a single processor shaped an entire era.",
+      "links": [
+        "Commodore 64",
+        "Commodore 64",
+        "Commodore"
+      ],
+      "sources": [
+        "Wikipedia «MOS Technology 6502»",
+        "Wikipedia «Commodore 64»"
+      ],
+      "blocks": [
+        {
+          "title": "Heart of the 8-bit era",
+          "content": "Thanks to its low price and clear architecture, the 6502 found its way into dozens of machines and became the basis for programming close to the metal."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Fact sheet: MOS 6502",
+          "rows": [
+            {
+              "label": "Year",
+              "value": "1975"
+            },
+            {
+              "label": "Word size",
+              "value": "8-bit"
+            },
+            {
+              "label": "Used in",
+              "value": "Apple II, Commodore 64, NES"
+            }
+          ],
+          "source": "Wikipedia «MOS Technology 6502»; Wikipedia «Commodore 64»",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-motorola-68000": {
+      "title": "Motorola 68000",
+      "what": "A 16/32-bit microprocessor released in 1979; the basis of the Amiga and Atari ST.",
+      "who": "Motorola, 1979; used in the Macintosh, Amiga, Atari ST and game consoles.",
+      "hook": "The 68000 combined a 32-bit architecture with an affordable price and became the heart of several platforms.",
+      "why": "A key processor of the 1980s and an important figure for the demoscene.",
+      "links": [
+        "Amiga 500",
+        "Atari ST",
+        "Motorola"
+      ],
+      "sources": [
+        "Wikipedia «Motorola 68000»",
+        "Wikipedia «Amiga»"
+      ],
+      "blocks": [
+        {
+          "title": "Foundation of the 16-bit scene",
+          "content": "The 68000 became a common processor for several competing platforms, which made it easier to port demos and share techniques between scenes."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Fact sheet: Motorola 68000",
+          "rows": [
+            {
+              "label": "Year",
+              "value": "1979"
+            },
+            {
+              "label": "Architecture",
+              "value": "68000, 16/32-bit"
+            },
+            {
+              "label": "Used in",
+              "value": "Amiga, Atari ST, Macintosh"
+            }
+          ],
+          "source": "Wikipedia «Motorola 68000»; Wikipedia «Amiga»",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-demoscena": {
+      "title": "Demoscene",
+      "what": "A community of authors creating demos and intros — programs that show graphics and sound in real time.",
+      "who": "Formed in the 1980s from cracking groups; today it brings together festivals, groups and online archives.",
+      "hook": "The demoscene exists outside the market: works are free, and the main reward is the audience's recognition at a demoparty.",
+      "why": "Provides an alternative history of computer graphics: here procedural generation, compression and synchronisation were practised before mass-market games.",
+      "links": [
+        "demo",
+        "intro",
+        "demoparty",
+        "compo",
+        "64K intro"
+      ],
+      "sources": [
+        "Wikipedia «Demoscene»",
+        "Pouët.net — demoscene archive"
+      ],
+      "blocks": [
+        {
+          "title": "The essence of the community",
+          "content": "The demoscene is not a genre of programs but a cultural practice: authors compete in expressiveness on limited hardware, and works are distributed for free."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Fact sheet: Demoscene",
+          "rows": [
+            {
+              "label": "Format",
+              "value": "demo, intro, compo"
+            },
+            {
+              "label": "Setting",
+              "value": "demoparties and online archives"
+            },
+            {
+              "label": "Key venues",
+              "value": "Assembly, Revision, Evoke"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Pouët.net — demoscene archive",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-demo": {
+      "title": "demo",
+      "what": "A program that shows procedural graphics and sound in real time, often synchronised with music.",
+      "who": "The term took hold in the 1980s–1990s; classic examples are State of the Art (1992) and Second Reality (1993).",
+      "hook": "A demo need not be a game: its goal is to make an impression and show the authors' skills.",
+      "why": "Shows that a computer can be used as a stage, and hardware limitations turned into an artistic language.",
+      "links": [
+        "demoscene",
+        "intro",
+        "megademo",
+        "State of the Art",
+        "Second Reality"
+      ],
+      "sources": [
+        "Wikipedia «Demoscene»",
+        "Pouët.net — demoscene archive"
+      ],
+      "blocks": [
+        {
+          "title": "How a demo works",
+          "content": "The work consists of visual effects and music that are performed in real time. The authors define the composition and synchronisation in advance, and the viewer sees the result without editing."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Fact sheet: demo",
+          "rows": [
+            {
+              "label": "Format",
+              "value": "non-game program"
+            },
+            {
+              "label": "Purpose",
+              "value": "impression and demonstration of skill"
+            },
+            {
+              "label": "Related",
+              "value": "intro, megademo"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Pouët.net — demoscene archive",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-intro": {
+      "title": "intro",
+      "what": "A short demo or splash screen; on the modern scene, a standalone work, often limited by file size.",
+      "who": "They arose as splash screens for cracked programs in the 1980s; later they became a separate genre.",
+      "hook": "The name survives from crackers' splash screens, although today an intro is unrelated to cracking.",
+      "why": "A minimal format in which a complete visual image must be conveyed in seconds and kilobytes.",
+      "links": [
+        "demo",
+        "Cracktro",
+        "64K intro",
+        "4K intro"
+      ],
+      "sources": [
+        "Wikipedia «Demoscene»",
+        "Pouët.net — demoscene archive"
+      ],
+      "blocks": [
+        {
+          "title": "Short format",
+          "content": "An intro can last seconds or minutes; in limited classes the file size defines both the composition and the technical techniques."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Fact sheet: intro",
+          "rows": [
+            {
+              "label": "Format",
+              "value": "short program"
+            },
+            {
+              "label": "Origin",
+              "value": "crackers' splash screens"
+            },
+            {
+              "label": "Related",
+              "value": "Cracktro, 64K intro, 4K intro"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Pouët.net — demoscene archive",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-64k-intro": {
+      "title": "64K intro",
+      "what": "A demo whose executable file does not exceed 64 kilobytes (65,536 bytes).",
+      "who": "The class appeared in the early 1990s, when demos grew to many megabytes; the limit is inherited from the maximum size of a COM file.",
+      "hook": "To fit within the limit, groups compress the executable and generate textures, models and sound procedurally — which is why the 64k intro became a testing ground for algorithms that later came to games.",
+      "why": "A key compo class: the strict 64-kilobyte limit forces authors to choose between ready-made data and procedural generation for every element.",
+      "links": [
+        "fr-08: .the .product",
+        "procedural generation",
+        "UPX",
+        "4K intro."
+      ],
+      "sources": [
+        "Wikipedia «Demoscene»",
+        "64k-scene.github.io, gallery of 64k intros"
+      ],
+      "blocks": [
+        {
+          "title": "How to fit within the limit",
+          "content": "To fit into 64 KB, groups compress the executable and generate textures, models and sound procedurally. That is why the 64K intro became a testing ground for algorithms that later came to games."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Parameters of the 64K intro class.",
+          "rows": [
+            {
+              "label": "Size limit",
+              "value": "64 KB (65,536 bytes)"
+            },
+            {
+              "label": "Class appearance",
+              "value": "early 1990s"
+            },
+            {
+              "label": "Origin of the limit",
+              "value": "maximum size of a COM file"
+            },
+            {
+              "label": "Main techniques",
+              "value": "executable compression and procedural generation"
+            },
+            {
+              "label": "Example",
+              "value": "fr-08: .the .product (2000)"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; 64k-scene.github.io, gallery of 64k intros",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-4k-intro": {
+      "title": "4K intro",
+      "what": "An intro whose executable file does not exceed 4 kilobytes.",
+      "who": "The class spread with the growth of size coding in the 2000s; the limit requires procedural generation.",
+      "hook": "In 4 KB they fit not only an image but also synthesised music, because the data is generated by code.",
+      "why": "A testing ground for extreme optimisation: every table, shader and note has to pay for itself within the limit.",
+      "links": [
+        "64K intro",
+        "1K intro",
+        "256b intro",
+        "procedural generation",
+        "size coding"
+      ],
+      "sources": [
+        "Wikipedia «Demoscene»",
+        "Pouët.net — demoscene archive"
+      ],
+      "blocks": [
+        {
+          "title": "The limit as a frame",
+          "content": "In a 4K intro authors abandon ready-made textures and samples: the image and sound are synthesised by code at launch."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Fact sheet: 4K intro",
+          "rows": [
+            {
+              "label": "Limit",
+              "value": "4096 bytes"
+            },
+            {
+              "label": "Main technique",
+              "value": "procedural generation"
+            },
+            {
+              "label": "Related",
+              "value": "64K intro, 1K intro, 256b intro"
+            }
+          ],
+          "source": "Wikipedia «Demoscene»; Pouët.net — demoscene archive",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-1k-intro": {
+      "title": "1K intro",
+      "what": "An intro that fits within 1024 bytes of executable code.",
+      "who": "The class emerged in the 2000s as a continuation of the race for minimal size.",
+      "hook": "In 1 KB almost all ready-made data has to be discarded: even palettes and strings are generated by code.",
+      "why": "Demonstrates the expressive limit of a minimal program and the discipline of size coding.",
+      "links": [
+        "4K intro",
+        "256b intro",
+        "size coding"
+      ],
+      "sources": [
+        "Wikipedia \"Demoscene\"",
+        "Pouët.net — demoscene archive"
+      ],
+      "blocks": [
+        {
+          "title": "Minimal program",
+          "content": "In a 1K intro what comes to the fore is not the number of effects but the density of code: every instruction must produce a visible and audible detail."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Fact sheet: 1K intro",
+          "rows": [
+            {
+              "label": "Limit",
+              "value": "1024 bytes"
+            },
+            {
+              "label": "Techniques",
+              "value": "data generation, code optimisation"
+            },
+            {
+              "label": "See also",
+              "value": "4K intro, 256b intro"
+            }
+          ],
+          "source": "Wikipedia \"Demoscene\"; Pouët.net — demoscene archive",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-256b-intro": {
+      "title": "256b intro",
+      "what": "A 256-byte intro — one of the toughest size limits in the demoscene.",
+      "who": "Appeared in the 2000s; often relies on loader tricks and procedural generation of image and sound.",
+      "hook": "A 256-byte program usually contains neither text nor pre-made images — only code that creates the picture.",
+      "why": "The extreme point of the size coding philosophy: size matters more than conventional tools.",
+      "links": [
+        "1K intro",
+        "4K intro",
+        "size coding"
+      ],
+      "sources": [
+        "Wikipedia \"Demoscene\"",
+        "Pouët.net — demoscene archive"
+      ],
+      "blocks": [
+        {
+          "title": "Size limit",
+          "content": "Such works show that impressive animation can grow out of a few dozen instructions with no external resources."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Fact sheet: 256b intro",
+          "rows": [
+            {
+              "label": "Limit",
+              "value": "256 bytes"
+            },
+            {
+              "label": "Contents",
+              "value": "code and minimal data only"
+            },
+            {
+              "label": "See also",
+              "value": "1K intro, 4K intro"
+            }
+          ],
+          "source": "Wikipedia \"Demoscene\"; Pouët.net — demoscene archive",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-8k-intro": {
+      "title": "8K intro",
+      "what": "An intro with an 8 KB limit — an intermediate class between 4K and 64K.",
+      "who": "Used in compo at demoparties in the 2000s–2020s.",
+      "hook": "8 KB is a convenient boundary: small data can already be stored, yet the limit remains strict.",
+      "why": "Shows the trade-off between procedurally generated content and pre-made assets.",
+      "links": [
+        "4K intro",
+        "64K intro",
+        "size coding"
+      ],
+      "sources": [
+        "Wikipedia \"Demoscene\"",
+        "Pouët.net — demoscene archive"
+      ],
+      "blocks": [
+        {
+          "title": "Intermediate class",
+          "content": "An 8K intro can afford somewhat more precomputed tables, but code and assets still have to be packed with care."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Fact sheet: 8K intro",
+          "rows": [
+            {
+              "label": "Limit",
+              "value": "8192 bytes"
+            },
+            {
+              "label": "Trade-off",
+              "value": "procedural content and compressed data"
+            },
+            {
+              "label": "See also",
+              "value": "4K intro, 64K intro"
+            }
+          ],
+          "source": "Wikipedia \"Demoscene\"; Pouët.net — demoscene archive",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-megademo": {
+      "title": "megademo",
+      "what": "A large demo, usually not bound by a strict size limit and running for several minutes.",
+      "who": "The term took hold in the 1990s; an example is Second Reality (1993).",
+      "hook": "Megademos are contrasted with mini-intros: here the scale of the show matters, not the file size.",
+      "why": "Shows the demoscene in its full form: a long composition, music synchronisation and dozens of effects.",
+      "links": [
+        "demo",
+        "Second Reality",
+        "intro"
+      ],
+      "sources": [
+        "Wikipedia \"Demoscene\"",
+        "Pouët.net — demoscene archive"
+      ],
+      "blocks": [
+        {
+          "title": "Large form",
+          "content": "A megademo is structured like a clip: scenes follow one another to the music, while the authors demonstrate many effects and techniques at once."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Fact sheet: megademo",
+          "rows": [
+            {
+              "label": "Format",
+              "value": "large show"
+            },
+            {
+              "label": "Duration",
+              "value": "several minutes"
+            },
+            {
+              "label": "See also",
+              "value": "demo, intro"
+            }
+          ],
+          "source": "Wikipedia \"Demoscene\"; Pouët.net — demoscene archive",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-cracktro": {
+      "title": "Cracktro",
+      "what": "An intro screen that crackers inserted at the start of a cracked program: group name, greetings and a couple of effects.",
+      "who": "From the early 1980s; the first text screens appeared on the Apple II. By the mid-1980s they had become a genre of their own with graphics and music.",
+      "hook": "Competition for the finest intro screen led to stand-alone demos: in 1986 the groups 1001 Crew and The Judges released demos not tied to cracked software.",
+      "why": "A historical starting point: early intros honed composition and space-saving techniques, and the independent demoscene grew out of them.",
+      "links": [
+        "1001 Crew",
+        "The Judges",
+        "demoscene",
+        "scrolltext"
+      ],
+      "sources": [
+        "Wikipedia \"Demoscene\"",
+        "Wikipedia \"Crack intro\""
+      ],
+      "blocks": [
+        {
+          "title": "Historical role",
+          "content": "A cracktro is an intro screen that crackers added at the start of a cracked program: the group name, greetings and several effects. Competition for the finest intro screen led to stand-alone demos: in 1986, 1001 Crew and The Judges released demos not tied to cracked software."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Historical timeline of the cracktro genre.",
+          "rows": [
+            {
+              "label": "Period",
+              "value": "from the early 1980s"
+            },
+            {
+              "label": "Early examples",
+              "value": "text screens on the Apple II"
+            },
+            {
+              "label": "Emergence as a genre",
+              "value": "mid-1980s: graphics and music"
+            },
+            {
+              "label": "Turning point",
+              "value": "1986: 1001 Crew and The Judges released stand-alone demos"
+            }
+          ],
+          "source": "Wikipedia \"Demoscene\"; Wikipedia \"Crack intro\"",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-krek": {
+      "title": "cracking",
+      "what": "Removing technical protection from a program; in demoscene history, the source of early Cracktros.",
+      "who": "The practice spread in the 1980s alongside home computers.",
+      "hook": "It was precisely the competition for attractive screens on cracks that led to stand-alone demos.",
+      "why": "Explains the origin of the scene without justifying copyright infringement.",
+      "links": [
+        "cracker",
+        "Cracktro",
+        "demoscene"
+      ],
+      "sources": [
+        "Wikipedia \"Software cracking\"",
+        "Wikipedia \"Demoscene\""
+      ],
+      "blocks": [
+        {
+          "title": "Historical role",
+          "content": "Cracking groups competed through their intro screens, and this rivalry became one of the starting points of the demoscene; the practice of cracking itself remains a copyright infringement."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Fact sheet: cracking",
+          "rows": [
+            {
+              "label": "Phenomenon",
+              "value": "removing protection"
+            },
+            {
+              "label": "Place in history",
+              "value": "source of Cracktros"
+            },
+            {
+              "label": "See also",
+              "value": "cracker, demoscene"
+            }
+          ],
+          "source": "Wikipedia \"Software cracking\"; Wikipedia \"Demoscene\"",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-kreker": {
+      "title": "cracker",
+      "what": "A person or group that removes protection from programs and releases cracks.",
+      "who": "A figure of the 1980s; many crackers went on to create the first demos and Cracktros.",
+      "hook": "Some cracking groups gradually moved from cracking to original demos and intros.",
+      "why": "Helps explain the social history of the scene and its move to legal creativity.",
+      "links": [
+        "cracking",
+        "Cracktro",
+        "demoscene"
+      ],
+      "sources": [
+        "Wikipedia \"Software cracking\"",
+        "Wikipedia \"Demoscene\""
+      ],
+      "blocks": [
+        {
+          "title": "From cracking to the scene",
+          "content": "Many members of early groups later focused on original graphics and programming, and their intro screens grew into a genre of their own."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Fact sheet: cracker",
+          "rows": [
+            {
+              "label": "Role",
+              "value": "author of cracks and intro screens"
+            },
+            {
+              "label": "Era",
+              "value": "1980s"
+            },
+            {
+              "label": "See also",
+              "value": "cracking, Cracktro"
+            }
+          ],
+          "source": "Wikipedia \"Software cracking\"; Wikipedia \"Demoscene\"",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-priglashenie": {
+      "title": "invitation",
+      "what": "A work announcing a demoparty or compo; it often contains the date, venue and rules of the event.",
+      "who": "A tradition since the 1990s; invitations are shown at parties and online.",
+      "hook": "An invitation is a genre in its own right: it is judged as a mini-demo or graphics rather than merely as an announcement.",
+      "why": "Ties the community to the event calendar and serves as a standalone creative format.",
+      "links": [
+        "demoparty",
+        "compo",
+        "intro"
+      ],
+      "sources": [
+        "Wikipedia \"Demoscene\"",
+        "Pouët.net — demoscene archive"
+      ],
+      "blocks": [
+        {
+          "title": "Announcement genre",
+          "content": "Invitations give the dates and venue of an event, but often become works in their own right that are judged in competitions."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Fact sheet: invitation",
+          "rows": [
+            {
+              "label": "Purpose",
+              "value": "announcement of a demoparty or compo"
+            },
+            {
+              "label": "Form",
+              "value": "demo, graphics, intro"
+            },
+            {
+              "label": "See also",
+              "value": "demoparty, compo"
+            }
+          ],
+          "source": "Wikipedia \"Demoscene\"; Pouët.net — demoscene archive",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-kompo": {
+      "title": "compo",
+      "what": "A competition category at a demoparty: demo, intro, graphics, music or other works.",
+      "who": "The format took shape at demoparties of the 1990s and remains the backbone of the programme.",
+      "hook": "A single compo can include works for different platforms, as long as they fit the category rules.",
+      "why": "Creates a deadline and public judging, without which the scene would have no rhythm.",
+      "links": [
+        "demoparty",
+        "wild compo",
+        "fast compo",
+        "voting"
+      ],
+      "sources": [
+        "Wikipedia \"Demoscene\"",
+        "Assembly — official website"
+      ],
+      "blocks": [
+        {
+          "title": "How a compo works",
+          "content": "Organisers announce the category and limits, accept entries until the deadline, show them to the audience and hold a vote."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Fact sheet: compo",
+          "rows": [
+            {
+              "label": "Format",
+              "value": "competition category"
+            },
+            {
+              "label": "Basis",
+              "value": "rules and deadline"
+            },
+            {
+              "label": "See also",
+              "value": "demoparty, voting"
+            }
+          ],
+          "source": "Wikipedia \"Demoscene\"; Assembly — official website",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-demopati": {
+      "title": "demoparty",
+      "what": "A demoscene festival with compos, talks and joint work by participants.",
+      "who": "The first parties took place in the late 1980s and early 1990s; key events include Assembly, The Party, Breakpoint, Revision and Evoke.",
+      "hook": "For many groups a demoparty is the only way to show their work to an audience and exchange experience.",
+      "why": "The central institution of the scene: deadlines, standards and reputations are born here.",
+      "links": [
+        "compo",
+        "deadline",
+        "Assembly",
+        "Revision"
+      ],
+      "sources": [
+        "Wikipedia \"Demoscene\"",
+        "Demoparty.net — party calendar and map"
+      ],
+      "blocks": [
+        {
+          "title": "Live scene",
+          "content": "Demoparties bring authors together: over a few days participants show their works, attend talks and exchange code and tools."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Fact sheet: demoparty",
+          "rows": [
+            {
+              "label": "Format",
+              "value": "festival"
+            },
+            {
+              "label": "Programme",
+              "value": "compos, talks, socialising"
+            },
+            {
+              "label": "Venues",
+              "value": "Assembly, Revision, Evoke"
+            }
+          ],
+          "source": "Wikipedia \"Demoscene\"; Demoparty.net — party calendar and map",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-wild-compo": {
+      "title": "wild compo",
+      "what": "A demoparty competition for non-standard works that do not fit the usual categories.",
+      "who": "Held at many parties; the organiser sets the rules.",
+      "hook": "The wild compo legitimises experimentation: a work may be interactive, hardware-based or unusual in form.",
+      "why": "Gives room to projects that are not classic demos but move the scene forward.",
+      "links": [
+        "compo",
+        "demoparty",
+        "fast compo"
+      ],
+      "sources": [
+        "Wikipedia \"Demoscene\"",
+        "Assembly — official website"
+      ],
+      "blocks": [
+        {
+          "title": "Free-form category",
+          "content": "The wild compo accepts works that are cramped by the usual frames: experiments with hardware, interactivity or unusual presentation."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Fact sheet: wild compo",
+          "rows": [
+            {
+              "label": "Format",
+              "value": "non-standard competition"
+            },
+            {
+              "label": "Restrictions",
+              "value": "per party rules"
+            },
+            {
+              "label": "See also",
+              "value": "compo, demoparty"
+            }
+          ],
+          "source": "Wikipedia \"Demoscene\"; Assembly — official website",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-fast-compo": {
+      "title": "fast compo",
+      "what": "A short competition at a demoparty where the work must be made on site within a limited time.",
+      "who": "Common at European and Russian parties; the limit is usually several hours.",
+      "hook": "A fast compo tests not only skill but also teamwork against the clock.",
+      "why": "Shows the scene as a live competition, not just a parade of works prepared in advance.",
+      "links": [
+        "compo",
+        "demoparty",
+        "deadline"
+      ],
+      "sources": [
+        "Wikipedia \"Demoscene\"",
+        "Assembly — official website"
+      ],
+      "blocks": [
+        {
+          "title": "Speed competition",
+          "content": "Participants receive a theme and a time slot, then submit the finished work; the ability to make quick decisions and carry an idea through is valued."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Fact sheet: fast compo",
+          "rows": [
+            {
+              "label": "Format",
+              "value": "competition with a time limit"
+            },
+            {
+              "label": "Conditions",
+              "value": "the work is created on site"
+            },
+            {
+              "label": "See also",
+              "value": "compo, deadline"
+            }
+          ],
+          "source": "Wikipedia \"Demoscene\"; Assembly — official website",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-golosovanie": {
+      "title": "voting",
+      "what": "The procedure for rating works by demoparty participants; votes are usually collected in a votepack.",
+      "who": "Held at most parties; rules and the number of points depend on the event.",
+      "hook": "Voting in the scene is often both public and anonymous at once: the audience sees the works but not always the authors before the ceremony.",
+      "why": "Shapes reputation and provides feedback to authors.",
+      "links": [
+        "votepack",
+        "compo",
+        "demoparty"
+      ],
+      "sources": [
+        "Wikipedia \"Demoscene\"",
+        "Assembly — official website"
+      ],
+      "blocks": [
+        {
+          "title": "Audience rating",
+          "content": "After the screenings, participants award points in several categories; the final ranking determines the compo winners."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Fact sheet: voting",
+          "rows": [
+            {
+              "label": "Format",
+              "value": "vote by participants"
+            },
+            {
+              "label": "Basis",
+              "value": "votepack and party rules"
+            },
+            {
+              "label": "See also",
+              "value": "compo, demoparty"
+            }
+          ],
+          "source": "Wikipedia \"Demoscene\"; Assembly — official website",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-votepack": {
+      "title": "votepack",
+      "what": "An archive of all compo entries that organisers distribute to participants for voting.",
+      "who": "A practice since the 1990s; modern votepacks are large archives with executable files and descriptions.",
+      "hook": "A votepack lets people vote on works they could not see live in the hall.",
+      "why": "Connects the live event with the archive and makes voting accessible.",
+      "links": [
+        "voting",
+        "compo",
+        "demoparty"
+      ],
+      "sources": [
+        "Wikipedia \"Demoscene\"",
+        "Pouët.net — demoscene archive"
+      ],
+      "blocks": [
+        {
+          "title": "Voting archive",
+          "content": "Organisers collect the submitted works into a single package so participants can run them on their own machines and give marks."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Fact sheet: votepack",
+          "rows": [
+            {
+              "label": "Format",
+              "value": "archive of compo entries"
+            },
+            {
+              "label": "Purpose",
+              "value": "voting by participants"
+            },
+            {
+              "label": "See also",
+              "value": "voting, compo"
+            }
+          ],
+          "source": "Wikipedia \"Demoscene\"; Pouët.net — demoscene archive",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-dedlayn": {
+      "title": "deadline",
+      "what": "The submission cut-off for a compo or demoparty.",
+      "who": "A mandatory element of every compo's rules.",
+      "hook": "The deadline is the main engine of the scene: many works are finished on the last night before the party.",
+      "why": "Explains the rhythm of the demoscene and the drama of live events.",
+      "links": [
+        "compo",
+        "demoparty",
+        "fast compo"
+      ],
+      "sources": [
+        "Wikipedia \"Demoscene\"",
+        "Assembly — official website"
+      ],
+      "blocks": [
+        {
+          "title": "Rhythm of the scene",
+          "content": "The deadline turns creativity into a competition with a shared finale: a work must be finished by a particular hour or it will not make the show."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Fact sheet: deadline",
+          "rows": [
+            {
+              "label": "Format",
+              "value": "submission cut-off"
+            },
+            {
+              "label": "Role",
+              "value": "sets the rhythm of a compo"
+            },
+            {
+              "label": "See also",
+              "value": "compo, fast compo"
+            }
+          ],
+          "source": "Wikipedia \"Demoscene\"; Assembly — official website",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-demoscena-kak-nasledie-yunesko": {
+      "title": "demoscene as UNESCO heritage",
+      "what": "An initiative to recognise the demoscene as intangible cultural heritage at national and international level.",
+      "who": "Finland included the demoscene in its national register of living heritage; the Art of Coding project promotes UNESCO recognition.",
+      "hook": "The demoscene entered the heritage category as a living practice rather than a museum exhibit.",
+      "why": "Changes the status of the scene: a digital community is recognised as culture.",
+      "links": [
+        "Art of Coding",
+        "demoscene"
+      ],
+      "sources": [
+        "Art of Coding — community initiative",
+        "Wikipedia \"Demoscene\""
+      ],
+      "blocks": [
+        {
+          "title": "Digital heritage",
+          "content": "Recognition stresses that the demoscene is a living cultural practice with its own traditions, not merely a collection of old programs."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Fact sheet: demoscene as UNESCO heritage",
+          "rows": [
+            {
+              "label": "Status",
+              "value": "national living heritage and UNESCO initiative"
+            },
+            {
+              "label": "Driver",
+              "value": "Art of Coding"
+            },
+            {
+              "label": "See also",
+              "value": "demoscene, Art of Coding"
+            }
+          ],
+          "source": "Art of Coding — community initiative; Wikipedia \"Demoscene\"",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-art-of-coding": {
+      "title": "Art of Coding",
+      "what": "An international community initiative for UNESCO recognition of the demoscene as intangible cultural heritage.",
+      "who": "Launched by demosceners and researchers; supports educational and archival projects.",
+      "hook": "The name highlights that programming can be a form of art and a cultural practice.",
+      "why": "Connects the scene with memory and educational institutions.",
+      "links": [
+        "demoscene as UNESCO heritage",
+        "demoscene",
+        "Scene.org Awards"
+      ],
+      "sources": [
+        "Art of Coding — community initiative",
+        "Wikipedia \"Demoscene\""
+      ],
+      "blocks": [
+        {
+          "title": "Why the scene needs it",
+          "content": "The initiative helps explain the value of the demoscene to museums, schools and cultural institutions while preserving its living, informal nature."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Fact sheet: Art of Coding",
+          "rows": [
+            {
+              "label": "Type",
+              "value": "community initiative"
+            },
+            {
+              "label": "Goal",
+              "value": "heritage recognition"
+            },
+            {
+              "label": "See also",
+              "value": "demoscene, UNESCO"
+            }
+          ],
+          "source": "Art of Coding — community initiative; Wikipedia \"Demoscene\"",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-meteoriks": {
+      "title": "Meteoriks",
+      "what": "An annual demoscene award given for the best works and contributions to the community.",
+      "who": "Established in the 2010s; the ceremony takes place at Revision in Saarbrücken.",
+      "hook": "The award is separate from voting at any particular party and honours works internationally.",
+      "why": "Gives the scene independent evaluation and international recognition.",
+      "links": [
+        "Revision",
+        "Scene.org Awards",
+        "demoscene"
+      ],
+      "sources": [
+        "Meteoriks — official website",
+        "Wikipedia \"Demoscene\""
+      ],
+      "blocks": [
+        {
+          "title": "Independent award",
+          "content": "The Meteoriks continue the tradition of international scene awards and recognise both individual works and people who influence the community."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Fact sheet: Meteoriks",
+          "rows": [
+            {
+              "label": "Type",
+              "value": "annual award"
+            },
+            {
+              "label": "Venue",
+              "value": "Revision"
+            },
+            {
+              "label": "See also",
+              "value": "Scene.org Awards, demoscene"
+            }
+          ],
+          "source": "Meteoriks — official website; Wikipedia \"Demoscene\"",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-scene-org-awards": {
+      "title": "Scene.org Awards",
+      "what": "An award for the best demos and contributions to the demoscene, presented by the scene.org portal.",
+      "who": "Held from 2003 to 2015; in the 2010s the Meteoriks took over.",
+      "hook": "The Scene.org Awards were the international award of the era before the Meteoriks.",
+      "why": "Shows the institutionalisation of the scene and the role of archives.",
+      "links": [
+        "Meteoriks",
+        "Scene.org",
+        "demoscene"
+      ],
+      "sources": [
+        "Scene.org Awards — award archive",
+        "Wikipedia \"Demoscene\""
+      ],
+      "blocks": [
+        {
+          "title": "Archival award",
+          "content": "The award relied on the scene.org archive and helped record the best works of the year until new initiatives took its place."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Fact sheet: Scene.org Awards",
+          "rows": [
+            {
+              "label": "Type",
+              "value": "international award"
+            },
+            {
+              "label": "Period",
+              "value": "2003–2015"
+            },
+            {
+              "label": "See also",
+              "value": "Meteoriks, Scene.org"
+            }
+          ],
+          "source": "Scene.org Awards — award archive; Wikipedia \"Demoscene\"",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "demo-otkrytyy-kod-second-reality": {
+      "title": "Second Reality open source",
+      "what": "The release of the source code and data of the demo Second Reality in 2013 for its 20th anniversary.",
+      "who": "Future Crew published the materials on GitHub under the Unlicense.",
+      "hook": "The legendary 1993 demo became available for building and study twenty years later.",
+      "why": "Opens the heritage of the scene to new generations and links it to open source culture.",
+      "links": [
+        "Second Reality",
+        "Future Crew",
+        "open source"
+      ],
+      "sources": [
+        "GitHub — SecondReality",
+        "Wikipedia \"Second Reality\""
+      ],
+      "blocks": [
+        {
+          "title": "Heritage in code",
+          "content": "The open sources allow people not only to run the legendary work but also to analyse its techniques, data size and code organisation."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Fact sheet: Second Reality open source",
+          "rows": [
+            {
+              "label": "Event",
+              "value": "source code release"
+            },
+            {
+              "label": "License",
+              "value": "Unlicense"
+            },
+            {
+              "label": "See also",
+              "value": "Second Reality, Future Crew"
+            }
+          ],
+          "source": "GitHub — SecondReality; Wikipedia \"Second Reality\"",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    }
+  }
+}

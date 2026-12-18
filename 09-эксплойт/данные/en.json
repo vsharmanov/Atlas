@@ -1,0 +1,681 @@
+{
+  "schema": 1,
+  "volume": {
+    "title": "EXPLOIT",
+    "subtitle": "encyclopedia of security and incident history",
+    "one": "The history of computer security as a history of defence — explanation, consequences and protection only.",
+    "metaphor": "Defence headquarters",
+    "stand": "“Attack surface”",
+    "artifactHint": "Original diagram of the attack surface/incident/defence, vulnerability class (CWE), CVE/year/affected versions, timeline, consequences and countermeasures; no attack instructions.",
+    "categories": {
+      "Инструменты": "Tools",
+      "Инциденты": "Incidents",
+      "Классы уязвимостей": "Vulnerability classes",
+      "Люди": "People",
+      "Меры защиты": "Defensive measures",
+      "Стандарты": "Standards"
+    },
+    "chapters": {
+      "chapter-1": {
+        "title": "Before computers",
+        "summary": "Historical tools and practices."
+      },
+      "chapter-2": {
+        "title": "Access and passwords",
+        "summary": "Passwords, passkeys, firewalls, zero trust."
+      },
+      "chapter-3": {
+        "title": "Viruses and worms",
+        "summary": "Worms and the incidents that changed security."
+      },
+      "chapter-4": {
+        "title": "Network",
+        "summary": "Vulnerability classes and network risks."
+      },
+      "chapter-5": {
+        "title": "Web",
+        "summary": "Web applications and their surface."
+      },
+      "chapter-6": {
+        "title": "Incidents and response",
+        "summary": "How incidents are handled."
+      },
+      "chapter-7": {
+        "title": "Cryptography",
+        "summary": "Diffie–Hellman, TLS and standards."
+      },
+      "chapter-8": {
+        "title": "The modern landscape",
+        "summary": "People, organisations and practices."
+      }
+    },
+    "routes": {
+      "desyat-incidentov": {
+        "title": "Ten incidents that changed security",
+        "summary": "The Morris worm, Heartbleed, WannaCry."
+      },
+      "paroli-zhivy": {
+        "title": "Why passwords are still alive",
+        "summary": "Passwords, passkeys and access protection."
+      },
+      "https-bez-matematicheskih-debrej": {
+        "title": "How HTTPS works without mathematical thickets",
+        "summary": "Cryptography, TLS and protection."
+      },
+      "specialist-po-incidentam": {
+        "title": "What an incident specialist does",
+        "summary": "Response, analysis and measures."
+      }
+    },
+    "standMeta": {
+      "title": "Attack surface",
+      "summary": "A diagram of services with switches: the more is open, the wider the perimeter and the later detection comes. Protection idea only, with no hacking instructions.",
+      "effects": {
+        "web": {
+          "title": "Web server",
+          "description": "A public HTTP service."
+        },
+        "ssh": {
+          "title": "SSH",
+          "description": "Remote administration."
+        },
+        "db": {
+          "title": "Database",
+          "description": "A data store."
+        },
+        "mail": {
+          "title": "Mail",
+          "description": "A mail service."
+        },
+        "vpn": {
+          "title": "VPN",
+          "description": "Remote access to the network."
+        }
+      }
+    }
+  },
+  "articles": {
+    "sec-parol": {
+      "title": "password",
+      "what": "The first mass method of confirming that you are who you say you are.",
+      "who": "In practice since the 1960s; in multi-user systems since CTSS (1961).",
+      "hook": "In CTSS passwords were stored in plaintext in a single file, and one day they were accidentally printed in the welcome message to all users.",
+      "why": "The password is the first and most widespread access barrier: cheap and convenient, but its reliability depends entirely on people. The CTSS story shows how the cost of simplicity surfaces in leaks.",
+      "links": [
+        "hashing",
+        "2FA",
+        "password manager."
+      ],
+      "sources": [
+        "MIT, history of CTSS",
+        "NIST SP 800-63-4"
+      ],
+      "blocks": [
+        {
+          "title": "Defensive measures",
+          "content": "The password remains a common sign-in factor, but modern guidance requires a long passphrase, screening against breach lists and multi-factor authentication. Storing passwords in plaintext is unacceptable: already in CTSS a leaked password file showed the cost of such a mistake."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Protective measure passport: history, standards and limitations.",
+          "rows": [
+            {
+              "label": "First mass use",
+              "value": "CTSS, MIT, 1961"
+            },
+            {
+              "label": "Storage in CTSS",
+              "value": "plaintext password file; 1966 leak"
+            },
+            {
+              "label": "Modern storage",
+              "value": "salted hashes (Argon2, bcrypt, scrypt)"
+            },
+            {
+              "label": "Standard",
+              "value": "NIST SP 800-63B-4"
+            },
+            {
+              "label": "Hardening",
+              "value": "MFA, password managers, breach checks"
+            },
+            {
+              "label": "Main weakness",
+              "value": "people and password reuse"
+            }
+          ],
+          "source": "MIT, history of CTSS — https://people.csail.mit.edu/saltzer/CTSS/CTSS-Documents/CTSS_50th_anniversary_web_03.pdf; NIST SP 800-63-4 — https://csrc.nist.gov/pubs/sp/800/63/4/final",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "sec-passkeys": {
+      "title": "passkeys",
+      "what": "Passwordless sign-in using a cryptographic key on a device.",
+      "who": "FIDO2 — 2018, WebAuthn — 2019; WebAuthn Level 3 became a W3C Recommendation on 25 August 2026.",
+      "hook": "No password is ever transmitted: the device proves possession of the key, so there is physically nothing to steal.",
+      "why": "Passkeys keep the familiar sign-in door but make secret theft pointless: the password is never transmitted. This dramatically reduces the risk of phishing and leaks.",
+      "links": [
+        "2FA",
+        "biometrics",
+        "phishing."
+      ],
+      "sources": [
+        "W3C — Web Authentication: Level 3 (Recommendation, 25 August 2026)",
+        "FIDO Alliance — Specifications"
+      ],
+      "blocks": [
+        {
+          "title": "Defensive measures",
+          "content": "A passkey replaces the password with a key pair: the server stores only the public part, while the private key signs a challenge for a specific site. A phishing page cannot obtain the secret, but the risk of device loss remains and recovery must be planned."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Technology passport: standards, versions and properties.",
+          "rows": [
+            {
+              "label": "FIDO2",
+              "value": "2018"
+            },
+            {
+              "label": "WebAuthn Level 1",
+              "value": "2019, W3C Recommendation"
+            },
+            {
+              "label": "WebAuthn Level 2",
+              "value": "2021"
+            },
+            {
+              "label": "WebAuthn Level 3",
+              "value": "25 August 2026, W3C Recommendation"
+            },
+            {
+              "label": "Cryptography",
+              "value": "public/private key pair; the secret never leaves the device"
+            },
+            {
+              "label": "Storage",
+              "value": "device or a synchronised key manager"
+            },
+            {
+              "label": "Protection",
+              "value": "phishing-resistant, no shared secret on the server"
+            }
+          ],
+          "source": "W3C — Web Authentication: Level 3 (Recommendation, 25 August 2026) — https://www.w3.org/TR/webauthn-3; FIDO Alliance — Specifications — https://fidoalliance.org/specifications/",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "sec-mezhsetevoy-ekran": {
+      "title": "firewall",
+      "what": "A device or program that filters traffic according to rules.",
+      "who": "Late 1980s; widespread from the 1990s (packet filters, then stateful).",
+      "hook": "The first firewalls revolved around a simple idea — “trust inside, distrust outside” — and that very assumption later proved to be the main vulnerability.",
+      "why": "The first perimeter of defence: a firewall separates external traffic from internal, but does not protect against threats inside the network. This limitation later led to the Zero Trust model.",
+      "links": [
+        "DMZ",
+        "zero trust",
+        "segmentation."
+      ],
+      "sources": [
+        "NIST SP 800-41 Rev. 1 — Guidelines on Firewalls and Firewall Policy",
+        "Wikipedia “Firewall (computing)”"
+      ],
+      "blocks": [
+        {
+          "title": "Defensive measures",
+          "content": "A firewall filters traffic by addresses, ports and connection state, separating the external network from the internal one. The classic perimeter does not protect against attacks from inside or against phishing, so it is supplemented by segmentation and the Zero Trust model."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Protective tool passport: generations, rules and limitations.",
+          "rows": [
+            {
+              "label": "Appearance",
+              "value": "late 1980s – early 1990s"
+            },
+            {
+              "label": "First generation",
+              "value": "packet filters"
+            },
+            {
+              "label": "Second generation",
+              "value": "stateful inspection (1990s)"
+            },
+            {
+              "label": "Standard",
+              "value": "NIST SP 800-41 Rev. 1 (2009)"
+            },
+            {
+              "label": "Default model",
+              "value": "perimeter “trust inside, distrust outside”"
+            },
+            {
+              "label": "Modern approach",
+              "value": "segmentation, DMZ, next-generation firewall"
+            },
+            {
+              "label": "Limitation",
+              "value": "does not protect against threats inside the perimeter"
+            }
+          ],
+          "source": "NIST SP 800-41 Rev. 1 — Guidelines on Firewalls and Firewall Policy — https://csrc.nist.gov/pubs/sp/800/41/r1/final; Wikipedia “Firewall (computing)” — https://en.wikipedia.org/wiki/Firewall_(computing)",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "sec-zero-trust": {
+      "title": "zero trust",
+      "what": "A model in which no request is trusted by default — even from inside the network.",
+      "who": "The term was popularised in the 2010s; formalised in NIST SP 800-207 (2020).",
+      "hook": "It abolishes the main principle of the first firewalls — “inside is safe” — and replaces it with verification of every request.",
+      "why": "Zero Trust changes the trust model: the perimeter disappears, every request is verified, and the processing cost rises. This closes the weak spot of the first firewalls — the assumption that the network inside is safe.",
+      "links": [
+        "mTLS",
+        "RBAC",
+        "microsegmentation."
+      ],
+      "sources": [
+        "NIST SP 800-207 — Zero Trust Architecture",
+        "CISA — Zero Trust Maturity Model"
+      ],
+      "blocks": [
+        {
+          "title": "Defensive measures",
+          "content": "Zero Trust abandons the assumption that the internal network is safe: every request to a resource is verified by identity, device and context. The approach reduces the damage from compromise but requires centralised identity, logging and policy discipline."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Model passport: term, standard and principles.",
+          "rows": [
+            {
+              "label": "Term",
+              "value": "popularised in 2010, Forrester"
+            },
+            {
+              "label": "Standard",
+              "value": "NIST SP 800-207 (August 2020)"
+            },
+            {
+              "label": "Maturity model",
+              "value": "CISA Zero Trust Maturity Model 2.0 (2023)"
+            },
+            {
+              "label": "Principles",
+              "value": "verify every request, least privilege, mTLS"
+            },
+            {
+              "label": "Components",
+              "value": "PDP/PEP, RBAC, microsegmentation"
+            },
+            {
+              "label": "Difference from perimeter",
+              "value": "no implicitly trusted internal network"
+            },
+            {
+              "label": "Cost",
+              "value": "complexity of implementation and operation"
+            }
+          ],
+          "source": "NIST SP 800-207 — Zero Trust Architecture — https://csrc.nist.gov/pubs/sp/800/207/final; CISA — Zero Trust Maturity Model — https://www.cisa.gov/zero-trust-maturity-model",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "sec-bug-bounty": {
+      "title": "bug bounty",
+      "what": "A program paying external researchers for vulnerabilities found.",
+      "who": "The first program — Netscape, 10 October 1995; bug bounties became widespread in the 2010s with platforms HackerOne and Bugcrowd.",
+      "hook": "Companies pay not for an attack but for abandoning it: the price of a finding is lower than the price of an incident, which makes defence economically worthwhile.",
+      "why": "Bug bounties show that discovery can be made economically worthwhile: the price of a finding is lower than the price of an incident. Programs bring external researchers into defence, encouraging vulnerability disclosure.",
+      "links": [
+        "disclosure",
+        "CVSS",
+        "penetration testing."
+      ],
+      "sources": [
+        "NIST SP 800-216 — Recommendations for Federal Vulnerability Disclosure Guidelines",
+        "HackerOne — official website"
+      ],
+      "blocks": [
+        {
+          "title": "Defensive measures",
+          "content": "A bug bounty brings external researchers into vulnerability search: a company pays for a finding before an attacker uses it. The program requires clear access rules, disclosure timelines and a budget; it complements rather than replaces internal audits and penetration tests."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Practice passport: model, standards and participants.",
+          "rows": [
+            {
+              "label": "First program",
+              "value": "Netscape, 10 October 1995"
+            },
+            {
+              "label": "Widespread adoption",
+              "value": "2010s, platforms HackerOne and Bugcrowd"
+            },
+            {
+              "label": "Standard",
+              "value": "NIST SP 800-216 (2023), guidelines on disclosed vulnerabilities"
+            },
+            {
+              "label": "Scoring",
+              "value": "CVSS v4.0 (2023)"
+            },
+            {
+              "label": "Model",
+              "value": "reward for a confirmed vulnerability"
+            },
+            {
+              "label": "Limitation",
+              "value": "does not replace internal audit and penetration testing"
+            }
+          ],
+          "source": "NIST SP 800-216 — Recommendations for Federal Vulnerability Disclosure Guidelines — https://csrc.nist.gov/pubs/sp/800/216/final; HackerOne — official website — https://www.hackerone.com/",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "sec-diffie-hellman": {
+      "title": "Diffie–Hellman",
+      "what": "A scheme where the encryption key can be published and only the second key stays secret.",
+      "who": "1976, Whitfield Diffie and Martin Hellman; RSA — 1977, Rivest, Shamir, Adleman.",
+      "hook": "Before this, both parties had to agree on a secret in advance — that is, meet first; the new method for the first time allowed strangers to communicate securely.",
+      "why": "The method made possible channel encryption between strangers and protected transactions — at the cost of extra computation. It is one of the foundations of the modern secure internet.",
+      "links": [
+        "TLS",
+        "certificates",
+        "RSA."
+      ],
+      "sources": [
+        "Diffie, Hellman (1976)",
+        "RSA (1977)",
+        "NIST, cryptographic standards"
+      ],
+      "blocks": [
+        {
+          "title": "Defensive measures",
+          "content": "Diffie and Hellman were the first to show how two parties agree on a secret key over an open channel without transmitting it. Modern protocols use ephemeral ECDHE, which provides forward secrecy; the scheme requires parameter validation and protection against man-in-the-middle attacks."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Scheme passport: publication, mathematics and application.",
+          "rows": [
+            {
+              "label": "Paper",
+              "value": "“New Directions in Cryptography”, 1976"
+            },
+            {
+              "label": "Authors",
+              "value": "Whitfield Diffie and Martin Hellman"
+            },
+            {
+              "label": "RSA",
+              "value": "1977, Rivest, Shamir, Adleman"
+            },
+            {
+              "label": "Idea",
+              "value": "public key exchange via a one-way function"
+            },
+            {
+              "label": "Modern use",
+              "value": "ECDHE in TLS, SSH, IPsec"
+            },
+            {
+              "label": "Security",
+              "value": "depends on the hardness of the discrete logarithm"
+            }
+          ],
+          "source": "Diffie, Hellman (1976) — https://doi.org/10.1109/TIT.1976.1055638; RSA (1977) — https://dl.acm.org/doi/10.1145/359340.359342; NIST, cryptographic standards — https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "sec-tls-1-0": {
+      "title": "TLS 1.0",
+      "what": "A web traffic encryption protocol that replaced SSL 3.0; the current version is TLS 1.3.",
+      "who": "SSL 3.0 — 1996; TLS 1.0 — 1999, RFC 2246; TLS 1.3 — 2018, RFC 8446; TLS 1.0/1.1 were officially deprecated by RFC 8996 (2021).",
+      "hook": "In March 2021 the IETF officially prohibited the use of TLS 1.0 and 1.1 (RFC 8996); the modern standard is TLS 1.3 (RFC 8446, 2018).",
+      "why": "TLS is the basis for protecting web transactions; retiring outdated versions closes known weaknesses but requires updating old clients and servers.",
+      "links": [
+        "certificates",
+        "HTTPS",
+        "Let's Encrypt."
+      ],
+      "sources": [
+        "RFC 2246 — TLS Protocol Version 1.0",
+        "RFC 8996 — Deprecating TLS 1.0 and TLS 1.1",
+        "RFC 8446 — TLS 1.3"
+      ],
+      "blocks": [
+        {
+          "title": "Defensive measures",
+          "content": "TLS 1.0 replaced SSL 3.0 and added HMAC and other improvements, but retained vulnerable algorithms. In 2021 the IETF officially deprecated TLS 1.0 and 1.1 (RFC 8996); the current version is TLS 1.3 with a shortened handshake and mandatory encryption."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Protocol passport: versions, standards and status.",
+          "rows": [
+            {
+              "label": "SSL 3.0",
+              "value": "1996"
+            },
+            {
+              "label": "TLS 1.0",
+              "value": "1999, RFC 2246"
+            },
+            {
+              "label": "TLS 1.2",
+              "value": "2008, RFC 5246"
+            },
+            {
+              "label": "TLS 1.3",
+              "value": "2018, RFC 8446"
+            },
+            {
+              "label": "Deprecation of TLS 1.0/1.1",
+              "value": "RFC 8996, March 2021"
+            },
+            {
+              "label": "Purpose",
+              "value": "encryption and authentication of web traffic"
+            }
+          ],
+          "source": "RFC 2246 — TLS Protocol Version 1.0 — https://www.rfc-editor.org/rfc/rfc2246; RFC 8996 — Deprecating TLS 1.0 and TLS 1.1 — https://www.rfc-editor.org/rfc/rfc8996; RFC 8446 — TLS 1.3 — https://www.rfc-editor.org/rfc/rfc8446",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "sec-cherv-morrisa-1988": {
+      "title": "Morris worm (1988)",
+      "what": "The first mass network incident and the organisation created to respond to such events.",
+      "who": "2 November 1988; CERT/CC founded in 1988 at Carnegie Mellon University.",
+      "hook": "The incident showed that security is not a product but a process: response had to be done manually, by telephone, because no shared alert channel existed.",
+      "why": "The incident showed that security is a process, not a product: time to notification becomes an important metric. It marked the beginning of incident detection and response practices (CERT/CC).",
+      "links": [
+        "coordination",
+        "vulnerabilities",
+        "patches."
+      ],
+      "sources": [
+        "CERT/CC, 1988 report",
+        "United States v. Morris — court documents"
+      ],
+      "blocks": [
+        {
+          "title": "Timeline and measures",
+          "content": "The worm used known bugs and weak passwords, but due to a logic error in its replication it infected machines repeatedly and quickly disabled them. The incident exposed the lack of coordination: alerts went by telephone, and it led to the creation of CERT/CC."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Incident passport: date, scale and response.",
+          "rows": [
+            {
+              "label": "Date",
+              "value": "2 November 1988"
+            },
+            {
+              "label": "Author",
+              "value": "Robert Tappan Morris, Cornell"
+            },
+            {
+              "label": "Scale",
+              "value": "about 6,000 machines (about 10% of the network)"
+            },
+            {
+              "label": "Vulnerabilities",
+              "value": "sendmail, finger, rsh, weak passwords"
+            },
+            {
+              "label": "Response",
+              "value": "creation of CERT/CC in December 1988"
+            },
+            {
+              "label": "Trial",
+              "value": "US v. Morris (1991): probation, fine and community service"
+            }
+          ],
+          "source": "CERT/CC, 1988 report — https://www.cert.org/historical/advisories/CA-1988-01.cfm; United States v. Morris — court documents — https://law.justia.com/cases/federal/appellate-courts/F2/928/504/",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "sec-heartbleed-2014": {
+      "title": "Heartbleed (2014)",
+      "what": "A vulnerability in a popular cryptography library that made servers return chunks of their memory.",
+      "who": "Discovered in 2014 (OpenSSL), affected a significant part of the internet.",
+      "hook": "The bug was in checking the response length — one line that no one had checked for years — and fixing it required mass certificate replacement.",
+      "why": "Heartbleed clearly showed the cost of shared dependency: a bug in one library affects thousands of systems. The story became an argument for audits and patch management.",
+      "links": [
+        "OpenSSL",
+        "supply chain",
+        "patch management."
+      ],
+      "sources": [
+        "NVD, CVE-2014-0160",
+        "Heartbleed, public report"
+      ],
+      "blocks": [
+        {
+          "title": "Timeline and measures",
+          "content": "Heartbleed allowed retrieval of fragments of server memory, including session keys and user data, due to the lack of a length check in the heartbeat request. The bug was in one of the most widespread cryptography libraries, so after disclosure certificates had to be replaced en masse and OpenSSL updated."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Vulnerability passport: identifier, dates and scale.",
+          "rows": [
+            {
+              "label": "CVE",
+              "value": "CVE-2014-0160"
+            },
+            {
+              "label": "Disclosure",
+              "value": "7 April 2014"
+            },
+            {
+              "label": "Component",
+              "value": "OpenSSL 1.0.1–1.0.1f, Heartbeat extension"
+            },
+            {
+              "label": "Leak",
+              "value": "up to 64 KB of server memory per request"
+            },
+            {
+              "label": "Fix",
+              "value": "OpenSSL 1.0.1g"
+            },
+            {
+              "label": "Scale at disclosure",
+              "value": "about 17% of secure web servers (estimate)"
+            },
+            {
+              "label": "Class",
+              "value": "CWE-125, out-of-bounds read"
+            }
+          ],
+          "source": "NVD, CVE-2014-0160 — https://nvd.nist.gov/vuln/detail/CVE-2014-0160; Heartbleed, public report — https://heartbleed.com/",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "sec-wannacry-2017": {
+      "title": "WannaCry (2017)",
+      "what": "A mass ransomware attack that halted hospitals and companies in 2017.",
+      "who": "May 2017; a vulnerability in the Windows file-sharing protocol.",
+      "hook": "The patch for the closed vulnerability had existed two months before the attack — but many systems had not been updated.",
+      "why": "The main lesson: the patch existed but was not applied, and that is what determined the scale of the disaster. This put “update debt” on the agenda — deferred patches as accumulated risk.",
+      "links": [
+        "backups",
+        "patch management",
+        "isolation."
+      ],
+      "sources": [
+        "NVD, CVE-2017-0144",
+        "CISA, WannaCry alert"
+      ],
+      "blocks": [
+        {
+          "title": "Timeline and measures",
+          "content": "WannaCry encrypted files and demanded a ransom in bitcoin, using the EternalBlue exploit to spread over SMBv1. Patch MS17-010 was released two months before the attack, but many systems had not been updated; registration of a kill-switch domain stopped the first wave."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Attack passport: vulnerability, scale and measures.",
+          "rows": [
+            {
+              "label": "Start date",
+              "value": "12 May 2017"
+            },
+            {
+              "label": "Vulnerability",
+              "value": "CVE-2017-0144, SMBv1 / EternalBlue"
+            },
+            {
+              "label": "Patch",
+              "value": "MS17-010, March 2017"
+            },
+            {
+              "label": "Scale",
+              "value": "about 200,000–230,000 machines in 150 countries (estimate)"
+            },
+            {
+              "label": "Those affected",
+              "value": "NHS hospitals, telecoms, banks, manufacturing"
+            },
+            {
+              "label": "Stopping it",
+              "value": "registration of the kill-switch domain"
+            },
+            {
+              "label": "Conclusion",
+              "value": "deferred patches as accumulated risk"
+            }
+          ],
+          "source": "NVD, CVE-2017-0144 — https://nvd.nist.gov/vuln/detail/CVE-2017-0144; CISA, WannaCry alert — https://www.cisa.gov/news-events/alerts/2017/05/12/indicators-associated-wannacry-ransomware",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    }
+  }
+}

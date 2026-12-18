@@ -1,0 +1,683 @@
+{
+  "schema": 1,
+  "volume": {
+    "title": "PACKET",
+    "subtitle": "encyclopedia of networks and the internet",
+    "one": "The internet as a network of agreements: packets, routes, names and a distance that cannot be abolished.",
+    "metaphor": "A switchboard map",
+    "stand": "The Journey of a Packet",
+    "artifactHint": "An Atlas original diagram of a route/encapsulation/topology, header or packet structure, port/layer/standard, parameter table, example configuration/command/exchange.",
+    "categories": {
+      "Люди": "People",
+      "Протоколы": "Protocols",
+      "Сети и организации": "Networks and Organizations",
+      "События": "Events",
+      "Стандарты": "Standards",
+      "Технологии": "Technologies"
+    },
+    "chapters": {
+      "chapter-1": {
+        "title": "The Idea of a Network",
+        "summary": "Why connect machines if each one is self-sufficient."
+      },
+      "chapter-2": {
+        "title": "ARPANET",
+        "summary": "Four nodes, IMP, the first protocols."
+      },
+      "chapter-3": {
+        "title": "TCP/IP",
+        "summary": "Packet switching, addressing, reliability."
+      },
+      "chapter-4": {
+        "title": "DNS and the Web",
+        "summary": "Names, HTTP, browsers, URLs."
+      },
+      "chapter-5": {
+        "title": "Mail and Files",
+        "summary": "SMTP, FTP, P2P, instant messaging."
+      },
+      "chapter-6": {
+        "title": "Routers and Optics",
+        "summary": "Backbones, BGP, data centers, submarine cables."
+      },
+      "chapter-7": {
+        "title": "Mobile Internet",
+        "summary": "Wi-Fi, cellular generations, applications."
+      },
+      "chapter-8": {
+        "title": "The Modern Network",
+        "summary": "CDN, cloud, IPv6, QUIC, transport security."
+      }
+    },
+    "routes": {
+      "otkryvayu-sajt": {
+        "title": "What Happens When You Open a Website",
+        "summary": "DNS, TCP, HTTP and the packet's route."
+      },
+      "internet-ne-padaet": {
+        "title": "Why the Internet Does Not Collapse as a Whole",
+        "summary": "Routing, CDNs and distribution."
+      },
+      "ot-kommutiruemogo-k-optike": {
+        "title": "From Dial-up to Fiber Optics",
+        "summary": "How the infrastructure changed."
+      },
+      "kto-upravlyaet-internetom": {
+        "title": "Who Governs the Internet (and Why Not One Person)",
+        "summary": "Standards, organizations and people."
+      }
+    },
+    "standMeta": {
+      "title": "The Journey of a Packet",
+      "summary": "Choose a route and a protocol: the packet travels through nodes, and TTL, latency and loss probability change. No real network involved.",
+      "effects": {
+        "moscow-ny": {
+          "title": "Moscow → New York",
+          "description": "Via European nodes."
+        },
+        "spb-tokyo": {
+          "title": "Saint Petersburg → Tokyo",
+          "description": "Via Northern Europe and Asia."
+        },
+        "london-sydney": {
+          "title": "London → Sydney",
+          "description": "A long route via the Middle East and Asia."
+        }
+      }
+    }
+  },
+  "articles": {
+    "net-arpanet-imp": {
+      "title": "ARPANET IMP",
+      "what": "The first node of a packet-switched network — a dedicated minicomputer, not a host.",
+      "who": "1969, BBN Technologies, ARPA project; the first IMP was installed at UCLA in September.",
+      "hook": "The first message was meant to be the word \"LOGIN\", but the network crashed after two letters — \"LO\" — and this is still considered the first message on the internet.",
+      "why": "The point from which the network now called the internet began: just four nodes and manual routing. The modest scale did not prevent it from proving the very idea of packet switching on which modern communications rest.",
+      "links": [
+        "NCP",
+        "BBN",
+        "packet switching."
+      ],
+      "sources": [
+        "Computer History Museum — Internet History",
+        "Wikipedia \"ARPANET\""
+      ],
+      "blocks": [
+        {
+          "title": "What It Solves and Its Limitations",
+          "content": "The IMP separated hosts from the network: each node accepted and forwarded packets itself, while hosts only had to speak a common protocol. The first four IMPs proved packet switching in practice and became the basis of ARPANET, from which the internet grew."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Node fact sheet: platform, dates, functions and first addresses.",
+          "rows": [
+            {
+              "label": "Year",
+              "value": "1969"
+            },
+            {
+              "label": "Organization",
+              "value": "BBN Technologies, ARPA project"
+            },
+            {
+              "label": "Platform",
+              "value": "Honeywell DDP-516"
+            },
+            {
+              "label": "Function",
+              "value": "packet switching and routing for hosts"
+            },
+            {
+              "label": "First IMP",
+              "value": "UCLA, September 1969"
+            },
+            {
+              "label": "First message",
+              "value": "October 29, 1969, \"LO\""
+            },
+            {
+              "label": "Nodes by December 1969",
+              "value": "UCLA, SRI, UCSB, University of Utah"
+            },
+            {
+              "label": "Links",
+              "value": "50 kbit/s"
+            }
+          ],
+          "source": "Computer History Museum — Internet History — https://www.computerhistory.org/internethistory/; Wikipedia \"ARPANET\" — https://en.wikipedia.org/wiki/ARPANET",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "net-ethernet": {
+      "title": "Ethernet",
+      "what": "A family of local area network technologies with a shared medium and collision control.",
+      "who": "1973, Xerox PARC, Robert Metcalfe; IEEE 802.3 standard — 1983.",
+      "hook": "In the first version all computers literally shouted down a single cable, and simultaneous transmissions caused a collision — hence the rule \"listen before transmitting\".",
+      "why": "The first mass-market way to connect computers in a local network: a shared medium gave high speed, but the more participants there were, the more often collisions occurred. The rule \"listen before transmitting\" became the basis of local networks for decades.",
+      "links": [
+        "switch",
+        "CSMA/CD",
+        "twisted pair."
+      ],
+      "sources": [
+        "IEEE 802.3 Ethernet Working Group",
+        "Wikipedia \"Ethernet\""
+      ],
+      "blocks": [
+        {
+          "title": "What It Solves and Its Limitations",
+          "content": "Ethernet offered a simple way to share a common cable among computers, and standardization as IEEE 802.3 made it widespread. Modern networks have no collisions: switches provide dedicated full-duplex channels, and speeds have grown from 10 Mbit/s to hundreds of gigabits per second."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Technology fact sheet: standard, speed, medium access and evolution.",
+          "rows": [
+            {
+              "label": "Year",
+              "value": "1973, Xerox PARC"
+            },
+            {
+              "label": "Author",
+              "value": "Robert Metcalfe"
+            },
+            {
+              "label": "Standard",
+              "value": "IEEE 802.3 (1983)"
+            },
+            {
+              "label": "First version",
+              "value": "10BASE5, 10 Mbit/s, shared bus"
+            },
+            {
+              "label": "Access method",
+              "value": "CSMA/CD in classic Ethernet"
+            },
+            {
+              "label": "Modern form",
+              "value": "switched full-duplex networks at 1/10/100/400/800 Gbit/s"
+            },
+            {
+              "label": "Frame length",
+              "value": "64 to 1518 bytes (without VLAN tag)"
+            }
+          ],
+          "source": "IEEE 802.3 Ethernet Working Group — https://www.ieee802.org/3/; Wikipedia \"Ethernet\" — https://en.wikipedia.org/wiki/Ethernet",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "net-tcp": {
+      "title": "TCP",
+      "what": "A transport protocol with acknowledgments, retransmissions and congestion control.",
+      "who": "1974 (paper by Kahn and Cerf), standard — RFC 793, 1981.",
+      "hook": "Reliability is not built from hardware but from an agreement: if the receiver stays silent, the sender repeats — and this is exactly what produces the effect that \"the worse the network, the slower everything is\".",
+      "why": "TCP was the first to make reliable data delivery a matter of agreement between nodes rather than a property of hardware. Its principle of acknowledgments and retransmissions protects data from loss, but also shows the price of reliability — latency.",
+      "links": [
+        "IP",
+        "UDP",
+        "congestion control."
+      ],
+      "sources": [
+        "RFC 793 — Transmission Control Protocol",
+        "RFC 9293 — Transmission Control Protocol (STD 7)"
+      ],
+      "blocks": [
+        {
+          "title": "What It Solves and Its Limitations",
+          "content": "TCP creates a reliable byte stream over an unreliable network: the receiver acknowledges delivery, the sender retransmits lost data and slows down under congestion. Reliability costs latency and connection state, which is why games and streaming video often use UDP."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Protocol fact sheet: standards, header and functions.",
+          "rows": [
+            {
+              "label": "Paper",
+              "value": "1974, Vint Cerf and Robert Kahn"
+            },
+            {
+              "label": "RFC 793",
+              "value": "1981"
+            },
+            {
+              "label": "Current standard",
+              "value": "RFC 9293 (2022)"
+            },
+            {
+              "label": "Layer",
+              "value": "transport (L4)"
+            },
+            {
+              "label": "Minimum header",
+              "value": "20 bytes"
+            },
+            {
+              "label": "Ports",
+              "value": "16-bit, 0–65535"
+            },
+            {
+              "label": "Functions",
+              "value": "acknowledgments, retransmission, congestion control"
+            }
+          ],
+          "source": "RFC 793 — Transmission Control Protocol — https://www.rfc-editor.org/rfc/rfc793; RFC 9293 — Transmission Control Protocol (STD 7) — https://www.rfc-editor.org/rfc/rfc9293",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "net-quic": {
+      "title": "QUIC",
+      "what": "A transport protocol over UDP with encryption and multiplexing.",
+      "who": "2012, Google; standard RFC 9000 — 2021.",
+      "hook": "It solves a problem TCP created itself: while one stream waits for a lost packet, the others stall — QUIC moves them onto independent streams.",
+      "why": "QUIC removed the head-of-line blocking typical of TCP: streams are transmitted independently, so the loss of one packet does not stop the others. The price is higher computational load, but modern HTTP/3 runs on QUIC.",
+      "links": [
+        "UDP",
+        "HTTP/3",
+        "TLS 1.3."
+      ],
+      "sources": [
+        "RFC 9000 — QUIC: A UDP-Based Multiplexed and Secure Transport",
+        "RFC 9114 — HTTP/3"
+      ],
+      "blocks": [
+        {
+          "title": "What It Solves and Its Limitations",
+          "content": "QUIC removed TCP's head-of-line blocking: losing a packet in one stream does not delay the others. The protocol encrypts almost all headers and combines transport with TLS 1.3, but demands more computation and complicates the work of intermediate network devices."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Protocol fact sheet: standards, transport and properties.",
+          "rows": [
+            {
+              "label": "Year",
+              "value": "2012, Google"
+            },
+            {
+              "label": "Standard",
+              "value": "RFC 9000 (May 2021)"
+            },
+            {
+              "label": "Security",
+              "value": "TLS 1.3 built in (RFC 9001)"
+            },
+            {
+              "label": "Transport",
+              "value": "over UDP"
+            },
+            {
+              "label": "Streams",
+              "value": "independent, without cross-stream HOL blocking"
+            },
+            {
+              "label": "Handshake",
+              "value": "1-RTT and 0-RTT"
+            },
+            {
+              "label": "HTTP/3",
+              "value": "RFC 9114 (2022)"
+            }
+          ],
+          "source": "RFC 9000 — QUIC: A UDP-Based Multiplexed and Secure Transport — https://www.rfc-editor.org/rfc/rfc9000; RFC 9114 — HTTP/3 — https://www.rfc-editor.org/rfc/rfc9114",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "net-dns": {
+      "title": "DNS",
+      "what": "A distributed name system that turns a domain name into an IP address and back.",
+      "who": "1983–1984, Paul Mockapetris; RFC 1034/1035 published in 1987.",
+      "hook": "The whole system rests on 13 root servers, but physically there are hundreds of them — thanks to anycast, one address answers from dozens of locations worldwide.",
+      "why": "DNS saved users from memorizing numeric addresses and made the network convenient for people. Caching sped up connection setup, but brought a downside: records can lag behind reality for a while.",
+      "links": [
+        "anycast",
+        "root servers",
+        "DNSSEC."
+      ],
+      "sources": [
+        "RFC 1034",
+        "ICANN, root servers"
+      ],
+      "blocks": [
+        {
+          "title": "What It Solves and Its Limitations",
+          "content": "DNS translates a domain name into an IP address and back, saving users from memorizing numeric addresses. Caching speeds up responses, but changes may take up to the TTL to propagate across servers; DNSSEC protects integrity but not the confidentiality of queries."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "System fact sheet: standards, ports and root infrastructure.",
+          "rows": [
+            {
+              "label": "Dates",
+              "value": "1983–1984, RFC 1034/1035 — 1987"
+            },
+            {
+              "label": "Authors",
+              "value": "Paul Mockapetris; Jon Postel contributed to its development"
+            },
+            {
+              "label": "Layer",
+              "value": "application"
+            },
+            {
+              "label": "Ports",
+              "value": "53 UDP and TCP"
+            },
+            {
+              "label": "Root servers",
+              "value": "13 identifiers, hundreds of anycast instances"
+            },
+            {
+              "label": "Security",
+              "value": "DNSSEC (RFC 4033–4035)"
+            },
+            {
+              "label": "Caching",
+              "value": "TTL of the record, until expiry"
+            }
+          ],
+          "source": "RFC 1034 — https://www.rfc-editor.org/rfc/rfc1034; ICANN, root servers — https://root-servers.org/",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "net-http-1-1": {
+      "title": "HTTP/1.1",
+      "what": "An application-layer protocol for transferring hypertext; version 1.1 established persistent connections and the Host header.",
+      "who": "1997, RFC 2068/2616, IETF working group.",
+      "hook": "Before HTTP/1.1, browsers opened a separate connection for almost every resource; keep-alive and pipelining simplified loading, but request queuing remained — solved later by HTTP/2 and HTTP/3.",
+      "why": "HTTP/1.1 became the basis of mass web traffic: caching and headers made it possible to serve millions of pages. At the same time, the problem of many connections per page emerged, which later led to HTTP/2.",
+      "links": [
+        "WWW",
+        "HTTP/2",
+        "HTTPS."
+      ],
+      "sources": [
+        "RFC 9112 — HTTP/1.1",
+        "Wikipedia \"HTTP\""
+      ],
+      "blocks": [
+        {
+          "title": "What It Solves and Its Limitations",
+          "content": "HTTP/1.1 introduced persistent connections and the Host header, allowing many requests to be served over a single TCP connection. The problem of request queuing and the browser limit of six parallel connections led to HTTP/2 with multiplexing and HTTP/3 over QUIC."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Protocol fact sheet: versions, connections and headers.",
+          "rows": [
+            {
+              "label": "RFC 2068",
+              "value": "1997"
+            },
+            {
+              "label": "RFC 2616",
+              "value": "1999"
+            },
+            {
+              "label": "RFC 7230–7235",
+              "value": "2014"
+            },
+            {
+              "label": "RFC 9110–9112",
+              "value": "2022"
+            },
+            {
+              "label": "Connections",
+              "value": "keep-alive by default"
+            },
+            {
+              "label": "Pipelining",
+              "value": "pipelining without guaranteed response order"
+            },
+            {
+              "label": "Successors",
+              "value": "HTTP/2 (2015), HTTP/3 (2022)"
+            }
+          ],
+          "source": "RFC 9112 — HTTP/1.1 — https://www.rfc-editor.org/rfc/rfc9112; Wikipedia \"HTTP\" — https://en.wikipedia.org/wiki/HTTP",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "net-bgp": {
+      "title": "BGP",
+      "what": "A routing protocol between autonomous systems, that is, between providers.",
+      "who": "1989, standard RFC 4271 (BGP-4 — 1994).",
+      "hook": "It trusts its neighbors: if a provider announces someone else's addresses as its own, traffic will go to it — and there is no verification in the base protocol.",
+      "why": "BGP linked networks of different providers around the world, but it is built on trust: the base protocol does not verify others' route announcements. That is why a single error or malicious intent can send traffic the wrong way and disrupt other networks.",
+      "links": [
+        "AS",
+        "RPKI",
+        "YouTube BGP hijack."
+      ],
+      "sources": [
+        "RFC 4271 — A Border Gateway Protocol 4 (BGP-4)",
+        "ARIN — RPKI"
+      ],
+      "blocks": [
+        {
+          "title": "What It Solves and Its Limitations",
+          "content": "BGP exchanges prefix reachability between autonomous systems and selects routes by AS-path and attributes. The base protocol does not check who owns a prefix, so RPKI and filtering are increasingly used for protection; the trust problem is not fully solved."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Protocol fact sheet: standards, parameters and protection.",
+          "rows": [
+            {
+              "label": "First version",
+              "value": "1989, RFC 1105"
+            },
+            {
+              "label": "BGP-4",
+              "value": "1994, RFC 1654; current RFC 4271 (2006)"
+            },
+            {
+              "label": "Transport",
+              "value": "TCP, port 179"
+            },
+            {
+              "label": "Unit of exchange",
+              "value": "route announcements and AS-path"
+            },
+            {
+              "label": "Protection",
+              "value": "RPKI (RFC 6480, 2012) and origin validation"
+            },
+            {
+              "label": "Use",
+              "value": "routing between autonomous systems"
+            }
+          ],
+          "source": "RFC 4271 — A Border Gateway Protocol 4 (BGP-4) — https://www.rfc-editor.org/rfc/rfc4271; ARIN — RPKI — https://www.arin.net/resources/manage/rpki/",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "net-akamai": {
+      "title": "Akamai",
+      "what": "A content delivery network that places copies of data closer to the user.",
+      "who": "1998, Massachusetts Institute of Technology; founders — Tom Leighton and Daniel Lewin.",
+      "hook": "The problem was framed as mathematics: how to distribute copies across thousands of servers so that the average distance to the user becomes minimal.",
+      "why": "The first experience of cutting latency not through channel bandwidth but through geography — copies of data were placed closer to the user. The idea of a content delivery network changed the face of the modern web and became the basis for similar systems such as Netflix Open Connect.",
+      "links": [
+        "cache",
+        "anycast",
+        "Netflix Open Connect."
+      ],
+      "sources": [
+        "Akamai — company history",
+        "Wikipedia \"Akamai Technologies\""
+      ],
+      "blocks": [
+        {
+          "title": "What It Solves and Its Limitations",
+          "content": "Akamai places copies of content on servers closer to users and chooses routes based on network conditions, reducing latency and load on origin servers. Dependence on a single CDN creates a concentration risk: a major outage affects many websites at once."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Company fact sheet: founding, technology and scale.",
+          "rows": [
+            {
+              "label": "Founded",
+              "value": "1998"
+            },
+            {
+              "label": "Founders",
+              "value": "Tom Leighton and Daniel Lewin"
+            },
+            {
+              "label": "Origin",
+              "value": "MIT research on content placement algorithms"
+            },
+            {
+              "label": "Headquarters",
+              "value": "Cambridge, Massachusetts"
+            },
+            {
+              "label": "Model",
+              "value": "content delivery network (CDN) and edge computing"
+            },
+            {
+              "label": "IPO",
+              "value": "1999"
+            },
+            {
+              "label": "Role",
+              "value": "caching and routing traffic closer to the user"
+            }
+          ],
+          "source": "Akamai — company history — https://www.akamai.com/company/company-history; Wikipedia \"Akamai Technologies\" — https://en.wikipedia.org/wiki/Akamai_Technologies",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "net-cherv-morrisa-1988": {
+      "title": "Morris worm (1988)",
+      "what": "The first mass network worm, which brought down a significant part of the early internet.",
+      "who": "November 2, 1988, Robert Morris, Cornell.",
+      "hook": "The mistake was in the program itself: it replicated faster than the author expected and filled machines with copies.",
+      "why": "The first mass incident of its kind: it showed how vulnerable the early network was when a single program could take down many machines at once. After this case, network security stopped being treated as a theoretical problem.",
+      "links": [
+        "Sendmail",
+        "finger",
+        "CERT/CC."
+      ],
+      "sources": [
+        "CERT/CC, 1988 report",
+        "United States v. Morris — court documents"
+      ],
+      "blocks": [
+        {
+          "title": "Timeline and Lessons",
+          "content": "The worm deliberately exploited bugs in sendmail and finger, but a miscalculation in reinfection turned it into a self-destructing attack. The incident showed the need for coordination and led to the creation of CERT/CC in December 1988."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Incident fact sheet: date, scope and consequences.",
+          "rows": [
+            {
+              "label": "Date",
+              "value": "November 2, 1988"
+            },
+            {
+              "label": "Author",
+              "value": "Robert Tappan Morris, Cornell"
+            },
+            {
+              "label": "Vectors",
+              "value": "sendmail, finger, rsh/exec, weak passwords"
+            },
+            {
+              "label": "Scale",
+              "value": "about 6,000 machines (about 10% of the early internet)"
+            },
+            {
+              "label": "Consequences",
+              "value": "ARPANET down for a day, creation of CERT/CC"
+            },
+            {
+              "label": "Trial",
+              "value": "US v. Morris, 1991, probation and fine"
+            }
+          ],
+          "source": "CERT/CC, 1988 report — https://www.cert.org/historical/advisories/CA-1988-01.cfm; United States v. Morris — court documents — https://law.justia.com/cases/federal/appellate-courts/F2/928/504/",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "net-bgp-haydzhek-youtube-2008": {
+      "title": "YouTube BGP hijack (2008)",
+      "what": "An incident in which a Pakistani provider accidentally announced YouTube routes to the whole world.",
+      "who": "February 24, 2008, Pakistan Telecom and PCCW.",
+      "hook": "Instead of blocking one site inside the country, YouTube traffic went to Pakistan for several hours and \"disappeared\" for half the planet.",
+      "why": "The best-known object lesson on trust in the internet: the network relies on providers' statements, not on verification of them. The incident showed how a single local routing error can cut half the world off from a site for several hours.",
+      "links": [
+        "BGP",
+        "RPKI",
+        "AS."
+      ],
+      "sources": [
+        "RIPE NCC — YouTube hijacking: a RIS case study",
+        "Wikipedia \"Border Gateway Protocol\""
+      ],
+      "blocks": [
+        {
+          "title": "Timeline and Lessons",
+          "content": "A Pakistani provider tried to block YouTube inside the country but announced a route globally. Hong Kong PCCW accepted and propagated the announcement, after which a significant share of users could not open the site; the incident became an argument for RPKI and prefix filtering."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Incident fact sheet: date, participants and mechanism.",
+          "rows": [
+            {
+              "label": "Date",
+              "value": "February 24, 2008"
+            },
+            {
+              "label": "Participants",
+              "value": "Pakistan Telecom (PTCL) and PCCW"
+            },
+            {
+              "label": "Cause",
+              "value": "announcement of a more specific YouTube prefix"
+            },
+            {
+              "label": "Duration",
+              "value": "about two hours"
+            },
+            {
+              "label": "Consequences",
+              "value": "YouTube traffic went to Pakistan and became unavailable to part of the world"
+            },
+            {
+              "label": "Lesson",
+              "value": "BGP trust without RPKI and filtering"
+            }
+          ],
+          "source": "RIPE NCC — YouTube hijacking: a RIS case study — https://www.ripe.net/publications/news/industry-developments/youtube-hijacking-a-ripe-ncc-ris-case-study; Wikipedia \"Border Gateway Protocol\" — https://en.wikipedia.org/wiki/Border_Gateway_Protocol",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    }
+  }
+}

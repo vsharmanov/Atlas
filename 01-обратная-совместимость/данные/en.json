@@ -1,0 +1,717 @@
+{
+  "schema": 1,
+  "volume": {
+    "title": "BACKWARD COMPATIBILITY",
+    "subtitle": "encyclopedia of personal computers",
+    "one": "The history of the personal computer as the history of a promise: yesterday's program must still run tomorrow.",
+    "metaphor": "A museum where the exhibits power on",
+    "stand": "“Run a program across the years”",
+    "artifactHint": "Photo/render of the machine, BIOS/POST screen, specifications table and a “What it could do” block; for components — photo/diagram and parameters; for programs and languages — a screenshot or a code sample.",
+    "categories": {
+      "Компоненты и шины": "Components and buses",
+      "Машины": "Machines",
+      "Операционные системы": "Operating systems",
+      "Персоналии": "People",
+      "Программы": "Programs",
+      "Процессоры": "Processors",
+      "Языки": "Languages"
+    },
+    "chapters": {
+      "chapter-1": {
+        "title": "Before the standard (1975–1981)",
+        "summary": "Altair, Apple II, the first clubs and magazines."
+      },
+      "chapter-2": {
+        "title": "War of architectures (1982–1990)",
+        "summary": "IBM PC, clones, Amiga, Macintosh, Atari ST."
+      },
+      "chapter-3": {
+        "title": "Graphics, sound, multimedia (1991–1997)",
+        "summary": "VGA, Sound Blaster, CD-ROM, Windows 95."
+      },
+      "chapter-4": {
+        "title": "The people's computer (1998–2004)",
+        "summary": "Cheap PCs, the internet, mass-market software."
+      },
+      "chapter-5": {
+        "title": "Laptops and mobility (2005–2010)",
+        "summary": "Buses, ports and input devices."
+      },
+      "chapter-6": {
+        "title": "Cloud, ARM and rethinking (2011–2019)",
+        "summary": "The smartphone as a computer, servers, Apple Silicon."
+      },
+      "chapter-7": {
+        "title": "Legacy (2020–2026)",
+        "summary": "Compatibility today: x86-64, emulation, ARM, RISC-V."
+      }
+    },
+    "routes": {
+      "desyat-mashin": {
+        "title": "Ten machines that changed everything",
+        "summary": "From Altair to MacBook Air M1."
+      },
+      "ibm-pc": {
+        "title": "Why the IBM PC won",
+        "summary": "Open architecture and clones."
+      },
+      "diski-do-nvme": {
+        "title": "From floppy disk to NVMe",
+        "summary": "How storage media and interfaces changed."
+      },
+      "sovmestimost-segodnya": {
+        "title": "What backward compatibility means today",
+        "summary": "x86, ARM, emulators, the cloud."
+      }
+    },
+    "standMeta": {
+      "title": "Run a program across the years",
+      "summary": "Choose a program and a machine — the stand shows what helps and what hinders the launch: bit width, API, storage media, memory. No real emulation, only a visual dependency diagram.",
+      "effects": {
+        "dos": {
+          "title": "DOS program",
+          "description": "A 16-bit program from the era of floppy disks and BIOS."
+        },
+        "win32": {
+          "title": "Win32 program",
+          "description": "A 32-bit application from the Windows 95 and XP era."
+        },
+        "modern": {
+          "title": "Modern program",
+          "description": "A build for the current platform and bit width."
+        }
+      }
+    }
+  },
+  "articles": {
+    "pc-altair-8800": {
+      "title": "Altair 8800",
+      "what": "The first mass-market home computer, sold as a build-it-yourself kit.",
+      "who": "January 1975, MITS, designed by Ed Roberts. Kit — $397, assembled — $621.",
+      "hook": "The base configuration had 256 bytes of memory, and programs had to be entered with toggle switches: there was no keyboard and no screen.",
+      "why": "Shows the lowest starting point: minimal memory, manual input, an interface of lamps. Sets the benchmark for “before convenience”.",
+      "links": [
+        "Shugart SA-400 (disk drive)",
+        "S-100 bus",
+        "Altair BASIC (1975)."
+      ],
+      "sources": [
+        "Computer History Museum, catalog",
+        "Wikipedia “Altair 8800”"
+      ],
+      "blocks": [
+        {
+          "title": "What it could do",
+          "content": "In its base version the machine ran programs entered with toggle switches and stored them in 256 bytes of RAM. S-100 expansion boards could add memory, a serial port, a video terminal and a drive; it was for the Altair that Bill Gates and Paul Allen wrote Altair BASIC in 1975."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Machine passport: processor, memory, interface and price.",
+          "rows": [
+            {
+              "label": "Processor",
+              "value": "Intel 8080, 2 MHz"
+            },
+            {
+              "label": "RAM",
+              "value": "256 bytes in the base configuration, expandable with S-100 boards to 64 KB"
+            },
+            {
+              "label": "ROM",
+              "value": "none; the program is entered from the front panel"
+            },
+            {
+              "label": "Interface",
+              "value": "S-100 bus, expansion slots"
+            },
+            {
+              "label": "Input/output",
+              "value": "toggle switches and LEDs; keyboard and display optional"
+            },
+            {
+              "label": "Price",
+              "value": "$397 kit, $621 assembled"
+            },
+            {
+              "label": "Year",
+              "value": "January 1975, MITS"
+            }
+          ],
+          "source": "Computer History Museum, catalog — https://www.computerhistory.org/collections/catalog/; Wikipedia “Altair 8800” — https://en.wikipedia.org/wiki/Altair_8800",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "pc-apple-ii": {
+      "title": "Apple II",
+      "what": "The first mass-market personal computer with color graphics and open expansion slots.",
+      "who": "1977, Apple, Steve Wozniak.",
+      "hook": "It was not graphics that sold the machine but a spreadsheet: VisiCalc (1979) turned the home computer into an accounting tool, and people bought the Apple II for one program.",
+      "why": "VisiCalc shows that a single program can generate revenue without increasing the power of the machine: the ecosystem turns out to matter more than the clock speed.",
+      "links": [
+        "VisiCalc",
+        "5.25″ floppy disk",
+        "25″",
+        "Apple DOS."
+      ],
+      "sources": [
+        "Apple II History Project",
+        "Wikipedia “Apple II”"
+      ],
+      "blocks": [
+        {
+          "title": "What it could do",
+          "content": "Open slots and color graphics made the Apple II a platform for VisiCalc, games and laboratory cards. The machine was sold from 1977 to 1993 and became one of the first mass-market personal computers with ready-made software."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Machine passport: processor, memory, graphics, slots and price.",
+          "rows": [
+            {
+              "label": "Processor",
+              "value": "MOS 6502, 1.023 MHz"
+            },
+            {
+              "label": "RAM",
+              "value": "4 KB base, expandable to 48 KB and above"
+            },
+            {
+              "label": "Graphics",
+              "value": "text 40×24, color graphics (hi-res 280×192)"
+            },
+            {
+              "label": "Expansion",
+              "value": "8 expansion slots"
+            },
+            {
+              "label": "Storage",
+              "value": "audio cassette, later 5.25″ floppy disk"
+            },
+            {
+              "label": "Price",
+              "value": "$1298 for the 4 KB version (1977)"
+            },
+            {
+              "label": "OS",
+              "value": "Integer BASIC, Apple DOS (from 1978)"
+            }
+          ],
+          "source": "Apple II History Project — https://www.apple2history.org/; Wikipedia “Apple II” — https://en.wikipedia.org/wiki/Apple_II",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "pc-ibm-pc-5150": {
+      "title": "IBM PC 5150",
+      "what": "IBM's personal computer built on an open architecture.",
+      "who": "August 12, 1981, IBM. Base price — $1565.",
+      "hook": "IBM built the machine from off-the-shelf parts and published the documentation — and in doing so accidentally created the clone industry, which later overtook IBM itself.",
+      "why": "The moment when “compatibility matters more than design”: an open architecture brings growth but takes away control.",
+      "links": [
+        "MS-DOS",
+        "ISA bus",
+        "Compaq Portable."
+      ],
+      "sources": [
+        "IBM History “The IBM PC”",
+        "Wikipedia “IBM Personal Computer”"
+      ],
+      "blocks": [
+        {
+          "title": "What it could do",
+          "content": "The IBM PC used off-the-shelf components and published specifications, so other companies could build compatible machines. Clones quickly overtook IBM in sales volume and entrenched the x86 and MS-DOS standard for decades."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Machine passport: processor, memory, bus and price.",
+          "rows": [
+            {
+              "label": "Processor",
+              "value": "Intel 8088, 4.77 MHz"
+            },
+            {
+              "label": "RAM",
+              "value": "16 KB base, up to 640 KB"
+            },
+            {
+              "label": "ROM",
+              "value": "40 KB with BASIC"
+            },
+            {
+              "label": "Storage",
+              "value": "cassette or 5.25″ floppy disk, 160 KB"
+            },
+            {
+              "label": "Bus",
+              "value": "ISA (8-bit), open documentation"
+            },
+            {
+              "label": "Price",
+              "value": "$1565 in the base configuration"
+            },
+            {
+              "label": "Date",
+              "value": "August 12, 1981, IBM"
+            }
+          ],
+          "source": "IBM History “The IBM PC” — https://www.ibm.com/history/personal-computer; Wikipedia “IBM Personal Computer” — https://en.wikipedia.org/wiki/IBM_Personal_Computer",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "pc-commodore-64": {
+      "title": "Commodore 64",
+      "what": "The best-selling single-case computer in history.",
+      "who": "1982, Commodore, price $595.",
+      "hook": "Inside was the SID chip, which could synthesize three voices with filters — on a home machine cheaper than many competitors.",
+      "why": "An example of how cheap hardware and one brilliant part create cult status: sound here becomes a resource in its own right.",
+      "links": [
+        "SID 6581",
+        "MOS 6510",
+        "joystick."
+      ],
+      "sources": [
+        "Wikipedia “Commodore 64”",
+        "Computer History Museum, catalog"
+      ],
+      "blocks": [
+        {
+          "title": "What it could do",
+          "content": "The C64 offered graphics and a three-voice synthesizer at a price lower than many competitors. Its open architecture and huge library of games made it one of the most widespread home computers of the 1980s."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Machine passport: processor, memory, video, sound and price.",
+          "rows": [
+            {
+              "label": "Processor",
+              "value": "MOS 6510, 0.985 MHz (PAL) / 1.023 MHz (NTSC)"
+            },
+            {
+              "label": "RAM",
+              "value": "64 KB"
+            },
+            {
+              "label": "Video",
+              "value": "VIC-II: 320×200, 16 colors, sprites"
+            },
+            {
+              "label": "Sound",
+              "value": "SID 6581: 3 voices, filters"
+            },
+            {
+              "label": "Storage",
+              "value": "cartridges, cassette, 5.25″ floppy disk"
+            },
+            {
+              "label": "Price",
+              "value": "$595 at launch (1982)"
+            },
+            {
+              "label": "Sales",
+              "value": "about 12.5–17 million (estimate)"
+            },
+            {
+              "label": "OS",
+              "value": "Commodore BASIC 2.0 / KERNAL"
+            }
+          ],
+          "source": "Wikipedia “Commodore 64” — https://en.wikipedia.org/wiki/Commodore_64; Computer History Museum, catalog — https://www.computerhistory.org/collections/catalog/?q=Commodore+64",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "pc-compaq-portable": {
+      "title": "Compaq Portable",
+      "what": "The first portable computer fully compatible with the IBM PC.",
+      "who": "1983, Compaq, $3590.",
+      "hook": "The BIOS was rewritten from scratch by a team of engineers — and that is exactly what proved that cloning IBM was legal.",
+      "why": "Shows that a compatible clone can be legal and create a new market: Compaq proved demand for portable IBM-compatible machines, though it cost noticeably more than a desktop IBM PC.",
+      "links": [
+        "IBM PC",
+        "BIOS reverse engineering",
+        "“IBM-compatible”."
+      ],
+      "sources": [
+        "Wikipedia “Compaq Portable”",
+        "Computer History Museum, catalog"
+      ],
+      "blocks": [
+        {
+          "title": "What it could do",
+          "content": "The Compaq Portable brought the IBM PC into a portable case: it ran the same programs and boards as the desktop PC but weighed about 12.5 kg. Compaq's success proved that a compatible clone could be engineered legally without copying BIOS code."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Machine passport: processor, memory, screen, weight and price.",
+          "rows": [
+            {
+              "label": "Processor",
+              "value": "Intel 8088, 4.77 MHz"
+            },
+            {
+              "label": "RAM",
+              "value": "128 KB (expandable)"
+            },
+            {
+              "label": "Screen",
+              "value": "built-in 9″ CRT, monochrome"
+            },
+            {
+              "label": "Storage",
+              "value": "5.25″ floppy drive, 360 KB"
+            },
+            {
+              "label": "Compatibility",
+              "value": "100% IBM PC, own BIOS"
+            },
+            {
+              "label": "Weight",
+              "value": "about 12.5 kg"
+            },
+            {
+              "label": "Price",
+              "value": "$3590 (1983)"
+            },
+            {
+              "label": "OS",
+              "value": "MS-DOS"
+            }
+          ],
+          "source": "Wikipedia “Compaq Portable” — https://en.wikipedia.org/wiki/Compaq_Portable; Computer History Museum, catalog — https://www.computerhistory.org/collections/catalog/?q=Compaq+Portable",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "pc-amiga-1000": {
+      "title": "Amiga 1000",
+      "what": "A home computer with preemptive multitasking and custom chips.",
+      "who": "July 23, 1985, Commodore, $1295.",
+      "hook": "The Exec kernel took about 13 kilobytes, and a machine with 256 KB of memory could switch tasks while the PC was still waiting for a keypress.",
+      "why": "The first “free” leap in performance: preemption provides a second queue of tasks without buying hardware.",
+      "links": [
+        "Exec",
+        "Agnus/Denise/Paula",
+        "AmigaOS."
+      ],
+      "sources": [
+        "AmigaOS — official website",
+        "Wikipedia “Amiga 1000”"
+      ],
+      "blocks": [
+        {
+          "title": "What it could do",
+          "content": "The Amiga 1000 ran several tasks at once with preemptive multitasking and accelerated graphics and sound in hardware. The Exec kernel took about 13 KB, which made it possible to run a multitasking system on 256 KB of memory."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Machine passport: processor, chipsets, memory and price.",
+          "rows": [
+            {
+              "label": "Processor",
+              "value": "Motorola 68000, 7.16 MHz"
+            },
+            {
+              "label": "RAM",
+              "value": "256 KB base, up to 512 KB inside the case"
+            },
+            {
+              "label": "Chipsets",
+              "value": "Agnus, Denise, Paula"
+            },
+            {
+              "label": "Graphics",
+              "value": "OCS: up to 4096 colors (HAM), 320×200"
+            },
+            {
+              "label": "Sound",
+              "value": "4 channels, 8-bit, stereo"
+            },
+            {
+              "label": "OS",
+              "value": "AmigaOS 1.0: Exec, Intuition, AmigaDOS"
+            },
+            {
+              "label": "Price",
+              "value": "$1295 (1985)"
+            },
+            {
+              "label": "Date",
+              "value": "July 23, 1985, Commodore"
+            }
+          ],
+          "source": "AmigaOS — official website — https://www.amigaos.net/; Wikipedia “Amiga 1000” — https://en.wikipedia.org/wiki/Amiga_1000",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "pc-next-cube": {
+      "title": "NeXT Cube",
+      "what": "A workstation with an object-oriented development environment.",
+      "who": "1988, NeXT, Steve Jobs. Price — from $6500.",
+      "hook": "It was on a NeXT that Tim Berners-Lee wrote the first browser and the first web server in 1990 — the World Wide Web was born on a machine that failed commercially.",
+      "why": "Shows that a “tool for others” can cost more than a product: the winner is not the one who sold, but the one others moved to.",
+      "links": [
+        "NeXTSTEP",
+        "Objective-C",
+        "WorldWideWeb (browser)."
+      ],
+      "sources": [
+        "Tim Berners-Lee, “Information Management: A Proposal” (CERN, 1989)",
+        "Wikipedia “NeXT Computer”"
+      ],
+      "blocks": [
+        {
+          "title": "What it could do",
+          "content": "The NeXT Cube was a workstation with an object-oriented development environment and the NeXTSTEP operating system. On such a machine, in 1990, Tim Berners-Lee created the first browser, WorldWideWeb, and the first web server."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Machine passport: processor, memory, display and software.",
+          "rows": [
+            {
+              "label": "Processor",
+              "value": "Motorola 68030, 25 MHz"
+            },
+            {
+              "label": "RAM",
+              "value": "8 MB (expandable)"
+            },
+            {
+              "label": "Storage",
+              "value": "256 MB magneto-optical drive"
+            },
+            {
+              "label": "Display",
+              "value": "17″ monochrome, 1120×832"
+            },
+            {
+              "label": "OS",
+              "value": "NeXTSTEP"
+            },
+            {
+              "label": "Price",
+              "value": "from $6500 (1988)"
+            },
+            {
+              "label": "Network",
+              "value": "Ethernet standard"
+            },
+            {
+              "label": "Date",
+              "value": "October 1988, NeXT"
+            }
+          ],
+          "source": "Tim Berners-Lee, “Information Management: A Proposal” (CERN, 1989) — https://www.w3.org/History/1989/proposal.html; Wikipedia “NeXT Computer” — https://en.wikipedia.org/wiki/NeXT_Computer",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "pc-imac-g3": {
+      "title": "iMac G3",
+      "what": "An all-in-one computer that brought Apple back to life.",
+      "who": "1998, Apple, $1299.",
+      "hook": "The iMac G3 had no floppy drive: Apple was among the first mass-market home computers to bet on USB and CD-ROM.",
+      "why": "Dropping a legacy interface simplified the design and pushed the peripherals market toward USB: Apple's decision became a benchmark for the industry.",
+      "links": [
+        "USB",
+        "CD-ROM",
+        "“all-in-one”."
+      ],
+      "sources": [
+        "Apple Newsroom, archive",
+        "Wikipedia “iMac G3”"
+      ],
+      "blocks": [
+        {
+          "title": "What it could do",
+          "content": "The iMac G3 combined the system unit and monitor in a single case and was the first mass-market Mac to drop the floppy drive, betting on USB and CD-ROM. The model returned Apple to profitability after the mid-1990s crisis."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Machine passport: processor, memory, screen and price.",
+          "rows": [
+            {
+              "label": "Processor",
+              "value": "PowerPC G3, 233 MHz"
+            },
+            {
+              "label": "RAM",
+              "value": "32 MB"
+            },
+            {
+              "label": "Storage",
+              "value": "4 GB hard drive"
+            },
+            {
+              "label": "Display",
+              "value": "15″ CRT, built-in"
+            },
+            {
+              "label": "Ports",
+              "value": "2×USB, Ethernet, CD-ROM"
+            },
+            {
+              "label": "Floppy",
+              "value": "none"
+            },
+            {
+              "label": "Price",
+              "value": "$1299 (1998)"
+            },
+            {
+              "label": "Date",
+              "value": "August 15, 1998, Apple"
+            }
+          ],
+          "source": "Apple Newsroom, archive — https://www.apple.com/newsroom/archive/; Wikipedia “iMac G3” — https://en.wikipedia.org/wiki/IMac_G3",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "pc-thinkpad-701c": {
+      "title": "ThinkPad 701C",
+      "what": "A subnotebook with a folding keyboard.",
+      "who": "1995, IBM.",
+      "hook": "The “butterfly” keyboard fitted inside the case when folded and grew wider than the case when opened; for its complex mechanism the 701C entered the MoMA collection.",
+      "why": "An example of an engineering solution that addresses a layout problem but loses to mass-market solutions on price and reliability.",
+      "links": [
+        "Laptops",
+        "ergonomics",
+        "BOM cost."
+      ],
+      "sources": [
+        "Wikipedia “IBM ThinkPad 701C”",
+        "Computer History Museum, catalog"
+      ],
+      "blocks": [
+        {
+          "title": "What it could do",
+          "content": "The main feature of the ThinkPad 701C is its folding keyboard: when stowed it fitted inside the case, and when opened it became wider than the case and provided a full-size layout. The complex mechanism made the model a niche product, but it entered the collection of the Museum of Modern Art."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Machine passport: processor, screen, keyboard and weight.",
+          "rows": [
+            {
+              "label": "Processor",
+              "value": "Intel 486DX4, 75 MHz"
+            },
+            {
+              "label": "RAM",
+              "value": "8 MB"
+            },
+            {
+              "label": "Screen",
+              "value": "10.4″ TFT, 640×480"
+            },
+            {
+              "label": "Keyboard",
+              "value": "“Butterfly”: unfolds wider than the case"
+            },
+            {
+              "label": "Storage",
+              "value": "HDD 340–540 MB"
+            },
+            {
+              "label": "Weight",
+              "value": "about 2 kg"
+            },
+            {
+              "label": "Date",
+              "value": "1995, IBM"
+            },
+            {
+              "label": "Pointer",
+              "value": "TrackPoint"
+            }
+          ],
+          "source": "Wikipedia “IBM ThinkPad 701C” — https://en.wikipedia.org/wiki/IBM_ThinkPad_701C; Computer History Museum, catalog — https://www.computerhistory.org/collections/catalog/?q=ThinkPad+701C",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "pc-macbook-air-m1": {
+      "title": "MacBook Air M1",
+      "what": "The first mass-market fanless laptop based on an ARM system-on-a-chip.",
+      "who": "November 2020, Apple, $999.",
+      "hook": "A machine without a cooler outperformed most x86 laptops in performance per watt — meaning the silence was a feature, not a compromise.",
+      "why": "Shows Apple's move to its own silicon: performance per watt and the absence of a fan became more important than x86 compatibility, while Rosetta 2 ensured a smooth transition.",
+      "links": [
+        "Apple M1",
+        "ARM",
+        "Apple Silicon transition."
+      ],
+      "sources": [
+        "Apple Newsroom “Introducing the next generation of Mac”",
+        "AnandTech “Apple Announces The Apple Silicon M1”"
+      ],
+      "blocks": [
+        {
+          "title": "What it could do",
+          "content": "The MacBook Air M1 moved the Apple lineup to its own SoC with unified memory: the laptop remained completely silent and ran for up to 18 hours on battery, while x86 applications ran through Rosetta 2."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Machine passport: processor, memory, screen and battery life.",
+          "rows": [
+            {
+              "label": "Processor",
+              "value": "Apple M1: 8 CPU cores, 7–8 GPU cores"
+            },
+            {
+              "label": "Memory",
+              "value": "8 or 16 GB unified memory"
+            },
+            {
+              "label": "Storage",
+              "value": "SSD 256 GB / 512 GB"
+            },
+            {
+              "label": "Display",
+              "value": "13.3″ Retina, 2560×1600"
+            },
+            {
+              "label": "Cooling",
+              "value": "fanless"
+            },
+            {
+              "label": "Ports",
+              "value": "2×Thunderbolt / USB4, 3.5 mm"
+            },
+            {
+              "label": "Price",
+              "value": "$999 (November 2020)"
+            },
+            {
+              "label": "OS",
+              "value": "macOS Big Sur"
+            }
+          ],
+          "source": "Apple Newsroom “Introducing the next generation of Mac” — https://www.apple.com/newsroom/2020/11/introducing-the-next-generation-of-mac/; AnandTech “Apple Announces The Apple Silicon M1” — https://www.anandtech.com/show/16226/apple-silicon-m1-a14-deep-dive",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    }
+  }
+}

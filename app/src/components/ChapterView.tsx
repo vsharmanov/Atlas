@@ -2,6 +2,7 @@ import { For, Show, createMemo } from 'solid-js';
 import type { Article, ResolvedTheme, Volume } from '../types';
 import type { Lang } from '../i18n';
 import { t } from '../i18n';
+import { articleTitle, localizedCategory, localizedChapter, volumeOne } from '../content';
 import { themeStyle } from '../lib';
 import ArticleCard from './ArticleCard';
 import VirtualGrid from './VirtualGrid';
@@ -31,7 +32,11 @@ export default function ChapterView(props: {
     const byId = new Map(props.volume.cards.map((c) => [c.id, c]));
     return current.keyArticles.map((id) => byId.get(id)).filter((c): c is Article => Boolean(c));
   });
-  const chapterTitle = () => chapter()?.title || `${t(props.lang, 'chapter')} ${props.chapterIndex + 1}`;
+  const chapterInfo = () => {
+    const current = chapter();
+    return current ? localizedChapter(props.volume, current, props.lang) : { title: '', summary: '' };
+  };
+  const chapterTitle = () => chapterInfo().title || `${t(props.lang, 'chapter')} ${props.chapterIndex + 1}`;
 
   return (
     <div class="volume-shell" style={themeStyle(props.volume, props.theme)}>
@@ -47,7 +52,7 @@ export default function ChapterView(props: {
             <span>{t(props.lang, 'chapterOf')} {props.chapterIndex + 1} {t(props.lang, 'of')} {props.volume.chapters.length}</span>
           </div>
           <h1>{chapterTitle()}</h1>
-          <p class="chapter-lead">{chapter()?.summary || props.volume.one}</p>
+          <p class="chapter-lead">{chapterInfo().summary || volumeOne(props.volume, props.lang)}</p>
         </header>
 
         <div class="chapter-nav">
@@ -68,7 +73,7 @@ export default function ChapterView(props: {
                     title={card.status === 'stub' ? t(props.lang, 'stub') : card.title}
                     onClick={() => props.onOpenArticle(card.id)}
                   >
-                    {card.title}
+                    {articleTitle(card, props.lang)}
                     {card.status === 'stub' ? ` · ${t(props.lang, 'stub')}` : ''}
                   </button>
                 )}
@@ -91,6 +96,7 @@ export default function ChapterView(props: {
                 <ArticleCard
                   article={card}
                   lang={props.lang}
+                  categoryLabel={localizedCategory(props.volume, card.category, props.lang)}
                   read={props.read.has(card.id)}
                   bookmarked={props.bookmarks.has(card.id)}
                   active={props.activeArticleId === card.id}

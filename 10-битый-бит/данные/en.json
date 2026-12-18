@@ -1,0 +1,671 @@
+{
+  "schema": 1,
+  "volume": {
+    "title": "BAD BIT",
+    "subtitle": "encyclopedia of data storage",
+    "one": "Data tends to disappear: media, formats, redundancy and entropy.",
+    "metaphor": "Archive vault",
+    "stand": "“Media time machine”",
+    "artifactHint": "Photo/diagram of a medium or device, table (capacity, speed, interface, form factor, endurance/lifespan, year, price), standard/format, an example utility or a degradation chart.",
+    "categories": {
+      "Инциденты": "Incidents",
+      "Люди": "People",
+      "Механизмы": "Mechanisms",
+      "Носители": "Media",
+      "Стандарты": "Standards",
+      "Форматы": "Formats"
+    },
+    "chapters": {
+      "chapter-1": {
+        "title": "Before magnetic media",
+        "summary": "Punched cards and the first media."
+      },
+      "chapter-2": {
+        "title": "Tape and disks",
+        "summary": "Magnetic tape and hard drives."
+      },
+      "chapter-3": {
+        "title": "Personal media",
+        "summary": "The people and teams who created storage media."
+      },
+      "chapter-4": {
+        "title": "Optics and replication",
+        "summary": "CD/DVD and formats."
+      },
+      "chapter-5": {
+        "title": "Flash and SSD",
+        "summary": "Flash memory and solid-state drives."
+      },
+      "chapter-6": {
+        "title": "Redundancy",
+        "summary": "RAID, ZFS and data protection mechanisms."
+      },
+      "chapter-7": {
+        "title": "Cloud and cold archive",
+        "summary": "Standards and long-term storage."
+      },
+      "chapter-8": {
+        "title": "The future of storage",
+        "summary": "Incidents, risks and limits."
+      }
+    },
+    "routes": {
+      "raid-ne-bekap": {
+        "title": "Why RAID is not a backup",
+        "summary": "Redundancy and backups."
+      },
+      "pyat-nositelej": {
+        "title": "Five media that will outlive us",
+        "summary": "From punched cards to M-DISC."
+      },
+      "bityj-bit": {
+        "title": "What a bad bit is and how it is caught",
+        "summary": "RAID, ZFS and data verification."
+      },
+      "arhiv-na-30-let": {
+        "title": "How to archive a family photo collection for 30 years",
+        "summary": "Media and service life."
+      }
+    },
+    "standMeta": {
+      "title": "Media time machine",
+      "summary": "A timeline from punched cards to DNA storage: capacity, lifespan and price per gigabyte on one clear scale. Values are estimates.",
+      "effects": {}
+    }
+  },
+  "articles": {
+    "stor-perfokarta": {
+      "title": "punched card",
+      "what": "A cardboard medium with punched holes, the first mass way to store data.",
+      "who": "1890 (Hollerith tabulator), widespread in computing from the 1950s.",
+      "hook": "A card is one fixed-length record: inserting a line in the middle required physically re-sorting the whole deck.",
+      "why": "The first mass medium: sequential, fragile, but simple in design.",
+      "links": [
+        "tabulator",
+        "EBCDIC",
+        "sorting."
+      ],
+      "sources": [
+        "IBM History — punched cards",
+        "Computer History Museum, catalogue"
+      ],
+      "blocks": [
+        {
+          "title": "Features and limitations",
+          "content": "A punched card stores one fixed record, so inserting a line in the middle required physically re-sorting the deck. The medium was fragile and bulky, but it was the first to make data processing widespread."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Media passport: standard, capacity and use.",
+          "rows": [
+            {
+              "label": "Year",
+              "value": "1890, Hollerith tabulator; US Census"
+            },
+            {
+              "label": "IBM standard",
+              "value": "80 columns, 12 rows (1928)"
+            },
+            {
+              "label": "Capacity",
+              "value": "80 characters per card"
+            },
+            {
+              "label": "Size",
+              "value": "187×83 mm (IBM format)"
+            },
+            {
+              "label": "Input",
+              "value": "keypunch and card reader"
+            },
+            {
+              "label": "Use",
+              "value": "census, accounting, programming of the 1950s–1970s"
+            }
+          ],
+          "source": "IBM History — punched cards — https://www.ibm.com/history/punched-card; Computer History Museum, catalogue — https://www.computerhistory.org/collections/catalog/?q=punch+card",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "stor-magnitnaya-lenta-7-dorozhechnaya": {
+      "title": "7-track magnetic tape",
+      "what": "A long-term sequential medium on a reel.",
+      "who": "1952, IBM 726 (with IBM 701); a 7-track format on 1/2-inch tape.",
+      "hook": "Tape is still alive: modern LTO cartridges hold tens of terabytes and last for decades — because sequential access proved cheaper than random access.",
+      "why": "The first “archival” medium: cheap, capacious, but finding a file requires winding through the whole tape.",
+      "links": [
+        "LTO",
+        "tape drive",
+        "sequential access."
+      ],
+      "sources": [
+        "IBM — history of magnetic tape",
+        "Wikipedia “Magnetic tape data storage”"
+      ],
+      "blocks": [
+        {
+          "title": "Features and limitations",
+          "content": "Tape offered cheap and capacious archival storage, but sequential access required rewinding. Seven tracks became the first mass magnetic tape format for the IBM 701, and it was later replaced by 9-track tapes and modern LTO cartridges."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Media passport: format, density and use.",
+          "rows": [
+            {
+              "label": "Year",
+              "value": "1952, IBM 726"
+            },
+            {
+              "label": "Format",
+              "value": "1/2 inch, 7 tracks (6 data + 1 parity)"
+            },
+            {
+              "label": "Density",
+              "value": "100 characters per inch (first models)"
+            },
+            {
+              "label": "Speed",
+              "value": "75 inches/s, about 7,500 characters/s"
+            },
+            {
+              "label": "Reel capacity",
+              "value": "about 2.3 million characters (2,400 feet)"
+            },
+            {
+              "label": "Access",
+              "value": "sequential"
+            },
+            {
+              "label": "Legacy",
+              "value": "9-track tapes and LTO"
+            }
+          ],
+          "source": "IBM — history of magnetic tape — https://www.ibm.com/history/magnetic-tape; Wikipedia “Magnetic tape data storage” — https://en.wikipedia.org/wiki/Magnetic_tape_data_storage",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "stor-lto-9": {
+      "title": "LTO-9",
+      "what": "The standard for tape cartridges used in archives.",
+      "who": "2000, the LTO Program consortium; LTO-9 — 2021; LTO-10 — 2025 specification (30 TB native, 40 TB announced in 2026).",
+      "hook": "Tape remains the cheapest way to store petabytes: LTO-9 offers 18 TB native, and LTO-10 in 2025–2026 offers 30–40 TB native per cartridge, but accessing a single file takes minutes.",
+      "why": "Cold archive: maximum durability at minimum convenience.",
+      "links": [
+        "LTFS",
+        "tape library",
+        "3-2-1."
+      ],
+      "sources": [
+        "StorageReview — LTO Program Unveils LTO-10 40TB Ultrium Cartridge",
+        "Wikipedia “Linear Tape-Open”"
+      ],
+      "blocks": [
+        {
+          "title": "Features and limitations",
+          "content": "Tape remains the cheapest way to store petabytes: low cost per terabyte, decades of storage and energy independence in a library. The price is sequential access: finding a single file can take minutes, and drives and cartridges require generation compatibility."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Standard passport: generations, capacity and current status.",
+          "rows": [
+            {
+              "label": "Organisation",
+              "value": "LTO Program: HPE, IBM, Quantum"
+            },
+            {
+              "label": "Standard",
+              "value": "LTO Ultrium, since 2000"
+            },
+            {
+              "label": "LTO-9",
+              "value": "2021: 18 TB native / 45 TB with 2.5:1 compression"
+            },
+            {
+              "label": "LTO-9 speed",
+              "value": "up to 400 MB/s native"
+            },
+            {
+              "label": "LTO-10",
+              "value": "specification August 2025: 30 TB native / 75 TB compressed"
+            },
+            {
+              "label": "LTO-10 40 TB",
+              "value": "2026 announcement: 40 TB native / 100 TB compressed"
+            },
+            {
+              "label": "File system",
+              "value": "LTFS"
+            }
+          ],
+          "source": "StorageReview — LTO Program Unveils LTO-10 40TB Ultrium Cartridge — https://www.storagereview.com/news/lto-program-unveils-lto-10-40tb-ultrium-cartridge-updates-roadmap-toward-913tb-archival-tape; Wikipedia “Linear Tape-Open” — https://en.wikipedia.org/wiki/Linear_Tape-Open",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "stor-zhestkiy-disk-5-mb-st-506": {
+      "title": "5 MB hard drive (ST-506)",
+      "what": "The first 5.25-inch form-factor hard drive — the Seagate ST-506, with 5 MB capacity.",
+      "who": "1980, Seagate Technology; 5 MB formatted capacity, ST-506 interface.",
+      "hook": "The ST-506 was the first 5.25-inch hard drive: it fit in a floppy disk drive bay and cost about $1,500, and its interface gave its name to a whole generation of controllers.",
+      "why": "The drive made the hard disk accessible to personal computers: 5 MB capacity and random access accelerated the rise of mass-market PCs with hard drives, although moving parts remained a source of failures.",
+      "links": [
+        "ST-506 interface",
+        "Seagate ST-412",
+        "MFM encoding"
+      ],
+      "sources": [
+        "Wikipedia “ST-506”",
+        "Seagate ST-506 — description"
+      ],
+      "blocks": [
+        {
+          "title": "Features and limitations",
+          "content": "The ST-506 became the first 5.25-inch hard drive: it fitted in a floppy disk drive housing and allowed personal computers to get a hard disk. The ST-506 interface long remained an industry standard for connecting drives."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Drive passport: capacity, mechanics and interface.",
+          "rows": [
+            {
+              "label": "Model",
+              "value": "Seagate ST-506"
+            },
+            {
+              "label": "Year",
+              "value": "1980"
+            },
+            {
+              "label": "Form factor",
+              "value": "5.25″, full-height"
+            },
+            {
+              "label": "Capacity",
+              "value": "5 MB formatted (6 MB unformatted)"
+            },
+            {
+              "label": "Mechanics",
+              "value": "4 heads, 306 cylinders, 3600 rpm"
+            },
+            {
+              "label": "Encoding",
+              "value": "MFM"
+            },
+            {
+              "label": "Interface",
+              "value": "ST-506 (later the ST-506/ST-412 standard)"
+            },
+            {
+              "label": "Launch price",
+              "value": "about $1,500"
+            }
+          ],
+          "source": "Wikipedia “ST-506” — https://en.wikipedia.org/wiki/ST-506; Seagate ST-506 — description — https://www.lo-tech.co.uk/downloads/Other/DS_Seagate%20ST-506.pdf",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "stor-3-5": {
+      "title": "3.5″",
+      "what": "A flexible magnetic disk in a rigid housing.",
+      "who": "1981, Sony; 90 mm format; the 1.44 MB (HD) capacity became widespread in the 1980s–1990s.",
+      "hook": "Its capacity barely grew: 1.44 MB remained the limit for twenty years, because compatibility mattered more than volume.",
+      "why": "A mass-market medium: cheap and convenient, but with catastrophically small capacity.",
+      "links": [
+        "FAT12",
+        "floppy drive",
+        "“driver disk”."
+      ],
+      "sources": [
+        "Sony — corporate history",
+        "ECMA-147"
+      ],
+      "blocks": [
+        {
+          "title": "Features and limitations",
+          "content": "The 3.5-inch floppy was more compact, sturdier and more convenient than the 5.25-inch one, and the rigid housing and shutter protected the surface. Its 1.44 MB capacity was considered sufficient for programs and drivers, but by the end of the 1990s it became a limitation and was replaced by CD-R and flash memory."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Media passport: format, capacity and evolution.",
+          "rows": [
+            {
+              "label": "Developer",
+              "value": "Sony"
+            },
+            {
+              "label": "Appearance",
+              "value": "1981 (first disks), widespread in the 1980s"
+            },
+            {
+              "label": "Format",
+              "value": "90 mm, rigid housing, metal shutter"
+            },
+            {
+              "label": "HD capacity",
+              "value": "1.44 MB (2 sides, 80 tracks, 18 sectors)"
+            },
+            {
+              "label": "Standard",
+              "value": "ECMA-147"
+            },
+            {
+              "label": "Consumer limit",
+              "value": "1.44 MB remained the standard in the 1990s"
+            }
+          ],
+          "source": "Sony — corporate history — https://www.sony.com/en/SonyInfo/CorporateInfo/History/; ECMA-147 — https://ecma-international.org/publications-and-standards/standards/ecma-147/",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "stor-cd-r": {
+      "title": "CD-R",
+      "what": "A write-once optical disc.",
+      "who": "Early 1990s, Philips and Sony; Orange Book Part II standard (CD-R).",
+      "hook": "The claimed “up to 100 years” lifespan applied to ideal conditions, while real discs often degraded within 10–15 years due to dye and adhesive quality.",
+      "why": "The first “own” archive: write once — and hope it lasts.",
+      "links": [
+        "ISO 9660",
+        "DVD-R",
+        "M-DISC."
+      ],
+      "sources": [
+        "Philips — official website",
+        "Library of Congress, CD-R longevity"
+      ],
+      "blocks": [
+        {
+          "title": "Features and limitations",
+          "content": "CD-R is written once: the laser changes the state of an organic dye, and the disc can be read in an ordinary CD drive. The claimed “up to 100 years” applies to ideal conditions; real discs degrade faster due to dye quality, adhesive and storage."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Media passport: standard, capacity and durability.",
+          "rows": [
+            {
+              "label": "Developers",
+              "value": "Philips and Sony"
+            },
+            {
+              "label": "Standard",
+              "value": "Orange Book Part II (CD-R), early 1990s"
+            },
+            {
+              "label": "Capacity",
+              "value": "650–700 MB (74–80 minutes of audio)"
+            },
+            {
+              "label": "Recording",
+              "value": "one-time, laser"
+            },
+            {
+              "label": "Data format",
+              "value": "ISO 9660"
+            },
+            {
+              "label": "Service life",
+              "value": "depends on dye and conditions; estimates from 5–10 to 100+ years"
+            },
+            {
+              "label": "Current status",
+              "value": "niche archival and audio medium"
+            }
+          ],
+          "source": "Philips — official website — https://www.philips.com/; Library of Congress, CD-R longevity — https://www.loc.gov/preservation/scientists/projects/cd-r_dvd-r_rw_longevity.html",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "stor-flesh-pamyat": {
+      "title": "flash memory",
+      "what": "A solid-state medium with no moving parts.",
+      "who": "1984 (foundations, Fujio Masuoka), widespread from the 2000s.",
+      "hook": "It has no mechanics, but it does have a rewrite-cycle limit: a cell “wears out” and stops holding charge — that is, the medium ages from use rather than from time.",
+      "why": "Changes the nature of risk: what breaks is not a mechanism but the memory itself.",
+      "links": [
+        "wear leveling",
+        "TRIM",
+        "NAND."
+      ],
+      "sources": [
+        "Toshiba — history of storage products",
+        "Wikipedia “Flash memory”"
+      ],
+      "blocks": [
+        {
+          "title": "Features and limitations",
+          "content": "Flash memory stores charge in an isolated cell and has no moving parts, so it is resistant to shocks and reads data quickly. Its endurance is limited by the number of erase cycles; wear leveling and TRIM extend SSD life, but over time cells still wear out."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Technology passport: inventor, memory types and endurance.",
+          "rows": [
+            {
+              "label": "Foundations",
+              "value": "1984, Fujio Masuoka, Toshiba"
+            },
+            {
+              "label": "Types",
+              "value": "NOR (1984), NAND (1987)"
+            },
+            {
+              "label": "Cell",
+              "value": "floating gate / charge trap"
+            },
+            {
+              "label": "Scaling",
+              "value": "3D NAND, TLC/QLC"
+            },
+            {
+              "label": "Endurance",
+              "value": "from 1,000 to 100,000 rewrite cycles depending on type"
+            },
+            {
+              "label": "Modern use",
+              "value": "SSDs, memory cards, USB drives"
+            }
+          ],
+          "source": "Toshiba — history of storage products — https://toshiba.semicon-storage.com/ap-en/storage/about-our-storage-products/milestones.html; Wikipedia “Flash memory” — https://en.wikipedia.org/wiki/Flash_memory",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "stor-m-disc": {
+      "title": "M-DISC",
+      "what": "An optical disc with an inorganic recording layer designed for archival storage; available in DVD and Blu-ray formats.",
+      "who": "2009, Millenniata; in 2016 Millenniata ceased operations, and in the 2020s discs are produced by licensees Verbatim and Ritek / RiDATA.",
+      "hook": "The claimed storage life is up to 1,000 years, but there are no independent tests of such duration: the technology is assessed by accelerated ageing, and reading the disc centuries later is possible only if a compatible drive survives.",
+      "why": "The extreme case of an archive: the medium is designed to outlive the disc format, but durability depends on storage conditions and drive availability, so M-DISC still requires data migration.",
+      "links": [
+        "DVD-R",
+        "archive",
+        "format migration."
+      ],
+      "sources": [
+        "M-DISC — Technology",
+        "Big Iron — M-DISC Archival Claims vs Reality: The 2026 Verdict",
+        "Wikipedia “M-DISC”"
+      ],
+      "blocks": [
+        {
+          "title": "Features and limitations",
+          "content": "M-DISC replaces organic dye with an inorganic layer that the manufacturer calls resistant to light, temperature and humidity. There are no independent century-long observations: the lifespan is estimated by accelerated ageing, and after Millenniata's bankruptcy production is maintained by licensees."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Media passport: technology, format and current status.",
+          "rows": [
+            {
+              "label": "Year",
+              "value": "2009, Millenniata"
+            },
+            {
+              "label": "Formats",
+              "value": "DVD-R 4.7 GB; Blu-ray 25/50/100 GB"
+            },
+            {
+              "label": "Recording layer",
+              "value": "inorganic, “stone-like”"
+            },
+            {
+              "label": "Claimed life",
+              "value": "up to 1,000 years according to the manufacturer"
+            },
+            {
+              "label": "Fate of Millenniata",
+              "value": "bankruptcy in 2016; rights and production passed to licensees"
+            },
+            {
+              "label": "Production in the 2020s",
+              "value": "Verbatim, Ritek / RiDATA"
+            },
+            {
+              "label": "Limitation",
+              "value": "requires a compatible drive and format preservation"
+            }
+          ],
+          "source": "M-DISC — Technology — https://www.mdisc.com/technology.html; Big Iron — M-DISC Archival Claims vs Reality: The 2026 Verdict — https://www.bigiron.cc/guides/m-disc-archival-claims-vs-reality-the-2026-verdict; Wikipedia “M-DISC” — https://en.wikipedia.org/wiki/M-DISC",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "stor-zfs": {
+      "title": "ZFS",
+      "what": "A mechanism in which every write is verified by hash rather than merely read.",
+      "who": "2004–2005, Sun Microsystems; since 2013 developed as OpenZFS (current version 2.4.5, December 2026).",
+      "hook": "The system can detect “silent corruption” that the disk reports as fine — and recover the block from a replica.",
+      "why": "Introduces self-healing data: an error is detected and corrected when redundancy exists.",
+      "links": [
+        "checksum",
+        "scrubbing",
+        "RAID-Z."
+      ],
+      "sources": [
+        "OpenZFS — documentation",
+        "OpenZFS — releases on GitHub"
+      ],
+      "blocks": [
+        {
+          "title": "Features and limitations",
+          "content": "ZFS combines a file system and a volume manager, writes new blocks copy-on-write and stores checksums at every level of the tree. When corruption is detected, the system can recover the block from a replica; the price is high memory requirements and administrative complexity."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "File system passport: origin, features and version.",
+          "rows": [
+            {
+              "label": "Development",
+              "value": "Sun Microsystems, 2004–2005"
+            },
+            {
+              "label": "Open source",
+              "value": "2005, OpenSolaris; since 2013 — OpenZFS"
+            },
+            {
+              "label": "Type",
+              "value": "file system and volume manager"
+            },
+            {
+              "label": "Integrity control",
+              "value": "checksums for data and metadata"
+            },
+            {
+              "label": "Snapshots",
+              "value": "copy-on-write, streaming replication"
+            },
+            {
+              "label": "RAID-Z",
+              "value": "redundancy with checksum verification"
+            },
+            {
+              "label": "Current OpenZFS version",
+              "value": "2.4.5 (3 December 2026)"
+            }
+          ],
+          "source": "OpenZFS — documentation — https://openzfs.github.io/openzfs-docs/; OpenZFS — releases on GitHub — https://github.com/openzfs/zfs/releases",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "stor-raid-0": {
+      "title": "RAID 0",
+      "what": "A RAID mode without redundancy: data is split into blocks and distributed across disks to increase speed and total capacity.",
+      "who": "The term RAID 0 became established for non-redundant striping; the paper by Patterson, Gibson and Katz “A Case for Redundant Arrays of Inexpensive Disks” (1988) described the redundant RAID 1–5 levels.",
+      "hook": "RAID 0 has no parity or mirroring: failure of any disk destroys the entire array, not just part of it.",
+      "why": "RAID 0 gives speed and total capacity at the cost of complete data loss if a single disk fails, so it suits temporary data but not backup.",
+      "links": [
+        "RAID 1",
+        "RAID 5",
+        "RAID-Z"
+      ],
+      "sources": [
+        "Patterson, Gibson, Katz, “A Case for Redundant Arrays of Inexpensive Disks” (1988)",
+        "Wikipedia “RAID”"
+      ],
+      "blocks": [
+        {
+          "title": "Features and limitations",
+          "content": "RAID 0 distributes blocks across disks, increasing speed and total capacity, but keeps no backup copies. Failure of any disk destroys the entire array, so RAID 0 is not a backup method and does not replace a backup."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "Mechanism passport: striping, capacity and risks.",
+          "rows": [
+            {
+              "label": "Type",
+              "value": "RAID 0, striping without parity or mirroring"
+            },
+            {
+              "label": "Capacity",
+              "value": "sum of disk capacities"
+            },
+            {
+              "label": "Performance",
+              "value": "grows through parallel reads and writes"
+            },
+            {
+              "label": "Redundancy",
+              "value": "none"
+            },
+            {
+              "label": "Disk failure",
+              "value": "loss of data in the entire array"
+            },
+            {
+              "label": "Use",
+              "value": "temporary data and cache where loss is acceptable"
+            },
+            {
+              "label": "Link to the 1988 paper",
+              "value": "the original paper by Patterson, Gibson and Katz described redundant RAID 1–5 levels"
+            }
+          ],
+          "source": "Patterson, Gibson, Katz, “A Case for Redundant Arrays of Inexpensive Disks” (1988) — https://dl.acm.org/doi/10.1145/50202.50214; Wikipedia “RAID” — https://en.wikipedia.org/wiki/RAID",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    }
+  }
+}

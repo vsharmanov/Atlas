@@ -2,6 +2,7 @@ import { For, Show, createMemo } from 'solid-js';
 import type { Article, Volume } from '../types';
 import type { Lang, UiKey } from '../i18n';
 import { t } from '../i18n';
+import { articleFallback, articleTitle, localizedCategory, volumeTitle } from '../content';
 import { statusClass } from '../lib';
 
 interface BookmarkEntry {
@@ -57,11 +58,16 @@ export default function BookmarksView(props: {
                     onClick={() => props.onOpenArticle(entry.vi, entry.card.id)}
                   >
                     <span class="bookmark-volume mono">
-                      {t(props.lang, 'volumeLabel')} {props.volumes[entry.vi].num} · {props.volumes[entry.vi].title}
+                      {t(props.lang, 'volumeLabel')} {props.volumes[entry.vi].num} · {volumeTitle(props.volumes[entry.vi], props.lang)}
                     </span>
-                    <span class="bookmark-title">{entry.card.title}</span>
+                    <span class="bookmark-title">
+                      {articleTitle(entry.card, props.lang)}
+                      <Show when={articleFallback(entry.card, props.lang)}>
+                        {' '}<span class="lang-chip" title={t(props.lang, 'ruOriginal')} aria-label={t(props.lang, 'ruOriginal')}>{t(props.lang, 'ruChip')}</span>
+                      </Show>
+                    </span>
                     <span class="bookmark-meta">
-                      <span>{entry.card.category}</span>
+                      <span>{localizedCategory(props.volumes[entry.vi], entry.card.category, props.lang)}</span>
                       <span class={statusClass(entry.card.status)}>{statusText(entry.card.status)}</span>
                     </span>
                   </button>

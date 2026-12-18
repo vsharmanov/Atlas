@@ -35,6 +35,67 @@ export interface Artifact {
   content?: string;
 }
 
+export interface BlockEn {
+  title?: string;
+  content?: string;
+  table?: TableRow[];
+}
+
+export interface ArtifactEn {
+  caption?: string;
+  rows?: TableRow[];
+  content?: string;
+  source?: string;
+  author?: string;
+  license?: string;
+}
+
+export interface ArticleEn {
+  title: string;
+  what: string;
+  who: string;
+  hook: string;
+  why: string;
+  links: string[];
+  sources: string[];
+  blocks?: BlockEn[];
+  artifacts?: ArtifactEn[];
+}
+
+export interface ChapterEn {
+  title: string;
+  summary: string;
+}
+
+export interface RouteEn {
+  title: string;
+  summary: string;
+}
+
+export interface EffectEn {
+  title: string;
+  description: string;
+}
+
+export interface StandMetaEn {
+  title: string;
+  summary: string;
+  effects: Record<string, EffectEn>;
+}
+
+export interface VolumeEn {
+  title: string;
+  subtitle: string;
+  one: string;
+  metaphor: string;
+  stand: string;
+  artifactHint: string;
+  categories: Record<string, string>;
+  chapters: Record<string, ChapterEn>;
+  routes: Record<string, RouteEn>;
+  standMeta?: StandMetaEn | null;
+}
+
 export interface Article {
   id: string;
   title: string;
@@ -52,6 +113,7 @@ export interface Article {
   type?: string;
   blocks?: Block[];
   artifacts?: Artifact[];
+  en?: ArticleEn;
 }
 
 export interface Chapter {
@@ -123,4 +185,5 @@ export interface Volume {
   theme: Theme;
   themes: { light: Theme; dark: Theme };
   cards: Article[];
+  en?: VolumeEn;
 }

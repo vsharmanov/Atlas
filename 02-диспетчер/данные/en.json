@@ -1,0 +1,676 @@
+{
+  "schema": 1,
+  "volume": {
+    "title": "DISPATCHER",
+    "subtitle": "encyclopedia of operating systems",
+    "one": "An operating system is a performance in which the hardware pretends to be simple and the program pretends to be polite.",
+    "metaphor": "The night dispatch room",
+    "stand": "“Live scheduler”",
+    "artifactHint": "Screenshot of boot/desktop/installer or a reconstruction, an “About” window, a table of version/kernel/requirements/license, a capabilities block, key commands/APIs.",
+    "categories": {
+      "Архитектуры": "Architectures",
+      "Легендарные сбои": "Legendary failures",
+      "Механизмы": "Mechanisms",
+      "Операционные системы": "Operating systems",
+      "Персоналии": "People",
+      "Стандарты": "Standards"
+    },
+    "chapters": {
+      "chapter-1": {
+        "title": "Booting",
+        "summary": "From switches and bootloaders to UEFI."
+      },
+      "chapter-2": {
+        "title": "Multitasking",
+        "summary": "Processes, threads, schedulers, interrupts."
+      },
+      "chapter-3": {
+        "title": "The Unix branch",
+        "summary": "From Multics and Unix to Linux and BSD."
+      },
+      "chapter-4": {
+        "title": "Personal OSes",
+        "summary": "CP/M, MS-DOS, Windows, Mac OS, OS/2."
+      },
+      "chapter-5": {
+        "title": "Graphical shells",
+        "summary": "Windows, mouse, desktop, window managers."
+      },
+      "chapter-6": {
+        "title": "Mobile and embedded",
+        "summary": "Android, iOS, RTOS, routers, microcontrollers."
+      },
+      "chapter-7": {
+        "title": "Exotica",
+        "summary": "OSes for one person, proven correctness and after the apocalypse."
+      },
+      "chapter-8": {
+        "title": "The kernel today",
+        "summary": "Monolithic, microkernels, hybrid, containers and virtualization."
+      }
+    },
+    "routes": {
+      "knopka-pitaniya": {
+        "title": "What happens when you press the power button",
+        "summary": "The path from bootloader to shell."
+      },
+      "unix-pobedil": {
+        "title": "Why Unix won",
+        "summary": "Ideas that outlived the machines."
+      },
+      "os-bez-grafiki": {
+        "title": "OSes without graphics: why they are needed",
+        "summary": "Servers, embedded systems and experiments."
+      },
+      "pyat-ekzoticheskih": {
+        "title": "Five exotic systems worth knowing",
+        "summary": "TempleOS, MenuetOS, seL4 and others."
+      }
+    },
+    "standMeta": {
+      "title": "Live scheduler",
+      "summary": "Adjust the time quantum, the number of processes and the priority — the ribbon shows who gets the processor and how the average wait changes.",
+      "effects": {}
+    }
+  },
+  "articles": {
+    "os-gm-naa-i-o": {
+      "title": "GM-NAA I/O",
+      "what": "The first operating system: a resident monitor for the IBM 704.",
+      "who": "1956, General Motors Research and North American Aviation.",
+      "hook": "It could do only one thing — move to the next job based on a control card — and that was enough to count as an OS.",
+      "why": "The beginning of the OS with a minimum of resources: the only service is “next job”. The OS appears not as a convenience but as a job queue.",
+      "links": [
+        "IBM 704",
+        "batch processing",
+        "JCL."
+      ],
+      "sources": [
+        "Wikipedia “GM-NAA I/O”",
+        "Computer History Museum, 1956 timeline"
+      ],
+      "blocks": [
+        {
+          "title": "Capabilities and limitations",
+          "content": "GM-NAA I/O stayed resident in memory and selected the next job from the input stream based on a control card. The user had no interactive access: the program and data were prepared in advance and submitted as a batch."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "OS passport: platform, type and key functions.",
+          "rows": [
+            {
+              "label": "Platform",
+              "value": "IBM 704"
+            },
+            {
+              "label": "Year",
+              "value": "1956"
+            },
+            {
+              "label": "Authors",
+              "value": "General Motors Research and North American Aviation"
+            },
+            {
+              "label": "Type",
+              "value": "resident monitor, batch processing"
+            },
+            {
+              "label": "Control",
+              "value": "job-switch control cards"
+            },
+            {
+              "label": "Predecessor",
+              "value": "manual control of the machine"
+            },
+            {
+              "label": "Legacy",
+              "value": "the first OS with automatic job switching"
+            }
+          ],
+          "source": "Wikipedia “GM-NAA I/O” — https://en.wikipedia.org/wiki/GM-NAA_I/O; Computer History Museum, 1956 timeline — https://www.computerhistory.org/timeline/1956/",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "os-ctss": {
+      "title": "CTSS",
+      "what": "The first general-purpose time-sharing OS.",
+      "who": "Demonstration — November 1961, MIT, on an IBM 709; service — from 1963.",
+      "hook": "“Compatible” in the name meant that batch and interactive jobs ran simultaneously — for the first time a person and a tape could use the machine together.",
+      "why": "Introduces preemption: a job can be interrupted and resumed. For the first time the machine sits idle waiting for a person.",
+      "links": [
+        "IBM 7090",
+        "Multics",
+        "ITS."
+      ],
+      "sources": [
+        "Wikipedia “Compatible Time-Sharing System”",
+        "MIT, history of CTSS"
+      ],
+      "blocks": [
+        {
+          "title": "Capabilities and limitations",
+          "content": "CTSS divided processor time into quanta and allowed several users to work on the machine at once, switching jobs. Its protection turned out to be incomplete: the password file was stored in plain text and in 1966 was accidentally printed in the welcome message."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "OS passport: platform, dates and time-sharing mechanism.",
+          "rows": [
+            {
+              "label": "Platform",
+              "value": "IBM 709, then IBM 7090"
+            },
+            {
+              "label": "Demonstration",
+              "value": "November 1961, MIT"
+            },
+            {
+              "label": "Service",
+              "value": "from 1963"
+            },
+            {
+              "label": "Type",
+              "value": "general-purpose time-sharing"
+            },
+            {
+              "label": "Terminals",
+              "value": "teletypes with stream command processing"
+            },
+            {
+              "label": "Memory",
+              "value": "32K 36-bit words"
+            },
+            {
+              "label": "Legacy",
+              "value": "the first multi-user interactive OS"
+            }
+          ],
+          "source": "Wikipedia “Compatible Time-Sharing System” — https://en.wikipedia.org/wiki/Compatible_Time-Sharing_System; MIT, history of CTSS — https://people.csail.mit.edu/saltzer/CTSS/CTSS-Documents/CTSS_50th_anniversary_web_03.pdf",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "os-its": {
+      "title": "ITS",
+      "what": "The MIT Artificial Intelligence Lab's OS, deliberately incompatible with CTSS and Multics.",
+      "who": "1964–1967, MIT, PDP-6, then PDP-10.",
+      "hook": "It had **no memory protection**: any user could bring the whole machine down, and this was considered normal — protection seemed a luxury.",
+      "why": "A single address space in its purest form: maximum speed, zero guarantees.",
+      "links": [
+        "PDP-10",
+        "MDL",
+        "MIT hacker culture."
+      ],
+      "sources": [
+        "Wikipedia “Incompatible Timesharing System”",
+        "ITS source archive"
+      ],
+      "blocks": [
+        {
+          "title": "Capabilities and limitations",
+          "content": "ITS deliberately omitted memory protection: this simplified debugging and made the system faster, but a bug in any program could halt the machine. The OS remained in use until 1990 and became the environment of early MIT culture."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "OS passport: platform, dates and architectural features.",
+          "rows": [
+            {
+              "label": "Platform",
+              "value": "PDP-6, then PDP-10"
+            },
+            {
+              "label": "Dates",
+              "value": "1964–1967, MIT"
+            },
+            {
+              "label": "Type",
+              "value": "interactive time-sharing OS"
+            },
+            {
+              "label": "Memory protection",
+              "value": "none, single address space"
+            },
+            {
+              "label": "Users",
+              "value": "AI Lab and Project MAC"
+            },
+            {
+              "label": "Legacy",
+              "value": "environment for TECO, Emacs, MacLisp"
+            }
+          ],
+          "source": "Wikipedia “Incompatible Timesharing System” — https://en.wikipedia.org/wiki/Incompatible_Time-Sharing_System; ITS source archive — https://github.com/PDP-10/its",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "os-vm-370": {
+      "title": "VM/370",
+      "what": "A hypervisor that gives each user a full-fledged virtual machine.",
+      "who": "Announced — August 2, 1972, IBM, System/370.",
+      "hook": "A user ran their own CMS inside and could reboot “their computer” without touching anyone else's — an idea that only returned in the 2000s.",
+      "why": "One system can run others as guests, but guests share the processor, memory and I/O channels. On mainframes the idea never stopped, while on x86 it became mainstream only in the 1990s–2000s.",
+      "links": [
+        "CP-67",
+        "CMS",
+        "z/VM."
+      ],
+      "sources": [
+        "IBM, history of VM/370",
+        "Wikipedia “VM (operating system)”"
+      ],
+      "blocks": [
+        {
+          "title": "Capabilities and limitations",
+          "content": "VM/370 ran several virtual machines with their own CMS; a guest could reboot its environment without disturbing its neighbors. Virtualization remained mainstream on IBM mainframes and returned to x86 in the 1990s–2000s."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "OS passport: platform, hypervisor role and components.",
+          "rows": [
+            {
+              "label": "Platform",
+              "value": "IBM System/370"
+            },
+            {
+              "label": "Announcement",
+              "value": "August 2, 1972"
+            },
+            {
+              "label": "Type",
+              "value": "hypervisor"
+            },
+            {
+              "label": "Guest environment",
+              "value": "CMS (Conversational Monitor System)"
+            },
+            {
+              "label": "Predecessor",
+              "value": "CP-67 / CP/CMS"
+            },
+            {
+              "label": "Successor",
+              "value": "IBM z/VM"
+            },
+            {
+              "label": "Task",
+              "value": "isolating many virtual machines on one server"
+            }
+          ],
+          "source": "IBM, history of VM/370 — https://www.ibm.com/support/pages/zvm/history/50th/vm370ori.pdf; Wikipedia “VM (operating system)” — https://en.wikipedia.org/wiki/VM_(operating_system)",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "os-multics": {
+      "title": "Multics",
+      "what": "A multi-user OS with segmented-paged memory and protection rings.",
+      "who": "Project from 1964, working version — 1969, GE-645, then Honeywell 6180.",
+      "hook": "Eight protection rings and a hierarchical file system appeared here — yet the system became famous as “the one that led to Unix being invented”.",
+      "why": "The main source of isolation: it gives protection against panic, but every memory access goes through the MMU and costs speed.",
+      "links": [
+        "Unix",
+        "protection rings",
+        "segmentation."
+      ],
+      "sources": [
+        "multicians.org, history of Multics",
+        "Wikipedia “Multics”"
+      ],
+      "blocks": [
+        {
+          "title": "Capabilities and limitations",
+          "content": "Multics introduced protection rings, segmentation with paging and a single hierarchical directory. The system was complex and required powerful machines, but its ideas entered Unix and later OSes."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "OS passport: history, architecture and protection model.",
+          "rows": [
+            {
+              "label": "Platform",
+              "value": "GE-645, then Honeywell 6180"
+            },
+            {
+              "label": "Development",
+              "value": "from 1964, MIT / Bell Labs / GE"
+            },
+            {
+              "label": "Working version",
+              "value": "1969"
+            },
+            {
+              "label": "Memory",
+              "value": "segmented-paged organization"
+            },
+            {
+              "label": "Protection",
+              "value": "8 protection rings"
+            },
+            {
+              "label": "File system",
+              "value": "hierarchical, a single address space for files"
+            },
+            {
+              "label": "Legacy",
+              "value": "inspired Unix"
+            }
+          ],
+          "source": "multicians.org, history of Multics — https://multicians.org/; Wikipedia “Multics” — https://en.wikipedia.org/wiki/Multics",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "os-cp-m": {
+      "title": "CP/M",
+      "what": "An OS for 8-bit microcomputers, split into CCP, BDOS and BIOS.",
+      "who": "1974, Digital Research, Gary Kildall.",
+      "hook": "It was BIOS — a thin layer beneath the OS — that let the same system run on dozens of incompatible machines.",
+      "why": "A thin abstraction layer makes a system portable: one written solution cheapens all future platforms.",
+      "links": [
+        "MS-DOS",
+        "S-100",
+        "8080/Z80."
+      ],
+      "sources": [
+        "Computer History Museum, CP/M source code",
+        "Wikipedia “CP/M”"
+      ],
+      "blocks": [
+        {
+          "title": "Capabilities and limitations",
+          "content": "The split into a machine-dependent BIOS and portable CCP/BDOS allowed CP/M to run on dozens of incompatible machines. The OS became the standard for 8-bit computers until the arrival of the IBM PC and MS-DOS."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "OS passport: platform, structure and purpose.",
+          "rows": [
+            {
+              "label": "Platform",
+              "value": "Intel 8080, Zilog Z80 and compatible"
+            },
+            {
+              "label": "Year",
+              "value": "1974"
+            },
+            {
+              "label": "Author",
+              "value": "Gary Kildall, Digital Research"
+            },
+            {
+              "label": "Structure",
+              "value": "CCP, BDOS, BIOS"
+            },
+            {
+              "label": "Address space",
+              "value": "64 KB"
+            },
+            {
+              "label": "Storage",
+              "value": "8″ and 5.25″ floppy disks"
+            },
+            {
+              "label": "Legacy",
+              "value": "prototype of MS-DOS"
+            }
+          ],
+          "source": "Computer History Museum, CP/M source code — https://computerhistory.org/blog/early-digital-research-cpm-source-code/; Wikipedia “CP/M” — https://en.wikipedia.org/wiki/CP/M",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "os-amigaos-1-x": {
+      "title": "AmigaOS 1.x",
+      "what": "A home computer OS with preemptive multitasking.",
+      "who": "1985, Commodore, Amiga 1000.",
+      "hook": "The Exec kernel took about 13 KB — less than today's icon — and still switched tasks with priorities.",
+      "why": "Shows achievable compactness: 13 KB for full multitasking.",
+      "links": [
+        "Exec",
+        "Intuition",
+        "Agnus/Denise/Paula."
+      ],
+      "sources": [
+        "AmigaOS — official website",
+        "Wikipedia “Exec (Amiga)”"
+      ],
+      "blocks": [
+        {
+          "title": "Capabilities and limitations",
+          "content": "AmigaOS 1.x gave the home machine preemptive multitasking and a graphical interface. Its main purpose was working with graphics and sound; compatibility with UNIX and PC was limited to emulation and individual programs."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "OS passport: versions, platform and components.",
+          "rows": [
+            {
+              "label": "Platform",
+              "value": "Commodore Amiga 1000, Motorola 68000"
+            },
+            {
+              "label": "Versions 1.x",
+              "value": "AmigaOS 1.0 (1985), 1.1 (1986), 1.2 (1986), 1.3 (1988)"
+            },
+            {
+              "label": "Kernel",
+              "value": "Exec, about 13 KB"
+            },
+            {
+              "label": "Interface",
+              "value": "Intuition"
+            },
+            {
+              "label": "File system",
+              "value": "AmigaDOS / OFS"
+            },
+            {
+              "label": "Multitasking",
+              "value": "preemptive, priority-based"
+            },
+            {
+              "label": "Storage",
+              "value": "3.5″ floppy disk, 880 KB"
+            }
+          ],
+          "source": "AmigaOS — official website — https://www.amigaos.net/; Wikipedia “Exec (Amiga)” — https://en.wikipedia.org/wiki/Exec_(Amiga)",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "os-sel4": {
+      "title": "seL4",
+      "what": "A microkernel with a formal proof of functional correctness.",
+      "who": "Development from 2004, publication — 2009, NICTA (now Data61, Australia); proven kernel correctness on ARMv7, ports to x86 and RISC-V.",
+      "hook": "It was mathematically proven that the implementation matches the specification — so “panic excluded” here is not marketing but a theorem.",
+      "why": "Panic is excluded mathematically, but every new module requires a formal proof, and development timelines grow severalfold.",
+      "links": [
+        "L4",
+        "capability",
+        "verification."
+      ],
+      "sources": [
+        "sel4.systems",
+        "Wikipedia “seL4”"
+      ],
+      "blocks": [
+        {
+          "title": "Capabilities and limitations",
+          "content": "seL4 moves drivers and services into user space, and the correctness of the kernel on ARMv7 is formally proven against the specification. The price is development complexity and the need to re-prove properties whenever the kernel changes."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "OS passport: microkernel, verification and platforms.",
+          "rows": [
+            {
+              "label": "Development",
+              "value": "from 2004, NICTA / Data61 (Australia)"
+            },
+            {
+              "label": "Publication",
+              "value": "2009"
+            },
+            {
+              "label": "Type",
+              "value": "microkernel"
+            },
+            {
+              "label": "Verification",
+              "value": "formal proof of kernel functional correctness (ARMv7)"
+            },
+            {
+              "label": "Architectures",
+              "value": "ARM, x86, RISC-V"
+            },
+            {
+              "label": "License",
+              "value": "BSD-2-Clause"
+            },
+            {
+              "label": "Kernel size",
+              "value": "about 10 thousand lines of code"
+            }
+          ],
+          "source": "sel4.systems — https://sel4.systems/; Wikipedia “seL4” — https://en.wikipedia.org/wiki/SeL4",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "os-templeos": {
+      "title": "TempleOS",
+      "what": "An OS written from scratch by one person, with its own language HolyC.",
+      "who": "From 2003 (as J Operating System), named TempleOS from 2013, Terry Davis, x86-64.",
+      "hook": "Everything ran in ring 0 and in a single address space, without paging: any application bug crashed the whole machine.",
+      "why": "Shows that absolute speed is inseparable from absolute fragility: without protection, any bug brings the machine down.",
+      "links": [
+        "HolyC",
+        "single address space",
+        "ring 0."
+      ],
+      "sources": [
+        "templeos.org archive",
+        "Wikipedia “TempleOS”"
+      ],
+      "blocks": [
+        {
+          "title": "Capabilities and limitations",
+          "content": "TempleOS was written from scratch by a single author: the kernel, the HolyC compiler and the graphical shell. Dropping paging and memory protection gave low latency, but any application bug could bring the system down."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "OS passport: author, architecture and language.",
+          "rows": [
+            {
+              "label": "Author",
+              "value": "Terry Davis"
+            },
+            {
+              "label": "Dates",
+              "value": "from 2003 (J Operating System), TempleOS from 2013"
+            },
+            {
+              "label": "Architecture",
+              "value": "x86-64"
+            },
+            {
+              "label": "Language",
+              "value": "HolyC"
+            },
+            {
+              "label": "Protection",
+              "value": "ring 0, single address space, no paging"
+            },
+            {
+              "label": "Graphics",
+              "value": "own interface and compiler"
+            },
+            {
+              "label": "Status",
+              "value": "frozen after 2017"
+            }
+          ],
+          "source": "templeos.org archive — https://templeos.org/; Wikipedia “TempleOS” — https://en.wikipedia.org/wiki/TempleOS",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    },
+    "os-menuetos": {
+      "title": "MenuetOS",
+      "what": "A GUI OS written entirely in assembly and fitting on a floppy disk.",
+      "who": "MenuetOS — 2000, Ville Turjanmaa; KolibriOS — 2004 fork, about 1.44 MB.",
+      "hook": "Assembly here is not an optimization but an ideology: a system with windows, files and networking is smaller than a single photograph.",
+      "why": "Confirms that choosing pure assembly saves resources but severely limits the set of available ready-made components.",
+      "links": [
+        "FASM",
+        "1.44 MB floppy disk",
+        "44 MB",
+        "KolibriOS."
+      ],
+      "sources": [
+        "MenuetOS — official website",
+        "KolibriOS — official website",
+        "Wikipedia “KolibriOS”"
+      ],
+      "blocks": [
+        {
+          "title": "Capabilities and limitations",
+          "content": "MenuetOS is written entirely in assembly and runs a graphical interface with windows, files and networking on minimal resources. Assembly saves memory but limits portability and development speed."
+        }
+      ],
+      "artifacts": [
+        {
+          "caption": "OS passport: platform, size and features.",
+          "rows": [
+            {
+              "label": "Platform",
+              "value": "x86 (32-bit and 64-bit)"
+            },
+            {
+              "label": "Author",
+              "value": "Ville Turjanmaa"
+            },
+            {
+              "label": "Year",
+              "value": "2000"
+            },
+            {
+              "label": "Language",
+              "value": "assembly"
+            },
+            {
+              "label": "Size",
+              "value": "the GUI system fits on a 1.44 MB floppy disk"
+            },
+            {
+              "label": "Fork",
+              "value": "KolibriOS (2004)"
+            },
+            {
+              "label": "Use",
+              "value": "minimalist desktop OS"
+            }
+          ],
+          "source": "MenuetOS — official website — https://menuetos.net/; KolibriOS — official website — https://kolibrios.org/en/; Wikipedia “KolibriOS” — https://en.wikipedia.org/wiki/KolibriOS",
+          "author": "Atlas team",
+          "license": "Atlas original work"
+        }
+      ]
+    }
+  }
+}

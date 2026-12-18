@@ -51,6 +51,7 @@ const buildContentInfo = (vols: Volume[], version: string) => ({
   version,
   articleCount: vols.reduce((sum, v) => sum + v.cards.length, 0),
   filledCount: vols.reduce((sum, v) => sum + v.cards.filter((c) => c.status !== 'stub').length, 0),
+  enArticleCount: vols.reduce((sum, v) => sum + v.cards.filter((c) => c.status !== 'stub' && c.en).length, 0),
   artifactCount: vols.reduce((sum, v) => sum + v.cards.filter((c) => Array.isArray(c.artifacts) && c.artifacts.length > 0).length, 0)
 });
 
@@ -130,6 +131,7 @@ export default function App() {
     version: metaData.contentVersion,
     articleCount: metaData.articles,
     filledCount: metaData.filled,
+    enArticleCount: metaData.enArticles,
     artifactCount: metaData.artifactCards
   });
   const [contentPackActive, setContentPackActive] = createSignal(false);
@@ -501,6 +503,7 @@ export default function App() {
       version: metaData.contentVersion,
       articleCount: metaData.articles,
       filledCount: metaData.filled,
+      enArticleCount: metaData.enArticles,
       artifactCount: metaData.artifactCards
     });
     setContentPackActive(false);
@@ -731,6 +734,7 @@ export default function App() {
           appVersion={metaData.appVersion}
           articleCount={contentInfo().articleCount}
           filledCount={contentInfo().filledCount}
+          enArticleCount={contentInfo().enArticleCount}
           artifactCount={contentInfo().artifactCount}
           contentPackActive={contentPackActive()}
           contentNotice={contentNotice()}

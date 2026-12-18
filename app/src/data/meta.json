@@ -1,8 +1,9 @@
 {
   "appVersion": "0.1.0",
-  "contentVersion": "2026-12-17",
+  "contentVersion": "2026-12-18",
   "volumes": 11,
   "articles": 5032,
   "filled": 140,
-  "artifactCards": 140
+  "artifactCards": 140,
+  "enArticles": 140
 }
