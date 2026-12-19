@@ -190,7 +190,7 @@
         },
         {
           "title": "Music and sound",
-          "content": "The soundtrack was written by Purple Motion and Skaven — members of Future Crew and authors of the tracker editor Scream Tracker (Scream Tracker 3 was released in 1994). The demo supported Sound Blaster Pro and Gravis Ultrasound; the music and effects are tightly tied to the scenes, which makes watching it resemble a music video. It is precisely the combination of tracker music, graphics and choreography of scenes that is most often named as the reason for Second Reality's success."
+          "content": "The soundtrack was written by Purple Motion and Skaven — members of Future Crew; the music is stored in the Scream Tracker 3 format, whose tracker editor was written by PSI (Sami Tammilehto) and released in 1994. The demo supported Sound Blaster Pro and Gravis Ultrasound; the music and effects are tightly tied to the scenes, which makes watching it resemble a music video. It is precisely the combination of tracker music, graphics and choreography of scenes that is most often named as the reason for Second Reality's success."
         },
         {
           "title": "Legacy and open source",
@@ -397,8 +397,8 @@
     "demo-future-crew": {
       "title": "Future Crew",
       "what": "Future Crew is a Finnish demogroup from Helsinki, one of the key teams of the PC scene: author of Second Reality, the tracker music editor Scream Tracker and co-organiser of the Assembly demoparty. The group grew out of a C64 collective, moved to the PC and released works that became calling cards of the IBM PC era. Its members — Abyss, Gore, Psi, Purple, Skaven, Trug and Wildfire — linked the demoscene with the games industry.",
-      "who": "Founded in 1986 in Helsinki as a C64 group, on the PC since 1988 and active until the mid-1990s. Members include Abyss, Gore, Psi, Purple, Skaven, Trug and Wildfire. The first Assembly in July 1992 was organised by Future Crew, Complex and Rebels; the party ran on 24–26 July 1992 in Kauniainen. Second Reality was known in development as Unreal ][ – The 2nd Reality, and its premiere took place on 30 July 1993 at Assembly 1993.",
-      "hook": "Scene and industry grew from the same company: Remedy Entertainment (Max Payne, Control), Futuremark (3DMark), Bugbear Entertainment and Bitboys came out of Future Crew — the demoscene became a talent pool for the games industry. In August 2013, to mark 20 years of Second Reality, the group published the source code and data on GitHub under the Unlicense, in the repository mtuomi/SecondReality.",
+      "who": "Founded in 1986 in Helsinki as a C64 group, on the PC since 1988 and active until the mid-1990s. Members include Abyss, Gore, Psi, Purple, Skaven, Trug and Wildfire. The first Assembly in July 1992 was organised by Future Crew, Complex and Rebels; the party ran on 24–26 July 1992 in Kauniainen. Second Reality was known in development as Unreal ][ – The 2nd Reality, and its premiere took place on 31 July 1993 at Assembly 1993.",
+      "hook": "Scene and industry grew from the same group: Remedy Entertainment (Max Payne, Control), Futuremark (3DMark), Bugbear Entertainment and Bitboys came out of Future Crew — the demoscene became a talent pool for the games industry. In August 2013, to mark 20 years of Second Reality, the group published the source code and data on GitHub under the Unlicense, in the repository mtuomi/SecondReality.",
       "why": "Future Crew is a key first-generation group: its members were at the origins of Assembly and the early PC parties, and demoscene experience later led to the founding of Remedy. The group's works — Unreal (1992) and Second Reality (1993) — showed that an IBM PC with VGA and a Sound Blaster could match the best Amiga demos, and Scream Tracker became a mass tool for tracker music. A whole generation of coders grew up on these works, and the group itself remains a reference point for the PC scene.",
       "links": [
         "Second Reality",
@@ -413,11 +413,11 @@
       "blocks": [
         {
           "title": "History",
-          "content": "The group appeared in 1986 in Helsinki as a Commodore 64 collective; since 1988 its members had moved to the IBM PC. By the early 1990s Future Crew was one of the leading PC groups: in July 1992 its members, together with Complex and Rebels, staged the first Assembly (24–26 July 1992, Kauniainen), and then Second Reality won at Assembly 1993. The group's activity belongs to the mid-1990s, when its members also began moving into the industry. Since then Assembly has been annual and remains Finland's main party."
+          "content": "The group appeared in 1986 in Helsinki as a Commodore 64 collective; since 1988 its members had moved to the IBM PC. By the early 1990s Future Crew was one of the leading PC groups: in July 1992 its members, together with Complex and Rebels, staged the first Assembly (24–26 July 1992, Kauniainen), and then Second Reality won at Assembly 1993. The group remained active into the mid-1990s, when its members also began moving into the industry. Since then Assembly has been annual and remains Finland's main party."
         },
         {
           "title": "Key works",
-          "content": "Unreal is a demo released in July 1992 at Assembly 1992 that took 1st place in the PC demo competition; Abyss made the graphics and Skaven and Purple Motion the music. Second Reality (premiere on 30 July 1993 at Assembly 1993, 1st place in PC Demo) is a single show of two- and three-dimensional effects to tracker music; the credits list Trug (code, 3D graphics and animation), Abyss (additional design), Purple Motion and Skaven (music). The public release came out in October 1993. Scream Tracker is the MOD music editor the group developed; Scream Tracker 3 was released in 1994."
+          "content": "Unreal is a demo released in July 1992 at Assembly 1992 that took 1st place in the PC demo competition; Abyss made the graphics and Skaven and Purple Motion the music. Second Reality (premiere on 31 July 1993 at Assembly 1993, 1st place in PC Demo) is a single show of two- and three-dimensional effects to tracker music; the credits list Trug (code, 3D graphics and animation), Abyss (additional design), Purple Motion and Skaven (music). The public release came out in October 1993. Scream Tracker is the MOD music editor the group developed; Scream Tracker 3 was released in 1994."
         },
         {
           "title": "Legacy",
@@ -548,7 +548,7 @@
       "title": "Assembly",
       "what": "Assembly is an annual demoparty in Finland, one of the oldest and largest in the world and the country's biggest computer event. The first Assembly took place on 24–26 July 1992 at the Kasavuoren koulukeskus school in Kauniainen, and since 2014 the party has been hosted by the Messukeskus expo centre in Helsinki. Today it is a hybrid of demoparty and large gaming festival with esports, music and seminars.",
       "who": "The first party was conceived by members of the demo group Rebels, and Meegosh was the main organiser together with Rebels, Complex and Future Crew; in 1992 Assembly drew over 700 visitors. In 1995 the team of 60–80 people incorporated as the non-profit company Assembly Organizing Oy. Today over 400 volunteers prepare the event, its key figures are Pekka Aakko (Pehu) and Jussi Laakkonen (Abyss), and in 2018 Telia Company became the majority shareholder.",
-      "hook": "Assembly hosted the premieres of Unreal (1992) and Second Reality (1993) by Future Crew. In 1999 the party welcomed over 5,000 attendees and 3,500 computers at Helsinki Halli, and in 2021, because of COVID-19, it went online for the first time as Assembly Online. Since 2007 the event has also had a winter edition, Assembly Winter.",
+      "hook": "Assembly hosted the premieres of Unreal (1992) and Second Reality (1993) by Future Crew. In 1999 the party welcomed over 5,000 attendees and 3,500 computers at Helsinki Halli, and in 2021, because of the COVID-19 pandemic, the party went online as Assembly Online. Since 2007 the event has also had a winter edition, Assembly Winter.",
       "why": "Assembly sets the rhythm of the demoscene: its deadline defines the release calendar, and a win here cements a group's status for years. Besides demos it hosts music, graphics and gaming competitions, seminars and robot wars, while the AssemblyTV team of over 60 people runs the broadcasts. For new groups, appearing at Assembly remains the entry point to the wider scene, and its annual deadline sets the release date for many crews in Finland and Europe at once.",
       "links": [
         "Future Crew",
@@ -609,7 +609,7 @@
             },
             {
               "label": "Volunteers",
-              "value": "over 400; AssemblyTV of over 60 people"
+              "value": "over 400; AssemblyTV with over 60 people"
             }
           ],
           "source": "Wikipedia «Assembly (demoparty)», official assembly.org website, assembly.org — History of Assembly",
@@ -693,8 +693,8 @@
     },
     "demo-commodore-64": {
       "title": "Commodore 64",
-      "what": "The Commodore 64 (C64) is an 8-bit home computer released by Commodore in January 1982. The machine is built on the MOS 6510 processor running at about 1 MHz (0.985 MHz in PAL, 1.023 MHz in NTSC), with 64 KB of RAM, the SID 6581 sound chip and the VIC-II video controller. The C64 remains one of the best-selling home computers in history and one of the main platforms of the demoscene.",
-      "who": "Commodore International of the USA released the C64 in January 1982 at an introductory price of 595 dollars (1395 marks in Germany). Sales from 1982 to 1993 are estimated at 12.5–17 million units, about 3 million of them in Germany; some commentators cite 30 million, but that figure is considered inflated. Production continued until 1993, when Commodore collapsed under financial problems; the successor was the C128, while revisions such as the C64C (1986) and C64GS (1990) appeared alongside. The C64 sold better than its predecessor, the VIC-20, and twice received the 'computer of the year' title from an international jury of computer journalists.",
+      "what": "The Commodore 64 (C64) is an 8-bit home computer presented by Commodore in January 1982 at CES and put on sale in August 1982. The machine is built on the MOS 6510 processor running at about 1 MHz (0.985 MHz in PAL, 1.023 MHz in NTSC), with 64 KB of RAM, the SID 6581 sound chip and the VIC-II video controller. The C64 remains one of the best-selling home computers in history and one of the main platforms of the demoscene.",
+      "who": "Commodore International of the USA presented the C64 in January 1982, and the machine went on sale in August 1982 at an introductory price of 595 dollars (1395 marks in Germany). Sales are estimated at 12.5–17 million units, about 3 million of them in Germany; some commentators cite 30 million, but that figure is considered inflated. Production continued until 1993–1994 (sources differ), and in 1994 Commodore went bankrupt over financial problems; the successor was the C128, while revisions such as the C64C (1986) and C64GS (1990) appeared alongside. The C64 sold better than its predecessor, the VIC-20, and twice received the 'computer of the year' title from an international jury of computer journalists.",
       "hook": "The C64's main secret is not CPU power but the VIC-II and SID chips, which can be reconfigured on the fly: demos written for it are among the densest code in the world. With a price of 595 dollars and a large games market, the C64 quickly became a mass-market machine, and its 64 KB and 1 MHz still fuel competition between demo groups.",
       "why": "The limited hardware of the C64 stimulates virtuoso tricks: raster lines, sprites, hidden registers and digital SID music became the school of the demoscene. The C64 shows how 64 KB and a 1 MHz processor still supply material for competitions decades after release, and its SID chip is still heard in new releases. Many techniques — raster interrupts, sprite multiplexers, digital samples through the SID — were born here and became the canon of the 8-bit scene.",
       "links": [
@@ -726,7 +726,7 @@
           "rows": [
             {
               "label": "Year",
-              "value": "1982 (produced until 1993)"
+              "value": "1982 (produced until 1993–1994)"
             },
             {
               "label": "Manufacturer",
@@ -754,7 +754,7 @@
             },
             {
               "label": "Price and sales",
-              "value": "595 dollars; 12.5–17 million units by 1993"
+              "value": "595 dollars; 12.5–17 million units"
             }
           ],
           "source": "Wikipedia «Commodore 64», C64-Wiki",
@@ -766,7 +766,7 @@
     "demo-amiga-500": {
       "title": "Amiga 500",
       "what": "The Amiga 500 (A500) is a Commodore home computer released in 1987 that became the best-selling Amiga model. Inside are a Motorola 68000 processor at 7.09 MHz (PAL) or 7.16 MHz (NTSC), 512 KB of chip RAM, the OCS chipset and a built-in 3.5-inch disk drive holding 880 KB; the machine offered pre-emptive multitasking and colour graphics from a 4096-colour palette.",
-      "who": "Commodore announced the A500 at CES in January 1987 together with the Amiga 2000. It appeared in the Netherlands in April 1987, in the rest of Europe in May, and in the US and UK in October 1987 at 699 dollars and 499 pounds; in mid-1988 the British price fell from 499 to 399 pounds. Production ran until 1992, with about 2.6 million machines sold, 1,160,500 of them in Germany; the model was sold in retail next to the Commodore 64 and outsold the Amiga 1000.",
+      "who": "Commodore announced the A500 at CES in January 1987 together with the Amiga 2000. It appeared in the Netherlands in April 1987, in the rest of Europe in May, and in the US and UK in October 1987 at 699 dollars and 499 pounds; in mid-1988 the British price fell from 499 to 399 pounds. Production ran until 1992, with about 2.6 million machines sold, 1,160,500 of them in Germany (including Amiga 500 Plus sales); the model was sold in retail next to the Commodore 64 and outsold the Amiga 1000.",
       "hook": "The Amiga 500 was the first home computer with pre-emptive multitasking and offered colour graphics against the monochrome Macintosh and the colour-limited IBM PC. Its OCS chipset showed up to 32 on-screen colours from a 4096-colour palette, while HAM and Extra HalfBrite modes allowed thousands of shades; sound came from 4 channels of 8-bit PCM up to 28 kHz.",
       "why": "The Amiga 500 is an icon of the Amiga era and one of the key demo platforms: an affordable price and a games library made it a people's machine, while hardware limits pushed sceners towards unconventional techniques. The demoscene loved it for Copper and Blitter, coprocessors that synchronised effects with the scanline without CPU involvement.",
       "links": [
@@ -826,7 +826,7 @@
             },
             {
               "label": "Sales",
-              "value": "about 2.6 million; 1,160,500 in Germany; until 1992"
+              "value": "about 2.6 million; 1,160,500 in Germany (incl. A500 Plus); until 1992"
             }
           ],
           "source": "Wikipedia «Amiga 500», Wikipedia «Amiga»",
@@ -838,7 +838,7 @@
     "demo-amiga-1200": {
       "title": "Amiga 1200",
       "what": "The Amiga 1200 (A1200) is a Commodore home computer released on 21 October 1992. It is a 32-bit machine based on the Motorola 68EC020 processor at 14.18 MHz (PAL) or 14.32 MHz (NTSC), with 2 MB of Chip RAM and the new AGA chipset; it was the last mass-market Amiga with its own set of graphical improvements.",
-      "who": "Commodore presented the A1200 a few months after the Amiga 600 at 399 pounds in the UK and 599 dollars in the US; 30,000 machines were available on the first day in Britain. The model's codename is Channel Z, and sales in Germany are estimated at 95,500 machines. After Commodore's bankruptcy in 1994 the A1200 was relaunched by Escom in 1995 at 399 pounds, and the model was finally discontinued in 1996.",
+      "who": "Commodore presented the A1200 a few months after the Amiga 600 at 399 pounds in the UK; the US price is ambiguous — the lead of the Wikipedia article gives 599 dollars, the infobox of the same article gives 699 dollars (a discrepancy within one source, the exact price is disputed); 30,000 machines were available on the first day in Britain. The model's codename is Channel Z, and sales in Germany are estimated at 95,500 machines. After Commodore's bankruptcy in 1994 the A1200 was relaunched by Escom in 1995 at 399 pounds, and the model was finally discontinued in 1996.",
       "hook": "The AGA chipset raised the palette from 4096 colours to 16.8 million shades: up to 256 colours on screen in the normal mode and up to 262,144 colours in the improved HAM-8 mode. The A1200 architecture became the basis of the Amiga CD32 game console (1993), but the model did not repeat the success of the Amiga 500, and Commodore went bankrupt in 1994. The AGA chipset was meant to answer VGA-compatible PCs, but the bankruptcy of Commodore cut the line short.",
       "why": "The A1200 shows the late evolution of the Amiga as a gaming and demoscene machine: in the demoscene it, usually with a CPU upgrade, was used throughout the 1990s and beyond. Its weak points — the modest stock 68EC020, expensive custom chips and a high price — did not stop it from becoming the workhorse of late Amiga demos and games. The machine was Commodore's last low-budget model before bankruptcy and is valued by collectors today for its compact case, internal hard disk and expandability.",
       "links": [
@@ -857,7 +857,7 @@
         },
         {
           "title": "What it could do",
-          "content": "The A1200 carried AmigaOS 3.0 with Kickstart 3.0 (revision 39.106), 512 KB of ROM, a 3.5-inch drive holding 880 KB, a PCMCIA Type II slot, an internal 44-pin ATA interface for a 2.5-inch hard disk, two DE9 ports, RS-232 and a Centronics parallel port. In a 470×241×76.2 mm case weighing 3.6 kg sat a 96-key keyboard; the bundle included Deluxe Paint IV AGA and a word processor. Later Escom and Amiga Technologies versions received AmigaOS 3.1, and with a Blizzard PPC board even AmigaOS 4 and MorphOS. A free board upgrade for Escom machines fixed floppy drive compatibility with some Amiga 500 games."
+          "content": "The A1200 carried AmigaOS 3.0 with Kickstart 3.0 (revision 39.106), 512 KB of ROM, a 3.5-inch drive holding 880 KB, a PCMCIA Type II slot, an internal 44-pin ATA interface for a 2.5-inch hard disk, two DE9 ports, RS-232 and a Centronics parallel port. In a 470×241×76.2 mm case weighing 3.6 kg sat a 96-key keyboard; the bundle included Deluxe Paint IV AGA and a word processor. Later Escom and Amiga Technologies versions received AmigaOS 3.1, and with a Blizzard PPC board even AmigaOS 4 and MorphOS. A free board upgrade for Escom machines fixed the floppy drive's incompatibility with some software."
         },
         {
           "title": "Place in the scene",
@@ -898,7 +898,7 @@
             },
             {
               "label": "Price and sales",
-              "value": "399 pounds / 599 dollars; 95,500 units in Germany by 1996"
+              "value": "399 pounds (UK); US — 599 dollars (Wikipedia lead) vs 699 dollars (infobox), exact price disputed; 95,500 units in Germany by 1996"
             }
           ],
           "source": "Wikipedia «Amiga 1200», Wikipedia «Amiga»",
@@ -910,7 +910,7 @@
     "demo-atari-st": {
       "title": "Atari ST",
       "what": "The Atari ST is a family of 16-bit home computers released by Atari Corporation in 1985. The first model, the 520ST, arrived in June 1985 with a Motorola 68000 processor at 8 MHz, 512 KB of RAM and built-in MIDI ports, while the TOS operating system with its GEM graphical interface was stored in ROM. The machine became a direct rival to the Apple Macintosh and the Commodore Amiga 1000.",
-      "who": "Atari Corporation was created by Jack Tramiel and his sons after buying Atari's consumer division from Warner in 1984. The computer was designed by a team led by Shiraz Shivji; the 1040ST of 1986 was the first mass-market machine to offer 1 MB of RAM for under 1000 dollars. The TOS system with its GEM interface was developed by Digital Research, and 520ST supplies began in the summer of 1985.",
+      "who": "Atari Corporation was created by Jack Tramiel and his sons after buying Atari's consumer division from Warner in 1984. The computer was designed by a team led by Shiraz Shivji; the 1040ST of 1986 was one of the earliest mass-market machines to offer 1 MB of RAM for under 1000 dollars. The GEM interface for the TOS system was developed by Digital Research, and 520ST supplies began in the summer of 1985.",
       "hook": "The letters ST stand for «Sixteen/Thirty-two»: a 16-bit external data bus with the 32-bit internal architecture of the 68000 processor. Two MIDI ports (In and Out) sat right on the motherboard, and the SM124 monochrome monitor offered 640×400 resolution — out of reach for most home machines in 1985.",
       "why": "The Atari ST shows an alternative branch of the 16-bit demoscene: for about 800 dollars it offered a palette of 512 colours, three-channel sound and 512 KB of RAM, while built-in MIDI ports made it the working machine of musicians. The ST demoscene grew on raster tricks, chiptune and overscan, yet stayed in the shadow of the more powerful Amiga 500 — and kept its own history of games and demos, including ports from the Amiga. That is why the ST is still called the musicians' machine.",
       "links": [
@@ -997,7 +997,7 @@
       "blocks": [
         {
           "title": "Specifications",
-          "content": "A Z80A processor at 3.5 MHz, 16 KB of ROM, 16 to 48 KB of RAM. Video memory takes 6912 bytes: 6144 bytes of bitmap data and 768 bytes of attributes; the 256×192 screen is split into 32×24 character cells of 8×8 pixels. Each cell allows only two colours from a palette of 15 shades plus a brightness bit, and the frame runs at 50 Hz. Sound came from a 1-bit beeper via port 254; in 1986 the 128 model got the three-channel AY-3-8912 synth, and in 1986–1987 the Spectrum +2 and +3 kept 128 KB of memory and added an improved keyboard."
+          "content": "A Z80A processor at 3.5 MHz, 16 KB of ROM, 16 to 48 KB of RAM. Video memory takes 6912 bytes: 6144 bytes of bitmap data and 768 bytes of attributes; the 256×192 screen is split into 32×24 character cells of 8×8 pixels. Each cell allows only two colours from a palette of 15 shades plus a brightness bit, and the frame runs at 50 Hz. Sound came from a 1-bit beeper via port 254; in 1985–1986 the 128 model got the three-channel AY-3-8912 synth, and in 1986–1987 the Spectrum +2 and +3 kept 128 KB of memory and added an improved keyboard."
         },
         {
           "title": "What it could do",
@@ -1005,7 +1005,7 @@
         },
         {
           "title": "Place in the scene",
-          "content": "In the USSR and Eastern Europe the Spectrum became the main home computer of the 1980s: many clones and home-built machines turned it into a mass amateur and educational platform. The Western scene valued small 48-kilobyte masterpieces: the memory limit and 1-bit sound turned every work into a race for resources. The 1986–1987 models — the Spectrum 128, +2 and +3 — added 128 KB and the AY-3-8912 chip, yet demo authors more often chose the classic 48 KB version for compatibility with real hardware, while clones such as the 128 KB Pentagon got a scene of their own. Emulators still let people run 48-kilobyte works on any computer, and Spectrum competitions continue to this day."
+          "content": "In the USSR and Eastern Europe the Spectrum became the main home computer of the 1980s: many clones and home-built machines turned it into a mass amateur and educational platform. The Western scene valued small 48-kilobyte masterpieces: the memory limit and 1-bit sound turned every work into a race for resources. The 1985–1987 models — the Spectrum 128, +2 and +3 — added 128 KB and the AY-3-8912 chip, yet demo authors more often chose the classic 48 KB version for compatibility with real hardware, while clones such as the 128 KB Pentagon got a scene of their own. Emulators still let people run 48-kilobyte works on any computer, and Spectrum competitions continue to this day."
         }
       ],
       "artifacts": [
@@ -1077,7 +1077,7 @@
         },
         {
           "title": "What it gave the market",
-          "content": "Low price and a simple architecture made the 6502 the standard of dozens of machines: from the Apple II and Atari to the NES, as well as peripheral processors and arcade cabinets. A generation of Commodore 64 demosceners grew up on it: 1 MHz, 64 KB of RAM and the 3-channel SID sound encouraged demos that compressed data into 48 KB, while out of 64 KB of RAM about 38 KB remained for programs. Derivatives live on: the WDC 65C816 powered the SNES of 1990, and modern retro platforms use the 65C02. The price of 25 dollars in 1975 was the key argument: rivals cost several times more, so the 6502 was chosen not only for its architecture but also to save money on the board."
+          "content": "Low price and a simple architecture made the 6502 the standard of dozens of machines: from the Apple II and Atari to the NES, as well as peripheral processors and arcade cabinets. A generation of Commodore 64 demosceners grew up on it: 1 MHz, 64 KB of RAM and the 3-channel SID sound encouraged demos that compressed data into 48 KB, while out of 64 KB of RAM about 38 KB remained for programs. Derivatives live on: the 16-bit WDC 65C816 formed the basis of the SNES processor of 1990, and modern retro platforms use the 65C02. The price of 25 dollars in 1975 was the key argument: rivals cost several times more, so the 6502 was chosen not only for its architecture but also to save money on the board."
         }
       ],
       "artifacts": [
@@ -1197,8 +1197,8 @@
     },
     "demo-demoscena": {
       "title": "Demoscene",
-      "what": "The demoscene is a community of authors who create demos and intros: programs that show graphics and sound in real time in a show lasting minutes, with no user input. A work is a sequence of scenes changing to the music, and file size is often limited to 64 KB or 4 KB. Works are uploaded to archives and shown at festivals, and a group creates the code and graphics within a limited time.",
-      "who": "It formed in the 1980s from cracking groups: the releases of 1001 Crew and The Judges of 1986 are considered the first standalone demos. Earlier, crackers hid their signatures in game loading screens, then began competing in spectacle outside games. Today it is tens of thousands of authors, festivals, groups and online archives. Group names and author handles often remain the main badge of identity on the scene.",
+      "what": "The demoscene is a community of authors who create demos and intros: programs that show graphics and sound in real time in a show lasting minutes, with no user input. A work is a sequence of scenes changing to the music, and file size is often limited to 64 KB or 4 KB. Works are uploaded to archives and shown at demoparty festivals, where the audience votes for the best.",
+      "who": "It formed in the 1980s from cracking groups: the releases of 1001 Crew and The Judges of 1986 are considered the first standalone demos. Earlier, crackers hid their signatures in game loading screens, then began competing in spectacle outside games. An estimate of 2010 put the scene at some 10,000 participants; today it is festivals, groups and online archives. Group names and author handles often remain the main badge of identity on the scene.",
       "hook": "The demoscene exists outside the market: works are free, there is almost no prize fund, and the main reward is the audience's recognition at a demoparty. Authors compete through constraints: a 64K intro must fit code, picture and music into 64 KB, and a 4K intro into 4 KB, so procedural graphics and compression are prized here. Victory brings certificates and reputation rather than money.",
       "why": "It offers an alternative history of computer graphics: procedural generation, data compression and exact sound-to-picture synchronisation were practised at demoparties before they appeared in mass-market games and multimedia. People who later built game studios, engines and tracker music grew up here. It was here that algorithms for fast graphics, three-dimensional calculations and chip sound synthesis were worked out. The scene is more than thirty years old and has moved from cracktros to installations and programming competitions.",
       "links": [
@@ -1220,7 +1220,7 @@
         },
         {
           "title": "History and practice",
-          "content": "The genre's roots lie in the 1980s and the Commodore 64: crackers added credit screens to loaders, which grew into intros and then into standalone demos. Multi-part megademos gave way in the early 1990s to the trackmo — a continuous stream of effects with data streamed from disk; the benchmark Second Reality came out in 1993 on the PC. Today the scene is multilingual: demos are written for the Amiga, ZX Spectrum, C64, PC, mobile phones and even calculators, and many groups are professional programmers and artists. The largest venues grew out of the 1990s: The Party since 1991, Assembly since 1992, Revision since 2011."
+          "content": "The genre's roots lie in the 1980s and the Commodore 64: crackers added credit screens to loaders, which grew into intros and then into standalone demos. Multi-part megademos gave way in the early 1990s to the trackmo — a continuous stream of effects with data streamed from disk; the benchmark Second Reality came out in 1993 on the PC. Today the scene is multiplatform: demos are written for the Amiga, ZX Spectrum, C64, PC, mobile phones and even calculators, and many groups are professional programmers and artists. The scene's largest venues: The Party since 1991, Assembly since 1992, Revision since 2011."
         },
         {
           "title": "Significance",
@@ -1298,7 +1298,7 @@
         },
         {
           "title": "Classes, formats and awards",
-          "content": "Classes differ by the executable file limit: in the 64K intro competition it does not exceed 65,536 bytes, in the 4K intro competition 4,096 bytes; there are also 1K intro, 256b intro and other size categories. Some competitions restrict the platform: 8-bit Atari 800 or Commodore 64, 16-bit Amiga or Atari ST. Techniques include procedural generation, sound synthesis, executable compression and hardware tricks. Scene awards include the Scene.org Awards, presented from 2003 to 2012, and the Meteoriks, awarded annually since 2014 at the Revision party. Demoparties dedicated to compression and code keep running: Lovebyte (Netherlands, since 2021)."
+          "content": "Classes differ by the executable file limit: in the 64K intro competition it does not exceed 65,536 bytes, in the 4K intro competition 4,096 bytes; there are also 1K intro, 256b intro and other size categories. Some competitions restrict the platform: 8-bit Atari 800 or Commodore 64, 16-bit Amiga or Atari ST. Techniques include procedural generation, sound synthesis, executable compression and hardware tricks. Scene awards include the Scene.org Awards, presented from 2003 to 2012, and the Meteoriks, awarded annually since 2015 at the Revision party. Demoparties dedicated to compression and code keep running: Lovebyte (Netherlands, since 2021)."
         },
         {
           "title": "Significance and examples",
@@ -1334,7 +1334,7 @@
             },
             {
               "label": "Awards",
-              "value": "Scene.org Awards (2003–2012), Meteoriks (since 2014)"
+              "value": "Scene.org Awards (2003–2012), Meteoriks (since 2015)"
             },
             {
               "label": "Landmark works",
@@ -1543,7 +1543,7 @@
         },
         {
           "title": "Examples and significance",
-          "content": "Among the examples is fr-040 by Farbrausch (8th place at Breakpoint 2004). On Pouët.net the highest-rated 4K works include JavaScript elevated (Rgba) and The Night River. 4K intros appear regularly in competitions today as well: the archive's feed of new releases has 4K works for Windows. The key significance of the class is as a laboratory of algorithms: the techniques of procedural synthesis and code optimisation honed in 4,096 bytes moved into shaders and games, and the scene treats such works as proof that a restriction stimulates ingenuity. Recent arrivals in the archive include 4K works for Windows, and the audience votes for them in shared competitions alongside 64K intros. For authors a 4K intro is an exercise in discipline: the code has to be rewritten until it fits the limit, and the result is checked by running on real hardware. The 4klang synthesizer, used in size-limited intros, generates music by code during the show itself."
+          "content": "Among the examples is fr-040 by Farbrausch (8th place at Breakpoint 2004). Pouët.net's top of the month features JavaScript elevated (Rgba) and The Night River. 4K intros appear regularly in competitions today as well: the archive's feed of new releases has 4K works for Windows. The key significance of the class is as a laboratory of algorithms: the techniques of procedural synthesis and code optimisation honed in 4,096 bytes moved into shaders and games, and the scene treats such works as proof that a restriction stimulates ingenuity. The audience votes for such works in shared competitions alongside 64K intros. For authors a 4K intro is an exercise in discipline: the code has to be rewritten until it fits the limit, and the result is checked by running on real hardware. The 4klang synthesizer, used in size-limited intros, generates music by code during the show itself."
         }
       ],
       "artifacts": [
@@ -1816,8 +1816,8 @@
     },
     "demo-megademo": {
       "title": "megademo",
-      "what": "A megademo is a large multi-part demo with a set of unconnected parts switched by pressing a key; unlike early one-screen intros it took up much more space. The term appeared in 1987 and was current mainly on the Amiga of the late 1980s and early 1990s, after which it almost fell out of use.",
-      "who": "The first examples are Amiga works of 1987: Megademo Disk by United Software Rebels and Megademo by Antitrax 2010 (December 1987, music by Karsten Obarski). The peak of the genre is the late 1980s: Red Sector Megademo (1989), Scoopex Megademo (1989) and Budbrain Megademo (1990). Later the word returned as stylisation or irony; according to Goto80 of CHIPFLIP, in 1996–1997 it was almost single-handedly kept alive by the group Hack n' Trade.",
+      "what": "A megademo is a large multi-part demo with a set of unconnected parts switched by pressing a key; unlike early one-screen intros it took up much more space. The term seems to have emerged in 1987 and was current mainly on the Amiga of the late 1980s and early 1990s, after which it almost fell out of use.",
+      "who": "The first examples are Amiga works of 1987: Megademo Disk by United Software Rebels and Megademo by Antitrax 2010 (December 1987, music by Karsten Obarski). The peak of the genre is the late 1980s: RSI Megademo (1989), Scoopex Megademo (1989) and Budbrain Megademo (1990). Later the word returned as stylisation or irony; according to Goto80 of CHIPFLIP, in 1996–1997 it was almost single-handedly kept alive by the group Hack n' Trade.",
       "hook": "A classic megademo consists of parts not tied to one another: each shows one effect, picture or animation, and a loading screen sits between the parts. The viewer presses a key himself to move on — this is its difference from the trackmo, where the next part is loaded by a trackloader while the current one is still showing, with no pauses. This is the contrast with large seamless shows of the early 1990s such as Second Reality (1993).",
       "why": "A megademo is a mirror of the early demoscene: on the Amiga of the late 1980s this form let several groups join forces and show the maximum of skill in programming, music and graphics. The genre gave classic names — Red Sector, Scoopex, Budbrain — and faded when the viewer got used to seamless editing. Today the word is met again in retro stylisations: it denotes a multi-part structure with manual switching and a division into separate demo parts.",
       "links": [
@@ -1835,15 +1835,15 @@
       "blocks": [
         {
           "title": "Definition and mechanics",
-          "content": "A megademo is a large multi-part work: in Markku Reunanen's definition it is contrasted with early one-screen intros. Parts usually share no common plot: each demonstrates one effect, a still picture or an animation; between them a loading screen often appears, and the transition is triggered by a key. The viewer thus assembles the order of viewing himself. By comparison, the trackmo of the early 1990s loaded the next part by a trackloader right while the current one was showing and needed no loading screens; the trackloader read data from disk tracks bypassing the slow file system of the OS. A loading screen in such a structure is not a flaw but part of the rhythm: it gives a pause and marks the change of number."
+          "content": "A megademo is a large multi-part work: in Markku Reunanen's definition it is contrasted with early one-screen intros. Parts usually share no common plot: each demonstrates one effect, a still picture or an animation; between them a loading screen often appears, and the transition is triggered by a key. The viewer thus sets the pace of viewing. By comparison, the trackmo of the early 1990s loaded the next part by a trackloader right while the current one was showing and needed no loading screens; the trackloader read data from disk tracks bypassing the slow file system of the OS. A loading screen in such a structure is not a flaw but part of the rhythm: it gives a pause and marks the change of number."
         },
         {
           "title": "History and examples",
-          "content": "The word 'megademo' came into use in 1987: among the first Amiga works are Megademo Disk by United Software Rebels and the December Megademo by Antitrax 2010 with music by Karsten Obarski; in 1987 the same titles exist on the C64 too, for example Megademo by 6581 Crew and Megasoft. The heyday fell on the Amiga of the late 1980s: RSI Megademo and Scoopex Megademo (1989), Budbrain Megademo (1990). According to pouet.net, most works with this word came out in the late 1980s and early 1990s, mainly on the Amiga, after which the term practically disappeared from use."
+          "content": "The word 'megademo' came into use in 1987: among the first Amiga works are Megademo Disk by United Software Rebels and the December Megademo by Antitrax 2010 with music by Karsten Obarski; in 1987 the same titles exist on the C64 too, for example Megademo by 6581 Crew and Megasoft. The heyday fell on the Amiga of the late 1980s: RSI Megademo and Scoopex Megademo (1989), Budbrain Megademo (1990). According to scene archives (Janeway and CSDb), most works with this word came out in the late 1980s and early 1990s, mainly on the Amiga, after which the term practically disappeared from use."
         },
         {
           "title": "Place in the scene",
-          "content": "A megademo was a form of collective show: in it a group displayed different sides of mastery — programming, music, graphics. The genre gave way to seamless demo clips that by the early 1990s loaded parts without pauses; by the mid-1990s the word sounded rather ironic, and in 1996–1997 it was almost single-handedly kept alive by Hack n' Trade. Classic examples of the genre — Red Sector Megademo (1989), Scoopex Megademo (1989) and Budbrain Megademo (1990) — are today studied as an early school of editing. Large shows of the era such as Second Reality (1993) already ran as a single clip and do not belong to megademos."
+          "content": "A megademo was a form of collective show: in it a group displayed different sides of mastery — programming, music, graphics. The genre gave way to seamless demo clips that by the early 1990s loaded parts without pauses; by the mid-1990s the word sounded rather ironic, and in 1996–1997 it was almost single-handedly kept alive by Hack n' Trade. Classic examples of the genre — RSI Megademo (1989), Scoopex Megademo (1989) and Budbrain Megademo (1990) — are today studied as an early school of editing. Large shows of the era such as Second Reality (1993) already ran as a single clip and do not belong to megademos."
         }
       ],
       "artifacts": [
@@ -1872,7 +1872,7 @@
             },
             {
               "label": "Examples",
-              "value": "Red Sector Megademo (1989), Scoopex Megademo (1989), Budbrain Megademo (1990)"
+              "value": "RSI Megademo (1989), Scoopex Megademo (1989), Budbrain Megademo (1990)"
             },
             {
               "label": "Key feature",
@@ -2105,7 +2105,7 @@
       "title": "invitation",
       "what": "An invitation is a work announcing a demoparty or compo: it gives the date, venue, categories and rules of the event, and its form is an intro, graphics or a mini-demo. On pouet.net such works are catalogued as a separate type, including the 64k invitation category, where Equinox appears with «Kings of the Playground» for Evoke. An invitation is judged both as an announcement and as a work in its own right. The key part of the text is the schedule and the list of compos with their limits: they tell a participant what to prepare and whether it will be ready by the deadline.",
       "who": "The tradition took shape in the 1990s, when parties became regular and had to be announced in advance. Today invitations are published on event websites and online: the official Assembly website announces the nearest meeting — Assembly Winter 2027, 25–28 February 2027, at the Messukeskus exhibition centre in Helsinki. The demoparty.net calendar has been kept since 2005 and collects announcements from around the world, from Finnish parties to DiHalt 2027 Winter in Nizhny Novgorod.",
-      "hook": "An invitation carries the specifics on which attendance depends: dates, venue, the set of compos and the limits. When the Dream210 organisers published the compo rules on 14 December 2026 for the event of 27–31 December 2026, they separately promised remote entrants a votekey for voting. Thus an announcement turns into a tool for managing the event — and at the same time into an object of judgement.",
+      "hook": "An invitation carries the specifics on which attendance depends: dates, venue, the set of compos and the limits. When the Dream210 organisers published the compo rules on 14 December 2026 for the event of 27–30 December 2026, they separately promised remote entrants a votekey for voting. Thus an announcement turns into a tool for managing the event — and at the same time into an object of judgement.",
       "why": "An invitation ties the community to the calendar: it sets the deadline, explains the categories in advance and influences which works will appear. At the same time it is a format of its own — an intro, graphics or a 64-kilobyte mini-demo — which the audience judges on a par with competition entries. In archives invitations remain a historical document: they show how parties changed venues, formats and rules, and how the look of an invitation reflects the technical fashion of the year. For the organisers this is the first contact with future guests, and for authors a chance to make a name in a category where announcements compete.",
       "links": [
         "demoparty",
@@ -2174,7 +2174,7 @@
     "demo-kompo": {
       "title": "compo",
       "what": "A compo is a competition category at a demoparty: the organisers announce rules, limits and a deadline, accept entries, show them to the audience and hold a vote. Categories are divided by type of work — demo, intro, graphics, music — and by a platform or size restriction; the demo compo is usually considered the main one. The compo sets the rhythm of the scene: without it there would be no deadlines, no public judging and no reason to finish a work by a particular date.",
-      "who": "The format took shape at demoparties of the 1990s and remains the backbone of the programme. The calendar of major events shows the scale: The Party in Aars (1991–2002), Assembly in Helsinki (since 1992), The Gathering in Hamar (since 1992), Evoke in Cologne (since 1997), Breakpoint in Bingen (2003–2010) and its successor Revision in Saarbrucken (since 2011). Competitions also run online, while parties such as Lovebyte (since 2021) are devoted entirely to sizecoding — the fight for the smallest program size.",
+      "who": "The format took shape at demoparties of the 1990s and remains the backbone of the programme. The calendar of major events shows the scale: The Party in Aars (1991–2002), Assembly in Helsinki (since 1992), The Gathering in Hamar (since 1992), Evoke in Cologne (since 1997), Breakpoint in Bingen (2003–2010) and its successor Revision in Saarbrücken (since 2011). Competitions also run online, while parties such as Lovebyte (since 2021) are devoted entirely to sizecoding — the fight for the smallest program size.",
       "hook": "The size limit is the engine of the genre: in a 64k intro the executable is limited to 65,536 bytes, in a 4k intro to 4,096 bytes, and the 64 KB tradition goes back to the maximum size of a COM file. Other competitions restrict the platform: only 8-bit Atari 800 or Commodore 64 machines, or 16-bit Amiga or Atari ST. To fit the limit, authors use executable packing, procedural textures, sound and animation synthesis; a classic example is fr-08: .the .product by Farbrausch (The Party 2000).",
       "why": "A compo turns creativity into a contest and the result into a public fact: a win brings reputation, a loss gives a reason to improve the work for the next event. Different platforms and schools meet in one competition, which is why the standards of the scene and its techniques were developed here. Audience voting (at parties, by a personal votekey) and awards — the Scene.org Awards (2003–2012) and The Meteoriks (since 2014, presented at Revision) — reinforce this culture: the voice of the audience weighs more than the opinion of the organisers.",
       "links": [
@@ -2558,7 +2558,7 @@
       "title": "votepack",
       "what": "A votepack is an archive of compo entries that organisers assemble for rating after the submission deadline closes. Its main task is to give everyone the same material for evaluation; inside are ready files or links, often together with a player: in SunVox Compo 2026 the votepack included 41 tracks and a player. A votepack lets people vote on works they could not see in the hall or did not manage to rate during the showing.",
       "who": "The practice has been known since the 1990s; organisers of both offline parties and online compos assemble votepacks. Assembling the pack usually takes a few days between the deadline and the start of voting. In 2009 the online music compo Trippy Compo (round 6) ran a two-week cycle: the first week for writing a track, then the votepack was assembled, the second week for voting and publication of results; it was inspired by Groovy Compo of 1997–2000. SunVox Compo 2026 announced the start of voting on 1 April 2026, with the last day on 15 April.",
-      "hook": "A modern votepack is a full compo envelope: in SunVox Compo 2026 it contains 41 tracks and a player, and SunVox files in the competition could not exceed 4 MB (4,194,304 bytes). The rules also set limits: no more than two works per author, works shorter than 1 minute, remixes and covers were prohibited. Votes are collected in a web form, and the final ranking is published after voting closes.",
+      "hook": "A modern votepack is a full compo envelope: in SunVox Compo 2026 it contains 41 tracks and a player, and SunVox files in the competition could not exceed 4 MB (4,194,304 bytes). The rules also set limits: no more than two works per author; remixes, covers and works shorter than 1 minute were prohibited. Votes are collected in a web form, and the final ranking is published after voting closes.",
       "why": "A votepack connects the live event with the archive: a work continues to live after the premiere, and rating becomes available not only to the hall. For organisers it is a way to standardise the collection, for authors a guarantee that the work will be seen and heard, and for researchers a ready data set on compo popularity. The pack also confirms that all works were submitted before the deadline and are available to every voter in the same form. The pack is part of the scene's heritage described by the Art of Coding initiative.",
       "links": [
         "voting",
@@ -2650,7 +2650,7 @@
         },
         {
           "title": "Practice and formats",
-          "content": "At Assembly compos work like this: participants submit works, those present vote, results are published on the website, and releases are usually uploaded to scene.org. Besides ordinary competitions where a work is prepared in advance, there are fast competitions — Fast Music and Fast graphics at Assembly, the Fast Music Competition at Revision 2025: there a work is made right at the party in a short time, and the deadline becomes part of the game. Big parties are three-to-four-day gatherings: Assembly in summer lasts 3–4 days, and in 2020 it was held online for the first time."
+          "content": "At Assembly compos work like this: participants submit works, those present vote, results are published on the website, and releases are usually uploaded to scene.org. Besides ordinary competitions where a work is prepared in advance, there are fast competitions — Fast Music and Fast Graphics at Assembly, the Fast Music Competition at Revision 2025: there a work is made right at the party in a short time, and the deadline becomes part of the game. Big parties are three-to-four-day gatherings: Assembly in summer lasts 3–4 days, and in 2020 it was held online for the first time."
         },
         {
           "title": "Significance and examples",
@@ -2683,7 +2683,7 @@
             },
             {
               "label": "Fast compos",
-              "value": "Fast Music, Fast graphics (Assembly); Fast Music Competition (Revision 2025)"
+              "value": "Fast Music, Fast Graphics (Assembly); Fast Music Competition (Revision 2025)"
             },
             {
               "label": "Example party",
@@ -3085,7 +3085,7 @@
     "demo-unreal": {
       "title": "Unreal",
       "what": "Unreal is a demo by the Finnish group Future Crew, released in July 1992 at Assembly 1992. This multi-part IBM PC work for MS-DOS became one of the first big megademos on the PC and won the PC demo competition. Demozoo dates the release to 26 July 1992; the work was later included in the MindCandy Volume 1: PC Demos anthology, and the demo itself is often called one of the first truly big PC demos.",
-      "who": "It was made by the Finnish group Future Crew from Helsinki, founded in 1986 as a Commodore 64 crew and working on PC since 1988. The demo involved Abyss (graphics) and Skaven and Purple Motion (music), along with other members; it became one of the crew's signature works. Future Crew members include Abyss, Gore, Psi, Purple, Skaven, Trug and Wildfire, and some of them later founded Remedy Entertainment (Max Payne, Control), Futuremark (3DMark) and Bugbear Entertainment. Skaven and Purple Motion were members of Future Crew and authors of the tracker Scream Tracker (Scream Tracker 3 came out in 1994).",
+      "who": "It was made by the Finnish group Future Crew from Helsinki, founded in 1986 as a Commodore 64 crew and working on PC since 1988. The demo involved Abyss (graphics) and Skaven and Purple Motion (music), along with other members; it became one of the crew's signature works. Future Crew members include Abyss, Gore, Psi, Purple, Skaven, Trug and Wildfire, and some of them later founded Remedy Entertainment (Max Payne, Control), Futuremark (3DMark) and Bugbear Entertainment. Skaven and Purple Motion were members of Future Crew, while the Scream Tracker editor was written by Psi of the same group; Scream Tracker 3 came out in 1994.",
       "hook": "Unreal won at the first Assembly in 1992, and Future Crew's next work, Second Reality, carried the working title Unreal ][ during development. The later v1.1 version was more compatible and ran on some newer machines, but it shortened the first part's scroller and replaced the line 'let's kick some balls': the full version is valued in v1.0. The first Assembly took place on 24–26 July 1992 in Kauniainen.",
       "why": "The demo shows how the PC scene began catching up with the Amiga in spectacle: vector balls, plasma, scrollers and 3D scenes are joined into one big show. It gathered techniques already familiar to the Amiga scene and proved that the IBM PC could carry a long multi-part presentation. It remains an important milestone on the way to Second Reality and one of the first examples of a big megademo on the PC. The win at the first Assembly immediately made Future Crew one of the leading groups of the PC scene.",
       "links": [
@@ -3108,7 +3108,7 @@
         },
         {
           "title": "Music and credits",
-          "content": "The Unreal soundtrack was written by Skaven and Purple Motion in tracker format; both musicians were in Future Crew and took part in developing the Scream Tracker editor. The music plays in separate parts under the scenes, and a long scroller closes the show. Abyss made the graphics, responsible for three-dimensional objects; the credits list him as the graphics author. For 1992, the combination of tracker music, plasma, vector objects and three-dimensional scenes was a rare level for an IBM PC."
+          "content": "The Unreal soundtrack was written by Skaven and Purple Motion in tracker format; both musicians were in Future Crew, while the Scream Tracker editor was written by Psi of the same group. The music plays in separate parts under the scenes, and a long scroller closes the show. Abyss made the graphics, responsible for three-dimensional objects; the credits list him as the graphics author. For 1992, the combination of tracker music, plasma, vector objects and three-dimensional scenes was a rare level for an IBM PC."
         },
         {
           "title": "Place in the scene",
@@ -3480,7 +3480,7 @@
         "Amiga OCS/ECS",
         "Echo (Graham Gray)",
         "Protracker",
-        "trackmo demo"
+        "Trackmo"
       ],
       "sources": [
         "Pouët.net — Jesus on E's (LSD)",
@@ -3947,8 +3947,8 @@
     "demo-kefrens": {
       "title": "Kefrens",
       "what": "Kefrens is a Danish Amiga demogroup known for the two-disk demo \"Desert Dream\" and the \"Megademo\" series of the late 1980s. The group went through two phases — the 1988–1990 lineup and a new generation of 1991–1994 — and worked mainly on Amiga OCS/ECS. Besides megademos, Kefrens released trackmos, music disks and intros; its history is divided into two lineups separated by a generational change.",
-      "who": "Founded in 1987 as The Starlight Project (Razmo, Metallion, Mellica), renamed Kefrens in 1988 and disbanded in 1994. The group had two lineups: the first existed in 1988–1990 and included Detron, Razter, JTF and Box; the second emerged in late 1991. Razmo wrote music, Metallion — code and utilities, Mellica — code. Members over the years included Razmo, Metallion, Mellica, Detron, Laxity, Zeus, Vention, Airwalk, R.W.O, Blizzart and Dice. The credits of \"Desert Dream\" list Laxity, Zeus, Vention, Airwalk, R.W.O, Blizzart and Dice.",
-      "hook": "\"Desert Dream\" (April 1993) took 1st place at The Gathering 1993; its credits list Laxity, Zeus, Vention, Airwalk, R.W.O, Blizzart and Dice. The two-disk Amiga OCS/ECS trackmo was released on 7 April 1993 and became the group's best-known work; two secret parts are hidden on the disk.",
+      "who": "Founded in 1987 as The Starlight Project (Razmo, Metallion, Mellica), renamed Kefrens in 1988 and disbanded in 1994. The group had two lineups: the first existed in 1988–1990 and included Detron, Razter, JTF and Box; the second emerged in late 1991. Razmo wrote music, Metallion — code and utilities, Mellica — code. Members over the years included Razmo, Metallion, Mellica, Detron, Laxity, Zeus, Vention, Airwalk, R.W.O, Blizzart and Dice. The credits of \"Desert Dream\" list Laxity, Zeus, Vention, Airwalk, R.W.O, Blizzart and Mellica.",
+      "hook": "\"Desert Dream\" (April 1993) took 1st place at The Gathering 1993; its credits list Laxity, Zeus, Vention, Airwalk, R.W.O, Blizzart and Mellica. The two-disk Amiga OCS/ECS trackmo was released on 10 April 1993 (Demozoo; ExoticA lists 7 April) and became the group's best-known work; two secret parts are hidden on the disks.",
       "why": "The group combined a story-driven demo with synchronisation to Laxity's music; \"Desert Dream\" is still remixed, and the Kefrens bars effect became a separate scene concept. Kefrens showed how to build a long trackmo on Amiga OCS/ECS with a single storyline and musical dramaturgy: \"Desert Dream\" is regarded as a benchmark for synchronising effects with the track, and its hidden parts and two-disk architecture became part of the group's legend. Besides \"Desert Dream\", the group's legacy includes the trackmos \"Guardian Dragon\" and \"Guardian Dragon II\".",
       "links": [
         "Desert Dream",
@@ -3969,7 +3969,7 @@
         },
         {
           "title": "Breaking down \"Desert Dream\"",
-          "content": "\"Desert Dream\" is a two-disk Amiga OCS/ECS demo released on 7 April 1993 that took 1st place at The Gathering 1993. The credits list Laxity (code and music), Zeus (code), R.W.O, Laxity, Blizzart and Airwalk (graphics), Vention (hidden parts) and Dice. Laxity's music drives the story sequence of scenes, while the second disk unlocks secret parts: one is easy to find, the other almost impossible. The group also released megademos: Megademo 5 (February 1989), Megademo 7 (September 1989) and Megademo VIII (February 1990)."
+          "content": "\"Desert Dream\" is a two-disk Amiga OCS/ECS demo released on 10 April 1993 that took 1st place at The Gathering 1993. The credits list Laxity (code and music), Zeus (code), R.W.O, Laxity, Blizzart and Airwalk (graphics), Vention (hidden parts) and Mellica. Laxity's music drives the story sequence of scenes, while the second disk unlocks secret parts: one is easy to find, the other almost impossible. The group also released megademos: Megademo 5 (February 1989), Megademo 7 (September 1989) and Megademo VIII (February 1990)."
         },
         {
           "title": "Legacy",
@@ -4019,7 +4019,7 @@
       "title": "Fairlight",
       "what": "Fairlight (FLT) is a Swedish demogroup founded in 1987 on the Commodore 64; it works on C64, Amiga and PC. The group grew out of game cracking and over time became one of the most notable on the demoscene, remaining active in the 2020s. Its output includes demos, 64-kilobyte intros, music releases and works for old platforms.",
       "who": "Founded in April 1987 by Strider and Black Shadow (former West Coast Crackers members); the name was taken from the Fairlight CMI synthesizer, which Strider saw in Jean-Michel Jarre's studio. Gollum joined almost immediately, and in July 1987 the members were Strider, Gollum, Black Shadow and Nighthawk. The first months went into cracking games, and in December 1987 Fairlight, together with Triad, held a copy party in Stockholm. In 2000 the group's PC demo division formed from members of the Razor 1911 demo division — Pantaloon, Graffik, Fireblade, Musik, Smash, Illuminator, Oyise and Case. The group is still active.",
-      "hook": "On the C64 in 2024, the demo \"13:37\" took 1st place at X and won a Meteoriks in the Best Oldschool Production category. Released in May 2024 on the Commodore 64, it became one of the most notable works of the group's later period. The demo was also nominated for a Meteoriks in the Best Direction category.",
+      "hook": "Released in May 2024 on the Commodore 64, the demo \"13:37\" took 1st place at X 2024 and in 2025 won a Meteoriks in the Best Oldschool Production category, as well as a nomination in the Best Direction category. It became one of the most notable works of the group's later period.",
       "why": "The group survived the move from C64 to Amiga and PC: its demos \"242\" (1993, with Virtual Dreams), \"Agenda Circling Forth\" (2010, with CNCD) and \"Number One/Another One\" (2018, with CNCD) show the continuity of the school and ongoing collaboration between groups. Fairlight remains an example of the demoscene's longevity — from cracking intros on the C64 to modern PC demos and 64-kilobyte intros. It is precisely this line of collaboration between generations and groups that has made Fairlight a link between the C64 scene of the 1980s and the modern PC scene.",
       "links": [
         "Panic Room",
@@ -4044,7 +4044,7 @@
         },
         {
           "title": "Awards and legacy",
-          "content": "Fairlight remains active in the 2020s and releases works both on C64 and on PC. In 2018 \"Number One/Another One\" brought it a Meteoriks in the Best High-End Demo category, and in 2024 \"13:37\" won a Meteoriks as Best Oldschool Production. Its 64-kilobyte intros and demos remain part of the contemporary scene, and the group itself preserves a link between generations of the demoscene."
+          "content": "Fairlight remains active in the 2020s and releases works both on C64 and on PC. In 2019 \"Number One/Another One\" brought it a Meteoriks in the Best High-End Demo category, and in 2025 \"13:37\" won a Meteoriks as Best Oldschool Production. Its 64-kilobyte intros and demos remain part of the contemporary scene, and the group itself preserves a link between generations of the demoscene."
         }
       ],
       "artifacts": [
@@ -4077,7 +4077,7 @@
             },
             {
               "label": "Awards",
-              "value": "Scene.org Awards: Best Demo, Best Effects, Best Technical Achievement (\"Agenda Circling Forth\", 2010); Meteoriks: Best High-End Demo (\"Number One/Another One\", 2018), Best Oldschool Production (\"13:37\", 2024)"
+              "value": "Scene.org Awards: Best Demo, Best Effects, Best Technical Achievement (\"Agenda Circling Forth\", 2010); Meteoriks: Best High-End Demo (\"Number One/Another One\", 2019), Best Oldschool Production (\"13:37\", 2025)"
             },
             {
               "label": "Status",
@@ -4094,7 +4094,7 @@
       "title": "The Party",
       "what": "The Party is an annual Danish demoparty held in late December from 1991 to 2002; 12 editions. Its venues were exhibition centres in Aars, Herning and Fredericia, and the programme brought together demo, graphics, music and other competitions for Amiga, PC and Commodore 64. The party was open to several platforms at once: classic Amiga demos, PC intros and music works for the C64 competed side by side.",
       "who": "Organised by the Amiga groups Crystal, The Silents and Anarchy; the first event took place on 26–28 December 1991 in Aars, the last in 2002. In 1992 the party ran on 27–29 December in Aars, in 1993–1994 in Herning, in 1995 in Fredericia, and from 1996 to 2002 again in Aars. Every edition had a subtitle: \"Part II, The Final\" (1992), \"You Can't Beat The Feeling!\" (1993), \"Don't Try This At Home\" (1994), \"5th Anniversary\" (1995), \"End of an Era\" (1996), \"Batteries not included\" (1997), \"Do you believe in life after christmas?\" (1998), \"Need we say more...\" (1999), \"Back to the roots\" (2000), \"Digitally Remastered\" (2001), \"Demos, Games, Party!\" (2002).",
-      "hook": "At The Party 1992 in Aars, Spaceballs' \"State of the Art\" took 1st place in Amiga Demo; in 1991 the party welcomed 1252 people, and the music competition was won by \"Overload\" by Mantronix and TIP. In the 1991 demo competition the winners were \"Odyssey\" by Alcatraz, \"Hard Wired\" by The Silents and \"Voyage\" by Razor 1911.",
+      "hook": "At The Party 1992 in Aars, Spaceballs' \"State of the Art\" took 1st place in Amiga Demo; in 1991 the party welcomed 1252 people, and the music competition was won by \"Overload\" by Mantronix and TIP. In the 1991 demo competition the top three places went to \"Odyssey\" by Alcatraz, \"Hard Wired\" by The Silents and \"Voyage\" by Razor 1911.",
       "why": "The Party brought together Amiga, PC and C64 and became a model for winter demoparties: its 12 editions made Denmark one of the centres of the European demoscene. Its stable December calendar and broad set of competitions attracted both classic Amiga groups and the PC scene; a win here cemented a group's reputation. The series ended in 2002, but its editions remain part of demoscene history and are studied through archives. The party remained an important event for the scene until its very end.",
       "links": [
         "State of the Art",
@@ -4113,7 +4113,7 @@
       "blocks": [
         {
           "title": "History and format",
-          "content": "The Party was held in late December: 12 editions from 1991 to 2002. The first gathering on 26–28 December 1991 in Aars was organised by Crystal, The Silents and Anarchy; it drew 1252 people, and the entrance fee was 100 Danish kroner. The programme included demo, graphics and music competitions; the demo competition was won by \"Odyssey\" by Alcatraz, \"Hard Wired\" by The Silents and \"Voyage\" by Razor 1911. Thereafter the party changed its subtitle every year — from \"Part II, The Final\" in 1992 to \"Demos, Games, Party!\" in 2002."
+          "content": "The Party was held in late December: 12 editions from 1991 to 2002. The first gathering on 26–28 December 1991 in Aars was organised by Crystal, The Silents and Anarchy; it drew 1252 people, and the entrance fee was 100 Danish kroner. The programme included demo, graphics and music competitions; the top three places in the demo competition went to \"Odyssey\" by Alcatraz, \"Hard Wired\" by The Silents and \"Voyage\" by Razor 1911. Thereafter the party changed its subtitle every year — from \"Part II, The Final\" in 1992 to \"Demos, Games, Party!\" in 2002."
         },
         {
           "title": "Venues and editions",
@@ -4246,7 +4246,7 @@
     "demo-breakpoint": {
       "title": "Breakpoint",
       "what": "Breakpoint was a German demoparty held annually at Easter in Bingen am Rhein from 2003 to 2010, growing out of the Mekka & Symposium tradition. Across eight editions it became the largest pure demoscene gathering of its time: a venue for compos, talks and world premieres that drew sceners from across Europe and overseas. Its audience included not only German but also Scandinavian, Polish, Spanish, Australian and Canadian sceners.",
-      "who": "The party was organised by volunteers, including former members of the Mekka & Symposium team together with organisers of other German demoparties — Dialogos, Evoke and Ultimate Meeting; the first event ran on 18–21 April 2003. Initially it was hosted by an abandoned military depot in Bingen near Frankfurt, and after the depot's demolition in 2005 by the city gym. Besides the competition programme, the party offered seminars, talks and live concerts of demoscene music. The final, eighth party took place on 2–5 April 2010 and drew up to 1000 participants from more than 30 countries.",
+      "who": "The party was organised by volunteers, including former members of the Mekka & Symposium team together with organisers of other German demoparties — Dialogos, Evoke and Ultimate Meeting; the first event ran on 18–21 April 2003. Initially it was hosted by an abandoned military depot in Bingen near Frankfurt, and after the depot's demolition in 2005 by the city gym. Besides the competition programme, the party offered seminars, talks and live concerts of demoscene music. The final, eighth party took place on 2–5 April 2010 and drew more than 1000 participants from more than 30 countries.",
       "hook": "From its first edition Breakpoint hosted the Scene.org Awards ceremony — the demoscene's main award — and remained its host until the very end. It was here that the first Scene.org Awards ceremony took place in 2003. In 2010, when the party's last day coincided with the launch of NASA's shuttle STS-131, the launch was streamed in the hall before the ceremony; soon afterwards Revision in Saarbrücken took over.",
       "why": "Breakpoint captures the heyday and generational change of the demoscene: a festival where deadlines, compos and world premieres brought sceners together from around the globe. Its history is a clear example of how a volunteer gathering grows into an event backed by sponsors such as ATI, Intel and Nvidia, and then gives way to a new generation of organisers and a new venue. For today's reader Breakpoint is a convenient reference point for studying the demoscene of the new millennium.",
       "links": [
@@ -4268,7 +4268,7 @@
         },
         {
           "title": "Venue and sponsors",
-          "content": "After the old military depot was demolished, Breakpoint 2005 moved to the Bingen city gym, while 2006 was remembered for its jungle decorations and a live concert by Welle:Erdball. From 2004 the main sponsor was ATI, in 2007 Intel took over, and in 2008 Nvidia paid for two 1080p projectors and a 70 m² screen. In 2009 there was no major sponsor, but the party survived on donations and supporter tickets. The edition mottos — from \"The Code Inside\" in 2004 to \"Like There's No Tomorrow\" in 2010 — set the theme of each gathering."
+          "content": "After the old military depot was demolished, Breakpoint 2005 moved to the Bingen city gym, while 2006 was remembered for its jungle decorations and a live concert by Welle:Erdball. From 2004 the main sponsor was ATI, in 2007 Intel took over, and in 2008 Nvidia paid for two 1080p projectors and a 70 m² screen. In 2009 Nvidia did not return, but 20th Century Fox, donations and €250 supporter tickets covered part of the costs. The edition mottos — from \"The Code Inside\" in 2004 to \"Like There's No Tomorrow\" in 2010 — set the theme of each gathering."
         },
         {
           "title": "Legacy",
@@ -4293,7 +4293,7 @@
             },
             {
               "label": "Scale",
-              "value": "up to 1000 participants from more than 30 countries (2010)"
+              "value": "more than 1000 participants from more than 30 countries (2010)"
             },
             {
               "label": "Legacy",
@@ -4412,7 +4412,7 @@
       "blocks": [
         {
           "title": "Algorithm",
-          "content": "The screen is represented by an array of values from 0 to 36, where 36 is the white source in the bottom row and 0 is black; the bottom row is never updated. On every frame heat is transferred to the pixel above with random decay of one, and a random left-right offset adds natural irregularity to the flames. Changing the offset during transfer can simulate wind. The random value is taken modulo 3 and determines both the decay and the horizontal offset, so the flame flickers and never repeats from frame to frame. Heat never leaves the bottom row: it remains a constant fire generator throughout the animation."
+          "content": "The screen is represented by an array of values from 0 to 36, where 36 is the white source in the bottom row and 0 is black; the bottom row is never updated. On every frame heat is transferred to the pixel above with decay of 0 or 1, and a random left-right offset adds natural irregularity to the flames. Changing the offset during transfer can simulate wind. The random value is computed as round(random() * 3) & 3, that is, from 0 to 3: its lowest bit sets the decay, while the value itself sets the horizontal offset, so the flame flickers and never repeats from frame to frame. Heat never leaves the bottom row: it remains a constant fire generator throughout the animation."
         },
         {
           "title": "In DOOM for PlayStation",
@@ -4420,7 +4420,7 @@
         },
         {
           "title": "Implementations and write-ups",
-          "content": "After the write-up was published, the effect became a popular teaching example: the repository filipedeschamps/doom-fire-algorithm gathered dozens of implementations in JavaScript, including Canvas, WebAssembly, PixiJS and terminal versions, as well as ports for Android and Lua. They all repeat one idea — a heat table and a palette — and show how a simple cellular automaton adds up to a recognisable flame. The repository is maintained as a playground of experiments: contributors submit their own versions via pull request, and ready examples run directly in the browser. Thanks to its compactness, the algorithm adapts easily to tables, Canvas, WebAssembly and even terminal and embedded platforms."
+          "content": "After the write-up was published, the effect became a popular teaching example: the repository filipedeschamps/doom-fire-algorithm gathered dozens of implementations — in JavaScript (Canvas, WebAssembly, PixiJS) and in other languages and platforms, including terminal versions, Android and Lua. They all repeat one idea — a heat table and a palette — and show how a simple cellular automaton adds up to a recognisable flame. The repository is maintained as a playground of experiments: contributors submit their own versions via pull request, and ready examples run directly in the browser. Thanks to its compactness, the algorithm adapts easily to tables, Canvas, WebAssembly and even terminal and embedded platforms."
         }
       ],
       "artifacts": [
@@ -4557,7 +4557,7 @@
         },
         {
           "title": "6581 versus 8580",
-          "content": "Early 6581 chips ran on 12 V and varied in filter parameters; later the 8580 appeared on 9 V with a cleaner and more predictable sound. The chips are not interchangeable without circuit changes, and a simple swap can damage them or other components because of the different supply voltages. The High Voltage SID Collection stores more than 60 thousand SID tunes, and today original chips are replaced by emulators such as SwinSID and SIDFX, including for stereo sound. HVSC entries are still being added, and listeners use players such as SIDPLAY."
+          "content": "Early 6581 chips ran on 12 V and varied in filter parameters; later the 8580 appeared on 9 V with a cleaner and more predictable sound. The chips are not interchangeable without circuit changes, and a simple swap can damage them or other components because of the different supply voltages. The High Voltage SID Collection stores more than 60 thousand SID tunes, and today original chips are replaced by modern solutions — the SwinSID emulator and the dual-chip SIDFX board for stereo sound. HVSC entries are still being added, and listeners use players such as SIDPLAY."
         },
         {
           "title": "Legacy in music and hardware",

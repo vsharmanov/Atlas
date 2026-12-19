@@ -1,0 +1,775 @@
+{
+  "schema": 1,
+  "date": "2026-12-19",
+  "scope": "60 заполненных статей тома 11 «Компо» (11-демосцена) в обоих языках (RU и EN), включая расширенные до ~500 слов",
+  "baseline": "c668060",
+  "rule": "Статьи должны быть полными — максимум информации в сжатом виде. Это касается обоих языков (RU и EN). Информация должна быть достоверной и проверенной.",
+  "method": "Базовый автоматический прогон (валидатор факт-паритета и структуры — 60/60, 0 ошибок; HTTP-проверка 123 URL), затем ручная редакторская вычитка пятью группами по 12 статей: сверка чисел, дат, имён и названий с источниками (при 403/429 — через web.archive.org), проверка полноты и паритета RU↔EN, EN-перевода и терминологии, честности статусов; правки применены в карточки-образцы.md, данные/артефакты.json, данные/en.json; после правок — build-cards, cards-check (0 проблем), валидатор (60/60, 0/0), npm run check, npm run pack.",
+  "totals": {
+    "articlesChecked": 60,
+    "articlesOk": 34,
+    "articlesFixed": 26,
+    "issues": 66,
+    "ruEdits": 46,
+    "enEdits": 46,
+    "groups": 5
+  },
+  "groups": [
+    {
+      "group": 1,
+      "sections": "41–52",
+      "articlesChecked": 12,
+      "articlesOk": 9,
+      "articlesFixed": 3,
+      "issues": 12,
+      "ruEdits": 6,
+      "enEdits": 6
+    },
+    {
+      "group": 2,
+      "sections": "1–4, 53–60",
+      "articlesChecked": 12,
+      "articlesOk": 6,
+      "articlesFixed": 6,
+      "issues": 11,
+      "ruEdits": 11,
+      "enEdits": 10
+    },
+    {
+      "group": 3,
+      "sections": "5–16",
+      "articlesChecked": 12,
+      "articlesOk": 7,
+      "articlesFixed": 5,
+      "issues": 25,
+      "ruEdits": 12,
+      "enEdits": 13
+    },
+    {
+      "group": 4,
+      "sections": "17–28",
+      "articlesChecked": 12,
+      "articlesOk": 6,
+      "articlesFixed": 6,
+      "issues": 9,
+      "ruEdits": 8,
+      "enEdits": 8
+    },
+    {
+      "group": 5,
+      "sections": "29–40",
+      "articlesChecked": 12,
+      "articlesOk": 6,
+      "articlesFixed": 6,
+      "issues": 9,
+      "ruEdits": 9,
+      "enEdits": 9
+    }
+  ],
+  "volumes": [
+    {
+      "num": "11",
+      "dir": "11-демосцена",
+      "articlesChecked": 60,
+      "ruEdits": 46,
+      "enEdits": 46,
+      "issues": [
+        {
+          "id": "demo-unreal",
+          "section": 41,
+          "group": 1,
+          "lang": "ru",
+          "field": "ru.who",
+          "problem": "Авторство редактора Scream Tracker приписано Skaven и Purple Motion; по источникам редактор создал Psi (Sami Tammilehto), участник Future Crew.",
+          "fix": "Skaven и Purple Motion — участники Future Crew, а редактор Scream Tracker написал Psi из той же группы; Scream Tracker 3 вышел в 1994 году.",
+          "basis": "https://en.wikipedia.org/wiki/Scream_Tracker"
+        },
+        {
+          "id": "demo-unreal",
+          "section": 41,
+          "group": 1,
+          "lang": "en",
+          "field": "en.who",
+          "problem": "Авторство редактора Scream Tracker приписано Skaven и Purple Motion; по источникам редактор создал Psi (Sami Tammilehto), участник Future Crew.",
+          "fix": "Skaven and Purple Motion were members of Future Crew, while the Scream Tracker editor was written by Psi of the same group; Scream Tracker 3 came out in 1994.",
+          "basis": "https://en.wikipedia.org/wiki/Scream_Tracker"
+        },
+        {
+          "id": "demo-unreal",
+          "section": 41,
+          "group": 1,
+          "lang": "ru",
+          "field": "ru.blocks[1].content",
+          "problem": "В блоке «Музыка и авторы» повторено неверное авторство Scream Tracker.",
+          "fix": "Саундтрек Unreal написан Skaven и Purple Motion в трекерном формате; оба музыканта входили в Future Crew, а редактор Scream Tracker написал Psi из той же группы.",
+          "basis": "https://en.wikipedia.org/wiki/Scream_Tracker"
+        },
+        {
+          "id": "demo-unreal",
+          "section": 41,
+          "group": 1,
+          "lang": "en",
+          "field": "en.blocks[1].content",
+          "problem": "The block repeats the incorrect Scream Tracker authorship.",
+          "fix": "The Unreal soundtrack was written by Skaven and Purple Motion in tracker format; both musicians were in Future Crew, while the Scream Tracker editor was written by Psi of the same group.",
+          "basis": "https://en.wikipedia.org/wiki/Scream_Tracker"
+        },
+        {
+          "id": "demo-jesus-on-e-s",
+          "section": 46,
+          "group": 1,
+          "lang": "ru",
+          "field": "ru.links[5]",
+          "problem": "Метка связи «демо-трекмо» выбивается из единой терминологии тома (в статьях 42 и 45 — «Трекмо»).",
+          "fix": "Трекмо",
+          "basis": ""
+        },
+        {
+          "id": "demo-jesus-on-e-s",
+          "section": 46,
+          "group": 1,
+          "lang": "en",
+          "field": "en.links[5]",
+          "problem": "The link label \"trackmo demo\" is inconsistent with the volume terminology (\"Trackmo\").",
+          "fix": "Trackmo",
+          "basis": ""
+        },
+        {
+          "id": "demo-kefrens",
+          "section": 52,
+          "group": 1,
+          "lang": "ru",
+          "field": "ru.who",
+          "problem": "В титрах «Desert Dream» ошибочно указан Dice; по Microzeit и Pouët.net среди графиков — Mellica (в статье 42 так и есть).",
+          "fix": "В титрах «Desert Dream» — Laxity, Zeus, Vention, Airwalk, R.W.O, Blizzart и Mellica.",
+          "basis": "https://microzeit.com/en-us/blogs/news/amiga-scene-desert-dream"
+        },
+        {
+          "id": "demo-kefrens",
+          "section": 52,
+          "group": 1,
+          "lang": "en",
+          "field": "en.who",
+          "problem": "The \"Desert Dream\" credits wrongly list Dice; Microzeit and Pouët.net credit Mellica for graphics (as in article 42).",
+          "fix": "The credits of \"Desert Dream\" list Laxity, Zeus, Vention, Airwalk, R.W.O, Blizzart and Mellica.",
+          "basis": "https://microzeit.com/en-us/blogs/news/amiga-scene-desert-dream"
+        },
+        {
+          "id": "demo-kefrens",
+          "section": 52,
+          "group": 1,
+          "lang": "ru",
+          "field": "ru.hook",
+          "problem": "В титрах «Desert Dream» ошибочно указан Dice; по Microzeit и Pouët.net среди графиков — Mellica (в статье 42 так и есть). Дата релиза 7 апреля 1993 расходилась со статьёй «Desert Dream» (10 апреля 1993, Demozoo); ExoticA/Kestra дают 7 апреля.",
+          "fix": "«Desert Dream» (апрель 1993) заняло 1-е место на The Gathering 1993; в титрах работы — Laxity, Zeus, Vention, Airwalk, R.W.O, Blizzart и Mellica. Двухдисковое трекмо для Amiga OCS/ECS вышло 10 апреля 1993 года (Demozoo; ExoticA указывает 7 апреля) и стало самой известной работой группы; на дисках спрятаны две секретные части.",
+          "basis": "https://demozoo.org/productions/142/"
+        },
+        {
+          "id": "demo-kefrens",
+          "section": 52,
+          "group": 1,
+          "lang": "en",
+          "field": "en.hook",
+          "problem": "The \"Desert Dream\" credits wrongly list Dice; Microzeit and Pouët.net credit Mellica for graphics (as in article 42). The 7 April 1993 release date conflicted with the \"Desert Dream\" article (10 April 1993 per Demozoo); ExoticA/Kestra give 7 April.",
+          "fix": "\"Desert Dream\" (April 1993) took 1st place at The Gathering 1993; its credits list Laxity, Zeus, Vention, Airwalk, R.W.O, Blizzart and Mellica. The two-disk Amiga OCS/ECS trackmo was released on 10 April 1993 (Demozoo; ExoticA lists 7 April) and became the group's best-known work; two secret parts are hidden on the disks.",
+          "basis": "https://demozoo.org/productions/142/"
+        },
+        {
+          "id": "demo-kefrens",
+          "section": 52,
+          "group": 1,
+          "lang": "ru",
+          "field": "ru.blocks[1].content",
+          "problem": "В титрах «Desert Dream» ошибочно указан Dice; по Microzeit и Pouët.net среди графиков — Mellica (в статье 42 так и есть). Дата релиза 7 апреля 1993 расходилась со статьёй «Desert Dream» (10 апреля 1993, Demozoo); ExoticA/Kestra дают 7 апреля.",
+          "fix": "«Desert Dream» — двухдисковое Amiga OCS/ECS-демо, вышедшее 10 апреля 1993 года и занявшее 1-е место на The Gathering 1993. В титрах указаны Laxity (код и музыка), Zeus (код), R.W.O, Laxity, Blizzart и Airwalk (графика), Vention (скрытые части) и Mellica.",
+          "basis": "https://demozoo.org/productions/142/"
+        },
+        {
+          "id": "demo-kefrens",
+          "section": 52,
+          "group": 1,
+          "lang": "en",
+          "field": "en.blocks[1].content",
+          "problem": "The \"Desert Dream\" credits wrongly list Dice; Microzeit and Pouët.net credit Mellica for graphics (as in article 42). The 7 April 1993 release date conflicted with the \"Desert Dream\" article (10 April 1993 per Demozoo); ExoticA/Kestra give 7 April.",
+          "fix": "\"Desert Dream\" is a two-disk Amiga OCS/ECS demo released on 10 April 1993 that took 1st place at The Gathering 1993. The credits list Laxity (code and music), Zeus (code), R.W.O, Laxity, Blizzart and Airwalk (graphics), Vention (hidden parts) and Mellica.",
+          "basis": "https://demozoo.org/productions/142/"
+        },
+        {
+          "id": "demo-second-reality",
+          "section": 1,
+          "group": 2,
+          "lang": "both",
+          "field": "ru.blocks[1].content; en.blocks[1].content",
+          "problem": "Авторство трекерного редактора Scream Tracker ошибочно приписано Purple Motion и Skaven; редактор написал PSI (Сами Таммилехто), Scream Tracker 3 вышел в 1994 году.",
+          "fix": "Саундтрек написали Purple Motion и Skaven — участники Future Crew; музыка сохранена в формате трекера Scream Tracker 3, который написал PSI (Сами Таммилехто) и выпустил в 1994 году.",
+          "basis": "https://www.exotica.org.uk/wiki/ScreamTracker_3"
+        },
+        {
+          "id": "demo-fairlight",
+          "section": 53,
+          "group": 2,
+          "lang": "both",
+          "field": "ru.hook; en.hook",
+          "problem": "Meteoriks за «13:37» вручён в 2025 году (за работы 2024-го), а не в 2024-м; демо вышло 11 мая 2024 года и победило на X 2024.",
+          "fix": "Вышедшее в мае 2024 года на Commodore 64 демо «13:37» заняло 1-е место на X 2024, а в 2025 году получило Meteoriks в номинации Best Oldschool Production и номинацию в категории Best Direction.",
+          "basis": "https://2025.meteoriks.org/nominees"
+        },
+        {
+          "id": "demo-fairlight",
+          "section": 53,
+          "group": 2,
+          "lang": "both",
+          "field": "ru.blocks[2].content; en.blocks[2].content",
+          "problem": "Год вручения Meteoriks для «Number One/Another One» — 2019 (награда за 2018 год), для «13:37» — 2025 (за 2024 год).",
+          "fix": "В 2019 году ... а в 2025-м ...",
+          "basis": "https://demozoo.org/productions/191181"
+        },
+        {
+          "id": "demo-fairlight",
+          "section": 53,
+          "group": 2,
+          "lang": "both",
+          "field": "ru.artifacts[0].rows[6].value; en.artifacts[0].rows[6].value",
+          "problem": "В строке «Награды» годы Meteoriks указаны по году релиза работы, а не по году вручения.",
+          "fix": "Meteoriks: Best High-End Demo («Number One/Another One», 2019), Best Oldschool Production («13:37», 2025)",
+          "basis": "https://2025.meteoriks.org/nominees"
+        },
+        {
+          "id": "demo-the-party",
+          "section": 54,
+          "group": 2,
+          "lang": "both",
+          "field": "ru.hook; ru.blocks[0].content; en.hook; en.blocks[0].content",
+          "problem": "«Odyssey», «Hard Wired» и «Voyage» заняли 1-е, 2-е и 3-е места демо-компо 1991 года, а не все трое «победили».",
+          "fix": "В демо-компо 1991 года первые три места заняли «Odyssey» Alcatraz, «Hard Wired» The Silents и «Voyage» Razor 1911.",
+          "basis": "https://www.demoparty.net/the-party/the-party-1991"
+        },
+        {
+          "id": "demo-breakpoint",
+          "section": 56,
+          "group": 2,
+          "lang": "both",
+          "field": "ru.who; en.who; ru.artifacts[0].rows[3].value; en.artifacts[0].rows[3].value",
+          "problem": "Посещаемость Breakpoint 2010 — более 1000 (Wikipedia: record attendance of over a thousand visitors), а не «до 1000».",
+          "fix": "собрала более 1000 участников из более чем 30 стран",
+          "basis": "https://en.wikipedia.org/wiki/Breakpoint_(demoparty)"
+        },
+        {
+          "id": "demo-breakpoint",
+          "section": 56,
+          "group": 2,
+          "lang": "both",
+          "field": "ru.blocks[1].content; en.blocks[1].content",
+          "problem": "В 2009 году крупный спонсор всё же появился: 20th Century Fox стал спонсором на короткий срок; донаты и билеты поддержки по €250 покрыли часть расходов.",
+          "fix": "В 2009 году Nvidia не вернулась, но часть расходов покрыли 20th Century Fox, донаты и билеты поддержки по 250 евро.",
+          "basis": "https://en.wikipedia.org/wiki/Breakpoint_(demoparty)"
+        },
+        {
+          "id": "demo-breakpoint",
+          "section": 56,
+          "group": 2,
+          "lang": "ru",
+          "field": "ru.artifacts[0].rows[4].value",
+          "problem": "Пропущен предлог: «(2011, в Саарбрюкене)».",
+          "fix": "эстафету подхватила Revision (2011, в Саарбрюкене)",
+          "basis": ""
+        },
+        {
+          "id": "demo-ogon",
+          "section": 58,
+          "group": 2,
+          "lang": "both",
+          "field": "ru.blocks[0].content; en.blocks[0].content",
+          "problem": "Случайная величина в алгоритме — round(random()*3) & 3 (значения 0–3), а не «по модулю 3»; затухание — младший бит (0 или 1), смещение — -rand+1.",
+          "fix": "На каждом кадре тепло переносится на пиксель выше с затуханием 0 или 1... Случайная величина вычисляется как round(random() * 3) & 3, то есть от 0 до 3: её младший бит задаёт затухание, а сама величина — горизонтальное смещение",
+          "basis": "https://www.fabiensanglard.net/doom_fire_psx/"
+        },
+        {
+          "id": "demo-ogon",
+          "section": 58,
+          "group": 2,
+          "lang": "both",
+          "field": "ru.blocks[2].content; en.blocks[2].content",
+          "problem": "Репозиторий собрал реализации на многих языках (JS/Canvas/WebAssembly/PixiJS, Rust/терминал, Lua/Love2D, Kotlin/Android, C, Python и др.), а не только «на JavaScript».",
+          "fix": "собрал десятки реализаций — на JavaScript (Canvas, WebAssembly, PixiJS), а также на других языках и платформах, включая терминальные версии, Android и Lua",
+          "basis": "https://github.com/filipedeschamps/doom-fire-algorithm"
+        },
+        {
+          "id": "demo-sid-6581",
+          "section": 60,
+          "group": 2,
+          "lang": "both",
+          "field": "ru.blocks[1].content; en.blocks[1].content",
+          "problem": "SIDFX — не эмулятор, а двухчиповая плата для стереозвука; эмулятор — SwinSID.",
+          "fix": "а сегодня оригинальные чипы заменяют современными решениями — эмулятором SwinSID и двухчиповой платой SIDFX для стереозвука.",
+          "basis": "https://www.commodore-64.eu/sid-chip/"
+        },
+        {
+          "id": "demo-assembly",
+          "section": 5,
+          "group": 3,
+          "lang": "ru",
+          "field": "ru.hook",
+          "problem": "«впервые прошла онлайн» — неверно: в 2020 году Assembly уже проводилась онлайн из-за COVID-19 (Assembly Online 2020, Assembly Summer 2020 Online)",
+          "fix": "а в 2021 году из-за пандемии COVID-19 пати прошла в онлайн-формате как Assembly Online.",
+          "basis": "https://www.demoparty.net/assembly"
+        },
+        {
+          "id": "demo-assembly",
+          "section": 5,
+          "group": 3,
+          "lang": "en",
+          "field": "en.hook",
+          "problem": "Синхронно с RU: убрано «for the first time»",
+          "fix": "and in 2021, because of the COVID-19 pandemic, the party went online as Assembly Online.",
+          "basis": "https://www.demoparty.net/assembly"
+        },
+        {
+          "id": "demo-assembly",
+          "section": 5,
+          "group": 3,
+          "lang": "en",
+          "field": "en.artifacts[0].rows[7].value",
+          "problem": "Шероховатая английская конструкция «AssemblyTV of over 60 people»",
+          "fix": "over 400; AssemblyTV with over 60 people",
+          "basis": "https://www.assembly.org/en/about/history"
+        },
+        {
+          "id": "demo-future-crew",
+          "section": 7,
+          "group": 3,
+          "lang": "ru",
+          "field": "ru.hook",
+          "problem": "Future Crew — демогруппа, а не компания: «выросли из одной компании» фактически неточно",
+          "fix": "Сцена и индустрия выросли из одной группы:",
+          "basis": "https://en.wikipedia.org/wiki/Future_Crew"
+        },
+        {
+          "id": "demo-future-crew",
+          "section": 7,
+          "group": 3,
+          "lang": "en",
+          "field": "en.hook",
+          "problem": "Синхронная правка EN: company → group",
+          "fix": "Scene and industry grew from the same group:",
+          "basis": "https://en.wikipedia.org/wiki/Future_Crew"
+        },
+        {
+          "id": "demo-future-crew",
+          "section": 7,
+          "group": 3,
+          "lang": "ru",
+          "field": "ru.who",
+          "problem": "Дата премьеры Second Reality: Demozoo указывает 31 июля 1993 года (Assembly 1993 проходила 30 июля — 1 августа); 30 июля не подтверждается",
+          "fix": "премьера состоялась 31 июля 1993 года на Assembly 1993.",
+          "basis": "https://demozoo.org/productions/108"
+        },
+        {
+          "id": "demo-future-crew",
+          "section": 7,
+          "group": 3,
+          "lang": "en",
+          "field": "en.who",
+          "problem": "Синхронная правка даты в EN",
+          "fix": "its premiere took place on 31 July 1993 at Assembly 1993.",
+          "basis": "https://demozoo.org/productions/108"
+        },
+        {
+          "id": "demo-future-crew",
+          "section": 7,
+          "group": 3,
+          "lang": "ru",
+          "field": "ru.blocks[1].content",
+          "problem": "Та же дата премьеры в блоке «Ключевые работы»",
+          "fix": "премьера 31 июля 1993 года на Assembly 1993",
+          "basis": "https://demozoo.org/productions/108"
+        },
+        {
+          "id": "demo-future-crew",
+          "section": 7,
+          "group": 3,
+          "lang": "en",
+          "field": "en.blocks[0].content",
+          "problem": "Шероховатая английская фраза «The group's activity belongs to the mid-1990s»",
+          "fix": "The group remained active into the mid-1990s, when its members also began moving into the industry.",
+          "basis": "https://en.wikipedia.org/wiki/Future_Crew"
+        },
+        {
+          "id": "demo-demoscena",
+          "section": 11,
+          "group": 3,
+          "lang": "ru",
+          "field": "ru.who",
+          "problem": "«Сегодня это десятки тысяч авторов» — оценка без источника; в Wikipedia «Demoscene» приводится оценка размера сцены на 2010 год — около 10 000 человек",
+          "fix": "По оценке 2010 года, в сцене числилось около 10 тысяч участников; сегодня это фестивали, группы и онлайн-архивы.",
+          "basis": "https://en.wikipedia.org/wiki/Demoscene"
+        },
+        {
+          "id": "demo-demoscena",
+          "section": 11,
+          "group": 3,
+          "lang": "en",
+          "field": "en.who",
+          "problem": "Синхронная правка EN: убрано неподтверждённое «tens of thousands», добавлена оценка 2010 года",
+          "fix": "An estimate of 2010 put the scene at some 10,000 participants; today it is festivals, groups and online archives.",
+          "basis": "https://en.wikipedia.org/wiki/Demoscene"
+        },
+        {
+          "id": "demo-demoscena",
+          "section": 11,
+          "group": 3,
+          "lang": "ru",
+          "field": "ru.what",
+          "problem": "«код и графику группа создаёт за ограниченное время» — не подтверждается источниками; работы делают месяцами, а зрители голосуют на демопати",
+          "fix": "Работы выкладывают в архивы и показывают на фестивалях-демопати, где зрители голосуют за лучшие.",
+          "basis": "https://en.wikipedia.org/wiki/Demoscene"
+        },
+        {
+          "id": "demo-demoscena",
+          "section": 11,
+          "group": 3,
+          "lang": "en",
+          "field": "en.what",
+          "problem": "Синхронная правка EN",
+          "fix": "Works are uploaded to archives and shown at demoparty festivals, where the audience votes for the best.",
+          "basis": "https://en.wikipedia.org/wiki/Demoscene"
+        },
+        {
+          "id": "demo-demoscena",
+          "section": 11,
+          "group": 3,
+          "lang": "ru",
+          "field": "ru.blocks[1].content",
+          "problem": "«Сегодня сцена многоязычна» — вероятно, имелась в виду многоплатформенность: далее перечислены платформы (Amiga, ZX Spectrum, C64, ПК, телефоны, калькуляторы)",
+          "fix": "Сегодня сцена многоплатформенна:",
+          "basis": "https://en.wikipedia.org/wiki/Demoscene"
+        },
+        {
+          "id": "demo-demoscena",
+          "section": 11,
+          "group": 3,
+          "lang": "en",
+          "field": "en.blocks[1].content",
+          "problem": "Синхронная правка EN: multilingual → multiplatform",
+          "fix": "Today the scene is multiplatform:",
+          "basis": "https://en.wikipedia.org/wiki/Demoscene"
+        },
+        {
+          "id": "demo-demoscena",
+          "section": 11,
+          "group": 3,
+          "lang": "ru",
+          "field": "ru.blocks[1].content",
+          "problem": "Логическая несогласованность: «выросли из 1990-х», но Revision указана с 2011 года",
+          "fix": "Крупнейшие площадки сцены: The Party — с 1991 года, Assembly — с 1992 года, Revision — с 2011 года.",
+          "basis": "https://en.wikipedia.org/wiki/Demoscene"
+        },
+        {
+          "id": "demo-demoscena",
+          "section": 11,
+          "group": 3,
+          "lang": "en",
+          "field": "en.blocks[1].content",
+          "problem": "Синхронная правка EN",
+          "fix": "The scene's largest venues: The Party since 1991, Assembly since 1992, Revision since 2011.",
+          "basis": "https://en.wikipedia.org/wiki/Demoscene"
+        },
+        {
+          "id": "demo-demo",
+          "section": 12,
+          "group": 3,
+          "lang": "ru",
+          "field": "ru.blocks[1].content",
+          "problem": "Год начала вручения Meteoriks: первая церемония прошла 3 апреля 2015 года на Revision 2015 (награждали работы 2014 года); «с 2014 года» — ошибка",
+          "fix": "и Meteoriks, ежегодно вручаемые с 2015 года на пати Revision",
+          "basis": "https://2015.meteoriks.org/"
+        },
+        {
+          "id": "demo-demo",
+          "section": 12,
+          "group": 3,
+          "lang": "en",
+          "field": "en.blocks[1].content",
+          "problem": "Синхронная правка EN",
+          "fix": "and the Meteoriks, awarded annually since 2015 at the Revision party",
+          "basis": "https://2015.meteoriks.org/"
+        },
+        {
+          "id": "demo-demo",
+          "section": 12,
+          "group": 3,
+          "lang": "ru",
+          "field": "ru.artifacts[0].rows[5].value",
+          "problem": "Строка таблицы «Награды»: Meteoriks (с 2014) → (с 2015)",
+          "fix": "Scene.org Awards (2003–2012), Meteoriks (с 2015)",
+          "basis": "https://2015.meteoriks.org/"
+        },
+        {
+          "id": "demo-demo",
+          "section": 12,
+          "group": 3,
+          "lang": "en",
+          "field": "en.artifacts[0].rows[5].value",
+          "problem": "Синхронная правка EN-таблицы",
+          "fix": "Scene.org Awards (2003–2012), Meteoriks (since 2015)",
+          "basis": "https://2015.meteoriks.org/"
+        },
+        {
+          "id": "demo-4k-intro",
+          "section": 14,
+          "group": 3,
+          "lang": "ru",
+          "field": "ru.blocks[2].content",
+          "problem": "«в числе самых высоко оценённых 4K-работ» — преувеличение: на главной Pouët.net это работы текущего топа месяца, а не всевременного рейтинга (как и T+973 в статье «1K intro»)",
+          "fix": "В топе месяца на Pouët.net — JavaScript elevated (Rgba) и The Night River.",
+          "basis": "https://www.pouet.net/"
+        },
+        {
+          "id": "demo-4k-intro",
+          "section": 14,
+          "group": 3,
+          "lang": "en",
+          "field": "en.blocks[2].content",
+          "problem": "Синхронная правка EN: убрано «highest-rated»",
+          "fix": "Pouët.net's top of the month features JavaScript elevated (Rgba) and The Night River.",
+          "basis": "https://www.pouet.net/"
+        },
+        {
+          "id": "demo-4k-intro",
+          "section": 14,
+          "group": 3,
+          "lang": "ru",
+          "field": "ru.blocks[2].content",
+          "problem": "Повтор: «в ленте новых релизов архива есть 4K-работы для Windows» и «Среди свежих поступлений архива — 4K-работы для Windows»",
+          "fix": "Аудитория голосует за такие работы в общих конкурсах наравне с 64K-интро.",
+          "basis": "https://www.pouet.net/"
+        },
+        {
+          "id": "demo-4k-intro",
+          "section": 14,
+          "group": 3,
+          "lang": "en",
+          "field": "en.blocks[2].content",
+          "problem": "Синхронная правка EN (удалён повтор)",
+          "fix": "The audience votes for such works in shared competitions alongside 64K intros.",
+          "basis": "https://www.pouet.net/"
+        },
+        {
+          "id": "demo-megademo",
+          "section": 18,
+          "group": 4,
+          "lang": "both",
+          "field": "ru.who, ru.blocks[2].content, ru.artifacts[0].rows[5].value; en.who, en.blocks[2].content, en.artifacts[0].rows[5].value",
+          "problem": "Одна и та же работа названа по-разному: «Red Sector Megademo» в поле «Когда и кто», блоке и таблице и «RSI Megademo» в блоке истории; в источнике CHIPFLIP работа называется RSI Megademo (группа Red Sector Inc.)",
+          "fix": "RSI Megademo (1989)",
+          "basis": "https://chipflip.wordpress.com/category/demoscene/"
+        },
+        {
+          "id": "demo-megademo",
+          "section": 18,
+          "group": 4,
+          "lang": "both",
+          "field": "ru.what; en.what",
+          "problem": "Категоричное «термин появился в 1987 году», хотя источник оговаривается: «похоже, слово впервые использовано в 1987 году»",
+          "fix": "Термин, по-видимому, появился в 1987 году… / The term seems to have emerged in 1987…",
+          "basis": "https://chipflip.wordpress.com/category/demoscene/"
+        },
+        {
+          "id": "demo-megademo",
+          "section": 18,
+          "group": 4,
+          "lang": "both",
+          "field": "ru.blocks[1].content; en.blocks[1].content",
+          "problem": "Статистика по числу мегадемо приписана pouët.net, тогда как в источнике подсчёт ведётся по архивам Janeway и CSDb",
+          "fix": "По данным архивов сцены (Janeway и CSDb)… / According to scene archives (Janeway and CSDb)…",
+          "basis": "https://chipflip.wordpress.com/category/demoscene/"
+        },
+        {
+          "id": "demo-megademo",
+          "section": 18,
+          "group": 4,
+          "lang": "both",
+          "field": "ru.blocks[0].content; en.blocks[0].content",
+          "problem": "«Зритель сам собирает порядок просмотра» неточно: клавиша переключает части, а порядок задан автором",
+          "fix": "Зритель сам задаёт темп просмотра. / The viewer thus sets the pace of viewing.",
+          "basis": "https://chipflip.wordpress.com/category/demoscene/"
+        },
+        {
+          "id": "demo-priglashenie",
+          "section": 21,
+          "group": 4,
+          "lang": "both",
+          "field": "ru.hook; en.hook",
+          "problem": "Неверная дата события Dream210 2026: указано 27–31 декабря 2026, тогда как демопати проходит 27–30 декабря 2026 (Карлсруэ); новость о правилах компо от 14 декабря 2026 и обещание votekey подтверждены",
+          "fix": "27–30 декабря 2026 / 27–30 December 2026",
+          "basis": "https://www.demoparty.net/dream210/dream210-2026"
+        },
+        {
+          "id": "demo-kompo",
+          "section": 22,
+          "group": 4,
+          "lang": "en",
+          "field": "en.who",
+          "problem": "Неединообразная передача названия города: в EN «Saarbrucken», в соседней статье EN «Saarbrücken»",
+          "fix": "Saarbrücken",
+          "basis": "https://en.wikipedia.org/wiki/Demoscene"
+        },
+        {
+          "id": "demo-golosovanie",
+          "section": 26,
+          "group": 4,
+          "lang": "ru",
+          "field": "ru.sources[2].text, ru.artifacts[0].source",
+          "problem": "В названии источника «Assembly — Compо vote (Summer 2025)» в слове Compo стояла кириллическая буква «о»",
+          "fix": "Assembly — Compo vote (Summer 2025)",
+          "basis": "https://assembly.org/en/events/summer25/info-en/compo-vote"
+        },
+        {
+          "id": "demo-votepack",
+          "section": 27,
+          "group": 4,
+          "lang": "both",
+          "field": "ru.hook; en.hook",
+          "problem": "Двусмысленный перечень: «не больше двух работ от автора, треки короче 1 минуты, ремиксы и каверы запрещены» / «…works shorter than 1 minute… were prohibited» читается так, будто под запретом не только ремиксы и каверы, но и лимит в две работы; по правилам запрещены ремиксы, каверы и треки короче 1 минуты, а работ от автора — не больше двух",
+          "fix": "не больше двух работ от автора; ремиксы, каверы и треки короче 1 минуты запрещены / no more than two works per author; remixes, covers and works shorter than 1 minute were prohibited",
+          "basis": "https://www.warmplace.ru/"
+        },
+        {
+          "id": "demo-dedlayn",
+          "section": 28,
+          "group": 4,
+          "lang": "both",
+          "field": "ru.blocks[1].content, ru.artifacts[0].rows[5].value; en.blocks[1].content, en.artifacts[0].rows[5].value",
+          "problem": "Название конкурса Assembly написано «Fast graphics» со строчной, тогда как официально это «Fast Graphics» (и в статье «fast compo» — «Fast Graphics»)",
+          "fix": "Fast Music и Fast Graphics / Fast Music and Fast Graphics",
+          "basis": "https://assembly.org/en/events/summer23/info/demo-competition-rules"
+        },
+        {
+          "id": "demo-commodore-64",
+          "section": 34,
+          "group": 5,
+          "lang": "both",
+          "field": "ru.what, en.what, ru.who, en.who",
+          "problem": "Дата выпуска сведена к январю 1982; по Wikipedia C64 представлен на CES 7–10 января 1982, а дата выпуска в инфобоксе — август 1982 (массовые поставки начались в августе).",
+          "fix": "представленный Commodore в январе 1982 года на выставке CES и поступивший в продажу в августе 1982 года / presented by Commodore in January 1982 at CES and put on sale in August 1982",
+          "basis": "https://en.wikipedia.org/wiki/Commodore_64"
+        },
+        {
+          "id": "demo-commodore-64",
+          "section": 34,
+          "group": 5,
+          "lang": "both",
+          "field": "ru.who, en.who, ru.artifacts[0].rows, en.artifacts[0].rows",
+          "problem": "Окончание продаж и производства указано как 1993 год; Wikipedia указывает прекращение производства в апреле 1994 года (Commodore обанкротилась в 1994), C64-Wiki — продажи до 1993 года. Источники расходятся.",
+          "fix": "Производство продолжалось до 1993–1994 годов (по разным данным), а в 1994 году Commodore обанкротилась…; 1982 (производство до 1993–1994); 595 долларов; 12,5–17 млн машин",
+          "basis": "https://en.wikipedia.org/wiki/Commodore_64"
+        },
+        {
+          "id": "demo-amiga-500",
+          "section": 35,
+          "group": 5,
+          "lang": "both",
+          "field": "ru.who, en.who, ru.artifacts[0].rows[7], en.artifacts[0].rows[7]",
+          "problem": "Число 1 160 500 проданных в Германии машин в Wikipedia включает продажи Amiga 500 Plus; в статье это не оговорено.",
+          "fix": "из них 1 160 500 в Германии (включая Amiga 500 Plus); / 1 160 500 в Германии (с A500 Plus); до 1992 года",
+          "basis": "https://en.wikipedia.org/wiki/Amiga_500"
+        },
+        {
+          "id": "demo-amiga-1200",
+          "section": 36,
+          "group": 5,
+          "lang": "both",
+          "field": "ru.blocks[1].content, en.blocks[1].content",
+          "problem": "Бесплатное обновление платы Escom описано как исправление совместимости с играми Amiga 500; в источнике оно устраняло несовместимость фирменного дисковода Escom (отсутствие сигнала ready), а совместимость с частью игр A500 была отдельной претензией к A1200.",
+          "fix": "Бесплатное обновление платы для машин Escom устраняло несовместимость дисковода с частью ПО. / A free board upgrade for Escom machines fixed the floppy drive's incompatibility with some software.",
+          "basis": "https://en.wikipedia.org/wiki/Amiga_1200"
+        },
+        {
+          "id": "demo-amiga-1200",
+          "section": 36,
+          "group": 5,
+          "lang": "both",
+          "field": "ru.who, en.who, ru.artifacts[0].rows[7], en.artifacts[0].rows[7]",
+          "problem": "Расхождение в самом источнике: лид Wikipedia называет цену A1200 в США $599, инфобокс той же статьи — US$699; статья была помечена verified без оговорки.",
+          "fix": "В «Когда и кто» и в строке таблицы названы обе цифры источника (599 долларов в лиде и 699 долларов в инфобоксе) с пометкой «точная цена спорна»; статус статьи понижен с verified до disputed («Спорно»).",
+          "basis": "https://en.wikipedia.org/wiki/Amiga_1200"
+        },
+        {
+          "id": "demo-atari-st",
+          "section": 37,
+          "group": 5,
+          "lang": "both",
+          "field": "ru.who, en.who",
+          "problem": "«Первой среди серийных машин получила 1 МБ ОЗУ дешевле 1000 долларов» — сильнее источника: Wikipedia называет 1040ST одной из первых машин с базовым 1 МБ (цена $999), а не первой.",
+          "fix": "модель 1040ST 1986 года стала одной из первых серийных машин с 1 МБ ОЗУ и ценой ниже 1000 долларов. / the 1040ST of 1986 was one of the earliest mass-market machines to offer 1 MB of RAM for under 1000 dollars.",
+          "basis": "https://en.wikipedia.org/wiki/Atari_ST"
+        },
+        {
+          "id": "demo-atari-st",
+          "section": 37,
+          "group": 5,
+          "lang": "both",
+          "field": "ru.who, en.who",
+          "problem": "Неточная атрибуция: GEM (и GEMDOS) разработала Digital Research, а TOS — Atari; фраза утверждала, что всю TOS с GEM разработала Digital Research.",
+          "fix": "Интерфейс GEM для системы TOS разработала Digital Research, а поставки 520ST начались летом 1985 года. / The GEM interface for the TOS system was developed by Digital Research, and 520ST supplies began in the summer of 1985.",
+          "basis": "https://en.wikipedia.org/wiki/Atari_ST"
+        },
+        {
+          "id": "demo-zx-spectrum",
+          "section": 38,
+          "group": 5,
+          "lang": "both",
+          "field": "ru.blocks[0].content, en.blocks[0].content, ru.blocks[2].content, en.blocks[2].content",
+          "problem": "Модель ZX Spectrum 128 отнесена к 1986 году; по Wikipedia она вышла в Испании в сентябре 1985 года (в Британии — в 1986-м), поэтому точнее диапазон 1985–1986 (и ряд моделей 1985–1987).",
+          "fix": "в 1985–1986 годах модель 128 получила…; Модели 1985–1987 годов — Spectrum 128, +2 и +3 / in 1985–1986 the 128 model got…; The 1985–1987 models — the Spectrum 128, +2 and +3",
+          "basis": "https://en.wikipedia.org/wiki/ZX_Spectrum"
+        },
+        {
+          "id": "demo-mos-6502",
+          "section": 39,
+          "group": 5,
+          "lang": "both",
+          "field": "ru.blocks[2].content, en.blocks[2].content",
+          "problem": "WDC 65C816 назван стоявшим в SNES; в SNES стоит Ricoh 5A22, ядро которого разработано на базе 65C816 (Wikipedia «MOS Technology 6502»).",
+          "fix": "Производные живут до сих пор: 16-битный WDC 65C816 лёг в основу процессора SNES 1990 года, а современные ретро-платформы используют 65C02. / Derivatives live on: the 16-bit WDC 65C816 formed the basis of the SNES processor of 1990, and modern retro platforms use the 65C02.",
+          "basis": "https://en.wikipedia.org/wiki/MOS_Technology_6502"
+        }
+      ],
+      "unverified": [
+        "https://revision-party.net/ — HTTP 301 → https://2026.revision-party.net/; статьи: demo-revision",
+        "https://revision-party.net/about/about/ — HTTP 301 → https://2026.revision-party.net/about/about/; статьи: demo-revision",
+        "https://chipflip.wordpress.com/category/demoscene — HTTP 301 → https://chipflip.wordpress.com/category/demoscene/; статьи: demo-megademo",
+        "https://meteoriks.org/ — HTTP 301 → https://2027.meteoriks.org/; статьи: demo-meteoriks",
+        "https://2015.meteoriks.org/about — HTTP 301 → http://2015.meteoriks.org/about/; статьи: demo-meteoriks",
+        "https://2015.meteoriks.org/winners — HTTP 301 → http://2015.meteoriks.org/winners/; статьи: demo-meteoriks",
+        "https://www.assembly.org/ — HTTP 308 → https://assembly.party/; статьи: demo-assembly, demo-priglashenie, demo-kompo, demo-demopati, demo-wild-compo, demo-fast-compo, demo-golosovanie, demo-dedlayn",
+        "https://www.assembly.org/en/about/history — HTTP 308 → https://assembly.party/en/about/history; статьи: demo-assembly",
+        "https://assembly.org/en/events/summer23/info/demo-competition-rules — HTTP 308 → https://assembly.party/en/events/summer23/info/demo-competition-rules; статьи: demo-wild-compo, demo-fast-compo, demo-golosovanie",
+        "https://assembly.org/en/events/summer25/info-en/compo-vote — HTTP 308 → https://assembly.party/en/events/summer25/info-en/compo-vote; статьи: demo-golosovanie",
+        "https://archive.assembly.org/1992/pc-demo/unreal-by-future-crew — HTTP 308 → https://archive.assembly.party/1992/pc-demo/unreal-by-future-crew; статьи: demo-unreal",
+        "https://demozoo.org/productions/108/ — HTTP 403; статьи: demo-second-reality",
+        "https://demozoo.org/productions/10103/ — HTTP 403; статьи: demo-fr-08-the-product",
+        "https://demozoo.org/productions/2/ — HTTP 403; статьи: demo-state-of-the-art",
+        "https://www.academia.edu/843256/Computer_Demos_What_Makes_Them_Tick — HTTP 403; статьи: demo-megademo",
+        "https://demozoo.org/productions/713/ — HTTP 403; статьи: demo-unreal",
+        "https://demozoo.org/productions/142/ — HTTP 403; статьи: demo-desert-dream",
+        "https://demozoo.org/productions/1913/ — HTTP 403; статьи: demo-hardwired",
+        "https://demozoo.org/productions/89/ — HTTP 403; статьи: demo-9-fingers",
+        "https://web.archive.org/web/20251219065420/https://en.wikipedia.org/wiki/Spaceballs_(demogroup) — HTTP 429; статьи: demo-spaceballs",
+        "https://web.archive.org/web/20241230095951/https://demozoo.org/groups/3/ — HTTP 429; статьи: demo-spaceballs",
+        "https://web.archive.org/web/20251229074254/https://demozoo.org/groups/239/ — HTTP 429; статьи: demo-fairlight",
+        "https://web.archive.org/web/20260103045826/https://demozoo.org/groups/658/ — HTTP 429; статьи: demo-kefrens",
+        "https://web.archive.org/web/20251218011729/https://en.wikipedia.org/wiki/Fairlight_(group) — HTTP 429; статьи: demo-fairlight",
+        "https://web.archive.org/web/20251217231450/https://demozoo.org/parties/series/19/ — HTTP 429; статьи: demo-the-party",
+        "https://web.archive.org/web/20251217225524/https://demozoo.org/parties/series/11/ — HTTP 429; статьи: demo-the-gathering",
+        "https://web.archive.org/web/20251117000123/https://en.wikipedia.org/wiki/The_Gathering_(LAN_party) — HTTP 429; статьи: demo-the-gathering",
+        "https://web.archive.org/web/20250210065520/https://www.exotica.org.uk/wiki/Kefrens — HTTP ERR (fetch failed); статьи: demo-kefrens"
+      ]
+    }
+  ],
+  "notes": [
+    "Статус статьи demo-amiga-1200 понижен с verified до disputed: в Wikipedia «Amiga 1200» лид называет цену $599, инфобокс — $699; в тексте и таблице названы обе цифры с пометкой о спорности (рекомендация прицельной консультации GigaChat-4-Reasoning).",
+    "Ошибки и расхождения исправлены в исходниках; 34 статьи проверены без изменений.",
+    "HTTP-проверка URL отражает ответы на 19.12.2026: 403/429 — бот-защита и рейт-лимит Demozoo/Wikipedia/Wayback, 301/308 — редиректы на рабочие страницы; источники не удалялись."
+  ]
+}
