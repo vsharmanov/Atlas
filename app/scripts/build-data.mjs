@@ -347,7 +347,7 @@ const volumes = rawVolumes.map((v) => {
     metaphor: v.metaphor,
     stand: v.stand,
     total: v.total,
-    filled: v.filled,
+    filled: cards.filter((c) => c.status !== 'stub').length,
     chapters,
     routes,
     ...(standMeta ? { standMeta } : {}),
