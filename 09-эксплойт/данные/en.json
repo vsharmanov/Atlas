@@ -97,10 +97,10 @@
   "articles": {
     "sec-parol": {
       "title": "password",
-      "what": "The first mass method of confirming that you are who you say you are.",
-      "who": "In practice since the 1960s; in multi-user systems since CTSS (1961).",
-      "hook": "In CTSS passwords were stored in plaintext in a single file, and one day they were accidentally printed in the welcome message to all users.",
-      "why": "The password is the first and most widespread access barrier: cheap and convenient, but its reliability depends entirely on people. The CTSS story shows how the cost of simplicity surfaces in leaks.",
+      "what": "A password is a shared secret that a person enters so the system can confirm they really are who they claim to be. It is the first mass authentication method: it appeared together with multi-user computer systems, needs no special hardware and therefore survives to this day almost unchanged in its interface, although much changed inside.",
+      "who": "The practice of confirming oneself with a secret phrase exists since the 1960s, and in multi-user systems passwords were first used at scale in CTSS at the Massachusetts Institute of Technology, launched in 1961. Modern password requirements are set out in NIST SP 800-63-4, and password managers and second factors complement them.",
+      "hook": "In CTSS passwords were stored in plaintext in one file. Once a program error printed its contents in the welcome message seen by every user of the system, and the passwords fell into strangers' hands. The incident of 1966 showed that the convenience and simplicity people love about passwords turn into disaster if a secret is stored as simply as it is entered.",
+      "why": "A password is the first and most widespread barrier to data: it is cheap, understandable and works everywhere, but its reliability depends entirely on people. People choose short predictable words, reuse them across dozens of services and fall for phishing. The CTSS story shows that the cost of simplicity surfaces in leaks: a system protects sign-in exactly as carefully as it treats the secret. So modern protection is not one password but a combination of a long phrase, screening against breach lists, safe storage and a second factor.",
       "links": [
         "hashing",
         "2FA",
@@ -108,12 +108,21 @@
       ],
       "sources": [
         "MIT, history of CTSS",
-        "NIST SP 800-63-4"
+        "NIST SP 800-63-4",
+        "RFC 6238 — TOTP: Time-Based One-Time Password Algorithm"
       ],
       "blocks": [
         {
-          "title": "Defensive measures",
-          "content": "The password remains a common sign-in factor, but modern guidance requires a long passphrase, screening against breach lists and multi-factor authentication. Storing passwords in plaintext is unacceptable: already in CTSS a leaked password file showed the cost of such a mistake."
+          "title": "CTSS and the first lesson",
+          "content": "CTSS was a joint project of the Massachusetts Institute of Technology and IBM, the first time-sharing system widely used by students and researchers. A password separated the files of different users on one machine, yet the secrets file lay in plaintext. When a failure printed it in the welcome message, users had to change their passwords; that incident of 1966 became the first public lesson: secrets must not be stored the way they are typed on a keyboard. Later Unix moved to hashes in the /etc/passwd file and then closed even that file to ordinary users."
+        },
+        {
+          "title": "How passwords are stored today",
+          "content": "Safe storage is not encryption but a one-way salted hash: the server remembers a result from which the password cannot be recovered, yet the entered one can be checked. Fast hashes such as MD5 and SHA-1 are unfit: modern graphics cards try them at enormous speed. So slow functions with adjustable cost are used: PBKDF2, bcrypt (1999), scrypt (2009) and Argon2, the winner of the Password Hashing Competition in 2015 that also takes memory size into account. A salt — a random string per password — stops equal passwords from producing equal hashes and devalues precomputed tables."
+        },
+        {
+          "title": "Modern recommendations",
+          "content": "NIST SP 800-63-4 shifts emphasis from password composition to length and screening: it does not require mandatory changes every few months or exotic symbols, but checks the password against lists of leaked ones. A long phrase of several words is stronger than a random string of eight symbols and easier to remember. A password manager lets one keep a unique long phrase per service, while a second factor — a TOTP code under RFC 6238, a hardware key or a phone confirmation — protects even when the password is stolen after all. The main rule has stayed the same: never reuse a password."
         }
       ],
       "artifacts": [
@@ -137,15 +146,27 @@
               "value": "NIST SP 800-63B-4"
             },
             {
+              "label": "Slow hashes",
+              "value": "PBKDF2, bcrypt (1999), scrypt (2009), Argon2 (2015)"
+            },
+            {
               "label": "Hardening",
               "value": "MFA, password managers, breach checks"
             },
             {
               "label": "Main weakness",
               "value": "people and password reuse"
+            },
+            {
+              "label": "Second factor",
+              "value": "TOTP under RFC 6238"
+            },
+            {
+              "label": "Typical mistake",
+              "value": "plaintext storage and password reuse"
             }
           ],
-          "source": "MIT, history of CTSS — https://people.csail.mit.edu/saltzer/CTSS/CTSS-Documents/CTSS_50th_anniversary_web_03.pdf; NIST SP 800-63-4 — https://csrc.nist.gov/pubs/sp/800/63/4/final",
+          "source": "MIT, history of CTSS — https://people.csail.mit.edu/saltzer/CTSS/CTSS-Documents/CTSS_50th_anniversary_web_03.pdf; NIST SP 800-63-4 — https://csrc.nist.gov/pubs/sp/800/63/4/final; RFC 6238 — https://www.rfc-editor.org/rfc/rfc6238",
           "author": "Atlas team",
           "license": "Atlas original work"
         }
@@ -153,10 +174,10 @@
     },
     "sec-passkeys": {
       "title": "passkeys",
-      "what": "Passwordless sign-in using a cryptographic key on a device.",
-      "who": "FIDO2 — 2018, WebAuthn — 2019; WebAuthn Level 3 became a W3C Recommendation on 25 August 2026.",
-      "hook": "No password is ever transmitted: the device proves possession of the key, so there is physically nothing to steal.",
-      "why": "Passkeys keep the familiar sign-in door but make secret theft pointless: the password is never transmitted. This dramatically reduces the risk of phishing and leaks.",
+      "what": "Passkeys are a passwordless sign-in method that uses a cryptographic pair of public and private keys instead of a password. The private key is stored on the user's device and never leaves it, while the server receives only the public part and a signature confirming possession of the key.",
+      "who": "The technology relies on the FIDO2 standards that appeared in 2018 and on WebAuthn, a W3C Recommendation of 2019. WebAuthn Level 3 became a W3C Recommendation on 25 August 2026. Passkeys are supported by Apple, Google and Microsoft, as well as by password managers and hardware security keys.",
+      "hook": "No password is ever transmitted: the device proves possession of the key, so there is physically nothing to steal. The signature is bound to the domain, because the signed data includes the site identifier, and a phishing page cannot use the key of the real service.",
+      "why": "Passkeys keep the familiar sign-in door but make secret theft pointless: the secret is not transmitted over the network and is not stored on the server in shared form. This dramatically reduces the risk of phishing and leaks, and the user does not have to remember long passwords. The price is the need to plan access recovery when a device is lost.",
       "links": [
         "2FA",
         "biometrics",
@@ -168,8 +189,16 @@
       ],
       "blocks": [
         {
-          "title": "Defensive measures",
-          "content": "A passkey replaces the password with a key pair: the server stores only the public part, while the private key signs a challenge for a specific site. A phishing page cannot obtain the secret, but the risk of device loss remains and recovery must be planned."
+          "title": "How it works",
+          "content": "At registration the device generates a key pair and sends the public key to the server together with an attestation. At sign-in the server issues a random challenge, the device signs it with the private key and returns the signature; the server verifies it with the public key. The server stores no shared secret, so a leaked password database gives nothing. The authenticator can be built in — a fingerprint or face recognition — or an external hardware key, and binding to the domain protects against substitution. In the browser the protocol works through the WebAuthn interface and the operating system API, so a site does not need its own cryptographic software. It also matters that the user does not type a secret into a form, so fake sign-in pages lose their point: there is nothing to intercept."
+        },
+        {
+          "title": "Storage and recovery",
+          "content": "Keys can be kept on one device or synchronised through a password manager: then losing the phone does not block access, but trust moves to the cloud service. The second option is a hardware key that never leaves the physical token and requires a separate backup. Organisations need to describe the recovery procedure in advance: backup keys, alternative methods, a revocation policy. Common problems are cross-platform incompatibility and legacy services that still require a password. That is why passkeys are often deployed as an additional factor rather than an instant replacement for all passwords. Backups of keys also require protection: if a synchronised account is compromised, an attacker gains access to all stored keys, so extra protection is enabled on the password manager account."
+        },
+        {
+          "title": "Standards and adoption",
+          "content": "FIDO2 combines two standards: WebAuthn in the browser and CTAP for communicating with the device. WebAuthn Level 1 appeared in 2019, Level 2 in 2021, and Level 3 became a W3C Recommendation on 25 August 2026 and clarified work with synchronised and hybrid keys. Major platforms have supported passkeys since 2022, and the FIDO Alliance promotes them as a replacement for passwords in consumer services. For companies this means abandoning password databases in favour of an authentication event log, as well as training employees in the new sign-in flow. Researchers note that mass adoption is held back not so much by technical as by organisational reasons. In the corporate environment deployment starts with administrators and critical services, while the familiar password is kept as a fallback path for recovery."
         }
       ],
       "artifacts": [
@@ -203,6 +232,14 @@
             {
               "label": "Protection",
               "value": "phishing-resistant, no shared secret on the server"
+            },
+            {
+              "label": "Recovery",
+              "value": "backup key or synchronisation"
+            },
+            {
+              "label": "Authenticator",
+              "value": "biometrics or a hardware key"
             }
           ],
           "source": "W3C — Web Authentication: Level 3 (Recommendation, 25 August 2026) — https://www.w3.org/TR/webauthn-3; FIDO Alliance — Specifications — https://fidoalliance.org/specifications/",
@@ -213,10 +250,10 @@
     },
     "sec-mezhsetevoy-ekran": {
       "title": "firewall",
-      "what": "A device or program that filters traffic according to rules.",
-      "who": "Late 1980s; widespread from the 1990s (packet filters, then stateful).",
-      "hook": "The first firewalls revolved around a simple idea — “trust inside, distrust outside” — and that very assumption later proved to be the main vulnerability.",
-      "why": "The first perimeter of defence: a firewall separates external traffic from internal, but does not protect against threats inside the network. This limitation later led to the Zero Trust model.",
+      "what": "A firewall is a device or program that filters traffic by rules: it lets allowed connections through and drops the rest. It stands at the border of networks and decides who may reach what; in everyday speech it is also called a firewall device.",
+      "who": "The first firewalls appeared in the late 1980s and became widespread in the 1990s: first packet filters, then filters with state tracking. Modern requirements for them and their policy are collected in NIST SP 800-41 Rev. 1.",
+      "hook": "The first firewalls rested on a simple idea — “trust inside, distrust outside”. That very assumption later proved to be the main vulnerability: one infected laptop inside the perimeter gained access to the whole internal network, bypassing the defence. Since then the architecture has been moved inside and every request is verified.",
+      "why": "A firewall is the first perimeter of defence: it separates external traffic from internal and closes unnecessary ports. But it does not protect against phishing, malicious files or threats inside the network, so it is complemented by segmentation, DMZ and the Zero Trust model. Understanding this boundary distinguishes a reliable architecture from an illusion of security. For a network owner this is also a matter of discipline: the list of rules must be reviewed regularly.",
       "links": [
         "DMZ",
         "zero trust",
@@ -224,12 +261,21 @@
       ],
       "sources": [
         "NIST SP 800-41 Rev. 1 — Guidelines on Firewalls and Firewall Policy",
-        "Wikipedia “Firewall (computing)”"
+        "Wikipedia “Firewall (computing)”",
+        "NIST SP 800-207 — Zero Trust Architecture"
       ],
       "blocks": [
         {
-          "title": "Defensive measures",
-          "content": "A firewall filters traffic by addresses, ports and connection state, separating the external network from the internal one. The classic perimeter does not protect against attacks from inside or against phishing, so it is supplemented by segmentation and the Zero Trust model."
+          "title": "Generations and rules",
+          "content": "The first firewall grew out of routers: access lists checked the source address, destination address, port and protocol of each datagram independently of the others. Such packet filters are cheap but do not see a whole connection and are easily bypassed by spoofing service fields. In the early 1990s state tracking appeared: a device remembers established connections and passes reply packets by a state table rather than by one static rule. Later came application-level proxies that parse HTTP or mail in full, and NGFW with intrusion detection systems. The common principle is default deny: only what is explicitly allowed passes. A firewall can be a separate device, a program on a server or a cloud service; rules are set by addresses, ports and protocols, not by content."
+        },
+        {
+          "title": "Where the firewall stands",
+          "content": "The typical place for a firewall is the border between the corporate network and the internet; next to it sits a DMZ, a demilitarised zone with public servers accessed from outside. Inside the network the firewall is placed between segments: accounting, production, guest Wi-Fi and the server room must not see each other directly. A home router also contains a simple firewall with NAT and denial of inbound connections by default. More and more often filters are moved into the cloud and virtual networks, and rules are described as code so that an access change goes through checks and code review. For each segment a matrix of permitted flows is built and revised when services change. Firewall logs are kept to investigate incidents and check whether an unnecessary access is open; penetration testing shows where policy diverges from real flows."
+        },
+        {
+          "title": "The limit of the model and Zero Trust",
+          "content": "The perimeter assumes that inside the network everyone trusts everyone and the threat comes only from outside. The Morris worm of 1988 and phishing showed the opposite: malware gets inside by email, a USB stick or a contractor, and one infected laptop gains access to the whole internal network. Therefore NIST SP 800-41 Rev. 1 (2009) requires an explicit policy, logging and rule review, while the Zero Trust model, which John Kindervag of Forrester proposed in 2010 and which is fixed in NIST SP 800-207 (2020), proposes to trust nobody by default and to verify every request. The firewall does not disappear: it becomes one of the layers of defence together with segmentation and multi-factor authentication."
         }
       ],
       "artifacts": [
@@ -261,11 +307,19 @@
               "value": "segmentation, DMZ, next-generation firewall"
             },
             {
+              "label": "Zero Trust",
+              "value": "NIST SP 800-207 (2020)"
+            },
+            {
               "label": "Limitation",
               "value": "does not protect against threats inside the perimeter"
+            },
+            {
+              "label": "Related threat",
+              "value": "phishing and an infected laptop"
             }
           ],
-          "source": "NIST SP 800-41 Rev. 1 — Guidelines on Firewalls and Firewall Policy — https://csrc.nist.gov/pubs/sp/800/41/r1/final; Wikipedia “Firewall (computing)” — https://en.wikipedia.org/wiki/Firewall_(computing)",
+          "source": "NIST SP 800-41 Rev. 1 — Guidelines on Firewalls and Firewall Policy — https://csrc.nist.gov/pubs/sp/800/41/r1/final; Wikipedia “Firewall (computing)” — https://en.wikipedia.org/wiki/Firewall_(computing); NIST SP 800-207 — https://csrc.nist.gov/pubs/sp/800/207/final",
           "author": "Atlas team",
           "license": "Atlas original work"
         }
@@ -273,10 +327,10 @@
     },
     "sec-zero-trust": {
       "title": "zero trust",
-      "what": "A model in which no request is trusted by default — even from inside the network.",
-      "who": "The term was popularised in the 2010s; formalised in NIST SP 800-207 (2020).",
-      "hook": "It abolishes the main principle of the first firewalls — “inside is safe” — and replaces it with verification of every request.",
-      "why": "Zero Trust changes the trust model: the perimeter disappears, every request is verified, and the processing cost rises. This closes the weak spot of the first firewalls — the assumption that the network inside is safe.",
+      "what": "Zero Trust is a cybersecurity model in which no request is trusted by default, even if it comes from inside the corporate network. Every access to a resource is verified anew by user identity, device state, context and the defined policy.",
+      "who": "The term was popularised by Forrester analyst John Kindervag in 2010, and the formalisation came with the NIST SP 800-207 architecture, published in August 2020. In 2023 CISA released the Zero Trust Maturity Model version 2.0 with the implementation pillars: identity, devices, networks, applications and data.",
+      "hook": "The model abolishes the main principle of the first firewalls — “inside is safe” — and replaces it with verification of every request. Instead of a single perimeter there appear policy decision points (PDP) and policy enforcement points (PEP), and traffic between services is protected by mutual TLS.",
+      "why": "Zero Trust changes the trust model: the perimeter disappears, every request is verified, and the processing cost rises. Yet the damage from compromise of one account or device is limited — an attacker does not gain access to the whole network. The approach requires centralised identity, logging and policy discipline.",
       "links": [
         "mTLS",
         "RBAC",
@@ -288,8 +342,16 @@
       ],
       "blocks": [
         {
-          "title": "Defensive measures",
-          "content": "Zero Trust abandons the assumption that the internal network is safe: every request to a resource is verified by identity, device and context. The approach reduces the damage from compromise but requires centralised identity, logging and policy discipline."
+          "title": "Principles and components",
+          "content": "The basic principles of the model are: verify every request, grant least privilege and assume that the network is already compromised. The NIST SP 800-207 architecture describes logical components: the subject, the policy decision point PDP and the policy enforcement point PEP through which traffic passes. A decision is made by policy using signals — account, device state, geolocation and behaviour. The mTLS protocol authenticates both sides of a connection, and microsegmentation divides the network into small segments and makes movement inside it harder. Roles are distributed through RBAC, and devices and services receive their own identities for machine identification. Every signal is checked anew, so a stolen session token does not give long-term access. A policy is described as code and is tested in a test environment before rollout."
+        },
+        {
+          "title": "Difference from perimeter defence",
+          "content": "The perimeter model rested on the belief that the internal network was trusted: VPN and firewall guarded the border, and inside almost anything was allowed. Zero Trust assumes the opposite: the internal network is treated as an untrusted environment, and trust is issued not to the network but to every session. This changes the architecture: microsegmentation, a single entry point with verification, continuous telemetry collection and end-to-end authentication. For remote employees and cloud services the model fits naturally, since the notion of an “office network” is absent for them anyway. The downside is growing complexity: availability of decision points becomes a critical dependency, and an error in policy can halt services. At the same time one has to verify not only users but also administrative access and the service accounts of automated systems."
+        },
+        {
+          "title": "Adoption and risks",
+          "content": "Implementation usually starts with inventory: one needs to know all resources, accounts and data flows. Then multi-factor authentication and single sign-on are introduced, followed by segmentation and device posture checks. The CISA maturity model helps assess stages: from initial to optimal level across the pillars of identity, devices, networks, applications and data. The risks are known: operational complexity, delays from additional checks, dependence on cloud providers. For industrial and government networks the transition takes years, because legacy systems do not support modern protocols. Nevertheless demand for the model grew after high-profile compromises through stolen accounts. Besides, the model fits poorly into networks with outdated equipment and requires continuous training of employees in new access rules."
         }
       ],
       "artifacts": [
@@ -317,12 +379,20 @@
               "value": "PDP/PEP, RBAC, microsegmentation"
             },
             {
+              "label": "Maturity pillars",
+              "value": "identity, devices, networks, applications, data"
+            },
+            {
               "label": "Difference from perimeter",
               "value": "no implicitly trusted internal network"
             },
             {
               "label": "Cost",
               "value": "complexity of implementation and operation"
+            },
+            {
+              "label": "Term author",
+              "value": "John Kindervag, Forrester"
             }
           ],
           "source": "NIST SP 800-207 — Zero Trust Architecture — https://csrc.nist.gov/pubs/sp/800/207/final; CISA — Zero Trust Maturity Model — https://www.cisa.gov/zero-trust-maturity-model",
@@ -333,10 +403,10 @@
     },
     "sec-bug-bounty": {
       "title": "bug bounty",
-      "what": "A program paying external researchers for vulnerabilities found.",
-      "who": "The first program — Netscape, 10 October 1995; bug bounties became widespread in the 2010s with platforms HackerOne and Bugcrowd.",
-      "hook": "Companies pay not for an attack but for abandoning it: the price of a finding is lower than the price of an incident, which makes defence economically worthwhile.",
-      "why": "Bug bounties show that discovery can be made economically worthwhile: the price of a finding is lower than the price of an incident. Programs bring external researchers into defence, encouraging vulnerability disclosure.",
+      "what": "Bug bounty is a program under which a company pays external security researchers for vulnerabilities found and confirmed in its products. The rules describe in advance what may be tested, how to report a finding and in what timeframes the problem must be fixed.",
+      "who": "The first program is considered to be Netscape's initiative of 10 October 1995, which offered a reward for bugs found in the Navigator browser. The practice became widespread in the 2010s with platforms HackerOne and Bugcrowd connecting companies with researchers. Recommendations on vulnerability disclosure programmes are set out in NIST SP 800-216, published in 2023.",
+      "hook": "Companies pay not for an attack but for abandoning it: the price of a finding is lower than the price of an incident, which makes defence economically worthwhile. A researcher gets a legal channel and a reward, while the company gets a chance to close the hole before an attacker finds it.",
+      "why": "Bug bounty shows that vulnerability discovery can be made worthwhile: a programme brings external researchers into defence and encourages responsible disclosure. It complements rather than replaces internal audits and penetration tests, and its success depends on transparent rules, timelines and budget. For mature products a programme becomes a permanent security feedback channel.",
       "links": [
         "disclosure",
         "CVSS",
@@ -348,8 +418,16 @@
       ],
       "blocks": [
         {
-          "title": "Defensive measures",
-          "content": "A bug bounty brings external researchers into vulnerability search: a company pays for a finding before an attacker uses it. The program requires clear access rules, disclosure timelines and a budget; it complements rather than replaces internal audits and penetration tests."
+          "title": "How a program works",
+          "content": "A company publishes the scope, testing rules, reward amounts and disclosure timelines. A researcher sends a report describing the vulnerability and reproduction steps; a triager checks the finding, scores it on the CVSS scale and assigns a payout. Formats vary: private invitation programmes, public open-access programmes and programmes without a reward where a researcher is thanked. Key conditions are safe harbour, a ban on attacks against real users and a clear disclosure procedure. Large companies often pay increased rates for critical vulnerability classes, for example remote code execution. Separately they specify what falls within scope and what does not: test stands, corporate mail systems and third-party services give different amounts of work. Publishing the rules protects both sides: the researcher understands the boundaries of what is allowed, and the company understands what counts as a violation and how the dialogue will proceed after a report."
+        },
+        {
+          "title": "Economics and effect",
+          "content": "The economics are simple: the average payout for a finding is orders of magnitude below the cost of responding to an incident, a leak and downtime. The platform also lowers costs: it runs triage, stores reports and verifies researchers' good faith. But the model has limitations. It encourages “hunting for quantity” and shallow checks, so mature organisations combine bug bounty with internal audit, penetration tests and code analysis. Another limitation is that programmes work poorly for little-known products without a community, and also for closed systems that cannot be tested publicly. Finally, a public launch attracts unscrupulous hunters too, so a duplicate filter and disclosure rules are needed."
+        },
+        {
+          "title": "Standards and practice",
+          "content": "The NIST SP 800-216 standard describes how government bodies and organisations build a vulnerability disclosure programme: intake channels, response timelines, coordination with CERT and publication after a fix. The CVSS v4.0 scale, introduced in 2023, helps score the severity of findings uniformly, while the platforms HackerOne and Bugcrowd made the model widespread. For researchers reputation matters: a history of accepted reports affects invitations to private programmes. For organisations the main risk is a formal approach without a built-in remediation process: a report without a patch after a reasonable period remains an unresolved problem. Therefore in a mature programme every finding has an owner, a priority and a deadline for closure."
         }
       ],
       "artifacts": [
@@ -377,8 +455,20 @@
               "value": "reward for a confirmed vulnerability"
             },
             {
+              "label": "Formats",
+              "value": "private by invitation, public, without payouts"
+            },
+            {
+              "label": "Safe harbour",
+              "value": "ban on attacks against real users and clear rules"
+            },
+            {
               "label": "Limitation",
               "value": "does not replace internal audit and penetration testing"
+            },
+            {
+              "label": "Key incentive",
+              "value": "increased rates for critical vulnerability classes"
             }
           ],
           "source": "NIST SP 800-216 — Recommendations for Federal Vulnerability Disclosure Guidelines — https://csrc.nist.gov/pubs/sp/800/216/final; HackerOne — official website — https://www.hackerone.com/",
@@ -389,10 +479,10 @@
     },
     "sec-diffie-hellman": {
       "title": "Diffie–Hellman",
-      "what": "A scheme where the encryption key can be published and only the second key stays secret.",
-      "who": "1976, Whitfield Diffie and Martin Hellman; RSA — 1977, Rivest, Shamir, Adleman.",
-      "hook": "Before this, both parties had to agree on a secret in advance — that is, meet first; the new method for the first time allowed strangers to communicate securely.",
-      "why": "The method made possible channel encryption between strangers and protected transactions — at the cost of extra computation. It is one of the foundations of the modern secure internet.",
+      "what": "Diffie–Hellman is a key exchange scheme in which two parties over an open channel agree on a shared secret without transmitting it. Each party publishes a public part and, from the other party's public part and its own secret, computes the same key with which the channel is then encrypted.",
+      "who": "The scheme was proposed by Whitfield Diffie and Martin Hellman in the paper «New Directions in Cryptography», published in 1976; Ralph Merkle also contributed to the idea. A year later, in 1977, Ron Rivest, Adi Shamir and Leonard Adleman presented RSA — the first practically usable public-key encryption system.",
+      "hook": "Before 1976 secret correspondence required sharing a key in advance: a courier, a meeting, a common safe. The new method removed that limit — the parties may never meet and the key will still be shared. But there is a trap: without checking the authenticity of the public parts, an intermediary can substitute them and read the whole conversation — the man-in-the-middle attack.",
+      "why": "Key exchange made secure communication between strangers and safe transactions on the open internet possible: TLS, SSH and IPsec rest on it. The price is extra computation and the need to verify that a public part belongs to the other party. The scheme survived a change of algorithms: instead of large primes elliptic curves are used more often today, but the idea stayed the same. That is why key exchange, invented for correspondence between two people, became the load-bearing structure of the whole secure web. For the user this is usually invisible: the browser itself chooses the group and checks the certificate, and the key lives only within the session.",
       "links": [
         "TLS",
         "certificates",
@@ -405,8 +495,16 @@
       ],
       "blocks": [
         {
-          "title": "Defensive measures",
-          "content": "Diffie and Hellman were the first to show how two parties agree on a secret key over an open channel without transmitting it. Modern protocols use ephemeral ECDHE, which provides forward secrecy; the scheme requires parameter validation and protection against man-in-the-middle attacks."
+          "title": "The mathematics of exchange",
+          "content": "The scheme rests on a one-way function: exponentiation modulo a large prime p is easy to compute, while the inverse problem — the discrete logarithm — is practically unsolvable. Alice chooses a secret number a, computes the public part g^a mod p and sends it to Bob; Bob replies with g^b mod p. Each raises the other's public part to its own secret and obtains the same g^(ab) mod p. An eavesdropper sees g, p, g^a and g^b, but without solving the discrete logarithm cannot find either a or b. Security rests on the size of the group and on the strength of the chosen function. The parameters g and p are taken from standard groups so that both parties compute identically and do not waste time on validation."
+        },
+        {
+          "title": "Elliptic curves and forward secrecy",
+          "content": "Modern protocols use the ephemeral variant — ECDHE: a new key pair is created for each connection and destroyed after the session ends. This gives forward secrecy: even if the server's long-term key is stolen later, the recorded traffic cannot be decrypted. In TLS 1.3 (RFC 8446, 2018) DHE or ECDHE exchange is effectively mandatory, and the popular curve X25519 is described in RFC 7748 (2016). The scheme still requires parameter validation: weak groups associated with the Logjam attack (2015) were removed from browsers."
+        },
+        {
+          "title": "Risks and practice",
+          "content": "The main weakness of the scheme is not mathematics but the lack of authentication: a passive observer will not learn the key, yet an active intermediary can substitute the public parts, and then the man in the middle decrypts the traffic. Therefore Diffie–Hellman is always combined with a digital signature or certificate, and public keys are verified. The second threat is parameters: short or special groups make the discrete logarithm easier, so standards require checking the number p and the curves. Finally, Shor's quantum algorithm (1994) theoretically solves the discrete logarithm problem, and the move to post-quantum schemes is already discussed in standards."
         }
       ],
       "artifacts": [
@@ -415,7 +513,7 @@
           "rows": [
             {
               "label": "Paper",
-              "value": "“New Directions in Cryptography”, 1976"
+              "value": "«New Directions in Cryptography», 1976"
             },
             {
               "label": "Authors",
@@ -435,7 +533,19 @@
             },
             {
               "label": "Security",
-              "value": "depends on the hardness of the discrete logarithm"
+              "value": "discrete logarithm in a finite group"
+            },
+            {
+              "label": "Forward secrecy",
+              "value": "ephemeral ECDHE keys per connection"
+            },
+            {
+              "label": "Standard",
+              "value": "TLS 1.3 (RFC 8446, 2018), X25519 (RFC 7748, 2016)"
+            },
+            {
+              "label": "Quantum threat",
+              "value": "Shor's algorithm (1994)"
             }
           ],
           "source": "Diffie, Hellman (1976) — https://doi.org/10.1109/TIT.1976.1055638; RSA (1977) — https://dl.acm.org/doi/10.1145/359340.359342; NIST, cryptographic standards — https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
@@ -446,10 +556,10 @@
     },
     "sec-tls-1-0": {
       "title": "TLS 1.0",
-      "what": "A web traffic encryption protocol that replaced SSL 3.0; the current version is TLS 1.3.",
+      "what": "TLS 1.0 is a web traffic encryption protocol published by the IETF in 1999, replacing SSL 3.0. Today it is officially obsolete, and the current version is TLS 1.3. The name stands for Transport Layer Security.",
       "who": "SSL 3.0 — 1996; TLS 1.0 — 1999, RFC 2246; TLS 1.3 — 2018, RFC 8446; TLS 1.0/1.1 were officially deprecated by RFC 8996 (2021).",
-      "hook": "In March 2021 the IETF officially deprecated TLS 1.0 and 1.1 (RFC 8996); the modern standard is TLS 1.3 (RFC 8446, 2018).",
-      "why": "TLS is the basis for protecting web transactions; retiring outdated versions closes known weaknesses but requires updating old clients and servers.",
+      "hook": "In March 2021 the IETF officially deprecated TLS 1.0 and 1.1 (RFC 8996); the modern standard is TLS 1.3 (RFC 8446, 2018). Switching off old versions was a noticeable event for administrators: some old devices stopped connecting to sites without an update.",
+      "why": "TLS is the basis for protecting web transactions: HTTPS, banking operations and authorisation rest on it. Retiring outdated versions closes known weaknesses but requires updating old clients and servers, and hence coordination between vendors and site owners. Everyone who runs a server has to choose the compromise between compatibility and security. For a site owner this is also a matter of the certificate: without it TLS will not verify the authenticity of the server.",
       "links": [
         "certificates",
         "HTTPS",
@@ -458,12 +568,21 @@
       "sources": [
         "RFC 2246 — TLS Protocol Version 1.0",
         "RFC 8996 — Deprecating TLS 1.0 and TLS 1.1",
-        "RFC 8446 — TLS 1.3"
+        "RFC 8446 — TLS 1.3",
+        "RFC 5246 — TLS 1.2"
       ],
       "blocks": [
         {
-          "title": "Defensive measures",
-          "content": "TLS 1.0 replaced SSL 3.0 and added HMAC and other improvements, but retained vulnerable algorithms. In 2021 the IETF officially deprecated TLS 1.0 and 1.1 (RFC 8996); the current version is TLS 1.3 with a shortened handshake and mandatory encryption."
+          "title": "From SSL to TLS",
+          "content": "TLS grew out of SSL, which Netscape developed to protect web transactions. SSL 1.0 was never released, SSL 2.0 appeared in 1995 and suffered from a weak hash structure and downgrade attack weaknesses, and SSL 3.0 in 1996 fixed part of the problems. In 1999 the IETF published TLS 1.0 as RFC 2246: the protocol almost matched SSL 3.0 but used HMAC instead of its own MAC scheme and clarified key derivation. Version TLS 1.1 (RFC 4346, 2006) added protection against attacks on CBC mode, and TLS 1.2 (RFC 5246, 2008) moved to stronger SHA-256 hashes and modern cipher suites. Finally, TLS 1.3 (RFC 8446, 2018) reworked the handshake almost entirely. Today browsers and servers support TLS 1.2 and 1.3, while old versions remain mostly in outdated equipment."
+        },
+        {
+          "title": "Why TLS 1.0 became obsolete",
+          "content": "TLS 1.0 retained the weaknesses of old cryptographic primitives: CBC mode with an explicit initialisation vector made the BEAST attack (2011) possible, and the Lucky Thirteen attack (2013) used timing differences in MAC computation. The POODLE attack (2014) showed that a downgrade to SSL 3.0 breaks encryption, and browsers disabled that protocol. In addition, the protocol long kept weak export cipher suites and integrity checks without authenticated encryption. In March 2021 the IETF officially deprecated TLS 1.0 and 1.1 in RFC 8996 and called for removing their support; servers and clients had to update to TLS 1.2 or 1.3. Switching off old versions happened gradually: first browsers, then large sites and payment systems."
+        },
+        {
+          "title": "What TLS 1.3 brought and practice",
+          "content": "TLS 1.3 shortened the handshake to one round trip and removed everything superfluous from the protocol: RSA key exchange, static schemes and compression. Only authenticated AEAD ciphers and mandatory forward secrecy remain: even the server's long-term key will not help decrypt old traffic. Certificates still verify the chain of trust, and HSTS forces the browser to use HTTPS only. The transition difficulties are practical: old devices and embedded systems need updates, while 0-RTT allows replay of early requests. Implementations fail too: Heartbleed (2014) in OpenSSL showed that a code bug is no less dangerous than a protocol weakness. At the same time TLS protects only the channel: the server and the application still have to be updated and configured."
         }
       ],
       "artifacts": [
@@ -477,6 +596,10 @@
             {
               "label": "TLS 1.0",
               "value": "1999, RFC 2246"
+            },
+            {
+              "label": "TLS 1.1",
+              "value": "2006, RFC 4346"
             },
             {
               "label": "TLS 1.2",
@@ -493,9 +616,17 @@
             {
               "label": "Purpose",
               "value": "encryption and authentication of web traffic"
+            },
+            {
+              "label": "Key attacks",
+              "value": "BEAST (2011), Lucky Thirteen (2013), POODLE (2014)"
+            },
+            {
+              "label": "Implementations",
+              "value": "bugs such as Heartbleed (2014)"
             }
           ],
-          "source": "RFC 2246 — TLS Protocol Version 1.0 — https://www.rfc-editor.org/rfc/rfc2246; RFC 8996 — Deprecating TLS 1.0 and TLS 1.1 — https://www.rfc-editor.org/rfc/rfc8996; RFC 8446 — TLS 1.3 — https://www.rfc-editor.org/rfc/rfc8446",
+          "source": "RFC 2246 — TLS Protocol Version 1.0 — https://www.rfc-editor.org/rfc/rfc2246; RFC 8996 — Deprecating TLS 1.0 and TLS 1.1 — https://www.rfc-editor.org/rfc/rfc8996; RFC 8446 — TLS 1.3 — https://www.rfc-editor.org/rfc/rfc8446; RFC 5246 — TLS 1.2 — https://www.rfc-editor.org/rfc/rfc5246",
           "author": "Atlas team",
           "license": "Atlas original work"
         }
@@ -503,10 +634,10 @@
     },
     "sec-cherv-morrisa-1988": {
       "title": "Morris worm (1988)",
-      "what": "The first mass network incident and the organisation created to respond to such events.",
-      "who": "2 November 1988; CERT/CC founded in November 1988 at Carnegie Mellon University.",
-      "hook": "The incident showed that security is not a product but a process: response had to be done manually, by telephone, because no shared alert channel existed.",
-      "why": "The incident showed that security is a process, not a product: time to notification becomes an important metric. It marked the beginning of incident detection and response practices (CERT/CC).",
+      "what": "The Morris worm was the first mass network attack in the history of the internet: a self-replicating program that within hours hit a significant part of ARPANET and led to the creation of the first incident response centre.",
+      "who": "The attack began on 2 November 1988; its author was Robert Tappan Morris, a Cornell University graduate student. In November 1988 the CERT Coordination Center (CERT/CC) was founded at Carnegie Mellon University to respond to such events.",
+      "hook": "The incident showed that security is not a product but a process: colleagues had to be alerted manually, by telephone, because no common alert channel existed. Today vulnerability notices go out in minutes, whereas then every new infection was discussed in phone calls. Back then there was no habit of publishing security advisories.",
+      "why": "The Morris worm marks the start of incident detection and response practice: CERT coordination, security bulletins and the habit of measuring time to notification appeared. The incident also showed that weak passwords, trust relationships between machines and software bugs are dangerous not separately but together. The habit of preparing a response plan in advance and keeping backups is counted among the lessons too. The experience of 1988 is still studied in information security courses.",
       "links": [
         "coordination",
         "vulnerabilities",
@@ -518,8 +649,16 @@
       ],
       "blocks": [
         {
-          "title": "Timeline and measures",
-          "content": "The worm used known bugs and weak passwords, but due to a logic error in its replication it infected machines repeatedly and quickly disabled them. The incident exposed the lack of coordination: alerts went by telephone, and it led to the creation of CERT/CC."
+          "title": "How the worm worked",
+          "content": "The Morris worm was a program that spread over the network by itself without human involvement, unlike a virus that infects files. It consisted of two parts: a small loader delivered to a new machine and the main code compiled on the spot for the VAX or Sun architecture. Three known weaknesses were used for infection: the sendmail debug mode, a buffer overflow bug in the fingerd daemon and rsh trust relationships with .rhosts files. In addition, the worm tried dictionary passwords through a copy of the password file. It checked the sign of infection probabilistically so that it would not be switched off falsely — because of this machines were infected repeatedly and stopped from a lack of processes. An infected machine sent copies across the network, choosing new targets from a list of trusted hosts and addresses."
+        },
+        {
+          "title": "Scale and response",
+          "content": "On the evening of 2 November 1988 the worm escaped from Cornell University and within hours spread across ARPANET and MILNET. About 6,000 machines were hit — roughly a tenth of the network. Alerts went out manually and by telephone: there was no single coordination channel, so specialists called each other and exchanged fragments of information. The response was the creation in November 1988 of the CERT Coordination Center (CERT/CC) at Carnegie Mellon University, which issued the first bulletin on the incident. The case showed that security is a process, not a product, and time to notification is as much a metric as cipher strength. The scale and speed of the spread surprised even the author: he underestimated how tightly the machines in the network were connected."
+        },
+        {
+          "title": "Trial and legacy",
+          "content": "The author of the worm was Robert Tappan Morris, a Cornell University graduate student and son of a well-known cryptographer. In 1991 the court gave him probation, community service and a fine under the federal computer fraud law; it was the first conviction under that law. The technical legacy matters more than the legal one: the incident forced a rethink of trust relationships between machines, of debug modes and of dictionary passwords. The worm's set of techniques — buffer overflow, weak configuration of network services, a weak password — remains typical even decades later. Morris's fate became a warning for researchers: testing vulnerabilities on someone else's network without permission can end in a conviction."
         }
       ],
       "artifacts": [
@@ -543,12 +682,24 @@
               "value": "sendmail, finger, rsh, weak passwords"
             },
             {
+              "label": "Logic",
+              "value": "probabilistic reinfection and machine failure"
+            },
+            {
               "label": "Response",
               "value": "creation of CERT/CC in November 1988"
             },
             {
               "label": "Trial",
               "value": "US v. Morris (1991): probation, fine and community service"
+            },
+            {
+              "label": "Alerting",
+              "value": "manually, by telephone"
+            },
+            {
+              "label": "Legacy",
+              "value": "security is a process, not a product"
             }
           ],
           "source": "CERT/CC, 1988 report — https://www.cert.org/historical/advisories/CA-1988-01.cfm; United States v. Morris — court documents — https://law.justia.com/cases/federal/appellate-courts/F2/928/504/",
@@ -559,10 +710,10 @@
     },
     "sec-heartbleed-2014": {
       "title": "Heartbleed (2014)",
-      "what": "A vulnerability in a popular cryptography library that made servers return chunks of their memory.",
-      "who": "Disclosed on 7 April 2014; the vulnerable library was OpenSSL 1.0.1–1.0.1f, and it affected a significant part of the internet.",
-      "hook": "The bug was in checking the response length — one line that no one had checked for years — and fixing it required mass certificate replacement.",
-      "why": "Heartbleed clearly showed the cost of shared dependency: a bug in one library affects thousands of systems. The story became an argument for audits and patch management.",
+      "what": "Heartbleed is a vulnerability in the OpenSSL cryptography library that made servers return fragments of their own memory on request. The bug lived in the TLS Heartbeat extension and allowed reading up to 64 KB of memory per request — session keys, passwords and personal data.",
+      "who": "It was disclosed on 7 April 2014 by researchers from Codenomicon and the OpenSSL team; identifier CVE-2014-0160, class CWE-125. The affected versions were OpenSSL 1.0.1–1.0.1f, the fix appeared in version 1.0.1g; the problem touched a significant part of the internet — at the time about 17% of secure web servers were vulnerable (an estimate at disclosure).",
+      "hook": "The bug was in checking the response length: the server copied into the reply as many bytes as the client asked for, without comparing the length with the buffer size. So it was one line that no one had checked for years, and the fix required mass replacement of certificates and passwords.",
+      "why": "Heartbleed clearly showed the cost of shared dependency: a bug in one library affects thousands of systems and calls into question the security of the whole internet. The story became an argument for code audits, patch management and independent funding of open-source projects.",
       "links": [
         "OpenSSL",
         "supply chain",
@@ -570,12 +721,21 @@
       ],
       "sources": [
         "NVD, CVE-2014-0160",
-        "Heartbleed, public report"
+        "Heartbleed, public report",
+        "OpenSSL Security Advisory, 7 April 2014 (CVE-2014-0160)"
       ],
       "blocks": [
         {
-          "title": "Timeline and measures",
-          "content": "Heartbleed allowed retrieval of fragments of server memory, including session keys and user data, due to the lack of a length check in the heartbeat request. The bug was in one of the most widespread cryptography libraries, so after disclosure certificates had to be replaced en masse and OpenSSL updated."
+          "title": "Timeline and fix",
+          "content": "The bug appeared at the end of 2011 together with the Heartbeat extension, and the fix was released on 7 April 2014 in OpenSSL version 1.0.1g. Because the library was so widely used, administrators had to reissue certificates, revoke keys and change passwords. The public report at heartbleed.com offered a simple test: a vulnerable server answered a heartbeat request with extra data. Major services closed the hole within days, but it turned out that open-source projects remain without permanent funding. After the incident the Core Infrastructure Initiative was founded to audit libraries critical to the internet. The legal status of certificate revocation had to be discussed separately: organisations needed to reissue keys and check access logs to understand whether data had been affected."
+        },
+        {
+          "title": "Mechanics of the leak",
+          "content": "The Heartbeat extension lets a client and a server check that a connection is still alive: one side sends a short message of arbitrary length, and the other returns it back. The implementation had no check that the declared length matches the real size of the message. An attacker could specify a length of up to 64 KB and receive in response the contents of neighbouring memory areas. The protocol left no traces: the request looked like an ordinary heartbeat packet, so the fact of memory reading cannot be reconstructed from logs. The vulnerability required not only an update but also certificate revocation, because the server's private keys could have got into memory. To test for the flaw, a single packet was enough: utilities and online scanners quickly compiled a list of potentially affected addresses. The danger was increased by the fact that the bug was present in both the server and the client implementation of TLS, so it affected not only websites but also mail and VPN services."
+        },
+        {
+          "title": "Lessons for vulnerability management",
+          "content": "One paradox of Heartbleed is that the library was open, yet its code was rarely read: static analysis, automated tests and independent audit were absent. After the incident it became clear that key internet components are often maintained by a small group of enthusiasts, while large companies use them for free. The event accelerated dependency management practices: library inventories, fast reaction to notifications and version checks in builds and operations. For organisations the main conclusion remains: a response plan is needed in advance, because replacing certificates and passwords is an operation with hard deadlines that cannot be improvised on the day of publication. Without people assigned beforehand, such work stretches over days, and each of them is an extra window for an attacker."
         }
       ],
       "artifacts": [
@@ -585,6 +745,10 @@
             {
               "label": "CVE",
               "value": "CVE-2014-0160"
+            },
+            {
+              "label": "Class",
+              "value": "CWE-125, out-of-bounds read"
             },
             {
               "label": "Disclosure",
@@ -600,18 +764,22 @@
             },
             {
               "label": "Fix",
-              "value": "OpenSSL 1.0.1g"
+              "value": "OpenSSL 1.0.1g (7 April 2014)"
             },
             {
               "label": "Scale at disclosure",
               "value": "about 17% of secure web servers (estimate)"
             },
             {
-              "label": "Class",
-              "value": "CWE-125, out-of-bounds read"
+              "label": "Cause",
+              "value": "missing length check in the heartbeat request"
+            },
+            {
+              "label": "Verification status",
+              "value": "confirmed (verified)"
             }
           ],
-          "source": "NVD, CVE-2014-0160 — https://nvd.nist.gov/vuln/detail/CVE-2014-0160; Heartbleed, public report — https://heartbleed.com/",
+          "source": "NVD, CVE-2014-0160 — https://nvd.nist.gov/vuln/detail/CVE-2014-0160; Heartbleed, public report — https://heartbleed.com/; OpenSSL Security Advisory — https://www.openssl.org/news/secadv/20140407.txt",
           "author": "Atlas team",
           "license": "Atlas original work"
         }
@@ -619,10 +787,10 @@
     },
     "sec-wannacry-2017": {
       "title": "WannaCry (2017)",
-      "what": "A mass ransomware attack that halted hospitals and companies in 2017.",
-      "who": "May 2017; a vulnerability in the Windows file-sharing protocol.",
-      "hook": "The patch for the closed vulnerability had existed two months before the attack — but many systems had not been updated.",
-      "why": "The main lesson: the patch existed but was not applied, and that is what determined the scale of the disaster. This put “update debt” on the agenda — deferred patches as accumulated risk.",
+      "what": "WannaCry is ransomware that in May 2017 massively attacked Windows systems, encrypted files and demanded a ransom in bitcoin. Its worm component spread automatically across local networks through a vulnerability in the SMBv1 protocol, which turned local infections into a global epidemic.",
+      "who": "The attack began on 12 May 2017; it used vulnerability CVE-2017-0144, known as EternalBlue. Microsoft released patch MS17-010 in March 2017 — two months before the epidemic. Those affected included NHS hospitals in the United Kingdom, telecom operators, banks and manufacturing companies; by estimates, about 200,000–230,000 machines in 150 countries were hit.",
+      "hook": "The patch had existed two months before the attack, but many systems had not been updated, and SMBv1 support remained enabled. The first wave was stopped by registration of a kill-switch domain: researcher Marcus Hutchins noticed in the code a call to an unusual domain and registered it, after which the spread stalled.",
+      "why": "The main lesson: the patch existed but was not applied, and that is exactly what determined the scale of the disaster. This put “update debt” on the agenda — deferred patches as accumulated risk. WannaCry showed that backups, network segmentation and disabling outdated protocols matter more than a set of fashionable security tools.",
       "links": [
         "backups",
         "patch management",
@@ -630,12 +798,21 @@
       ],
       "sources": [
         "NVD, CVE-2017-0144",
-        "CISA, WannaCry alert"
+        "CISA, WannaCry alert",
+        "CVE-2017-0144 in the CVE.org catalogue"
       ],
       "blocks": [
         {
-          "title": "Timeline and measures",
-          "content": "WannaCry encrypted files and demanded a ransom in bitcoin, using the EternalBlue exploit to spread over SMBv1. Patch MS17-010 was released two months before the attack, but many systems had not been updated; registration of a kill-switch domain stopped the first wave."
+          "title": "Timeline of the attack",
+          "content": "On 12 May 2017 WannaCry broke out widely in Europe: infected machines showed a window with a timer and a ransom demand in bitcoin, and files received the WNCRY extension. In the first day tens of thousands of computers were affected, including hospitals in the United Kingdom, which forced some operations to be postponed. On the same day Marcus Hutchins registered the kill-switch domain that the malicious code contacted, and the first wave stopped. Later, kill-switch domain registration became one of the ways to contain such worms, and Microsoft released an update for unsupported Windows versions, including XP. By the end of the first weekend the rate of new infections dropped sharply, although isolated outbreaks were recorded for months afterwards. Bitcoin payments did not help: decryption keys were not tied to infected machines, so data recovery depended only on backups."
+        },
+        {
+          "title": "Mechanics and vulnerability",
+          "content": "The spread was driven by the EternalBlue exploit, which used an overflow in SMB packet processing and vulnerability CVE-2017-0144. It enabled remote code execution without authentication; after infection a machine scanned subnets and tried to infect its neighbours. The malicious code combined a worm and ransomware: decryption was promised for a ransom in bitcoin, but the keys were often lost. The vulnerability was closed by patch MS17-010 in March 2017, yet the exploit was already publicly available by the time of the attack. Many networks suffered because SMBv1 remained enabled and reachable through the internet or neighbouring segments. The scanning was not aggressive, but its speed was enough to cover thousands of machines within hours. Therefore large organisations received a wave of simultaneous infections inside their own segments."
+        },
+        {
+          "title": "Lessons and defences",
+          "content": "After the epidemic, updating began to be seen as mandatory hygiene: deferred patches accumulate and turn into “update debt”. The second lesson is backups: victims who had offline copies restored their data without a ransom. The third is network segmentation and disabling outdated protocols: SMBv1 ceased to be acceptable in corporate networks. Organisations were also helped by describing their assets: without an inventory it is impossible to understand quickly which systems are vulnerable. The conclusions of WannaCry became the basis for regulators' requirements on patch management and on readiness for ransomware attacks. Practice showed that exercises and a crisis communication plan matter no less than technical tools: hospitals reported failures manually and spent whole days on it."
         }
       ],
       "artifacts": [
@@ -667,11 +844,19 @@
               "value": "registration of the kill-switch domain"
             },
             {
+              "label": "Ransom",
+              "value": "demand in bitcoin"
+            },
+            {
+              "label": "Measures",
+              "value": "updating, backups, network segmentation"
+            },
+            {
               "label": "Conclusion",
               "value": "deferred patches as accumulated risk"
             }
           ],
-          "source": "NVD, CVE-2017-0144 — https://nvd.nist.gov/vuln/detail/CVE-2017-0144; CISA, WannaCry alert — https://www.cisa.gov/news-events/alerts/2017/05/12/indicators-associated-wannacry-ransomware",
+          "source": "NVD, CVE-2017-0144 — https://nvd.nist.gov/vuln/detail/CVE-2017-0144; CISA, WannaCry alert — https://www.cisa.gov/news-events/alerts/2017/05/12/indicators-associated-wannacry-ransomware; CVE.org — https://www.cve.org/CVERecord?id=CVE-2017-0144",
           "author": "Atlas team",
           "license": "Atlas original work"
         }

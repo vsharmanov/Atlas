@@ -76,10 +76,10 @@
   "articles": {
     "stor-perfokarta": {
       "title": "punched card",
-      "what": "A cardboard medium with punched holes, the first mass way to store data.",
-      "who": "1890 (Hollerith tabulator), widespread in computing from the 1950s.",
-      "hook": "A card is one fixed-length record: inserting a line in the middle required physically re-sorting the whole deck.",
-      "why": "The first mass medium: sequential, fragile, but simple in design.",
+      "what": "A punched card is a cardboard medium with punched holes, the first mass way to store and process data. A card was punched on a keypunch, and machines read the holes mechanically or electrically, turning them into numbers, letters and commands. Cards were sorted, totalled and kept in decks; one card carried one fixed record. A deck could hold thousands of cards and was processed as a single set.",
+      "who": "The format goes back to 1890: Herman Hollerith built a tabulator for the US Census and encoded answers as holes on a card. In 1928 IBM fixed the standard 80-column card with 12 rows, and punched cards became a mass medium in computing from the 1950s, when both data and programs were punched on them. Before displays appeared, the card deck was the main input to the machine and the main store of programs.",
+      "hook": "A card is one fixed-length record: inserting a line in the middle required physically re-sorting the whole deck. A Fortran program was punched into 80 columns: labels took columns 1–5, the continuation mark the 6th, the statement 7–72, and columns 73–80 were kept for sequence numbers. A misplaced card changed the meaning of a program, and a torn card stopped the whole run.",
+      "why": "The first mass medium: sequential, fragile, but simple in design. It made data processing widespread — from censuses and accounting to compilers — and taught programmers a fixed record format later replaced by magnetic tape and disks. The card also set early character-coding rules later reflected in tables such as EBCDIC.",
       "links": [
         "tabulator",
         "EBCDIC",
@@ -87,18 +87,31 @@
       ],
       "sources": [
         "IBM History — punched cards",
-        "Computer History Museum, catalogue"
+        "Computer History Museum, catalogue",
+        "Wikipedia: Punched card"
       ],
       "blocks": [
         {
-          "title": "Features and limitations",
-          "content": "A punched card stores one fixed record, so inserting a line in the middle required physically re-sorting the deck. The medium was fragile and bulky, but it was the first to make data processing widespread."
+          "title": "Standard and device",
+          "content": "A standard IBM card measures 187×83 mm and has 80 columns and 12 rows; one column held one character, so a card held exactly 80 characters. Digits were coded by one hole, letters by two, and service signs by combinations of holes in the upper rows. Each hole denoted a digit position, and combinations within a row made it possible to tell signs apart. A keypunch punched the card by hand, the operator checked the result against the light, a sorting machine arranged the deck by columns, and a card reader turned the holes into electrical pulses for the computer. The material was dense cardboard: cheap, but afraid of moisture, bending and repeated passes through machines."
+        },
+        {
+          "title": "Deck processing",
+          "content": "Cards were processed in batches: the deck was sorted on the required column, then counted, added up and printed as a report. Hollerith's tabulator on the 1890 census handled millions of records faster than manual counting, and by the middle of the twentieth century card machines were the basis of accounting, statistics, banks and personnel records. Inserting a line required re-sorting the whole deck, and one lost or torn card broke the sequence, so decks were kept in closed boxes, tied up and labelled. Errors were searched for by hand, looking through cards one by one. The report was printed on wide paper and filed in folders."
+        },
+        {
+          "title": "Legacy and programming",
+          "content": "For programming of the 1950s–1970s, punched cards remained the main input: a Fortran or Cobol source was punched on cards, and the compiler read them one at a time. Dependence on the deck bred a special way of thinking: programs were packed into the minimum number of cards, and the order of cards mattered — a shuffled card changed the meaning of a program. With the arrival of terminals and magnetic tape in the 1970s, cards left programming but long remained in archives, elections, banking and postal procedures. Today the punched card is a symbol of early automation and an example of how a medium shapes the form of data. That was when the first conventions for writing programs appeared."
         }
       ],
       "artifacts": [
         {
           "caption": "Media passport: standard, capacity and use.",
           "rows": [
+            {
+              "label": "Inventor",
+              "value": "Herman Hollerith"
+            },
             {
               "label": "Year",
               "value": "1890, Hollerith tabulator; US Census"
@@ -116,15 +129,23 @@
               "value": "187×83 mm (IBM format)"
             },
             {
+              "label": "Material",
+              "value": "dense cardboard"
+            },
+            {
               "label": "Input",
               "value": "keypunch and card reader"
+            },
+            {
+              "label": "Sorting",
+              "value": "mechanical sorting machines"
             },
             {
               "label": "Use",
               "value": "census, accounting, programming of the 1950s–1970s"
             }
           ],
-          "source": "IBM History — punched cards — https://www.ibm.com/history/punched-card; Computer History Museum, catalogue — https://www.computerhistory.org/collections/catalog/?q=punch+card",
+          "source": "IBM History — punched cards — https://www.ibm.com/history/punched-card; Computer History Museum, catalogue — https://www.computerhistory.org/collections/catalog/?q=punch+card; Wikipedia: Punched card — https://en.wikipedia.org/wiki/Punched_card",
           "author": "Atlas team",
           "license": "Atlas original work"
         }
@@ -132,10 +153,10 @@
     },
     "stor-magnitnaya-lenta-7-dorozhechnaya": {
       "title": "7-track magnetic tape",
-      "what": "A long-term sequential medium on a reel.",
-      "who": "1952, IBM 726 (with IBM 701); a 7-track format on 1/2-inch tape.",
-      "hook": "Tape is still alive: modern LTO cartridges hold tens of terabytes and last for decades — because sequential access proved cheaper than random access.",
-      "why": "The first “archival” medium: cheap, capacious, but finding a file requires winding through the whole tape.",
+      "what": "7-track magnetic tape is a long-term sequential medium on a reel: a thin plastic tape with a ferromagnetic coating was wound on a reel, and heads wrote and read bits along the tracks. Data was stored in blocks separated by gaps and read as a stream from the start of the reel. Early drives occupied a cabinet and required manual reel loading.",
+      "who": "The format appeared in 1952 with the IBM 726, a drive for the IBM 701 computer. Tape 1/2 inch wide carried 7 tracks: 6 data tracks and one parity track. Seven tracks gave six data bits and one parity bit in each frame. It was later replaced by 9-track tapes and then LTO cartridges, but the principle of sequential recording remained.",
+      "hook": "Tape is still alive: modern LTO cartridges hold tens of terabytes and last for decades — because sequential access proved cheaper than random access. One LTO-9 cartridge holds 18 TB without compression, but to reach a needed file the drive still winds through the tape. Yet tape needs almost no energy to store and outlives generations of disks.",
+      "why": "The first “archival” medium: cheap, capacious, but finding a file requires winding through the whole tape. Tape set the principle by which archival data is kept apart from fast disks today: the low price per gigabyte and multi-year storage matter more than instant access. A tape archive can be extended shelf by shelf without rewriting old cartridges.",
       "links": [
         "LTO",
         "tape drive",
@@ -143,12 +164,20 @@
       ],
       "sources": [
         "IBM — history of magnetic tape",
-        "Wikipedia “Magnetic tape data storage”"
+        "Wikipedia: Magnetic tape data storage"
       ],
       "blocks": [
         {
-          "title": "Features and limitations",
-          "content": "Tape offered cheap and capacious archival storage, but sequential access required rewinding. Seven tracks became the first mass magnetic tape format for the IBM 701, and it was later replaced by 9-track tapes and modern LTO cartridges."
+          "title": "Format and mechanics",
+          "content": "IBM 726 tape 1/2 inch wide had 7 tracks: 6 data tracks and one parity track. The density of the first models was 100 characters per inch, and the speed was 75 inches per second, giving about 7,500 characters per second. A 2,400-foot reel held about 2.3 million characters. Recording was sequential, so the heads read data as the tape moved, and a break or contamination of the surface meant losing a stretch of recording. The parity track helped detect read errors, and service marks indicated the start of blocks. The IBM 726 was IBM's first production magnetic tape drive and shipped with the IBM 701."
+        },
+        {
+          "title": "Sequential access and use",
+          "content": "The main feature of tape is sequential access: to read a record in the middle of a reel, the drive first winds the tape to the right place. That made tape ideal for batch processing, backup and archives, but inconvenient for online queries. Data on tape was stored in blocks with gaps, and programs read it as a stream, so the order of records mattered. In the 1960s the 9-track tape became the mainframe standard, replacing the 7-track format; overnight batch jobs ran all the data through a program in one pass. An operator loaded the reel by hand and started the job, and the result was printed on paper tape."
+        },
+        {
+          "title": "Legacy and modern LTO",
+          "content": "The line continued in LTO cartridges: descendants of the first reels, they hold tens of terabytes and are used in archival systems where capacity and service life matter. The LTO-9 format holds 18 TB without compression; a cartridge is designed for long storage under controlled conditions. Tape remains a “cold” archive: data is written once and rarely read, and the low price per gigabyte pays for slow random access. Robotic tape libraries serve backups and long-term archives of scientific and corporate data, and manufacturers keep releasing new generations. With proper storage, cartridges outlive several generations of disk arrays. Tape remains one of the most reliable ways of long-term storage."
         }
       ],
       "artifacts": [
@@ -156,8 +185,12 @@
           "caption": "Media passport: format, density and use.",
           "rows": [
             {
+              "label": "Developer",
+              "value": "IBM"
+            },
+            {
               "label": "Year",
-              "value": "1952, IBM 726"
+              "value": "1952, IBM 726 (with IBM 701)"
             },
             {
               "label": "Format",
@@ -172,8 +205,12 @@
               "value": "75 inches/s, about 7,500 characters/s"
             },
             {
+              "label": "Reel length",
+              "value": "2,400 feet"
+            },
+            {
               "label": "Reel capacity",
-              "value": "about 2.3 million characters (2,400 feet)"
+              "value": "about 2.3 million characters"
             },
             {
               "label": "Access",
@@ -184,7 +221,7 @@
               "value": "9-track tapes and LTO"
             }
           ],
-          "source": "IBM — history of magnetic tape — https://www.ibm.com/history/magnetic-tape; Wikipedia “Magnetic tape data storage” — https://en.wikipedia.org/wiki/Magnetic_tape_data_storage",
+          "source": "IBM — history of magnetic tape — https://www.ibm.com/history/magnetic-tape; Wikipedia: Magnetic tape data storage — https://en.wikipedia.org/wiki/Magnetic_tape_data_storage",
           "author": "Atlas team",
           "license": "Atlas original work"
         }
@@ -192,10 +229,10 @@
     },
     "stor-lto-9": {
       "title": "LTO-9",
-      "what": "The standard for tape cartridges used in archives.",
-      "who": "2000, the LTO Program consortium; LTO-9 — 2021; LTO-10 — 2025 specification (30 TB native; 40 TB announced in November 2025, shipping in 2026).",
-      "hook": "Tape remains the cheapest way to store petabytes: LTO-9 offers 18 TB native, and LTO-10 in 2025–2026 offers 30–40 TB native per cartridge, but accessing a single file takes minutes.",
-      "why": "Cold archive: maximum durability at minimum convenience.",
+      "what": "LTO-9 is a generation of LTO Ultrium tape cartridges for archival storage: one cartridge holds 18 TB of data without compression. Tape remains the cheapest medium for large cold archives. It replaced previous generations and keeps backward read compatibility.",
+      "who": "The LTO Ultrium standard has been developed by the LTO Program consortium since 2000; LTO-9 arrived in 2021, and LTO-10 received its specification in 2025 at 30 TB native, with a 40 TB version announced in November 2025 and shipping in 2026. The consortium includes HPE, IBM and Quantum, which together define tape generations and compatibility rules.",
+      "hook": "Tape remains the cheapest way to store petabytes: LTO-9 offers 18 TB native, and LTO-10 in 2025–2026 offers 30–40 TB native per cartridge, but accessing a single file takes minutes. Yet a cartridge lies on a shelf for decades without power and consumes almost no energy. Energy independence and low storage cost make tape the basis of cold archives.",
+      "why": "Cold archive: maximum durability at minimum convenience. Tape is not made for random access, yet it stores data for decades without power and costs less per terabyte than disks. That is why it is chosen for backup copies and long-term preservation rather than for working with files. Unlike a disk, it cannot be rewritten at will: data is written as a sequential stream.",
       "links": [
         "LTFS",
         "tape library",
@@ -208,7 +245,15 @@
       "blocks": [
         {
           "title": "Features and limitations",
-          "content": "Tape remains the cheapest way to store petabytes: low cost per terabyte, decades of storage and energy independence in a library. The price is sequential access: finding a single file can take minutes, and drives and cartridges require generation compatibility."
+          "content": "Tape offers a low cost per terabyte, decades of storage and energy independence in a library. The price is sequential access: to find a single file the cartridge must be rewound, and the operation takes minutes. Drives and cartridges require generation compatibility: usually a drive reads several previous cartridge generations but not the other way round. The standard also sets the tape type, track width, speed and cartridge format, and the LTO compliance programme checks equipment compatibility. Data is written sequentially, so tape suits large streams and suits small random changes poorly. Before writing, the cartridge must be positioned, so small updates are unprofitable."
+        },
+        {
+          "title": "Generations and capacity",
+          "content": "LTO-9 arrived in 2021 with 18 TB native and 45 TB at 2.5:1 compression, and transfer speed reaches 400 MB/s. The LTO-10 specification announced in 2025 raises the bar to 30 TB native and 75 TB compressed, while the 40 TB version announced in November 2025 promises 40 TB native and 100 TB compressed, shipping in 2026. The LTO Program roadmap looks further ahead, up to a target of 913 TB per cartridge. Compression is performed by the drive and is transparent to software, unless the application already writes compressed data. Each generation lowers the storage cost per terabyte and simultaneously raises requirements on the drive."
+        },
+        {
+          "title": "Uses and archive rules",
+          "content": "In archival systems tape is placed in robotic libraries, and file access is provided by the LTFS file system, which presents a cartridge as an ordinary volume. The 3-2-1 rule recommends three copies of data, two different media and one copy off-site — tape plays the cold off-site copy role perfectly. The main risk is drive generation turnover: an archive must be periodically rewritten to new cartridges, otherwise in a few years nothing will be able to read it. Read verification and media inventory help notice degradation in time and plan migration. Backup copies on tape take shelf space rather than a power socket, and are therefore cheaper to operate."
         }
       ],
       "artifacts": [
@@ -233,7 +278,7 @@
             },
             {
               "label": "LTO-10",
-              "value": "specification August 2025: 30 TB native / 75 TB compressed"
+              "value": "specification 2025: 30 TB native / 75 TB compressed"
             },
             {
               "label": "LTO-10 40 TB",
@@ -242,6 +287,14 @@
             {
               "label": "File system",
               "value": "LTFS"
+            },
+            {
+              "label": "Roadmap",
+              "value": "up to 913 TB per cartridge"
+            },
+            {
+              "label": "Limitation",
+              "value": "sequential access and generation compatibility"
             }
           ],
           "source": "StorageReview — LTO Program Unveils LTO-10 40TB Ultrium Cartridge — https://www.storagereview.com/news/lto-program-unveils-lto-10-40tb-ultrium-cartridge-updates-roadmap-toward-913tb-archival-tape; Wikipedia “Linear Tape-Open” — https://en.wikipedia.org/wiki/Linear_Tape-Open",
@@ -252,23 +305,31 @@
     },
     "stor-zhestkiy-disk-5-mb-st-506": {
       "title": "5 MB hard drive (ST-506)",
-      "what": "The first 5.25-inch form-factor hard drive — the Seagate ST-506, with 5 MB capacity.",
-      "who": "1980, Seagate Technology; 5 MB formatted capacity, ST-506 interface.",
-      "hook": "The ST-506 was the first 5.25-inch hard drive: it fit in a floppy disk drive bay and cost about $1,500, and its interface gave its name to a whole generation of controllers.",
-      "why": "The drive made the hard disk accessible to personal computers: 5 MB capacity and random access accelerated the rise of mass-market PCs with hard drives, although moving parts remained a source of failures.",
+      "what": "The 5 MB hard drive (ST-506) is the first 5.25-inch form-factor drive, released by Seagate in 1980. It was a sealed unit with rotating magnetic platters and moving heads, connected to a separate controller card that performed encoding and track seeking. The card held control circuits and a buffer.",
+      "who": "The Seagate ST-506 drive appeared in 1980; capacity was 5 MB formatted and 6 MB unformatted. The design with 4 heads, 306 cylinders and 3,600 rpm used MFM encoding, and the ST-506 interface later became the ST-506/ST-412 standard. The launch price was about $1,500. Seagate grew out of a team founded in 1979, and the ST-506 became its first mass product.",
+      "hook": "The ST-506 was the first 5.25-inch hard drive: it fitted in a floppy disk drive bay and cost about $1,500, and its interface gave its name to a whole generation of controllers. Unlike a floppy disk, the heads here did not touch the surface, and data was stored on rigid platters with a ferromagnetic layer, which allowed repeated rewriting. Compared with floppy disks, access speed rose by an order of magnitude, and capacity went from hundreds of kilobytes to megabytes.",
+      "why": "The drive made the hard disk accessible to personal computers: 5 MB and random access accelerated the rise of mass-market PCs with hard drives, although moving parts remained a source of failures. The next drive, the Seagate ST-412 with 10 MB, built on that success, and inexpensive MFM controllers turned the hard drive into an ordinary component. For the user this meant a fast system boot and space for programs that had previously been shared across several floppies.",
       "links": [
         "ST-506 interface",
         "Seagate ST-412",
         "MFM encoding"
       ],
       "sources": [
-        "Wikipedia “ST-506”",
+        "Wikipedia: ST-506",
         "Seagate ST-506 — description"
       ],
       "blocks": [
         {
-          "title": "Features and limitations",
-          "content": "The ST-506 became the first 5.25-inch hard drive: it fitted in a floppy disk drive housing and allowed personal computers to get a hard disk. The ST-506 interface long remained an industry standard for connecting drives."
+          "title": "Design and mechanics",
+          "content": "The ST-506 consisted of a sealed full-height housing in which magnetic platters rotated at 3,600 rpm. Four heads served 306 cylinders, moving from track to track by a stepper motor. Data was recorded in MFM code, and capacity was 5 MB formatted and 6 MB unformatted. The mechanism occupied the place of a 5.25-inch floppy disk drive, so a hard drive could for the first time be installed in a desktop computer. The sealed housing protected the platters from dust but made repair practically impossible. The platters were fixed, so data could be exchanged only through the interface."
+        },
+        {
+          "title": "Interface and controller",
+          "content": "The ST-506 interface passed the analogue head signal to a separate controller card, which performed encoding, track seeking and error checking. The same interface was later called ST-506/ST-412 after the two Seagate drives. The interface spread widely in the 1980s, when hard drives were installed in the IBM PC/XT: in 1983 the computer received a 10 MB drive. Controllers with MFM and RLL encoding were sold separately from the disk, and the buyer chose capacity and manufacturer. The cable consisted of two ribbons: some lines carried data, others carried head control signals."
+        },
+        {
+          "title": "Legacy and limitations",
+          "content": "The drive showed that a hard disk could be made the size of a floppy drive and opened the way to mass PCs with permanent storage. The limitations were serious: moving parts wore out, recording was sensitive to shocks and vibration, and 5 MB did not last long — within a few years programs and data no longer fitted. The next model, the ST-412, got 10 MB, and the ST-506/ST-412 interface lasted until IDE displaced it in the early 1990s. It was the ST-506 that fixed the separation between drive and controller familiar from later disk generations. The arrival of RLL controllers later made it possible to increase capacity without changing the mechanics."
         }
       ],
       "artifacts": [
@@ -293,7 +354,7 @@
             },
             {
               "label": "Mechanics",
-              "value": "4 heads, 306 cylinders, 3600 rpm"
+              "value": "4 heads, 306 cylinders, 3,600 rpm"
             },
             {
               "label": "Encoding",
@@ -306,9 +367,13 @@
             {
               "label": "Launch price",
               "value": "about $1,500"
+            },
+            {
+              "label": "Successor",
+              "value": "Seagate ST-412, 10 MB (1981)"
             }
           ],
-          "source": "Wikipedia “ST-506” — https://en.wikipedia.org/wiki/ST-506; Seagate ST-506 — description — https://www.lo-tech.co.uk/downloads/Other/DS_Seagate%20ST-506.pdf",
+          "source": "Wikipedia: ST-506 — https://en.wikipedia.org/wiki/ST-506; Seagate ST-506 — description — https://www.lo-tech.co.uk/downloads/Other/DS_Seagate%20ST-506.pdf",
           "author": "Atlas team",
           "license": "Atlas original work"
         }
@@ -316,10 +381,10 @@
     },
     "stor-3-5": {
       "title": "3.5″",
-      "what": "A flexible magnetic disk in a rigid housing.",
-      "who": "1981, Sony; 90 mm format; the 1.44 MB (HD) capacity became widespread from the late 1980s through the 1990s.",
-      "hook": "Its capacity barely grew: 1.44 MB remained the limit for twenty years, because compatibility mattered more than volume.",
-      "why": "A mass-market medium: cheap and convenient, but with catastrophically small capacity.",
+      "what": "The 3.5-inch flexible magnetic disk in a rigid housing is a medium for storing and transferring small amounts of data. The plastic housing protected the surface from hands and dust, while the metal shutter opened only inside the drive, so the disk could be carried in a pocket. The floppy disk became a symbol of the personal computer era of the 1980s–1990s.",
+      "who": "The 90 mm format was developed by Sony in 1981; the 1.44 MB (HD) capacity became widespread from the late 1980s through the 1990s. The ECMA-147 standard fixed the disk geometry and recording format, and 720 KB and 1.44 MB disks were installed in IBM PCs, Macintosh computers and others. The drive for them became a standard part of the system unit for two decades. Size, shutter and write-protect hole position were standardised so that disks from different makers would fit one drive.",
+      "hook": "Its capacity barely grew: 1.44 MB remained the limit for twenty years, because compatibility mattered more than volume. A 1.44 MB disk held 2 sides of 80 tracks with 18 sectors of 512 bytes — about 1.47 million bytes in total, enough for an operating system, drivers and a couple of text files. More capacious disks were offered by other formats, but the market held to the familiar standard. The HD mark on the housing meant high density and required a matching drive.",
+      "why": "A mass-market medium: cheap and convenient, but with catastrophically small capacity. Programs, drivers and games were distributed on floppies, people exchanged them between computers and kept backups, and with the arrival of CD-R and flash memory the format left everyday use, leaving a save icon and the boot floppy standard. A single 1.44 MB disk could hold a text document, a small game or a device driver.",
       "links": [
         "FAT12",
         "floppy drive",
@@ -327,12 +392,21 @@
       ],
       "sources": [
         "Sony — corporate history",
-        "ECMA-147"
+        "ECMA-147",
+        "Wikipedia: Floppy disk"
       ],
       "blocks": [
         {
-          "title": "Features and limitations",
-          "content": "The 3.5-inch floppy was more compact, sturdier and more convenient than the 5.25-inch one, and the rigid housing and shutter protected the surface. Its 1.44 MB capacity was considered sufficient for programs and drivers, but by the end of the 1990s it became a limitation and was replaced by CD-R and flash memory."
+          "title": "Design and standard",
+          "content": "The disk measured 90 mm on a side, with a rigid plastic housing and a metal shutter covering the window to the magnetic surface. Inside, a flexible disk with a ferromagnetic layer rotated; when inserted into the drive, the shutter slid aside and the head touched the surface. The ECMA-147 standard fixed the geometry and recording; an HD disk held 2 sides, 80 tracks and 18 sectors of 512 bytes, giving 1.44 MB. The plastic housing was sturdier and more compact than that of a 5.25-inch disk."
+        },
+        {
+          "title": "Formats and compatibility",
+          "content": "The first 3.5-inch disks held 720 KB and were used in computers of the 1980s; the high-density 1.44 MB format appeared in 1987 and became the standard for IBM PC-compatible machines. The drive read the disk through FAT12, a simple file system with a file allocation table. Compatibility mattered more than capacity: programs and data had to open on any machine with a drive, so the format was not changed for almost twenty years. Floppies were sold with labels and instructions, were formatted on site and could be write-protected with a plastic tab. Formatting laid out tracks and sectors, and the file system kept names and cluster chains."
+        },
+        {
+          "title": "Decline of the format",
+          "content": "By the end of the 1990s, 1.44 MB had become a limitation: operating systems, games and multimedia no longer fitted on one disk. CD-R with 650–700 MB and flash memory took over, followed by networks and cloud storage. Drives disappeared from new computers in the 2000s, but the floppy remained in interfaces as a save icon and in industrial systems where it is still used to update firmware. Music and accounting archives written to floppies still have to be recovered on old hardware. Collectors and restorers still use drives to read old archives."
         }
       ],
       "artifacts": [
@@ -356,15 +430,27 @@
               "value": "1.44 MB (2 sides, 80 tracks, 18 sectors)"
             },
             {
+              "label": "Sector size",
+              "value": "512 bytes"
+            },
+            {
               "label": "Standard",
               "value": "ECMA-147"
+            },
+            {
+              "label": "DD capacity",
+              "value": "720 KB"
+            },
+            {
+              "label": "File system",
+              "value": "FAT12"
             },
             {
               "label": "Consumer limit",
               "value": "1.44 MB remained the standard in the 1990s"
             }
           ],
-          "source": "Sony — corporate history — https://www.sony.com/en/SonyInfo/CorporateInfo/History/; ECMA-147 — https://ecma-international.org/publications-and-standards/standards/ecma-147/",
+          "source": "Sony — corporate history — https://www.sony.com/en/SonyInfo/CorporateInfo/History/; ECMA-147 — https://ecma-international.org/publications-and-standards/standards/ecma-147/; Wikipedia: Floppy disk — https://en.wikipedia.org/wiki/Floppy_disk",
           "author": "Atlas team",
           "license": "Atlas original work"
         }
@@ -372,10 +458,10 @@
     },
     "stor-cd-r": {
       "title": "CD-R",
-      "what": "A write-once optical disc.",
-      "who": "Early 1990s, Philips and Sony; Orange Book Part II standard (CD-R).",
-      "hook": "The claimed “up to 100 years” lifespan applied to ideal conditions, while real discs often degraded within 10–15 years due to dye and adhesive quality.",
-      "why": "The first “own” archive: write once — and hope it lasts.",
+      "what": "A CD-R is a write-once optical disc on a polycarbonate base, 120 mm in diameter. A laser burns a track in the organic dye layer, after which the information can be read in an ordinary CD drive; the disc cannot be rewritten, and each new version requires a new blank. Besides data, CD-R carries audio in the CD-DA format, and such a disc plays in an ordinary music player.",
+      "who": "The format appeared in the early 1990s; it was developed by Philips and Sony, and the specification was named Orange Book Part II (CD-R). Discs with 650–700 MB (74–80 minutes of audio) spread together with the first writers; the ISO 9660 file system allowed data to be read on computers of different platforms. The first writers were expensive and ran at 1× speed, and blanks cost noticeably more than pressed discs.",
+      "hook": "The claimed “up to 100 years” lifespan applied to ideal conditions, while real discs often degraded within 10–15 years due to dye and adhesive quality. Some estimates speak of 5–10 years for cheap discs, others of 100+ years for archival ones; the exact life depends on temperature, humidity and light. Discs should be kept in a dry, dark place in vertical sleeves. Even archival discs need checking: it is advisable to copy the contents to new media periodically.",
+      "why": "The first “own” archive: write once — and hope it lasts. CD-R made copying music, programs and documents a mass activity and later occupied the niche of archival and audio medium. Today flash memory, the cloud and M-DISC are displacing it, but the idea of cheap write-once storage remains in demand. For many users CD-R was the first way to save photos and music outside the hard disk.",
       "links": [
         "ISO 9660",
         "DVD-R",
@@ -383,12 +469,21 @@
       ],
       "sources": [
         "Philips — official website",
-        "Library of Congress, CD-R longevity"
+        "Library of Congress, CD-R longevity",
+        "Wikipedia: CD-R"
       ],
       "blocks": [
         {
-          "title": "Features and limitations",
-          "content": "CD-R is written once: the laser changes the state of an organic dye, and the disc can be read in an ordinary CD drive. The claimed “up to 100 years” applies to ideal conditions; real discs degrade faster due to dye quality, adhesive and storage."
+          "title": "Recording principle",
+          "content": "Recording runs along a spiral track by a laser that heats the organic dye and changes its optical properties; the resulting marks differ in reflection from unwritten areas. Such a track can be read by an ordinary CD drive, so CD-R is compatible with audio and computer players. The disc cannot be rewritten: a mistake or a new version of a file requires a new disc. The dye layer is covered by a reflective layer and a protective lacquer, and the quality of these layers determines durability. Recording is done at constant or variable speed, and after the session is closed the disc becomes finally readable. Recording speed later rose from 1× to dozens of speeds, but the principle remained the same."
+        },
+        {
+          "title": "Standard and durability",
+          "content": "The Orange Book Part II (CD-R) specification fixed the disc structure and recording rules; data on it is usually organised in the ISO 9660 file system. The claimed “up to 100 years” refers to laboratory conditions, while in practice discs degrade through dye oxidation, adhesive breakdown and scratches. The US Library of Congress studied CD-R durability and indicated a range of estimates from 5–10 to 100+ years depending on storage conditions. Warm rooms, direct light and humidity speed up decay; degradation starts at the disc edge and gradually makes the disc unreadable. Different dye types give a green, golden or blue tint to the working surface."
+        },
+        {
+          "title": "Place in the modern archive",
+          "content": "Today CD-R is a niche medium: it is used for audio, distributions of old programs, backups of small volumes and archives that need immutable recording. Its 650–700 MB (74–80 minutes of audio) capacity is far smaller than a cloud or flash drive, but the disc is cheap and needs no network. The more durable M-DISC and DVD-R partly took over the archival role, but CD-R remains a simple and recognisable example of write-once recording. For family and museum archives it is still important to copy data to several media and check readability every few years. For long storage people choose discs from known manufacturers and keep them at a stable temperature."
         }
       ],
       "artifacts": [
@@ -402,6 +497,10 @@
             {
               "label": "Standard",
               "value": "Orange Book Part II (CD-R), early 1990s"
+            },
+            {
+              "label": "Diameter",
+              "value": "120 mm"
             },
             {
               "label": "Capacity",
@@ -422,9 +521,13 @@
             {
               "label": "Current status",
               "value": "niche archival and audio medium"
+            },
+            {
+              "label": "Base material",
+              "value": "polycarbonate"
             }
           ],
-          "source": "Philips — official website — https://www.philips.com/; Library of Congress, CD-R longevity — https://www.loc.gov/preservation/scientists/projects/cd-r_dvd-r_rw_longevity.html",
+          "source": "Philips — official website — https://www.philips.com/; Library of Congress, CD-R longevity — https://www.loc.gov/preservation/scientists/projects/cd-r_dvd-r_rw_longevity.html; Wikipedia: CD-R — https://en.wikipedia.org/wiki/CD-R",
           "author": "Atlas team",
           "license": "Atlas original work"
         }
@@ -432,10 +535,10 @@
     },
     "stor-flesh-pamyat": {
       "title": "flash memory",
-      "what": "A solid-state medium with no moving parts.",
-      "who": "1984 (foundations, Fujio Masuoka), widespread from the 2000s.",
-      "hook": "It has no mechanics, but it does have a rewrite-cycle limit: a cell “wears out” and stops holding charge — that is, the medium ages from use rather than from time.",
-      "why": "Changes the nature of risk: what breaks is not a mechanism but the memory itself.",
+      "what": "Flash memory is a solid-state non-volatile storage medium with no moving parts: bits are kept in an array of cells that hold an electric charge, so data survives power-off. Unlike a hard disk, there is nothing to spin and no mechanics to break, while reads and writes proceed by electronic pulses.",
+      "who": "The technology was founded by Fujio Masuoka at Toshiba in 1984: NOR memory appeared then, and NAND, more compact and cheaper for mass storage, in 1987. The idea came from observing faults in chips where charge “stuck” in the gate; Masuoka turned that defect into a way of storing data. Flash memory became widespread from the 2000s with memory cards, USB drives and solid-state drives.",
+      "hook": "It has no mechanics, but it does have a rewrite-cycle limit: a cell wears out and stops holding charge — the medium ages from use rather than from time.",
+      "why": "Flash memory changes the nature of risk: what breaks is not a mechanism but the memory itself. Manufacturers therefore apply wear leveling, and the operating system sends the TRIM command, helping the controller free unused blocks in advance. Unlike mechanics, wear proceeds gradually and predictably: the drive reports its condition via SMART, so it can be replaced before data is lost.",
       "links": [
         "wear leveling",
         "TRIM",
@@ -447,8 +550,16 @@
       ],
       "blocks": [
         {
-          "title": "Features and limitations",
-          "content": "Flash memory stores charge in an isolated cell and has no moving parts, so it is resistant to shocks and reads data quickly. Its endurance is limited by the number of erase cycles; wear leveling and TRIM extend SSD life, but over time cells still wear out."
+          "title": "Design and memory types",
+          "content": "A flash memory cell stores a bit as charge on a floating gate or in a charge trap layer. In a NOR array each cell is connected to a data line, which gives fast random access and allows code to be executed directly from memory; NAND links cells into series strings, winning in density and cost per gigabyte. Multi-level TLC and QLC cells store several bits per cell by distinguishing more charge levels, and the shift to 3D NAND with vertical layers allowed scaling to continue when planar lithography hit its limit. Erasing is possible only in whole blocks, while writing goes into already erased cells, so the controller performs read-modify-write and keeps a table mapping logical to physical addresses (FTL)."
+        },
+        {
+          "title": "Endurance and wear",
+          "content": "Erasing is done in blocks, and it is the erase operation that wears the cell insulator: endurance drops from 100,000 cycles for SLC to about 1,000 cycles for QLC. The controller spreads writes over free blocks — this is wear leveling — keeps spare blocks and replaces worn ones with them. The TRIM command tells the drive which blocks no longer hold data; without it the controller does not know they can be freed, and wear leveling works worse. Once the spare pool is exhausted, the drive becomes read-only or loses data, so firmware warns of its condition in advance via SMART. Different tasks use SLC, MLC, TLC and QLC: the more bits per cell, the cheaper the storage and the lower the endurance and reliability."
+        },
+        {
+          "title": "Uses and limitations",
+          "content": "Flash memory underlies SSDs, memory cards, USB drives and the built-in storage of smartphones; it is valued for shock resistance, silence and low read latency. Its limitations are a higher price per terabyte than hard drives, finite write endurance and gradual charge loss during long storage without power. For archives this means flash memory serves as a fast working medium but not as the only copy for decades. The controller and firmware also manage the spare pool, cache and error-correcting code ECC, while embedded systems use flash memory to store code."
         }
       ],
       "artifacts": [
@@ -476,8 +587,20 @@
               "value": "from 1,000 to 100,000 rewrite cycles depending on type"
             },
             {
+              "label": "Interfaces",
+              "value": "SPI, eMMC, UFS, NVMe"
+            },
+            {
+              "label": "Operation",
+              "value": "FTL, wear leveling, TRIM"
+            },
+            {
               "label": "Modern use",
               "value": "SSDs, memory cards, USB drives"
+            },
+            {
+              "label": "Limitation",
+              "value": "cell wear and charge loss during long storage without power"
             }
           ],
           "source": "Toshiba — history of storage products — https://toshiba.semicon-storage.com/ap-en/storage/about-our-storage-products/milestones.html; Wikipedia “Flash memory” — https://en.wikipedia.org/wiki/Flash_memory",
@@ -488,10 +611,10 @@
     },
     "stor-m-disc": {
       "title": "M-DISC",
-      "what": "An optical disc with an inorganic recording layer designed for archival storage; available in DVD and Blu-ray formats.",
-      "who": "2009, Millenniata; in 2016 Millenniata ceased operations, and in the 2020s discs are produced by licensees Verbatim and Ritek / RiDATA.",
-      "hook": "The claimed storage life is up to 1,000 years, but there are no independent tests of such duration: the technology is assessed by accelerated ageing, and reading the disc centuries later is possible only if a compatible drive survives.",
-      "why": "The extreme case of an archive: the medium is designed to outlive the disc format, but durability depends on storage conditions and drive availability, so M-DISC still requires data migration.",
+      "what": "M-DISC is an optical disc with an inorganic recording layer designed for archival storage; it is available in DVD and Blu-ray formats. Unlike ordinary recordable discs, it has no organic dye that decomposes over time. The disc is designed for writing once and then reading for many years.",
+      "who": "It was developed in 2009 by Millenniata; in 2016 Millenniata ceased operations, and in the 2020s the discs are produced by licensees Verbatim and Ritek / RiDATA. Originally the technology was promoted as a replacement for magnetic tape and hard drives for long-term archiving. It was supported by major optical media manufacturers, which helped it outlast many competitors.",
+      "hook": "The claimed storage life is up to 1,000 years, but there are no independent tests of such duration: the technology is assessed by accelerated ageing, and reading the disc centuries later is possible only if a compatible drive survives. So the durability promise should be treated as an estimate, not a guarantee. Even under ideal storage, the drive itself may disappear after decades.",
+      "why": "This is the extreme case of an archive: the medium is designed to outlive the disc format, but durability depends on storage conditions and drive availability, so M-DISC still requires data migration. The disc will not replace a backup strategy; it merely adds a durable cold copy to it. That is why an M-DISC archive is built as a set of copies rather than one “eternal” blank.",
       "links": [
         "DVD-R",
         "archive",
@@ -504,8 +627,16 @@
       ],
       "blocks": [
         {
-          "title": "Features and limitations",
-          "content": "M-DISC replaces organic dye with an inorganic layer that the manufacturer calls resistant to light, temperature and humidity. There are no independent century-long observations: the lifespan is estimated by accelerated ageing, and after Millenniata's bankruptcy production is maintained by licensees."
+          "title": "Technology and limitations",
+          "content": "M-DISC replaces the organic dye of the recordable layer with an inorganic compound that the manufacturer calls “stone-like” and resistant to light, temperature and humidity. Recording is done by a laser that sinters the layer, and the disc is read by ordinary DVD or Blu-ray drives. There are no independent century-long observations: the lifespan is estimated by accelerated ageing in climate chambers, and different reviews reach different conclusions about real endurance. The manufacturer insists on minimal influence of light and heat, yet storage conditions still matter more than the technology itself. The inorganic layer does not break down from ultraviolet light as fast as the dye of an ordinary disc, but mechanical damage and poor drive contact remain the main causes of loss. Checking the disc in another drive helps confirm compatibility and readability."
+        },
+        {
+          "title": "Production and formats",
+          "content": "The discs are produced in DVD-R format with 4.7 GB capacity and Blu-ray with 25, 50 and 100 GB; recording requires an M-DISC-capable drive, while most modern drives can read the disc. After Millenniata's bankruptcy in 2016, production and rights passed to licensees — Verbatim and Ritek / RiDATA, which continued producing discs in the 2020s. Because Blu-ray burners are discontinued and formats disappear, the main archival risk is not disc ageing but the loss of equipment. In addition, the product range and prices depend on a few manufacturers, so a stock of media is worth buying in advance. Only special drives with support for this technology can write the discs, so it is worth keeping a spare drive."
+        },
+        {
+          "title": "Place in an archival strategy",
+          "content": "M-DISC is often proposed as the last line of cold storage: recording is cheaper than tape for small volumes, and a disc needs no power or library. However, a claim of a thousand-year life does not cancel archival rules: copies on different media are needed, along with regular read verification and migration as formats change. An optical disc is sensitive to scratches, so it should be kept in a sleeve in a dry place, and for critical data M-DISC is best combined with tape and a cloud copy. The set is worth checking once every few years to make sure the drive still reads the disc without errors. Discs are best stored upright in a dark place, away from heat and direct sunlight."
         }
       ],
       "artifacts": [
@@ -530,15 +661,23 @@
             },
             {
               "label": "Fate of Millenniata",
-              "value": "bankruptcy in 2016; rights and production passed to licensees"
+              "value": "ceased operations in 2016; rights passed to licensees"
             },
             {
               "label": "Production in the 2020s",
               "value": "Verbatim, Ritek / RiDATA"
             },
             {
+              "label": "Reading",
+              "value": "a compatible DVD or Blu-ray drive"
+            },
+            {
               "label": "Limitation",
               "value": "requires a compatible drive and format preservation"
+            },
+            {
+              "label": "Status",
+              "value": "accelerated-ageing estimate, no independent observations"
             }
           ],
           "source": "M-DISC — Technology — https://www.mdisc.com/technology.html; Big Iron — M-DISC Archival Claims vs Reality: The 2026 Verdict — https://www.bigiron.cc/guides/m-disc-archival-claims-vs-reality-the-2026-verdict; Wikipedia “M-DISC” — https://en.wikipedia.org/wiki/M-DISC",
@@ -549,10 +688,10 @@
     },
     "stor-zfs": {
       "title": "ZFS",
-      "what": "A mechanism in which every write is verified by hash rather than merely read.",
-      "who": "2004–2005, Sun Microsystems; since 2013 developed as OpenZFS (current version 2.4.5, December 2026).",
-      "hook": "The system can detect “silent corruption” that the disk reports as fine — and recover the block from a replica.",
-      "why": "Introduces self-healing data: an error is detected and corrected when redundancy exists.",
+      "what": "ZFS is a file system and volume manager in which every write is verified by checksum rather than merely read. It combines disk and file management in one layer and is designed for large storage pools. The system targets data integrity and fault tolerance, not only speed.",
+      "who": "It was developed at Sun Microsystems in 2004–2005; since 2013 it has been developed by the community as OpenZFS, and the current version 2.4.5 was released on 3 December 2026. The source code was opened together with OpenSolaris, and after the change of Sun's owner the project passed to the community and keeps being updated. Today OpenZFS runs on Linux, FreeBSD and several proprietary systems.",
+      "hook": "The system detects “silent corruption” that the disk reports as fine and recovers the damaged block from a replica. For the user this means a drive failure does not turn into a silently corrupted file. That is why checksums matter more here than write speed.",
+      "why": "ZFS introduces self-healing: an error is detected by checksum and corrected if the pool has redundancy. The price is high memory requirements and administrative complexity, so the system is more often chosen for servers and NAS than for a home laptop. Integrity is maintained at every level of the tree, including metadata.",
       "links": [
         "checksum",
         "scrubbing",
@@ -564,8 +703,16 @@
       ],
       "blocks": [
         {
-          "title": "Features and limitations",
-          "content": "ZFS combines a file system and a volume manager, writes new blocks copy-on-write and stores checksums at every level of the tree. When corruption is detected, the system can recover the block from a replica; the price is high memory requirements and administrative complexity."
+          "title": "How integrity works",
+          "content": "ZFS combines a file system and a volume manager: storage pools are built from disks and virtual devices, and data is written as new blocks copy-on-write, never overwriting old ones in place. Checksums are computed for every data and metadata block and form a tree: a parent stores the checksum of its child block, so any corruption is detected on read. If the pool has redundancy, the damaged block is recovered from a copy and the disk with the bad sector is marked as faulty. The transactional write model also protects against power loss: after a reboot the pool rolls back to the last intact point. Checksums are usually computed by fast algorithms and hardly slow down writes."
+        },
+        {
+          "title": "Scrubbing and snapshots",
+          "content": "Periodic scrubbing reads the whole pool and verifies checksums, finding errors that ordinary work has not yet encountered. Snapshots in ZFS are lightweight captures of a file system state: they take space only for changed blocks, and streaming replication send/receive copies snapshots to another server. Built-in compression and deduplication save space, but deduplication needs a lot of RAM, so it is rarely enabled. Pool health and integrity are monitored by pool commands, and a backup is still mandatory: a snapshot on the same pool will not save you if the pool is lost. Quotas, reservations and datasets let one pool be shared among several tasks. Scheduling scrubbing, for example monthly, is worth doing. Snapshots do not copy data in full, so they are created instantly and need little space."
+        },
+        {
+          "title": "RAID-Z and limitations",
+          "content": "Instead of traditional RAID, ZFS uses RAID-Z: it stores parity and verifies checksums, removing the write hole typical of hardware arrays. RAID-Z1 survives the failure of one disk, RAID-Z2 of two, RAID-Z3 of three, but redundancy does not replace backup: a file error or malicious encryption is replicated along with the data. The main limitations are high memory requirements, especially with deduplication, and administrative complexity. Another feature is the inability to remove a disk from an existing RAID-Z without rebuilding the pool, so the configuration is planned in advance. RAID-Z requires disks of equal size or virtual devices on top of different disks. For home arrays, mirrors are often chosen instead of RAID-Z for ease of expansion."
         }
       ],
       "artifacts": [
@@ -599,6 +746,14 @@
             {
               "label": "Current OpenZFS version",
               "value": "2.4.5 (3 December 2026)"
+            },
+            {
+              "label": "Memory",
+              "value": "high requirements, especially with deduplication"
+            },
+            {
+              "label": "Status",
+              "value": "open source, community-developed"
             }
           ],
           "source": "OpenZFS — documentation — https://openzfs.github.io/openzfs-docs/; OpenZFS — releases on GitHub — https://github.com/openzfs/zfs/releases",
@@ -609,10 +764,10 @@
     },
     "stor-raid-0": {
       "title": "RAID 0",
-      "what": "A RAID mode without redundancy: data is split into blocks and distributed across disks to increase speed and total capacity.",
-      "who": "The term RAID 0 became established for non-redundant striping; the paper by Patterson, Gibson and Katz “A Case for Redundant Arrays of Inexpensive Disks” (1988) described the redundant RAID 1–5 levels.",
-      "hook": "RAID 0 has no parity or mirroring: failure of any disk destroys the entire array, not just part of it.",
-      "why": "RAID 0 gives speed and total capacity at the cost of complete data loss if a single disk fails, so it suits temporary data but not backup.",
+      "what": "RAID 0 is a RAID mode without redundancy: data is split into blocks and distributed across disks to increase speed and total capacity. It is the simplest array level: it keeps no backup copies and cannot restore what is lost. Speed here is achieved by parallelising input and output, not by duplicating data.",
+      "who": "The term RAID 0 became established for non-redundant striping; the paper by Patterson, Gibson and Katz “A Case for Redundant Arrays of Inexpensive Disks” (1988) described the redundant RAID 1–5 levels. In the original work an array without redundancy served as the starting point and an example of what simple distribution of data across several disks yields.",
+      "hook": "RAID 0 has no parity or mirroring: failure of any disk destroys the entire array, not just part of it. The controller will not even provide a backup copy — there is simply nowhere to take it from.",
+      "why": "RAID 0 gives speed and total capacity at the cost of complete data loss if even one disk fails; it therefore suits temporary data and cache, but does not replace backup. The array will be saved neither by a spare disk nor by a mirror: recovery must come from outside, while the array itself only speeds up work.",
       "links": [
         "RAID 1",
         "RAID 5",
@@ -624,8 +779,16 @@
       ],
       "blocks": [
         {
-          "title": "Features and limitations",
-          "content": "RAID 0 distributes blocks across disks, increasing speed and total capacity, but keeps no backup copies. Failure of any disk destroys the entire array, so RAID 0 is not a backup method and does not replace a backup."
+          "title": "Striping and performance",
+          "content": "Data is divided into stripes and written round-robin across all disks of the array. On sequential reads and writes the disks work in parallel, so throughput grows almost in proportion to their number, and total capacity equals the sum of all member capacities. There is no dedicated parity disk and no redundancy overhead: the whole capacity is available to the user. The price of this simplicity is the absence of protection: if any drive fails, the entire array becomes unavailable, and recovering data from the remaining disks without knowing the striping layout is impossible. The stripe size is chosen for the task: large stripes suit sequential streams, small ones suit many parallel requests. The more disks in the group, the higher both the speed and the cost of an error when any of them fails. That is why such an array is called a speed array, not a reliability array."
+        },
+        {
+          "title": "Risks and reliability",
+          "content": "The more disks are combined in such a group, the lower the reliability of the array: failure probability grows with their number, and service life is set by the least reliable element. A controller error, a power failure during a write or a bad sector on one disk can destroy the whole volume. That is why RAID 0 is not a backup and protects neither against disk failure nor against operator error nor against ransomware. Reliability estimates show that with equal per-disk failure probability the mean time before failure of the whole group can be several times shorter than that of a single drive. In other words, the speed-up is bought precisely by the data no longer having duplicates. A spare disk, drive replacement and SMART monitoring reduce the probability of an accident but do not eliminate it; the fewer disks in the group, the lower the risk of losing the whole volume."
+        },
+        {
+          "title": "Uses and related levels",
+          "content": "RAID 0 is used where speed matters and data is temporary or easy to restore: cache, working directories for video editing, intermediate computation results, gaming builds. Sometimes it is combined with redundant levels — for example, RAID 10 pairs striping with mirroring — but that is a different level with a different cost per unit of capacity. In the 1988 paper by Patterson, Gibson and Katz, striping without redundancy was treated as the starting point from which RAID 1–5 levels departed. The practical conclusion is simple: an array of fast drives suits working files, while the backup should be kept separately and its restoration tested. Checking the integrity and restoration of the backup is best done in advance, before the array is needed."
         }
       ],
       "artifacts": [
@@ -635,6 +798,10 @@
             {
               "label": "Type",
               "value": "RAID 0, striping without parity or mirroring"
+            },
+            {
+              "label": "Minimum number of disks",
+              "value": "2"
             },
             {
               "label": "Capacity",
@@ -651,6 +818,10 @@
             {
               "label": "Disk failure",
               "value": "loss of data in the entire array"
+            },
+            {
+              "label": "Reliability",
+              "value": "lower than that of a single disk"
             },
             {
               "label": "Use",
