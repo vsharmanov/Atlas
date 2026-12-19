@@ -98,17 +98,17 @@
     "sec-parol": {
       "title": "password",
       "what": "A password is a shared secret that a person enters so the system can confirm they really are who they claim to be. It is the first mass authentication method: it appeared together with multi-user computer systems, needs no special hardware and therefore survives to this day almost unchanged in its interface, although much changed inside.",
-      "who": "The practice of confirming oneself with a secret phrase exists since the 1960s, and in multi-user systems passwords were first used at scale in CTSS at the Massachusetts Institute of Technology, launched in 1961. Modern password requirements are set out in NIST SP 800-63-4, and password managers and second factors complement them.",
+      "who": "The practice of confirming oneself with a secret phrase exists since the 1960s, and in multi-user systems passwords were first used at scale in CTSS at the Massachusetts Institute of Technology, launched in 1961. Modern password requirements are set out in NIST SP 800-63B-4, and password managers and second factors complement them.",
       "hook": "In CTSS passwords were stored in plaintext in one file. Once a program error printed its contents in the welcome message seen by every user of the system, and the passwords fell into strangers' hands. The incident of 1966 showed that the convenience and simplicity people love about passwords turn into disaster if a secret is stored as simply as it is entered.",
       "why": "A password is the first and most widespread barrier to data: it is cheap, understandable and works everywhere, but its reliability depends entirely on people. People choose short predictable words, reuse them across dozens of services and fall for phishing. The CTSS story shows that the cost of simplicity surfaces in leaks: a system protects sign-in exactly as carefully as it treats the secret. So modern protection is not one password but a combination of a long phrase, screening against breach lists, safe storage and a second factor.",
       "links": [
         "hashing",
         "2FA",
-        "password manager."
+        "password manager"
       ],
       "sources": [
         "MIT, history of CTSS",
-        "NIST SP 800-63-4",
+        "NIST SP 800-63B-4 — Digital Identity Guidelines: Authentication and Authenticator Management",
         "RFC 6238 — TOTP: Time-Based One-Time Password Algorithm"
       ],
       "blocks": [
@@ -122,7 +122,7 @@
         },
         {
           "title": "Modern recommendations",
-          "content": "NIST SP 800-63-4 shifts emphasis from password composition to length and screening: it does not require mandatory changes every few months or exotic symbols, but checks the password against lists of leaked ones. A long phrase of several words is stronger than a random string of eight symbols and easier to remember. A password manager lets one keep a unique long phrase per service, while a second factor — a TOTP code under RFC 6238, a hardware key or a phone confirmation — protects even when the password is stolen after all. The main rule has stayed the same: never reuse a password."
+          "content": "NIST SP 800-63B-4 shifts emphasis from password composition to length and screening: it does not require mandatory changes every few months or exotic symbols, but checks the password against lists of leaked ones. A long phrase of several words is stronger than a random string of eight symbols and easier to remember. A password manager lets one keep a unique long phrase per service, while a second factor — a TOTP code under RFC 6238, a hardware key or a phone confirmation — protects even when the password is stolen after all. The main rule has stayed the same: never reuse a password."
         }
       ],
       "artifacts": [
@@ -166,7 +166,7 @@
               "value": "plaintext storage and password reuse"
             }
           ],
-          "source": "MIT, history of CTSS — https://people.csail.mit.edu/saltzer/CTSS/CTSS-Documents/CTSS_50th_anniversary_web_03.pdf; NIST SP 800-63-4 — https://csrc.nist.gov/pubs/sp/800/63/4/final; RFC 6238 — https://www.rfc-editor.org/rfc/rfc6238",
+          "source": "MIT, history of CTSS — https://people.csail.mit.edu/saltzer/CTSS/CTSS-Documents/CTSS_50th_anniversary_web_03.pdf; NIST SP 800-63B-4 — https://csrc.nist.gov/pubs/sp/800/63/b/4/final; RFC 6238 — https://www.rfc-editor.org/rfc/rfc6238",
           "author": "Atlas team",
           "license": "Atlas original work"
         }
@@ -181,7 +181,7 @@
       "links": [
         "2FA",
         "biometrics",
-        "phishing."
+        "phishing"
       ],
       "sources": [
         "W3C — Web Authentication: Level 3 (Recommendation, 25 August 2026)",
@@ -250,14 +250,14 @@
     },
     "sec-mezhsetevoy-ekran": {
       "title": "firewall",
-      "what": "A firewall is a device or program that filters traffic by rules: it lets allowed connections through and drops the rest. It stands at the border of networks and decides who may reach what; in everyday speech it is also called a firewall device.",
+      "what": "A firewall is a device or program that filters traffic by rules: it lets allowed connections through and drops the rest. It stands at the border of networks and decides who may reach what; in everyday speech it is simply called a firewall.",
       "who": "The first firewalls appeared in the late 1980s and became widespread in the 1990s: first packet filters, then filters with state tracking. Modern requirements for them and their policy are collected in NIST SP 800-41 Rev. 1.",
       "hook": "The first firewalls rested on a simple idea — “trust inside, distrust outside”. That very assumption later proved to be the main vulnerability: one infected laptop inside the perimeter gained access to the whole internal network, bypassing the defence. Since then the architecture has been moved inside and every request is verified.",
       "why": "A firewall is the first perimeter of defence: it separates external traffic from internal and closes unnecessary ports. But it does not protect against phishing, malicious files or threats inside the network, so it is complemented by segmentation, DMZ and the Zero Trust model. Understanding this boundary distinguishes a reliable architecture from an illusion of security. For a network owner this is also a matter of discipline: the list of rules must be reviewed regularly.",
       "links": [
         "DMZ",
         "zero trust",
-        "segmentation."
+        "segmentation"
       ],
       "sources": [
         "NIST SP 800-41 Rev. 1 — Guidelines on Firewalls and Firewall Policy",
@@ -334,7 +334,7 @@
       "links": [
         "mTLS",
         "RBAC",
-        "microsegmentation."
+        "microsegmentation"
       ],
       "sources": [
         "NIST SP 800-207 — Zero Trust Architecture",
@@ -410,7 +410,7 @@
       "links": [
         "disclosure",
         "CVSS",
-        "penetration testing."
+        "penetration testing"
       ],
       "sources": [
         "NIST SP 800-216 — Recommendations for Federal Vulnerability Disclosure Guidelines",
@@ -486,7 +486,7 @@
       "links": [
         "TLS",
         "certificates",
-        "RSA."
+        "RSA"
       ],
       "sources": [
         "Diffie, Hellman (1976)",
@@ -563,7 +563,7 @@
       "links": [
         "certificates",
         "HTTPS",
-        "Let's Encrypt."
+        "Let's Encrypt"
       ],
       "sources": [
         "RFC 2246 — TLS Protocol Version 1.0",
@@ -641,7 +641,7 @@
       "links": [
         "coordination",
         "vulnerabilities",
-        "patches."
+        "patches"
       ],
       "sources": [
         "CERT/CC, 1988 report",
@@ -711,13 +711,13 @@
     "sec-heartbleed-2014": {
       "title": "Heartbleed (2014)",
       "what": "Heartbleed is a vulnerability in the OpenSSL cryptography library that made servers return fragments of their own memory on request. The bug lived in the TLS Heartbeat extension and allowed reading up to 64 KB of memory per request — session keys, passwords and personal data.",
-      "who": "It was disclosed on 7 April 2014 by researchers from Codenomicon and the OpenSSL team; identifier CVE-2014-0160, class CWE-125. The affected versions were OpenSSL 1.0.1–1.0.1f, the fix appeared in version 1.0.1g; the problem touched a significant part of the internet — at the time about 17% of secure web servers were vulnerable (an estimate at disclosure).",
+      "who": "It was disclosed on 7 April 2014 by researchers from Codenomicon and Neel Mehta of Google, while the OpenSSL team released the fix; identifier CVE-2014-0160, class CWE-125. The affected versions were OpenSSL 1.0.1–1.0.1f, the fix appeared in version 1.0.1g; the problem touched a significant part of the internet — at the time about 17% of secure web servers were vulnerable (an estimate at disclosure).",
       "hook": "The bug was in checking the response length: the server copied into the reply as many bytes as the client asked for, without comparing the length with the buffer size. So it was one line that no one had checked for years, and the fix required mass replacement of certificates and passwords.",
       "why": "Heartbleed clearly showed the cost of shared dependency: a bug in one library affects thousands of systems and calls into question the security of the whole internet. The story became an argument for code audits, patch management and independent funding of open-source projects.",
       "links": [
         "OpenSSL",
         "supply chain",
-        "patch management."
+        "patch management"
       ],
       "sources": [
         "NVD, CVE-2014-0160",
@@ -794,7 +794,7 @@
       "links": [
         "backups",
         "patch management",
-        "isolation."
+        "isolation"
       ],
       "sources": [
         "NVD, CVE-2017-0144",

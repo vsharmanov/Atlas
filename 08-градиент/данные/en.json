@@ -79,11 +79,11 @@
       "what": "The perceptron is the first trainable model that classified simple images and showed that a machine can be taught from examples. A single-layer classifier sums weighted inputs, compares the sum with a threshold and assigns the pattern to one of two classes; the input layer of 400 photocells formed a 20×20 pixel retina.",
       "who": "The author was the psychologist Frank Rosenblatt. The model was presented in 1958 in the paper 'The perceptron: A probabilistic model for information storage and organization in the brain', written at Cornell Aeronautical Laboratory; the analog machine Mark I Perceptron went into operation in 1960. The idea rested on the formal neuron of McCulloch and Pitts of 1943 and Hebb's learning rule of 1949, and Rosenblatt added a procedure for adjusting weights from error.",
       "hook": "The machine was analog: weights were stored in potentiometers — controllable resistances — and learning consisted of physically adjusting those resistances according to the error signal. A network of 400 photocells and one layer of weights distinguished simple shapes, letters and digits, while electric motors themselves turned the potentiometer knobs in accordance with the correction rule.",
-      "why": "The perceptron was the first trainable model: one layer and little data, but for the first time the parameters were tuned by the system automatically. This principle — adjusting parameters from data — became the basis of all subsequent neural networks. Variables with weights, a threshold and an error-correction rule survived the criticism of 1969: they still work in multilayer networks, and it was the perceptron that set the very formulation of supervised learning.",
+      "why": "The perceptron was the first trainable model: one layer and little data, but for the first time the parameters were tuned by the system automatically. This principle — adjusting parameters from data — became the basis of all subsequent neural networks. Adjustable weights, a threshold and an error-correction rule survived the criticism of 1969: they still work in multilayer networks, and it was the perceptron that set the very formulation of supervised learning.",
       "links": [
         "Adaline",
         "backpropagation",
-        "MNIST."
+        "MNIST"
       ],
       "sources": [
         "Rosenblatt, 'The perceptron: A probabilistic model for information storage and organization in the brain' (1958)",
@@ -92,7 +92,7 @@
       "blocks": [
         {
           "title": "Architecture and learning rule",
-          "content": "The input layer of the perceptron is a retina of 400 photocells of size 20×20; each element is connected to the output neuron by its own weight, played by an analog potentiometer. The output is one if the weighted sum of signals exceeds the threshold and zero otherwise. Learning was supervised: after each error the weights shifted towards the correct answer in proportion to the input signal. Rosenblatt stated the convergence theorem for this algorithm at once, Novikov later gave a rigorous proof, and in 1960 Widrow and Hoff proposed the continuous variant — Adaline, trained by the delta rule. No manual tuning was required: the cycle of showing an example, computing the output and correcting the weights repeated until the errors disappeared, and that was the fundamental novelty of the machine."
+          "content": "The input layer of the perceptron is a retina of 400 photocells of size 20×20; each element is connected to the output neuron by its own weight, an analog potentiometer. The output is one if the weighted sum of signals exceeds the threshold and zero otherwise. Learning was supervised: after each error the weights shifted towards the correct answer in proportion to the input signal. Rosenblatt stated the convergence theorem for this algorithm at once, Novikov later gave a rigorous proof, and in 1960 Widrow and Hoff proposed the continuous variant — Adaline, trained by the delta rule. No manual tuning was required: the cycle of showing an example, computing the output and correcting the weights repeated until the errors disappeared, and that was the fundamental novelty of the machine."
         },
         {
           "title": "Capabilities and limitations",
@@ -153,13 +153,13 @@
     "ai-lenet-5": {
       "title": "LeNet-5",
       "what": "LeNet-5 is a convolutional neural network for recognizing handwritten digits, developed at AT&T Bell Labs. It takes a 32×32 pixel image and outputs a probability for one of 10 classes; its architecture is built on alternating convolutional and subsampling layers followed by fully connected layers.",
-      "who": "The network was described in 1998 by Yann LeCun, Léon Bottou, Yoshua Bengio and Patrick Haffner in the paper 'Gradient-based learning applied to document recognition'; its predecessors were built by LeCun from 1989, and he had already been training convolutional networks by backpropagation in the 1989–1990s for pattern recognition.",
+      "who": "The network was described in 1998 by Yann LeCun, Léon Bottou, Yoshua Bengio and Patrick Haffner in the paper 'Gradient-based learning applied to document recognition'; its predecessors were built by LeCun from 1989, and he had already been training convolutional networks by backpropagation in 1989–1990 for pattern recognition.",
       "hook": "It read real bank checks in the United States — that is, a neural network was making money long before it became fashionable. Reading a check required locating the amount field on the form, cropping it and recognizing the digits; the network ran on an ordinary document recognition computer.",
-      "why": "LeNet-5 was the first practical convolutional network: with enough data and moderate computation it achieved high accuracy. Its use in banks proved the industrial viability of neural networks long before today's boom. The architecture showed two key ideas: local receptive fields with shared weights reduce the number of parameters, and pooling gives robustness to small shifts of the image. Convolutions use the same weight matrix across the whole image, so the network trains more easily even on relatively small samples.",
+      "why": "LeNet-5 was the first practical convolutional network: with sufficient data and moderate computation it achieved high accuracy. Its use in banks proved the industrial viability of neural networks long before today's boom. The architecture showed two key ideas: local receptive fields with shared weights reduce the number of parameters, and pooling gives robustness to small shifts of the image. Convolutions use the same weight matrix across the whole image, so the network trains more easily even on relatively small samples.",
       "links": [
         "MNIST",
         "convolutions",
-        "AlexNet."
+        "AlexNet"
       ],
       "sources": [
         "LeCun et al., 'Gradient-based learning applied to document recognition' (1998)",
@@ -168,7 +168,7 @@
       "blocks": [
         {
           "title": "Architecture and parameters",
-          "content": "LeNet-5 consists of seven layers excluding the input: two pairs of convolutional and subsampling layers, then three fully connected layers with 120, 84 and 10 neurons. The first convolutional layer applies six filters of 5×5, the second applies sixteen; feature maps shrink from 28×28 to 10×10, and after them come layers reduced to a vector. In total the network has about 60 thousand trainable parameters — orders of magnitude fewer than full connected networks. Shared filter weights make it possible to detect the same feature of a digit at any place in the image. Each feature map of a convolutional layer is trained with its own filter, and subsampling halves the resolution, cutting computation and making the representation more robust to small distortions."
+          "content": "LeNet-5 consists of seven layers excluding the input: two pairs of convolutional and subsampling layers, then three fully connected layers with 120, 84 and 10 neurons. The first convolutional layer applies six filters of 5×5, the second applies sixteen; feature maps shrink from 28×28 to 10×10 and then to 5×5 before being reduced to a vector. In total the network has about 60 thousand trainable parameters — orders of magnitude fewer than full connected networks. Shared filter weights make it possible to detect the same feature of a digit at any place in the image. Each feature map of a convolutional layer is trained with its own filter, and subsampling halves the resolution, cutting computation and making the representation more robust to small distortions."
         },
         {
           "title": "Training on MNIST",
@@ -230,12 +230,12 @@
       "title": "AlexNet",
       "what": "AlexNet is a deep convolutional neural network for image classification that won the ImageNet competition in 2012 by a record margin and opened the era of deep learning. The network was created by Alex Krizhevsky, Ilya Sutskever and Geoffrey Hinton at the University of Toronto. In ILSVRC-2012 its top-5 error was 15.3%, while the second place had 26.2%.",
       "who": "The work grew out of Geoffrey Hinton's group in Toronto and relied on the ImageNet dataset assembled by Fei-Fei Li. The network of 8 layers and 60 million parameters was trained on two NVIDIA GTX 580 graphics cards with 3 GB of memory each; training took about 5–6 days. The paper appeared at NeurIPS in 2012, and for later deep learning work Hinton, LeCun and Bengio received the Turing Award in 2018.",
-      "hook": "Two consumer graphics cards drove much of the breakthrough: GPU training accelerated computation dozens of times. The architecture had to be split between two cards of 3 GB, so the network's branches exchanged data only in some layers. Instead of a sigmoid the authors used ReLU, and they fought overfitting with dropout and data augmentation.",
+      "hook": "Two consumer graphics cards drove much of the breakthrough: GPU training accelerated computation many times over. The architecture had to be split between two cards of 3 GB, so the network's branches exchanged data only in some layers. Instead of a sigmoid the authors used ReLU, and they fought overfitting with dropout and data augmentation.",
       "why": "AlexNet marked a turning point: computation became the main resource for training, and data became its fuel. The competition on 1.2 million images and 1000 classes showed the power of scale. Before 2012 the best computer vision systems were built on hand-crafted features: SIFT, HOG and colour histograms. AlexNet proved that features can be learned from data. The graphics card became the main machine for neural networks: already in 2015 ResNet with 152 layers reduced the top-5 error to 3.57% and won the same competition.",
       "links": [
         "ImageNet",
         "CUDA",
-        "ResNet."
+        "ResNet"
       ],
       "sources": [
         "Krizhevsky, Sutskever, Hinton, ImageNet Classification with Deep Convolutional Neural Networks (2012)",
@@ -252,7 +252,7 @@
         },
         {
           "title": "Limitations and legacy",
-          "content": "AlexNet had weaknesses: 60 million parameters on a corpus of 1.2 million images demanded strict regularization, and the 3 GB of graphics memory limited the size of the network. The architecture aged quickly: deeper networks with batch normalization and residual connections replaced it. Its main legacy was not the set of layers itself but the combination «big data + GPU + deep network», which since 2012 has shaped the development of computer vision. Open frameworks, accelerators for matrix operations and an entire industry of GPU computing for model training appeared."
+          "content": "AlexNet had weaknesses: 60 million parameters on a corpus of 1.2 million images demanded strict regularization, and the 3 GB of graphics memory limited the size of the network. The architecture aged quickly: deeper networks with batch normalization and residual connections replaced it. Its main legacy was not the set of layers itself but the combination 'big data + GPU + deep network', which since 2012 has shaped the development of computer vision. Open frameworks, accelerators for matrix operations and an entire industry of GPU computing for model training appeared."
         }
       ],
       "artifacts": [
@@ -305,14 +305,14 @@
     "ai-transformer": {
       "title": "transformer",
       "what": "The transformer is a neural network architecture based on the attention mechanism, presented in 2017 and now the foundation of modern language models. It abandoned recurrence and convolutions, replacing them with attention to all tokens at once. The base variant consisted of 6 encoder layers and 6 decoder layers with 65 million parameters.",
-      "who": "The paper «Attention Is All You Need» was published by eight authors from Google Brain, Google Research and the University of Toronto: Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan Gomez, Lukasz Kaiser and Illia Polosukhin. The work appeared at NeurIPS 2017 and over time gathered tens of thousands of citations. Already in 2018 BERT and GPT appeared on this architecture, and in 2020 the Vision Transformer for images.",
-      "hook": "The transformer abandoned recurrence — memory by order — and replaced it with attention to all words at once, which made parallel computation possible. Instead of one stream of computation, all positions are processed simultaneously, and positional encodings supply the order. Multi-head attention learns to look at different parts of the sentence. But attention complexity grows quadratically with context length: doubling the sequence quadruples the computation. Another innovation is multi-head attention: it lets a layer track syntax, semantics and links between words in parallel.",
+      "who": "The paper 'Attention Is All You Need' was published by eight authors from Google Brain, Google Research and the University of Toronto: Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan Gomez, Lukasz Kaiser and Illia Polosukhin. The work appeared at NeurIPS 2017 and over time gathered tens of thousands of citations. Already in 2018 BERT and GPT appeared on this architecture, and in 2020 the Vision Transformer for images.",
+      "hook": "The transformer abandoned recurrence — memory by order — and replaced it with attention to all words at once, which made parallel computation possible. Instead of one stream of computation, all positions are processed simultaneously, and positional encodings supply the order. But attention complexity grows quadratically with context length: doubling the sequence quadruples the computation. Multi-head attention lets a layer look at different parts of the sentence in parallel and track syntax, semantics and links between words.",
       "why": "The transformer delivered the main leap in scale: one architecture serves text, code, images and sound. Replacing recurrence with attention made it possible to train models in parallel on large data and to grow the parameter count. GPT-3, BERT and multimodal models grew on the transformer, and scaling became the main way to improve quality. The overheads — long context and memory — are addressed by sparse and linear attention variants, while efficient implementations such as FlashAttention reduce memory use. The architecture proved convenient for transfer and fine-tuning: a pre-trained model is adapted to a task with only a small number of examples.",
       "links": [
         "attention",
         "BERT",
         "GPT",
-        "scaling laws."
+        "scaling laws"
       ],
       "sources": [
         "Vaswani et al., Attention Is All You Need (2017)",
@@ -381,14 +381,14 @@
     },
     "ai-gpt-3": {
       "title": "GPT-3",
-      "what": "GPT-3 is an autoregressive language model with 175 billion parameters that OpenAI presented in 2020. It showed that a sufficiently large transformer solves new tasks directly from the text of a prompt, without fine-tuning. The paper «Language Models are Few-Shot Learners» appeared in May 2020 and was among the main works of NeurIPS 2020.",
+      "what": "GPT-3 is an autoregressive language model with 175 billion parameters that OpenAI presented in 2020. It showed that a sufficiently large transformer solves new tasks directly from the text of a prompt, without fine-tuning. The paper 'Language Models are Few-Shot Learners' appeared in May 2020 and was among the main works of NeurIPS 2020.",
       "who": "The model was developed by OpenAI; the paper is signed by Tom Brown and three dozen co-authors. GPT-3 has 96 layers, a dimension of 12,288 and 96 attention heads, and it was trained on a corpus of about 300 billion tokens, mainly from filtered Common Crawl. The family included models from 125 million to 175 billion parameters. In September 2020 Microsoft received an exclusive licence to the technology, and in November 2022 ChatGPT appeared on the basis of these models.",
       "hook": "It was not trained for specific tasks: it learned to solve them from the text of a prompt, and this was noticed only after training. It is enough to describe a task in a query and give a few examples — the model continues the sequence. This mode was called few-shot and one-shot; without examples it is zero-shot. A context of 2048 tokens limited the length of the hint and forced careful selection of examples and wording.",
       "why": "GPT-3 showed that a large model can solve new tasks without fine-tuning, directly from the prompt text. At the same time its behavior remains hard to predict: it is sensitive to wording, can confidently invent facts and inherits the biases of the corpus. GPT-3 became a model for a new wave and posed the questions around which research is built: scale, reliability of answers and alignment with human preferences. Many teams abandoned training a separate model for each task in favour of one large model and a prompt. Capabilities were assessed on dozens of standard tests, and the gap between zero-shot and few-shot narrowed as the model grew.",
       "links": [
         "transformer",
         "few-shot",
-        "RLHF."
+        "RLHF"
       ],
       "sources": [
         "Brown et al., Language Models are Few-Shot Learners (2020)",
@@ -464,7 +464,7 @@
       "links": [
         "MCTS",
         "AlphaZero",
-        "RL."
+        "RL"
       ],
       "sources": [
         "Silver et al., Mastering the game of Go with deep neural networks and tree search (Nature, 2016)",
@@ -534,13 +534,13 @@
     "ai-word2vec": {
       "title": "word2vec",
       "what": "word2vec is a method of vector representation of words that turns a word into a dense vector of numbers where words close in meaning end up near each other. The method was proposed by a Google team led by Tomas Mikolov in 2013. Training requires no labels: vectors are tuned so as to predict a word from its context.",
-      "who": "Tomas Mikolov, together with Kai Chen, Greg Corrado and Jeffrey Dean of Google, published the method in two papers of 2013: the main «Efficient Estimation of Word Representations in Vector Space» and a follow-up on the composition of word and phrase vectors. The models were trained on a Google News corpus of about 100 billion words; the released vectors contain 3 million words and phrases of 300 dimensions. The C source code and pre-trained vectors were released publicly in 2013.",
+      "who": "Tomas Mikolov, together with Kai Chen, Greg Corrado and Jeffrey Dean of Google, published the method in two papers of 2013: the main 'Efficient Estimation of Word Representations in Vector Space' and a follow-up on the composition of word and phrase vectors. The models were trained on a Google News corpus of about 100 billion words; the released vectors contain 3 million words and phrases of 300 dimensions. The C source code and pre-trained vectors were released publicly in 2013.",
       "hook": "Arithmetic on meanings works: king minus man plus woman gives queen. The victory on analogies came from a simple idea: words that occur in similar contexts should have close vectors. Training boils down to predicting neighbouring words, and negative sampling replaces a full scan of the vocabulary with a sample of random noise words and speeds up computation.",
       "why": "word2vec popularized embeddings: the meaning of a word received a numerical representation and became a computational resource. Search, recommender systems and modern language models grew on embeddings, and vector databases and RAG made them the basis of working with documents. The method showed that semantics can be learned without labels — from text alone, and this made machine learning cheaper in almost any field that has a large document corpus. Thus a word became a unit of meaning in computing systems.",
       "links": [
         "embeddings",
         "transformer",
-        "RAG."
+        "RAG"
       ],
       "sources": [
         "Mikolov et al., Efficient Estimation of Word Representations in Vector Space (2013)",
@@ -610,13 +610,13 @@
     "ai-obratnoe-rasprostranenie": {
       "title": "backpropagation",
       "what": "Backpropagation of error is a method for training multilayer neural networks that made modern deep AI possible. It computes the gradient of the loss function with respect to every weight of the network in a single backward pass, applying the chain rule of differentiation.",
-      "who": "In 1986 David Rumelhart, Geoffrey Hinton and Ronald Williams published in Nature the paper 'Learning representations by back-propagating errors', after which the method gained wide recognition. The idea dates back to the 1970s: Linnainmaa applied it to computing derivatives in 1970, Paul Werbos developed it in a dissertation of 1974, and Parker and LeCun arrived at it independently in 1985. In 2018 Hinton, Bengio and LeCun received the Turing Award.",
+      "who": "In 1986 David Rumelhart, Geoffrey Hinton and Ronald Williams published in Nature the paper 'Learning representations by back-propagating errors', after which the method gained wide recognition. The idea dates back to the 1970s: Linnainmaa applied it to computing derivatives in 1970, Paul Werbos developed it in a 1974 dissertation, and Parker and LeCun arrived at it independently in 1985. In 2018 Hinton, Bengio and LeCun received the Turing Award.",
       "hook": "The formula reveals how much each weight is to blame for the network's error — but it works only on differentiable functions, so its popularity depended on the choice of activations. The error signal travels from the output to the input and is recomputed at every layer using the derivative of the activation. That is why smooth activations such as the sigmoid or the hyperbolic tangent became a mandatory condition for its use.",
       "why": "The method made multilayer networks possible: as the number of layers grows, quality rises but interpretability falls. This trade-off defined the development of deep learning. A single backward pass over the network gives gradients for all parameters at once, whereas numerical estimation would need a separate pass for every weight. That is why training deep models became computationally feasible. Optimisation proceeds iteratively: gradients indicate the direction of a step, but there is no guarantee of a global minimum, and much depends on initialisation.",
       "links": [
         "gradient descent",
         "ReLU",
-        "AlexNet."
+        "AlexNet"
       ],
       "sources": [
         "Rumelhart, Hinton, Williams, 'Learning representations by back-propagating errors' (1986)",
@@ -692,7 +692,7 @@
       "links": [
         "chatbots",
         "hallucination",
-        "ELIZA effect."
+        "ELIZA effect"
       ],
       "sources": [
         "Weizenbaum, 'ELIZA—A Computer Program For the Study of Natural Language Communication Between Man and Machine' (1966)",
@@ -705,7 +705,7 @@
         },
         {
           "title": "The ELIZA effect and the author's reaction",
-          "content": "Weizenbaum was struck by how quickly people attributed understanding and sympathy to the program. He described cases where users refused to believe the interlocutor was a machine, and recalled how his secretary asked to be left alone with ELIZA. The author himself saw the program as a demonstration of text processing, not a model of the psyche, and insisted that responsibility for decisions must remain with humans. In 1966 the paper drew wide interest — from psychologists to journalists — and that is when the name 'ELIZA effect' was born. In 1976 he returned to the theme in a book and directly raised the question of the limits of using machines in human affairs. He stressed that the program does not understand words and does not know what is being discussed, but merely rearranges fragments, and warned against giving it the right to make decisions."
+          "content": "Weizenbaum was struck by how quickly people attributed understanding and sympathy to the program. He described cases where users refused to believe the interlocutor was a machine, and recalled how his secretary asked to be left alone with ELIZA. The author himself saw the program as a demonstration of text processing, not a model of the psyche, and insisted that responsibility for decisions must remain with humans. In 1966 the paper drew wide interest — from psychologists to journalists. In 1976 he returned to the theme in a book and directly raised the question of the limits of using machines in human affairs. He stressed that the program does not understand words and does not know what is being discussed, but merely rearranges fragments, and warned against giving it the right to make decisions."
         },
         {
           "title": "Legacy and warning",
@@ -768,7 +768,7 @@
       "links": [
         "expert systems",
         "interpretability",
-        "AI winter."
+        "AI winter"
       ],
       "sources": [
         "Shortliffe, 'Computer-Based Medical Consultations: MYCIN' (1976)",
@@ -777,7 +777,7 @@
       "blocks": [
         {
           "title": "Rules and certainty factors",
-          "content": "Every MYCIN rule had the form 'if condition, then conclusion with a certainty factor': a numerical measure from −1 to 1 expressed how sure the expert was of the conclusion. The factors were not probabilities — it was an engineering scale that made it possible to combine disparate rules and handle incomplete data. The knowledge base consisted of about 450 rules on organisms, tests and antibiotic dosages; medical specialists wrote it together with programmers. The dialogue was question-and-answer, prompting the physician about which tests were still needed. If data were missing, the system requested additional tests and could refrain from a conclusion when confidence remained too low; the order of questions depended on the answers already entered. The rules themselves concerned only a narrow domain — bacterial infections of the blood and membranes — and made no claim to general medicine."
+          "content": "Every MYCIN rule had the form 'if condition, then conclusion with a certainty factor': a numerical measure from −1 to 1 expressed how sure the expert was of the conclusion. The factors were not probabilities — it was an engineering scale that made it possible to combine disparate rules and handle incomplete data. The knowledge base consisted of about 450 rules on organisms, tests and antibiotic dosages; medical specialists wrote it together with programmers. The dialogue was question-and-answer, prompting the physician about which tests were still needed. If data were missing, the system requested additional tests and could refrain from a conclusion when confidence remained too low; the order of questions depended on the answers already entered. The rules themselves concerned only a narrow domain — bacterial infections of the blood and meninges — and made no claim to general medicine."
         },
         {
           "title": "Explanations and evaluations",

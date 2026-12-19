@@ -379,7 +379,7 @@
     "db-mysql": {
       "title": "MySQL",
       "what": "MySQL is a mass-market relational DBMS for the web that gained popularity through its speed and simple installation in the LAMP stack (Linux, Apache, MySQL, PHP/Perl/Python). It is developed by the community and by Oracle Corporation, and the system remains one of the most widespread data stores for websites. Installation takes minutes, and a body of clients, drivers and a large community has grown around the system.",
-      "who": "1995 — MySQL AB is founded by Michael Widenius and David Axmark; since 2010 the project has belonged to Oracle. The project name is associated with the name of Michael Widenius's daughter. Current branches as of 2026: 26.10 Innovation (20 October 2026) and the 9.7 and 8.4 LTS lines. Since 2026 Oracle has moved to calendar versioning YY.M.P.",
+      "who": "1995 — MySQL AB is founded by Michael Widenius, David Axmark and Allan Larsson; since 2010 the project has belonged to Oracle. The project name is associated with the name of Michael Widenius's daughter. Current branches as of 2026: 26.10 Innovation (20 October 2026) and the 9.7 and 8.4 LTS lines. Since 2026 Oracle has moved to calendar versioning YY.M.P.",
       "hook": "For a long time MySQL ran by default on the non-transactional MyISAM engine: sites answered faster but quietly lost their latest changes on failure. Reliability became part of the mass product only after the default engine changed. The turning point came in version 5.5, where InnoDB with transactions and MVCC became the default. Later InnoDB became the basis for replication, clusters and cloud services.",
       "why": "MySQL clearly illustrates the trade-off between speed and reliability at the storage-engine level. The choice of non-transactional MyISAM long shaped the look of web applications, until abandoning it became the norm. Today InnoDB provides ACID transactions, row-level locking and foreign keys, while the ecosystem has been extended with replication and InnoDB Cluster. The trade-off proved successful: MySQL occupied the niche of simple and fast sites and then learned to serve responsible systems with replicas and clusters. This choice is still taught in database courses as a classic illustration of the price of reliability.",
       "links": [
@@ -398,7 +398,7 @@
         },
         {
           "title": "Versions and licensing",
-          "content": "MySQL is distributed under a dual license, GPLv2 and commercial, which let it live in both open and corporate projects. In 2010 Oracle completed the acquisition of Sun Microsystems, which owned MySQL AB. In 2026 Oracle moved from the 8.0 and 9.7 line to calendar versioning with 26.10 Innovation and the 9.7 and 8.4 LTS branches. Innovation releases come out more often, while LTS releases receive fixes only. Oracle's documentation, the reference manual and the blog, publishes the release schedule, so LTS branches are easier to take as the basis of long-lived projects."
+          "content": "MySQL is distributed under a dual license, GPLv2 and commercial, which let it live in both open and corporate projects. In 2010 Oracle completed the acquisition of Sun Microsystems, which owned MySQL AB. In 2026, starting with the 26.7.0 Innovation release, Oracle introduced calendar versioning YY.M.P while keeping the existing numbers for the 9.7 and 8.4 LTS lines. Innovation releases come out more often, while LTS releases receive fixes only. Oracle's documentation, the reference manual and the blog, publishes the release schedule, so LTS branches are easier to take as the basis of long-lived projects."
         },
         {
           "title": "Use and ecosystem",
@@ -415,7 +415,7 @@
             },
             {
               "label": "Founders",
-              "value": "Michael Widenius and David Axmark"
+              "value": "Michael Widenius, David Axmark and Allan Larsson"
             },
             {
               "label": "Owner",
@@ -478,7 +478,7 @@
         },
         {
           "title": "Influence and use",
-          "content": "The 2006 paper became the scientific basis for a family of NoSQL stores: HBase repeats the Bigtable model on top of HDFS, while Cassandra and DynamoDB combine it with the ideas of Dynamo. Google Cloud Bigtable (2015) offers the same model as a managed service for analytics, time series and the internet of things. The limitations are clear: there are no distributed joins, and transactions are limited to a single row. Join logic has to be moved into the application or analytical add-ons. Modern analytical and operational services repeat the same principles: the row key determines data placement, and column families determine how data is compressed."
+          "content": "The 2006 paper became the scientific basis for a family of NoSQL stores: HBase repeats the Bigtable model on top of HDFS, Cassandra combines it with the ideas of Dynamo, and Amazon DynamoDB develops the Dynamo approach. Google Cloud Bigtable (2015) offers the same model as a managed service for analytics, time series and the internet of things. The limitations are clear: there are no distributed joins, and transactions are limited to a single row. Join logic has to be moved into the application or analytical add-ons. Modern analytical and operational services repeat the same principles: the row key determines data placement, and column families determine how data is compressed."
         }
       ],
       "artifacts": [
@@ -533,7 +533,7 @@
       "what": "Dynamo is Amazon's distributed key-value store, which chose availability and low latency over strict consistency. The system was described in a 2007 paper at the SOSP conference and became a benchmark for the NoSQL class of stores. The system was Amazon's answer to the requirements of the shopping cart: a customer must not see an error even when a server fails.",
       "who": "2007 — the paper «Dynamo: Amazon's Highly Available Key-value Store» at SOSP 2007. The system was designed for the Amazon.com shopping cart and the company's internal services. Later its ideas were developed by the managed service Amazon DynamoDB, and the mechanisms of the paper entered Cassandra, Riak and Voldemort. The paper describes in detail the trade-offs the company made for high availability.",
       "hook": "The client sorts out version conflicts itself: the system never refuses a write, even if two copies tell different stories. The store does not reject a request when a node fails or the network splits, preferring to return stale data. This property made Dynamo the classic example of choosing A + P under the CAP theorem. Sales and the cart cannot wait for agreement between nodes, and Dynamo deliberately allows temporary divergence of copies. Choosing A + P means that both sides of a partitioned network keep accepting writes.",
-      "why": "The architecture became the reference example of choosing **A + P**: the system always responds but sometimes shows stale data. Resolving version conflicts on the client makes this trade-off explicit. Instead of a master server it uses consistent hashing, vector clocks and handing over updates when a node is temporarily unavailable (hinted handoff). The price of availability is the absence of a single write order and the need to merge versions. Strict consistency in such conditions would mean refusing service, so the engineers chose eventual consistency and learned to live with conflicts.",
+      "why": "The architecture became the reference example of choosing A + P: the system always responds but sometimes shows stale data. Resolving version conflicts on the client makes this trade-off explicit. Instead of a master server it uses consistent hashing, vector clocks and handing over updates when a node is temporarily unavailable (hinted handoff). The price of availability is the absence of a single write order and the need to merge versions. Strict consistency in such conditions would mean refusing service, so the engineers chose eventual consistency and learned to live with conflicts.",
       "links": [
         "Cassandra",
         "Riak",
@@ -550,7 +550,7 @@
         },
         {
           "title": "Fault tolerance mechanisms",
-          "content": "Dynamo uses several techniques to survive node failures and network partitions: hinted handoff passes a write to a neighbouring node with a note and later returns it to its owner, while anti-entropy with Merkle trees compares replicas and synchronises discrepancies. Reads with a sloppy quorum and sibling versions let the application resolve conflicts manually or by rules. The parameters N, R and W are tuned to the scenario. Each node keeps an operations log and periodically reconciles replicas, and recovery after a failure does not require downtime of the whole system."
+          "content": "Dynamo uses several techniques to survive node failures and network partitions: hinted handoff passes a write to a neighbouring node with a note and later returns it to its owner, while anti-entropy with Merkle trees compares replicas and synchronises discrepancies. Reads with a sloppy quorum and sibling versions let the application resolve conflicts manually or by rules. The parameters N, R and W are tuned to the scenario. Nodes periodically reconcile replicas using Merkle trees, and recovery after a failure does not require downtime of the whole system."
         },
         {
           "title": "Impact and limitations",
@@ -609,7 +609,7 @@
       "what": "Spanner is Google's globally distributed database with externally consistent transactions, described in 2012 at the OSDI conference. It combines the relational model and SQL with the horizontal scaling usually associated with NoSQL systems. Formally it belongs to the NewSQL class: it offers Google's distribution together with the familiar guarantees of a relational DBMS.",
       "who": "2012 — the paper «Spanner: Google's Globally Distributed Database» by a group of Google authors led by James Corbett. The system was developed from the late 2000s as a replacement for Bigtable in Google's internal services, and in 2017 the public service Google Cloud Spanner appeared. The project participants from Google Research and infrastructure teams described the system on the basis of years of operation.",
       "hook": "Consistency here rests on physics: the system waits for time to pass and only then commits a transaction — that is, it pays in latency for truth. This is implemented through the TrueTime API: it returns not an exact time but an interval, and the system waits for it to elapse before committing. Until the interval bounds have elapsed, the transaction is not considered committed, and no other process sees it ahead of time.",
-      "why": "Spanner is an example of choosing **C + P**: consistency here is global, but every write pays tens of milliseconds of latency — above all for waiting out the TrueTime confidence interval. The order of writes is provided by Paxos on replica groups and by clocks synchronised with GPS and atomic standards. The system shows that distributed consistency can be bought with physics and time, and external consistency is stronger than linearizability. That is why the geography of data placement becomes an architectural decision: the nearest replicas answer faster, while remote ones add milliseconds to the quorum. Such an architecture costs more to operate than a single server but gives strict guarantees.",
+      "why": "Spanner is an example of choosing C + P: consistency here is global, but every write pays tens of milliseconds of latency — above all for waiting out the TrueTime confidence interval. The order of writes is provided by Paxos on replica groups and by clocks synchronised with GPS and atomic standards. The system shows that distributed consistency can be bought with physics and time, and external consistency is stronger than linearizability. That is why the geography of data placement becomes an architectural decision: the nearest replicas answer faster, while remote ones add milliseconds to the quorum. Such an architecture costs more to operate than a single server but gives strict guarantees.",
       "links": [
         "TrueTime",
         "Paxos",
@@ -622,7 +622,7 @@
       "blocks": [
         {
           "title": "TrueTime and time",
-          "content": "TrueTime is a specialised time API that relies on GPS receivers and atomic clocks in data centres. It returns an interval that is guaranteed to contain the true time: the now() function gives the earliest and latest bounds, while after() is an event that fires no earlier than latest. By waiting for the interval to elapse, Spanner turns physical time into a tool for ordering transactions. It is this delay that provides external consistency without a central coordinator. Atomic clocks and GPS receivers are installed in every data centre, and clock drift is measured continuously so that the interval stays narrow."
+          "content": "TrueTime is a specialised time API that relies on GPS receivers and atomic clocks in data centres. It returns an interval that is guaranteed to contain the true time: the now() function gives the earliest and latest bounds, while after(t) reports that the moment t has definitely passed. By waiting for the interval to elapse, Spanner turns physical time into a tool for ordering transactions. It is this delay that provides external consistency without a central coordinator. Atomic clocks and GPS receivers are installed in every data centre, and clock drift is measured continuously so that the interval stays narrow."
         },
         {
           "title": "Transactions and Paxos",
@@ -682,7 +682,7 @@
     },
     "db-relyacionnaya": {
       "title": "Relational model",
-      "what": "The relational model is Edgar Codd's paper that proposed storing data in tables-relations instead of trees and networks. Published in 1970 in Communications of the ACM, it became the theoretical foundation of almost all modern DBMS. The paper explained why the structure of data must not depend on the programs that work with it.",
+      "what": "The relational model is Edgar Codd's approach that proposed storing data in tables-relations instead of trees and networks. He described it in a 1970 paper in Communications of the ACM, which became the theoretical foundation of almost all modern DBMS and explained why the structure of data must not depend on the programs that work with it.",
       "who": "Edgar F. Codd (1923–2003), a mathematician by training, worked at the IBM San Jose Research Laboratory. His paper «A Relational Model of Data for Large Shared Data Banks» appeared in 1970; an internal IBM report of 1969 preceded the ideas. In 1981 Codd received the Turing Award for his contribution to the theory and practice of database systems. Codd also formulated rules by which the relationality of DBMS was later assessed.",
       "hook": "Codd described a database through mathematics: relations, tuples, domains, relational algebra and calculus. He proposed not a finished product but a descriptive language that the industry implemented over the next decade — from System R to Oracle and PostgreSQL. Such a description allowed the logical schema of a database to be separated from its physical implementation on disk.",
       "why": "This is a turning point in the history of databases: tables, keys and declarative queries became the foundation of subsequent DBMS. The mathematical language proved more durable than any particular product: data independence from physical storage and normalization still shape database design. Codd's ideas outlived more than one generation of products and underlie modern distributed and cloud databases.",
@@ -755,7 +755,7 @@
     "db-sql-92": {
       "title": "SQL-92",
       "what": "SQL-92 is the second major edition of the SQL language standard, adopted by ANSI and ISO in 1992. It fixed a common syntax and semantics for queries, thereby turning SQL into the universal language of relational databases. Work on the standard proceeded in technical committees of ANSI and ISO, and the text described not only syntax but also the semantics of operations.",
-      "who": "The standard was prepared by ANSI and ISO committees: the document received the designations ANSI X3.135-1992 and ISO/IEC 9075:1992. It was preceded by the first SQL-86 standard, and its successors became the editions SQL:1999, SQL:2003, SQL:2006, SQL:2008, SQL:2011, SQL:2016 and SQL:2023. Representatives of DBMS vendors and research organisations worked on the standard. The standard grew from a market need: by the early 1990s the languages of different DBMS had diverged, and application portability had become a painful problem.",
+      "who": "The standard was prepared by ANSI and ISO committees: the document received the designations ANSI X3.135-1992 and ISO/IEC 9075:1992. It was preceded by the SQL-86 and SQL-89 standards, and its successors became the editions SQL:1999, SQL:2003, SQL:2006, SQL:2008, SQL:2011, SQL:2016 and SQL:2023. Representatives of DBMS vendors and research organisations worked on the standard. The standard grew from a market need: by the early 1990s the languages of different DBMS had diverged, and application portability had become a painful problem.",
       "hook": "The standard fixed behavior but not performance: two servers given the same query can answer in a millisecond or in a minute. It described what a JOIN or an integrity constraint means, but it did not dictate how to store data, build indexes or execute queries. That is why the same join operator could give different speed and even a different execution plan on different servers.",
       "why": "A common standard lowered the cost of creating new DBMS and simplified application portability, but performance and failure behavior remained the responsibility of each implementation. That is why SQL-92 is best read as the border between the portable core of the language and the dialects that every vendor extends in its own way. For a developer this means that knowing the standard makes it easier to read someone else's code, but does not remove the need to test behavior on a specific DBMS.",
       "links": [
@@ -770,11 +770,11 @@
       "blocks": [
         {
           "title": "What the standard fixed",
-          "content": "SQL-92, often called SQL2, introduced explicit INNER JOIN and OUTER JOIN, integrity constraints CHECK and referential keys, views and transaction control through COMMIT and ROLLBACK. Date and time types, national character sets and embedded SQL for C, COBOL, Fortran and Pascal appeared. The standard defined three conformance levels — Entry, Intermediate and Full — and most products of that time targeted the minimal level. The standard also clarified the rules for comparing strings and NULL, which simplified disputed points of the first edition and gave vendors a common reference. The Full level required a much larger set of capabilities and was less common."
+          "content": "SQL-92, often called SQL2, introduced explicit INNER JOIN and OUTER JOIN, extended the integrity constraints and referential keys that had appeared in SQL-89, and standardized views and transaction control through COMMIT and ROLLBACK. Date and time types, national character sets and embedded SQL for C, COBOL, Fortran and Pascal appeared. The standard defined three conformance levels — Entry, Intermediate and Full — and most products of that time targeted the minimal level. The standard also clarified the rules for comparing strings and NULL, which simplified disputed points of the first edition and gave vendors a common reference. The Full level required a much larger set of capabilities and was less common."
         },
         {
           "title": "Evolution of the standard",
-          "content": "The first standard was SQL-86 (ANSI X3.135-1986, ISO 9075:1987), and SQL-92 added key capabilities of the relational model. SQL:1999 brought recursive queries, triggers, stored procedures and object extensions; SQL:2003 brought XML and window functions, SQL:2006 — XQuery, SQL:2011 — temporal data, SQL:2016 — JSON, and SQL:2023 — graph queries. Each edition keeps the core unchanged while extending the standard with new data types and constructs. The standard text is published in parts: the parts cover the language core, stored modules and call interfaces, and their set gradually expanded."
+          "content": "The first standard was SQL-86 (ANSI X3.135-1986, ISO 9075:1987), followed by SQL-89 in 1989, and SQL-92 added key capabilities of the relational model. SQL:1999 brought recursive queries, triggers, stored procedures and object extensions; SQL:2003 brought XML and window functions, SQL:2006 — XQuery, SQL:2011 — temporal data, SQL:2016 — JSON, and SQL:2023 — graph queries. Each edition keeps the core unchanged while extending the standard with new data types and constructs. The standard text is published in parts: the parts cover the language core, stored modules and call interfaces, and their set gradually expanded."
         },
         {
           "title": "Dialects and portability limits",
@@ -790,8 +790,8 @@
               "value": "ANSI X3.135-1992 / ISO/IEC 9075:1992"
             },
             {
-              "label": "Predecessor",
-              "value": "SQL-86 (ANSI X3.135-1986, ISO 9075:1987)"
+              "label": "Predecessors",
+              "value": "SQL-86 (ANSI X3.135-1986, ISO 9075:1987); SQL-89 (ANSI X3.135-1989, ISO/IEC 9075:1989)"
             },
             {
               "label": "Year",

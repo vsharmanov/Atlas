@@ -90,13 +90,13 @@
     "net-arpanet-imp": {
       "title": "ARPANET IMP",
       "what": "ARPANET IMP (Interface Message Processor) is the first node of a packet-switched network: a dedicated minicomputer that accepted, buffered and forwarded packets rather than an ordinary host.",
-      "who": "ARPA ran the project through BBN Technologies: the contract to build the network was signed in 1969, and the first IMP on a Honeywell DDP-516 was installed at UCLA on 2 September 1969. The second node, SRI, was connected on 29 October 1969, and by December 1969 four IMPs were running — UCLA, SRI, UCSB and the University of Utah. In 1971 BBN introduced the TIP, a terminal IMP that connected terminals without a separate host.",
-      "hook": "The first message was meant to be the word 'LOGIN', but the network crashed after two letters — 'LO'. On 29 October 1969 Charley Kline at UCLA typed it to log in to the SRI machine hundreds of kilometres away: the receiver accepted only L and O, and this string is still considered the first message on the internet.",
-      "why": "A network of four nodes with manual routing was a modest experiment, yet it proved the very idea of packet switching on which modern communications rest. The IMP showed that the network could be infrastructure in its own right: hosts do not know the topology, and the node itself decides where to send a packet. This boundary between application and transport later became familiar, and the idea of a separate network device was inherited by routers. ARPANET grew the NCP protocol and then TCP/IP, on which today's internet is built.",
+      "who": "ARPA ran the project through BBN Technologies: the contract to build the network was signed in 1969, and the first IMP on a Honeywell DDP-516 was installed at UCLA on 2 September 1969. The second IMP was installed at SRI on 1 October 1969, and on 29 October 1969 the first message passed between UCLA and SRI; by December 1969 four IMPs were running — UCLA, SRI, UCSB and the University of Utah. In 1971 BBN introduced the TIP, a terminal IMP that connected terminals without a separate host.",
+      "hook": "The first message was meant to be the word 'LOGIN', but the SRI machine crashed after two letters — 'LO'. On 29 October 1969 Charley Kline at UCLA typed it to log in to the SRI machine hundreds of kilometres away: the receiver accepted only L and O, and this string is still considered the first message on the internet.",
+      "why": "A network of four nodes with manual routing was a modest experiment, yet it proved the very idea of packet switching on which modern communications rest. The IMP showed that the network could be infrastructure in its own right: hosts do not know the topology, and the node itself decides where to send a packet. This boundary between application and transport later became familiar, and the idea of a separate network device was inherited by routers. ARPANET gave rise to the NCP protocol and then TCP/IP, on which today's internet is built.",
       "links": [
         "NCP",
         "BBN",
-        "packet switching."
+        "packet switching"
       ],
       "sources": [
         "Computer History Museum — Internet History",
@@ -172,7 +172,7 @@
       "links": [
         "switch",
         "CSMA/CD",
-        "twisted pair."
+        "twisted pair"
       ],
       "sources": [
         "IEEE 802.3 Ethernet Working Group",
@@ -248,7 +248,7 @@
       "links": [
         "IP",
         "UDP",
-        "congestion control."
+        "congestion control"
       ],
       "sources": [
         "RFC 793 — Transmission Control Protocol",
@@ -261,11 +261,11 @@
         },
         {
           "title": "Congestion control",
-          "content": "The receiver limits the rate with its receive window, but the network may fail sooner, so the sender keeps a second window — the congestion window. Slow start doubles it on every round of acknowledgments, then growth becomes linear (congestion avoidance), and on loss or three duplicate ACKs the window drops sharply. This AIMD scheme (additive increase, multiplicative decrease) works without the network's participation and divides bandwidth roughly fairly among flows. Modern variants add a delay estimate (BBR) or adapt to large windows (CUBIC), and the choice of algorithm depends on the operating system and the application."
+          "content": "The receiver limits the rate with its receive window, but the network may become the bottleneck first, so the sender keeps a second window — the congestion window. Slow start doubles it on every round of acknowledgments, then growth becomes linear (congestion avoidance), and on loss or three duplicate ACKs the window drops sharply. This AIMD scheme (additive increase, multiplicative decrease) works without the network's participation and divides bandwidth roughly fairly among flows. Modern variants add a delay estimate (BBR) or adapt to large windows (CUBIC), and the choice of algorithm depends on the operating system and the application."
         },
         {
           "title": "Cost and limitations",
-          "content": "Reliability costs latency: waiting for an acknowledgment, retransmission and buffering of data all take time, and the connection itself requires state on both sides. On long thin links TCP can lose: even a scaled window does not help under heavy loss, and head-of-line blocking delays the whole stream because of a single lost segment. Mobile and satellite networks added new questions — frequent interruptions, address changes and long delays. That is why research protocols such as QUIC over UDP moved part of TCP's functions to the application layer."
+          "content": "Reliability costs latency: waiting for an acknowledgment, retransmission and buffering of data all take time, and the connection itself requires state on both sides. On long thin links TCP can underperform: even a scaled window does not help under heavy loss, and head-of-line blocking delays the whole stream because of a single lost segment. Mobile and satellite networks added new questions — frequent interruptions, address changes and long delays. That is why research protocols such as QUIC over UDP moved part of TCP's functions to the application layer."
         }
       ],
       "artifacts": [
@@ -324,7 +324,7 @@
       "links": [
         "UDP",
         "HTTP/3",
-        "TLS 1.3."
+        "TLS 1.3"
       ],
       "sources": [
         "RFC 9000 — QUIC: A UDP-Based Multiplexed and Secure Transport",
@@ -396,12 +396,12 @@
       "title": "DNS",
       "what": "DNS (Domain Name System) is a distributed hierarchical database that translates a domain name into an IP address and back: A and AAAA for addresses, CNAME for aliases, MX for mail, NS for zone delegation.",
       "who": "Paul Mockapetris designed the system in 1983 at USC/ISI; the original specifications RFC 882 and RFC 883 appeared in November 1983, and the current RFC 1034 and RFC 1035 in November 1987. Before that, names were handed out from a single HOSTS.TXT file that Jon Postel maintained by hand, and the growth of the network made it unmanageable. DNSSEC is described in RFC 4033–4035 (2005), and query encryption in DoT (RFC 7858, 2016) and DoH (RFC 8484, 2018).",
-      "hook": "The whole system rests on 13 root servers, but physically there are hundreds: thanks to anycast one address answers from dozens of locations worldwide, and each root identifier is shared among independent operators. A name consists of labels: each no longer than 63 octets, and the whole domain name no longer than 255 octets, so a recursive query descends from the root to the needed zone and returns with an address.",
+      "hook": "The whole system rests on 13 root servers, but physically there are hundreds: thanks to anycast one address answers from dozens of locations worldwide, and each root identifier is run by its own organisation. A name consists of labels: each no longer than 63 octets, and the whole domain name no longer than 255 octets, so a recursive query descends from the root to the needed zone and returns with an address.",
       "why": "DNS saved users from memorizing numeric addresses and made the network convenient for people, while the hierarchy of zones allowed domain management to be delegated without a single centre. Caching sped up connection setup, but brought a downside: records lag behind reality for a while within the TTL, and cache poisoning remains an old vulnerability. DNSSEC protects the integrity of an answer but does not hide queries; confidentiality is provided only by separate channels such as DoT and DoH. A separate problem is trust in the resolver: it is the resolver that sees all of the user's queries.",
       "links": [
         "anycast",
         "root servers",
-        "DNSSEC."
+        "DNSSEC"
       ],
       "sources": [
         "RFC 1034",
@@ -410,11 +410,11 @@
       "blocks": [
         {
           "title": "Hierarchy and records",
-          "content": "A query goes from the root to a top-level zone (com, org, ru), then to the authoritative server of the needed zone; a recursive resolver walks the chain for the client and remembers the answer for the TTL. A zone is described by records: A — an IPv4 address, AAAA — an IPv6 address, NS — delegation, MX — a mail server, CNAME — an alias, TXT — arbitrary text. Port 53 is used both by UDP for short queries (without EDNS usually up to 512 bytes) and by TCP for large answers, zone transfers and DNSSEC checks. A negative answer is cached too, so a new domain is sometimes invisible until the term expires."
+          "content": "A query goes from the root to a top-level zone (com, org, ru), then to the authoritative server of the needed zone; a recursive resolver walks the chain for the client and remembers the answer for the TTL. A zone is described by records: A — an IPv4 address, AAAA — an IPv6 address, NS — delegation, MX — a mail server, CNAME — an alias, TXT — arbitrary text. Port 53 is used both by UDP for short queries (without EDNS usually up to 512 bytes) and by TCP for large answers, zone transfers and DNSSEC checks. A negative answer is cached too, so a new domain is sometimes invisible until the TTL expires."
         },
         {
           "title": "Root servers and anycast",
-          "content": "Thirteen root identifiers are labelled with the letters a to m, and each is operated by a separate organisation; physically these are hundreds of instances around the world. Anycast announces the same address from many locations, so a query goes to the nearest site and a distributed attack is spread across copies. Root servers do not store all names: they return the addresses of top-level zone servers and delegate the query further. Thanks to this the root does not become a bottleneck, although it is the root that sets the start of the chain of trust for DNSSEC."
+          "content": "Thirteen root identifiers are labelled with the letters a to m; twelve organisations stand behind them, and Verisign operates both A and J. Physically these are hundreds of instances around the world. Anycast announces the same address from many locations, so a query goes to the nearest site and a distributed attack is spread across copies. Root servers do not store all names: they return the addresses of top-level zone servers and delegate the query further. Thanks to this the root does not become a bottleneck, although it is the root that sets the start of the chain of trust for DNSSEC."
         },
         {
           "title": "Security and limitations",
@@ -473,11 +473,11 @@
       "what": "HTTP/1.1 is a version of the application-layer protocol for transferring hypertext that established persistent connections, the mandatory Host header, chunked transfer and caching. Its predecessor HTTP/1.0 appeared in 1996, while version 1.1 received its own RFC number in 1997 and remained the main web protocol for a decade and a half.",
       "who": "HTTP/1.0 was described in RFC 1945 in May 1996. HTTP/1.1 appeared in RFC 2068 in January 1997, was revised in RFC 2616 in June 1999, split into six documents RFC 7230–7235 in June 2014 and finally rewritten in RFC 9110–9112 in June 2022. The work was done by the IETF HTTP working group, and today's specification divides the protocol into semantics (9110), caching (9111) and HTTP/1.1 itself (9112).",
       "hook": "Before HTTP/1.1, a browser opened a separate connection for almost every resource: a page with 40 images meant 41 requests and just as many TCP handshakes. Keep-alive left the connection open, and pipelining allowed requests to be sent in batches, but responses still came back strictly in order — a slow first response blocked the whole queue. Browsers worked around this by keeping up to 6 connections per domain, and only HTTP/2 and HTTP/3 solved the problem completely.",
-      "why": "HTTP/1.1 became the basis of mass web traffic: caching with Cache-Control and ETag, compression, resumable downloads via Range and status codes from 100 to 505 made it possible to serve millions of pages with less load on the server. At the same time the price of the model 'one request, one ordered response' became clear: queuing in pipelining, extra handshakes and the limit of 6 connections per domain forced engineers to ship HTTP/2 with multiplexing in 2015 and then HTTP/3 over QUIC.",
+      "why": "HTTP/1.1 became the basis of mass web traffic: caching with Cache-Control and ETag, compression, resumable downloads via Range and status codes from 100 to 511 made it possible to serve millions of pages with less load on the server. At the same time the price of the model 'one request, one ordered response' became clear: queuing in pipelining, extra handshakes and the limit of 6 connections per domain forced engineers to ship HTTP/2 with multiplexing in 2015 and then HTTP/3 over QUIC.",
       "links": [
         "WWW",
         "HTTP/2",
-        "HTTPS."
+        "HTTPS"
       ],
       "sources": [
         "RFC 9112 — HTTP/1.1",
@@ -549,12 +549,12 @@
       "title": "BGP",
       "what": "BGP (Border Gateway Protocol) is a routing protocol between autonomous systems, that is, between providers and large networks. It does not look for a short path by a metric; instead it distributes prefix reachability (path-vector) and chooses a route by a set of attributes.",
       "who": "Kirk Lougheed and Yakov Rekhter of IBM described the first version in RFC 1105 in June 1989; it grew out of the earlier EGP. BGP-4 appeared in RFC 1654 in 1994, and the current standard is RFC 4271 (January 2006). 32-bit autonomous system numbers were introduced by RFC 6793, and protection of route origin by RPKI (RFC 6480, 2012) and origin validation (RFC 6811, 2013). The protocol belongs to the path-vector class: a route carries the list of autonomous systems it has passed through, not just a metric.",
-      "hook": "It trusts its neighbors: if a provider announces someone else's addresses as its own, traffic will go to it — and there is no verification in the base protocol. In 2008 Pakistan Telecom mistakenly announced YouTube's prefix, and the site's traffic went to Pakistan for several hours; in 2021 a configuration error at Facebook withdrew its routes and disconnected its services worldwide. Such incidents show that routing on the internet rests on the shared responsibility of operators.",
+      "hook": "It trusts its neighbours: if a provider announces someone else's addresses as its own, traffic will go to it — and there is no verification in the base protocol. In 2008 Pakistan Telecom mistakenly announced YouTube's prefix, and the site's traffic went to Pakistan for several hours; in 2021 a configuration error at Facebook withdrew its routes and disconnected its services worldwide. Such incidents show that routing on the internet rests on the shared responsibility of operators.",
       "why": "BGP linked networks of different providers around the world, but it is built on trust: the base protocol does not verify others' route announcements. That is why a single error or malicious intent can send traffic the wrong way and disrupt other networks. The protocol carries only reachability and attributes rather than the whole topology, so the routing table grows with the internet and requires memory and convergence time; RPKI and filtering mitigate the problem but do not solve it completely. That is why BGP is called a 'protocol of trust': its security depends on the discipline of thousands of independent operators rather than on a single standard.",
       "links": [
         "AS",
         "RPKI",
-        "YouTube BGP hijack."
+        "YouTube BGP hijack"
       ],
       "sources": [
         "RFC 4271 — A Border Gateway Protocol 4 (BGP-4)",
@@ -563,15 +563,15 @@
       "blocks": [
         {
           "title": "How it works",
-          "content": "BGP sessions are established over TCP on port 179 between neighbors (eBGP between autonomous systems, iBGP inside), and the sides exchange OPEN, UPDATE, KEEPALIVE and NOTIFICATION messages. A route is described by a prefix and attributes: AS_PATH, NEXT_HOP, LOCAL_PREF, MED, ORIGIN, COMMUNITY. Selection goes in order: highest LOCAL_PREF, shortest AS_PATH, then other attributes and the neighbor address; AS_PATH also prevents loops, because a route is rejected if the path already contains the local AS. KEEPALIVE confirms that the session is alive, and NOTIFICATION reports an error and closes it."
+          "content": "BGP sessions are established over TCP on port 179 between neighbours (eBGP between autonomous systems, iBGP inside), and the sides exchange OPEN, UPDATE, KEEPALIVE and NOTIFICATION messages. A route is described by a prefix and attributes: AS_PATH, NEXT_HOP, LOCAL_PREF, MED, ORIGIN, COMMUNITY. Selection goes in order: highest LOCAL_PREF, shortest AS_PATH, then other attributes and the neighbour address; AS_PATH also prevents loops, because a route is rejected if the path already contains the local AS. KEEPALIVE confirms that the session is alive, and NOTIFICATION reports an error and closes it."
         },
         {
           "title": "The trust vulnerability",
-          "content": "Base BGP does not check who owns a prefix and who may announce it: an announcement is accepted from a neighbor if it looks better than the current one. Hence three scenarios: a route leak, when someone's own prefixes are given to others, prefix hijacking by an attacker or by mistake, and route withdrawal during a configuration failure. Protection is built in layers: strict neighbor filtering, limiting announcement length, IRR databases, RPKI with cryptographically signed ROA and origin validation; BGPsec protects the path itself but is rarely deployed in practice."
+          "content": "Base BGP does not check who owns a prefix and who may announce it: an announcement is accepted from a neighbour if it looks better than the current one. Hence three scenarios: a route leak, when routes from one neighbour are passed on to another, prefix hijacking by an attacker or by mistake, and route withdrawal during a configuration failure. Protection is built in layers: strict neighbour filtering, limiting announcement length, IRR databases, RPKI with cryptographically signed ROA and origin validation; BGPsec protects the path itself but is rarely deployed in practice."
         },
         {
           "title": "Scale and economics",
-          "content": "BGP is not only a technical but also a contractual system: who pays whom is set by commercial agreements (peering and transit), and routes spread along the chain of neighbors. The global routing table contains hundreds of thousands of IPv4 prefixes and grows year by year, so convergence after a failure takes noticeable time. An error at one large provider or in a filter can withdraw thousands of routes and cut off whole networks; that is why announcement monitoring, a maximum prefix limit from a neighbor and public incident logs have become part of the internet's engineering culture."
+          "content": "BGP is not only a technical but also a contractual system: who pays whom is set by commercial agreements (peering and transit), and routes spread along the chain of neighbors. The global routing table contains more than a million IPv4 prefixes and grows year by year, so convergence after a failure takes noticeable time. An error at one large provider or in a filter can withdraw thousands of routes and cut off whole networks; that is why announcement monitoring, a maximum prefix limit from a neighbor and public incident logs have become part of the internet's engineering culture."
         }
       ],
       "artifacts": [
@@ -624,13 +624,13 @@
     "net-akamai": {
       "title": "Akamai",
       "what": "Akamai Technologies is an American content delivery network (CDN) that places copies of data on edge servers closer to the user and chooses routes based on network conditions.",
-      "who": "The company was founded on August 20, 1998 in Cambridge, Massachusetts, by MIT professor Tom Leighton and graduate student Daniel Lewin, together with Jonathan Seelig and Randall Kaplan. Its NASDAQ listing (ticker AKAM) took place on October 29, 1999: shares were priced at $26 and closed above $145 — a gain of more than 458% on the first day. Daniel Lewin died on September 11, 2001 aboard American Airlines flight 11.",
+      "who": "The company was founded on August 20, 1998 in Cambridge, Massachusetts, by MIT professor Tom Leighton and graduate student Daniel Lewin, together with Preetish Nijhawan, Jonathan Seelig and Randall Kaplan. Its NASDAQ listing (ticker AKAM) took place on October 29, 1999: shares were priced at $26 and closed above $145 — a gain of more than 458% on the first day. Daniel Lewin died on September 11, 2001 aboard American Airlines flight 11.",
       "hook": "The problem was framed as mathematics: how to distribute copies across thousands of servers so that the average distance to the user becomes minimal. The solution grew out of 1997 MIT research on consistent hashing: when a node leaves, only a small part of the keys is redistributed rather than the whole cache. The name 'Akamai' is a Hawaiian word meaning 'smart, clever'.",
       "why": "Akamai was the first to show that latency can be cut not through channel bandwidth but through geography: a copy of content on a server next to the user saves tens of milliseconds on every request. The idea of a content delivery network changed the web: Cloudflare, Amazon CloudFront and Netflix Open Connect work on this model. At the same time the concentration risk appeared: an outage of one large CDN in 2021 knocked out hundreds of sites for an hour, and that became as much a lesson as the technology itself. The technology became infrastructure long ago: no large service manages without a CDN today, and the network itself has turned into a separate industry.",
       "links": [
         "cache",
         "anycast",
-        "Netflix Open Connect."
+        "Netflix Open Connect"
       ],
       "sources": [
         "Akamai — company history",
@@ -660,7 +660,7 @@
             },
             {
               "label": "Founders",
-              "value": "Tom Leighton and Daniel Lewin (co-founders Jonathan Seelig, Randall Kaplan)"
+              "value": "Tom Leighton and Daniel Lewin (co-founders Preetish Nijhawan, Jonathan Seelig, Randall Kaplan)"
             },
             {
               "label": "Origin",
@@ -706,7 +706,7 @@
       "links": [
         "Sendmail",
         "finger",
-        "CERT/CC."
+        "CERT/CC"
       ],
       "sources": [
         "CERT/CC, 1988 report",
@@ -724,7 +724,7 @@
         },
         {
           "title": "Trial and lessons",
-          "content": "Morris became the first person convicted under the Computer Fraud and Abuse Act of 1986. The 1990 sentence was 3 years of probation, 400 hours of community service and a $10,050 fine; the 1991 appeal failed. The case showed that the law lags behind technology and that the scale of an attack depends not only on intent but also on a one-line mistake. The security lesson is simple: a program must check whether a machine is already infected, and administrators must filter incoming connections. The response was built hot on the trail: administrators shut down mail and network services, and recommendations followed to check suspicious processes and limit trust between machines. The Morris case was discussed as the first time a program, rather than a person, became the instrument of a crime."
+          "content": "Morris became the first person convicted under the Computer Fraud and Abuse Act of 1986. The 1990 sentence was 3 years of probation, 400 hours of community service and a $10,050 fine; the 1991 appeal failed. The case showed that the law lags behind technology and that the scale of an attack depends not only on intent but also on a one-line mistake. The security lesson is simple: a program must check whether a machine is already infected, and administrators must filter incoming connections. The emergency response was put together quickly: administrators shut down mail and network services, and recommendations appeared to check suspicious processes and limit trust between machines. The Morris case was discussed as the first time a program, rather than a person, became the instrument of a crime."
         }
       ],
       "artifacts": [
@@ -783,7 +783,7 @@
       "links": [
         "BGP",
         "RPKI",
-        "AS."
+        "AS"
       ],
       "sources": [
         "RIPE NCC — YouTube hijacking: a RIS case study",
@@ -796,12 +796,12 @@
           "content": "The trigger was an order of the Pakistani authorities to block YouTube because of a video insulting Islam. The operator Pakistan Telecom (AS17557) began announcing the prefix 208.65.153.0/24 — a subnet of YouTube's network (208.65.152.0/22, AS36561). The upstream PCCW Global (AS3491) accepted the announcement and propagated it, and other operators chose the more specific route by the longest prefix match rule. Traffic from many countries went to Pakistan and dropped there; about two hours later the announcement was withdrawn and access returned. Notably, the announcement came not from an attacker but from an operator carrying out a regulator's order: the filtering configuration itself was wrong and affected not only domestic users but also users abroad."
         },
         {
-          "title": "Why BGP trusts",
-          "content": "BGP is a path-vector protocol: routers exchange network announcements and choose a path by prefix length, AS path length, local preferences and other attributes. It has no built-in proof of the right to announce a network: any participant can claim someone else's network. Protection appeared later in the form of RPKI — records signed with a cryptographic key about the owner of a prefix — as well as border filters: reject overly long prefixes and discard private and foreign addresses. That is why the length of an announced prefix is the first thing to watch: the longest match rule was designed for convenient route aggregation, but without verification it also allows anyone to hijack another network by announcing it with greater precision."
+          "title": "Why BGP is trusting",
+          "content": "BGP is a path-vector protocol: routers exchange network announcements and choose a path by prefix length, AS path length, local preferences and other attributes. It has no built-in proof of the right to announce a network: any participant can claim someone else's network. Protection appeared later in the form of RPKI — cryptographically signed records about the owner of a prefix — as well as border filters: reject overly long prefixes and discard private and foreign addresses. That is why the length of an announced prefix is the first thing to watch: the longest match rule was designed for convenient route aggregation, but without verification it also allows anyone to hijack another network by announcing it with greater precision."
         },
         {
           "title": "Lessons and consequences",
-          "content": "The case showed that country-level blocking easily turns into a global outage: a national operator announces a route not locally but to all its upstreams. After 2008, monitoring systems such as RIPE RIS and BGPStream and public post-mortems of hijacks appeared. The measures are inexpensive: sign an ROA for your prefixes, enable origin validation on routers, limit the number of prefixes accepted from customers. They do not rule out mistakes, but they raise the price of an accidental announcement. A separate conclusion concerns transparency: without public BGP monitoring data such an incident would be noticed only from user complaints. Today routing tables and prefix changes are available to researchers, which makes it possible to investigate hijacks while they are fresh and to identify those responsible."
+          "content": "The case showed that country-level blocking easily turns into a global outage: a national operator announces a route not locally but to all its upstreams. Monitoring also developed: RIPE RIS has operated since 2001, BGPStream appeared in 2015, and public post-mortems of hijacks became routine. The measures are inexpensive: sign an ROA for your prefixes, enable origin validation on routers, limit the number of prefixes accepted from customers. They do not rule out mistakes, but they raise the price of an accidental announcement. A separate conclusion concerns transparency: without public BGP monitoring data such an incident would be noticed only from user complaints. Today routing tables and prefix changes are available to researchers, which makes it possible to investigate hijacks while they are fresh and to identify those responsible."
         }
       ],
       "artifacts": [

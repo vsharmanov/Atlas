@@ -104,7 +104,7 @@
       "blocks": [
         {
           "title": "Data model and syntax",
-          "content": "The only primitive type is the bit S0 with values 0 and L (yes-no), and everything else is built from arrays and records: a byte is written as 8×S0, a record as the pair (σ,τ), and the coordinate of a chess square on an 8×8 board is stored by Zuse in three bits of type S1⋅3. Variable names show their role: V for inputs, Z for intermediate values, C for constants, R for results, P for programs. There are no global variables, parameters are passed only by value, recursion is forbidden and goto is absent; a condition is written as the guarded statement A → B, and iteration as W { A → X; B → Y }, repeated while the conditions hold. The notation is two-dimensional: type and indexes are written above the statement line, so the record does not reduce to an ordinary line as in modern languages."
+          "content": "The only primitive type is the bit S0 with values 0 and L (yes-no), and everything else is built from arrays and records: a byte is written as 8×S0, a record as the pair (σ,τ), and the coordinate of a chess square on an 8×8 board is stored by Zuse in three bits of type S1⋅3. Variable names show their role: V for inputs, Z for intermediate values, C for constants, R for results, P for programs. There are no global variables, parameters are passed only by value, recursion is forbidden and goto is absent; a condition is written as the guarded statement A → B, and iteration as W { A → X; B → Y }, repeated while the conditions hold. The notation is two-dimensional: indexes are written below the variable name and the type below them, so a statement does not reduce to an ordinary line as in modern languages."
         },
         {
           "title": "Publication and implementations",
@@ -257,7 +257,7 @@
         },
         {
           "title": "Memory model and scope",
-          "content": "Lists are linked lists of cons cells, and two lists can share a common tail: altering one through rplaca or set-car! changes both. Memory is freed by the garbage collector first described for Lisp; generational collection algorithms grew largely on this language. Typing is dynamic, scope is lexical in Common Lisp and Scheme, while in Emacs Lisp it was dynamic until version 24.1 and both after that; Scheme requires tail-call optimisation, ANSI Common Lisp does not. Reference counting is not used: it was Lisp that stimulated generational garbage collection."
+          "content": "Lists are linked lists of cons cells, and two lists can share a common tail: altering one through rplaca or set-car! changes both. Memory is freed by the garbage collector first described for Lisp; generational collection algorithms grew largely on this language. Typing is dynamic, scope is lexical in Common Lisp and Scheme, while in Emacs Lisp it was dynamic until version 24.1 and both after that; Scheme requires tail-call optimisation, ANSI Common Lisp does not."
         },
         {
           "title": "Dialects and legacy",
@@ -407,7 +407,7 @@
         },
         {
           "title": "Uses and successors",
-          "content": "APL is used in finance, insurance, asset management, healthcare and DNA profiling; in 1982 the Visions graphics product of Digital Effects was used for «Tron». Critics call APL code «write-only»: it is hard to read without a keyboard bearing APL symbols, yet supporters see strength in the density, as one line replaces a screen of loops. Its successors are J, which moved the symbols to ASCII digraphs, Arthur Whitney's K and BQN; in 2022 the language got a common logo chosen by the British APL Association."
+          "content": "APL is used in finance, insurance, asset management, healthcare and DNA profiling; in 1982 the Visions graphics product of Digital Effects was used for «Tron». Critics call APL code «write-only»: it is hard to read without knowing the APL symbols, yet supporters see strength in the density, as one line replaces a screen of loops. Its successors are J, which moved the symbols to ASCII digraphs, Arthur Whitney's K and BQN; in 2022 the language got a common logo chosen by the British APL Association."
         }
       ],
       "artifacts": [
@@ -676,7 +676,7 @@
     },
     "pl-rust": {
       "title": "Rust",
-      "what": "Rust is a systems programming language with ownership and borrowing instead of a garbage collector. It was developed at Mozilla Research, its first release came out in 2010 and version 1.0 in 2015; the author of the language is Graydon Hoare. Rust inherits the low-level performance of C++ but moves memory and data-race control to compile time and needs no runtime.",
+      "what": "Rust is a systems programming language with ownership and borrowing instead of a garbage collector. It was developed at Mozilla Research: the language was first presented in 2010, the first public release 0.1 came out in 2012, and version 1.0 in 2015; the author of the language is Graydon Hoare. Rust inherits the low-level performance of C++ but moves memory and data-race control to compile time and needs no runtime.",
       "who": "The author is Graydon Hoare; the language grew out of his personal project and from 2010 was developed at Mozilla Research. Version 1.0 was released in 2015, and in 2021 the independent Rust Foundation was created. Today Rust is an open-source community project: the official site rust-lang.org in December 2026 shows version 1.100.1, and the current language edition is Rust 2024, introduced in 2025.",
       "hook": "The compiler refuses to build a program you consider correct — and that is the whole point: errors are caught before launch. The borrow checker ensures that data has a single owner and that references never outlive their data; in exchange the program needs no garbage collector and is safe from data races, at the cost of a steep learning curve and constraints when designing interrelated structures.",
       "why": "It combines safety and speed without a garbage collector, but takes a long time to master. Rust is used in system utilities, web services, WebAssembly, embedded devices and the Linux kernel; the language sets the tone in the conversation about safe systems programming, and its answers — ownership, borrowing, crates and Cargo — are becoming a reference for new languages. The language wins where predictable latency, a small memory footprint with no collector pauses and portability across platforms are needed.",
@@ -714,7 +714,7 @@
           "rows": [
             {
               "label": "First release",
-              "value": "2010"
+              "value": "2012 (0.1); first shown in 2010"
             },
             {
               "label": "Version 1.0",
@@ -750,9 +750,9 @@
     },
     "pl-intercal": {
       "title": "INTERCAL",
-      "what": "INTERCAL is the first deliberately esoteric programming language, created in 1972 by Don Woods and James Lyon at Princeton. The acronym stands for Compiler Language With No Pronounceable Acronym; the authors' goal was a language unlike any existing one. It is one-dimensional, with convoluted syntax, binary arithmetic in the original version and deliberately awkward input and output; yet INTERCAL-72 is Turing-complete, so anything can be computed in it if you have enough patience.",
+      "what": "INTERCAL is the first deliberately esoteric programming language, created in 1972 by Don Woods and James Lyon at Princeton. The acronym stands for Compiler Language With No Pronounceable Acronym; the authors' goal was a language unlike any existing one. It has convoluted syntax, binary arithmetic in the original version and deliberately awkward input and output; yet INTERCAL-72 is Turing-complete, so anything can be computed in it if you have enough patience.",
       "who": "The authors are Donald R. Woods and James M. Lyon; the language was created in 1972 at Princeton. The original INTERCAL-72 version is described in a 1973 manual; modern branches are C-INTERCAL (a 1996 revision by Louis Howell and Eric Raymond), CLC-INTERCAL and TriINTERCAL with ternary arithmetic. COME FROM and other extensions appeared in newer implementations, including in C-INTERCAL in the 1990s.",
-      "hook": "The COME FROM statement, the mirror of GOTO, appeared in C-INTERCAL in the 1990s, while the polite word PLEASE is mandatory: the share of polite statements must stay between 1/3 and 1/5, otherwise the compiler refuses to work with a message about rudeness. Numbers are entered as words and printed as Roman numerals, only 16-bit and 32-bit unsigned integers exist, and there are just five operators, with no precedence.",
+      "hook": "The COME FROM statement, the mirror of GOTO, appeared in C-INTERCAL in the 1990s, while the polite word PLEASE is mandatory: the share of polite statements must stay between 1/5 and 1/3, otherwise the compiler refuses to work with a message about rudeness. Numbers are entered as words and printed as Roman numerals, only 16-bit and 32-bit unsigned integers exist, and there are just five operators, with no precedence.",
       "why": "A deliberately resistant language: results come through persistence, not speed of writing. INTERCAL showed that a language can be both Turing-complete and hostile to the programmer, and it opened the way to esoteric languages such as Brainfuck and Malbolge. Its devices — PLEASE, COME FROM, ABSTAIN and REINSTATE — became textbook jokes, and the very task of programming against the language grew into a separate genre of competition.",
       "links": [
         "Brainfuck",
@@ -766,7 +766,7 @@
       "blocks": [
         {
           "title": "Syntax and PLEASE",
-          "content": "Every statement begins with DO, PLEASE or PLEASE DO; the share of polite forms must stay between 1/3 and 1/5, otherwise the program is rejected. Variables come in four kinds: a 16-bit integer (.), a 32-bit integer (:), an array of 16-bit values (,) and an array of 32-bit values (;); constants are written with # and do not exceed 16 bits. A comment begins with PLEASE NOTE, and syntax errors are discovered only when the line is executed. The original version of the language is one-dimensional: both program and data live in a linear array, so memory access reduces to a position in that sequence."
+          "content": "Every statement begins with DO, PLEASE or PLEASE DO; the share of polite forms must stay between 1/5 and 1/3, otherwise the program is rejected. Variables come in four kinds: a 16-bit integer (.), a 32-bit integer (:), an array of 16-bit values (,) and an array of 32-bit values (;); constants are written with # and do not exceed 16 bits. A comment begins with PLEASE NOTE, and syntax errors are discovered only when the line is executed. Arrays here can be multidimensional: their dimensions are set with BY, and elements are addressed with SUB."
         },
         {
           "title": "Operators and control",
@@ -815,7 +815,7 @@
             },
             {
               "label": "Feature",
-              "value": "Turing-complete; first wimpmode (1973)"
+              "value": "Turing-complete; first language with a wimpmode"
             }
           ]
         }

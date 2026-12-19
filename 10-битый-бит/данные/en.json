@@ -77,7 +77,7 @@
     "stor-perfokarta": {
       "title": "punched card",
       "what": "A punched card is a cardboard medium with punched holes, the first mass way to store and process data. A card was punched on a keypunch, and machines read the holes mechanically or electrically, turning them into numbers, letters and commands. Cards were sorted, totalled and kept in decks; one card carried one fixed record. A deck could hold thousands of cards and was processed as a single set.",
-      "who": "The format goes back to 1890: Herman Hollerith built a tabulator for the US Census and encoded answers as holes on a card. In 1928 IBM fixed the standard 80-column card with 12 rows, and punched cards became a mass medium in computing from the 1950s, when both data and programs were punched on them. Before displays appeared, the card deck was the main input to the machine and the main store of programs.",
+      "who": "The format goes back to 1890: Herman Hollerith built a tabulator for the US Census and encoded answers as holes on a card. In 1928 IBM fixed the standard 80-column format with 10 rows, and in 1930 two more rows were added for alphabetic coding — giving the familiar 12-row card; punched cards became a mass medium in computing from the 1950s, when both data and programs were punched on them. Before displays appeared, the card deck was the main input to the machine and the main store of programs.",
       "hook": "A card is one fixed-length record: inserting a line in the middle required physically re-sorting the whole deck. A Fortran program was punched into 80 columns: labels took columns 1–5, the continuation mark the 6th, the statement 7–72, and columns 73–80 were kept for sequence numbers. A misplaced card changed the meaning of a program, and a torn card stopped the whole run.",
       "why": "The first mass medium: sequential, fragile, but simple in design. It made data processing widespread — from censuses and accounting to compilers — and taught programmers a fixed record format later replaced by magnetic tape and disks. The card also set early character-coding rules later reflected in tables such as EBCDIC.",
       "links": [
@@ -101,7 +101,7 @@
         },
         {
           "title": "Legacy and programming",
-          "content": "For programming of the 1950s–1970s, punched cards remained the main input: a Fortran or Cobol source was punched on cards, and the compiler read them one at a time. Dependence on the deck bred a special way of thinking: programs were packed into the minimum number of cards, and the order of cards mattered — a shuffled card changed the meaning of a program. With the arrival of terminals and magnetic tape in the 1970s, cards left programming but long remained in archives, elections, banking and postal procedures. Today the punched card is a symbol of early automation and an example of how a medium shapes the form of data. That was when the first conventions for writing programs appeared."
+          "content": "For programming of the 1950s–1970s, punched cards remained the main input: a Fortran or Cobol source was punched on cards, and the compiler read them one at a time. Dependence on the deck bred a special way of thinking: programs were packed into the minimum number of cards, and the order of cards mattered — a shuffled card changed the meaning of a program. That was when the first conventions for writing programs took shape. With the arrival of terminals and magnetic tape in the 1970s, cards left programming but long remained in archives, elections, banking and postal procedures. Today the punched card is a symbol of early automation and an example of how a medium shapes the form of data."
         }
       ],
       "artifacts": [
@@ -118,7 +118,7 @@
             },
             {
               "label": "IBM standard",
-              "value": "80 columns, 12 rows (1928)"
+              "value": "80 columns; 10 rows (1928), 12 rows from 1930"
             },
             {
               "label": "Capacity",
@@ -173,7 +173,7 @@
         },
         {
           "title": "Sequential access and use",
-          "content": "The main feature of tape is sequential access: to read a record in the middle of a reel, the drive first winds the tape to the right place. That made tape ideal for batch processing, backup and archives, but inconvenient for online queries. Data on tape was stored in blocks with gaps, and programs read it as a stream, so the order of records mattered. In the 1960s the 9-track tape became the mainframe standard, replacing the 7-track format; overnight batch jobs ran all the data through a program in one pass. An operator loaded the reel by hand and started the job, and the result was printed on paper tape."
+          "content": "The main feature of tape is sequential access: to read a record in the middle of a reel, the drive first winds the tape to the right place. That made tape ideal for batch processing, backup and archives, but inconvenient for online queries. Data on tape was stored in blocks with gaps, and programs read it as a stream, so the order of records mattered. In the 1960s the 9-track tape became the mainframe standard, replacing the 7-track format; overnight batch jobs ran all the data through a program in one pass. An operator loaded the reel by hand and started the job, and the result was printed on paper."
         },
         {
           "title": "Legacy and modern LTO",
@@ -230,7 +230,7 @@
     "stor-lto-9": {
       "title": "LTO-9",
       "what": "LTO-9 is a generation of LTO Ultrium tape cartridges for archival storage: one cartridge holds 18 TB of data without compression. Tape remains the cheapest medium for large cold archives. It replaced previous generations and keeps backward read compatibility.",
-      "who": "The LTO Ultrium standard has been developed by the LTO Program consortium since 2000; LTO-9 arrived in 2021, and LTO-10 received its specification in 2025 at 30 TB native, with a 40 TB version announced in November 2025 and shipping in 2026. The consortium includes HPE, IBM and Quantum, which together define tape generations and compatibility rules.",
+      "who": "The LTO Ultrium standard has been developed by the LTO Program consortium: the format appeared in the late 1990s, and the first cartridges shipped in 2000; LTO-9 arrived in 2021, and LTO-10 received its specification in 2025 at 30 TB native, with a 40 TB version announced in November 2025 and shipping in 2026. The consortium includes HPE, IBM and Quantum, which together define tape generations and compatibility rules.",
       "hook": "Tape remains the cheapest way to store petabytes: LTO-9 offers 18 TB native, and LTO-10 in 2025–2026 offers 30–40 TB native per cartridge, but accessing a single file takes minutes. Yet a cartridge lies on a shelf for decades without power and consumes almost no energy. Energy independence and low storage cost make tape the basis of cold archives.",
       "why": "Cold archive: maximum durability at minimum convenience. Tape is not made for random access, yet it stores data for decades without power and costs less per terabyte than disks. That is why it is chosen for backup copies and long-term preservation rather than for working with files. Unlike a disk, it cannot be rewritten at will: data is written as a sequential stream.",
       "links": [
@@ -249,7 +249,7 @@
         },
         {
           "title": "Generations and capacity",
-          "content": "LTO-9 arrived in 2021 with 18 TB native and 45 TB at 2.5:1 compression, and transfer speed reaches 400 MB/s. The LTO-10 specification announced in 2025 raises the bar to 30 TB native and 75 TB compressed, while the 40 TB version announced in November 2025 promises 40 TB native and 100 TB compressed, shipping in 2026. The LTO Program roadmap looks further ahead, up to a target of 913 TB per cartridge. Compression is performed by the drive and is transparent to software, unless the application already writes compressed data. Each generation lowers the storage cost per terabyte and simultaneously raises requirements on the drive."
+          "content": "LTO-9 arrived in 2021 with 18 TB native and 45 TB at 2.5:1 compression, and transfer speed reaches 400 MB/s. The LTO-10 specification announced in 2025 raises the bar to 30 TB native and 75 TB compressed, while the 40 TB version announced in November 2025 promises 40 TB native and 100 TB compressed, shipping in 2026. The LTO Program roadmap looks further ahead, up to a target of 913 TB compressed per cartridge. Compression is performed by the drive and is transparent to software, unless the application already writes compressed data. Each generation lowers the storage cost per terabyte and simultaneously raises requirements on the drive."
         },
         {
           "title": "Uses and archive rules",
@@ -290,7 +290,7 @@
             },
             {
               "label": "Roadmap",
-              "value": "up to 913 TB per cartridge"
+              "value": "up to 913 TB compressed per cartridge"
             },
             {
               "label": "Limitation",
@@ -306,7 +306,7 @@
     "stor-zhestkiy-disk-5-mb-st-506": {
       "title": "5 MB hard drive (ST-506)",
       "what": "The 5 MB hard drive (ST-506) is the first 5.25-inch form-factor drive, released by Seagate in 1980. It was a sealed unit with rotating magnetic platters and moving heads, connected to a separate controller card that performed encoding and track seeking. The card held control circuits and a buffer.",
-      "who": "The Seagate ST-506 drive appeared in 1980; capacity was 5 MB formatted and 6 MB unformatted. The design with 4 heads, 306 cylinders and 3,600 rpm used MFM encoding, and the ST-506 interface later became the ST-506/ST-412 standard. The launch price was about $1,500. Seagate grew out of a team founded in 1979, and the ST-506 became its first mass product.",
+      "who": "The Seagate ST-506 drive appeared in 1980; capacity was 5 MB formatted and about 6.4 MB unformatted. The design with 4 heads and 153 cylinders (306 cylinders on the ST-412) and 3,600 rpm used MFM encoding, and the ST-506 interface later became the ST-506/ST-412 standard. The launch price was about $1,500. Seagate grew out of a team founded in 1979, and the ST-506 became its first mass product.",
       "hook": "The ST-506 was the first 5.25-inch hard drive: it fitted in a floppy disk drive bay and cost about $1,500, and its interface gave its name to a whole generation of controllers. Unlike a floppy disk, the heads here did not touch the surface, and data was stored on rigid platters with a ferromagnetic layer, which allowed repeated rewriting. Compared with floppy disks, access speed rose by an order of magnitude, and capacity went from hundreds of kilobytes to megabytes.",
       "why": "The drive made the hard disk accessible to personal computers: 5 MB and random access accelerated the rise of mass-market PCs with hard drives, although moving parts remained a source of failures. The next drive, the Seagate ST-412 with 10 MB, built on that success, and inexpensive MFM controllers turned the hard drive into an ordinary component. For the user this meant a fast system boot and space for programs that had previously been shared across several floppies.",
       "links": [
@@ -321,7 +321,7 @@
       "blocks": [
         {
           "title": "Design and mechanics",
-          "content": "The ST-506 consisted of a sealed full-height housing in which magnetic platters rotated at 3,600 rpm. Four heads served 306 cylinders, moving from track to track by a stepper motor. Data was recorded in MFM code, and capacity was 5 MB formatted and 6 MB unformatted. The mechanism occupied the place of a 5.25-inch floppy disk drive, so a hard drive could for the first time be installed in a desktop computer. The sealed housing protected the platters from dust but made repair practically impossible. The platters were fixed, so data could be exchanged only through the interface."
+          "content": "The ST-506 consisted of a sealed full-height housing in which magnetic platters rotated at 3,600 rpm. Four heads served 153 cylinders, moving from track to track by a stepper motor. Data was recorded in MFM code, and capacity was 5 MB formatted and about 6.4 MB unformatted. The mechanism occupied the place of a 5.25-inch floppy disk drive, so a hard drive could for the first time be installed in a desktop computer. The sealed housing protected the platters from dust but made repair practically impossible. The platters were fixed, so data could be exchanged only through the interface."
         },
         {
           "title": "Interface and controller",
@@ -350,11 +350,11 @@
             },
             {
               "label": "Capacity",
-              "value": "5 MB formatted (6 MB unformatted)"
+              "value": "5 MB formatted (about 6.4 MB unformatted)"
             },
             {
               "label": "Mechanics",
-              "value": "4 heads, 306 cylinders, 3,600 rpm"
+              "value": "4 heads, 153 cylinders, 3,600 rpm"
             },
             {
               "label": "Encoding",
@@ -402,7 +402,7 @@
         },
         {
           "title": "Formats and compatibility",
-          "content": "The first 3.5-inch disks held 720 KB and were used in computers of the 1980s; the high-density 1.44 MB format appeared in 1987 and became the standard for IBM PC-compatible machines. The drive read the disk through FAT12, a simple file system with a file allocation table. Compatibility mattered more than capacity: programs and data had to open on any machine with a drive, so the format was not changed for almost twenty years. Floppies were sold with labels and instructions, were formatted on site and could be write-protected with a plastic tab. Formatting laid out tracks and sectors, and the file system kept names and cluster chains."
+          "content": "Double-density (DD) disks held 720 KB and were used in computers of the 1980s; the high-density 1.44 MB format, first shipped in 1986, became widespread in 1987 with the IBM PS/2. Disks usually used the FAT12 file system, a simple file allocation table. Compatibility mattered more than capacity: programs and data had to open on any machine with a drive, so the format was not changed for almost twenty years. Floppies were sold with labels and instructions, were formatted on site and could be write-protected with a plastic tab. Formatting laid out tracks and sectors, and the file system kept names and cluster chains."
         },
         {
           "title": "Decline of the format",
@@ -479,7 +479,7 @@
         },
         {
           "title": "Standard and durability",
-          "content": "The Orange Book Part II (CD-R) specification fixed the disc structure and recording rules; data on it is usually organised in the ISO 9660 file system. The claimed “up to 100 years” refers to laboratory conditions, while in practice discs degrade through dye oxidation, adhesive breakdown and scratches. The US Library of Congress studied CD-R durability and indicated a range of estimates from 5–10 to 100+ years depending on storage conditions. Warm rooms, direct light and humidity speed up decay; degradation starts at the disc edge and gradually makes the disc unreadable. Different dye types give a green, golden or blue tint to the working surface."
+          "content": "The Orange Book Part II (CD-R) specification fixed the disc structure and recording rules; data on it is usually organised in the ISO 9660 file system. The claimed “up to 100 years” refers to laboratory conditions, while in practice discs degrade through dye oxidation, adhesive breakdown and scratches. A joint study by the US Library of Congress and NIST found that all the CD media tested had a projected service life of more than 30 years, although estimates for cheap discs vary widely. Warm rooms, direct light and humidity speed up decay; degradation starts at the disc edge and gradually makes the disc unreadable. Different dye types give a green, golden or blue tint to the working surface."
         },
         {
           "title": "Place in the modern archive",
@@ -536,7 +536,7 @@
     "stor-flesh-pamyat": {
       "title": "flash memory",
       "what": "Flash memory is a solid-state non-volatile storage medium with no moving parts: bits are kept in an array of cells that hold an electric charge, so data survives power-off. Unlike a hard disk, there is nothing to spin and no mechanics to break, while reads and writes proceed by electronic pulses.",
-      "who": "The technology was founded by Fujio Masuoka at Toshiba in 1984: NOR memory appeared then, and NAND, more compact and cheaper for mass storage, in 1987. The idea came from observing faults in chips where charge “stuck” in the gate; Masuoka turned that defect into a way of storing data. Flash memory became widespread from the 2000s with memory cards, USB drives and solid-state drives.",
+      "who": "The technology was founded by Fujio Masuoka at Toshiba: he proposed flash memory in 1980, presented NOR memory in 1984, and NAND, more compact and cheaper for mass storage, in 1987. The idea came from observing faults in chips where charge “stuck” in the gate; Masuoka turned that defect into a way of storing data. Flash memory became widespread from the 2000s with memory cards, USB drives and solid-state drives.",
       "hook": "It has no mechanics, but it does have a rewrite-cycle limit: a cell wears out and stops holding charge — the medium ages from use rather than from time.",
       "why": "Flash memory changes the nature of risk: what breaks is not a mechanism but the memory itself. Manufacturers therefore apply wear leveling, and the operating system sends the TRIM command, helping the controller free unused blocks in advance. Unlike mechanics, wear proceeds gradually and predictably: the drive reports its condition via SMART, so it can be replaced before data is lost.",
       "links": [
@@ -568,7 +568,7 @@
           "rows": [
             {
               "label": "Foundations",
-              "value": "1984, Fujio Masuoka, Toshiba"
+              "value": "1980, Fujio Masuoka, Toshiba"
             },
             {
               "label": "Types",
@@ -616,7 +616,7 @@
       "hook": "The claimed storage life is up to 1,000 years, but there are no independent tests of such duration: the technology is assessed by accelerated ageing, and reading the disc centuries later is possible only if a compatible drive survives. So the durability promise should be treated as an estimate, not a guarantee. Even under ideal storage, the drive itself may disappear after decades.",
       "why": "This is the extreme case of an archive: the medium is designed to outlive the disc format, but durability depends on storage conditions and drive availability, so M-DISC still requires data migration. The disc will not replace a backup strategy; it merely adds a durable cold copy to it. That is why an M-DISC archive is built as a set of copies rather than one “eternal” blank.",
       "links": [
-        "DVD-R",
+        "DVD+R",
         "archive",
         "format migration."
       ],
@@ -632,7 +632,7 @@
         },
         {
           "title": "Production and formats",
-          "content": "The discs are produced in DVD-R format with 4.7 GB capacity and Blu-ray with 25, 50 and 100 GB; recording requires an M-DISC-capable drive, while most modern drives can read the disc. After Millenniata's bankruptcy in 2016, production and rights passed to licensees — Verbatim and Ritek / RiDATA, which continued producing discs in the 2020s. Because Blu-ray burners are discontinued and formats disappear, the main archival risk is not disc ageing but the loss of equipment. In addition, the product range and prices depend on a few manufacturers, so a stock of media is worth buying in advance. Only special drives with support for this technology can write the discs, so it is worth keeping a spare drive."
+          "content": "The discs are produced in DVD+R format with 4.7 GB capacity and Blu-ray with 25, 50 and 100 GB; recording requires an M-DISC-capable drive, while most modern drives can read the disc. After Millenniata's bankruptcy in 2016, production and rights passed to licensees — Verbatim and Ritek / RiDATA, which continued producing discs in the 2020s. Because some Blu-ray burners are leaving the market and formats disappear, the main archival risk is not disc ageing but the loss of equipment. In addition, the product range and prices depend on a few manufacturers, so a stock of media is worth buying in advance. Only special drives with support for this technology can write the discs, so it is worth keeping a spare drive."
         },
         {
           "title": "Place in an archival strategy",
@@ -649,7 +649,7 @@
             },
             {
               "label": "Formats",
-              "value": "DVD-R 4.7 GB; Blu-ray 25/50/100 GB"
+              "value": "DVD+R 4.7 GB; Blu-ray 25/50/100 GB"
             },
             {
               "label": "Recording layer",

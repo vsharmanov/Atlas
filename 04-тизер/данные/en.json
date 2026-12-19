@@ -90,13 +90,13 @@
     "gm-spacewar": {
       "title": "Spacewar!",
       "what": "Spacewar! is one of the first true computer games: two players control spaceships that fire torpedoes at each other near a star. Steve Russell wrote it in 1962 on a DEC PDP-1 minicomputer at the Massachusetts Institute of Technology (MIT): the action runs in real time on a vector display, and the star's gravity at the centre of the screen bends the ships' trajectories.",
-      "who": "The authors are Steve Russell with Martin Graetz and Wayne Wiitanen, who had formed around the Hingham Institute; Dan Edwards later added the star's gravity, Peter Samson the star map «Expensive Planetarium», Bob Saunders hyperspace, and Alan Kotok the PDP-1 joysticks. Russell estimated his work at about 200 man-hours. In 1972 the Stanford Artificial Intelligence Laboratory (SAIL) hosted the Intergalactic Spacewar Olympics organised by Stewart Brand of Rolling Stone; Bruce Baumgart won.",
+      "who": "The authors are Steve Russell with Martin Graetz and Wayne Wiitanen, who had formed around the Hingham Institute; Dan Edwards later added the star's gravity, Peter Samson the star map «Expensive Planetarium», Martin Graetz hyperspace, Bob Saunders built the detached control boxes (gamepads), and Alan Kotok brought sine and cosine routines from DEC for trajectory calculation. Russell estimated his work at about 200 man-hours. In 1972 the Stanford Artificial Intelligence Laboratory (SAIL) hosted the Intergalactic Spacewar Olympics organised by Stewart Brand of Rolling Stone; Bruce Baumgart won.",
       "hook": "The game was never sold: it was copied together with its source code to other PDP-1 machines, and it spread through university computing centres before a video game market existed. The first known video game tournament — those very Olympic Games of 1972 — brought the winner a one-year subscription to Rolling Stone, and an essay about the game appeared in the magazine in December 1972.",
-      "why": "Spacewar! is the starting point of video games: an experiment with no market, genre or mass audience showed that a computer could be a playing ground. Its free distribution with source code became an example of early hacker culture, and its direct heirs — the paid Galaxy Game (1971) by Stanford students and the arcade Computer Space (1971) by Nolan Bushnell — opened the commercial era. In 2015 the game joined the inaugural class of the World Video Game Hall of Fame.",
+      "why": "Spacewar! is the starting point of video games: an experiment with no market, genre or mass audience showed that a computer could be a playing ground. Its free distribution with source code became an example of early hacker culture, and its direct heirs — the paid Galaxy Game (1971) by Stanford students and the arcade Computer Space (1971) by Nolan Bushnell — opened the commercial era. In 2018 the game was inducted into the World Video Game Hall of Fame.",
       "links": [
         "PDP-1",
         "hacker culture",
-        "Computer Space."
+        "Computer Space"
       ],
       "sources": [
         "Computer History Museum, catalog",
@@ -113,7 +113,7 @@
         },
         {
           "title": "Legacy",
-          "content": "The heirs appeared quickly: in 1971 Stanford students Bill Pitts and Hugh Tuck built the paid Galaxy Game machine on a PDP-11, and Nolan Bushnell and Ted Dabney released Computer Space, the first mass-produced arcade cabinet. In 2015 Spacewar! joined the inaugural class of the World Video Game Hall of Fame alongside Pong and Computer Space, and a restored PDP-1 at the Computer History Museum in Mountain View still runs the original code. For historians the game remains a textbook example of early game design: physics, a limited screen resource and rules that need no words."
+          "content": "The heirs appeared quickly: in 1971 Stanford students Bill Pitts and Hugh Tuck built the paid Galaxy Game machine on a PDP-11, and Nolan Bushnell and Ted Dabney released Computer Space, the first mass-produced arcade cabinet. In 2018 Spacewar! was inducted into the World Video Game Hall of Fame, and a restored PDP-1 at the Computer History Museum in Mountain View still runs the original code. For historians the game remains a textbook example of early game design: physics, a limited screen resource and rules that need no words."
         }
       ],
       "artifacts": [
@@ -158,7 +158,7 @@
             },
             {
               "label": "Legacy",
-              "value": "World Video Game Hall of Fame, 2015"
+              "value": "World Video Game Hall of Fame, 2018"
             }
           ]
         }
@@ -173,7 +173,7 @@
       "links": [
         "Computer Space",
         "Magnavox Odyssey",
-        "arcades."
+        "arcades"
       ],
       "sources": [
         "Atari — official site",
@@ -242,11 +242,11 @@
       "what": "E.T. the Extra-Terrestrial is an adventure game based on Steven Spielberg's film, released by Atari in December 1982 for the Atari 2600 console. Programmer Howard Scott Warshaw made the project in a tight deadline, and the game became a symbol of failed licensed products.",
       "who": "1982, Atari: the author is Howard Scott Warshaw, who had earlier written Yars' Revenge; a Christmas 1982 release was demanded by Warner Communications executive Steve Ross, and the release was announced by Atari head Ray Kassar. According to Kassar in Steven Kent's book, about six weeks remained for development instead of the usual six months or more, while Atari itself spoke of five weeks.",
       "hook": "About 5 million cartridges were shipped to shops and roughly 1.5 million were sold. In September 1983, from Atari's El Paso factory to a landfill in Alamogordo (New Mexico, about 90 miles north of El Paso) fourteen trucks of merchandise were taken and covered with concrete so that local children would not salvage the goods. In April 2014 excavations confirmed the legend: E.T. cartridges were there, but by the archaeologists' estimate they numbered in the thousands, not the millions.",
-      "why": "The failure of E.T. was not the only cause of the 1983 crash, but it became its most recognisable image. In 1982 Atari controlled about 80 % of the video game market, and on 7 December 1982 Warner reported 10–15 % sales growth in the fourth quarter instead of the expected 50 %. The next day the shares fell, and Kassar was accused of insider trading: he had sold 5000 of his shares minutes before the announcement, but the SEC cleared him. In 1984–1985 Warner split Atari into three parts — home computers, game consoles and arcades — and sold them off.",
+      "why": "The failure of E.T. was not the only cause of the 1983 crash, but it became its most recognisable image. In 1982 Atari controlled about 80 % of the video game market, and on 7 December 1982 Warner reported 10–15 % sales growth in the fourth quarter instead of the expected 50 %. The next day the shares fell, and Kassar was accused of insider trading: he had sold 5000 of his shares minutes before the announcement, but the SEC cleared him. In 1984–1985 Warner split Atari into two parts: the home computer and console division (Atari Corporation) went to Jack Tramiel, and the arcade business (Atari Games) to Namco.",
       "links": [
         "1983 crash",
         "licensed games",
-        "Atari."
+        "Atari"
       ],
       "sources": [
         "Wikipedia: Atari video game burial",
@@ -323,7 +323,7 @@
       "links": [
         "Game Boy",
         "Elorg",
-        "puzzle games."
+        "puzzle games"
       ],
       "sources": [
         "Encyclopaedia Britannica: Tetris",
@@ -396,7 +396,7 @@
       "links": [
         "Famicom/NES",
         "Donkey Kong",
-        "platformers."
+        "platformers"
       ],
       "sources": [
         "Nintendo — official site",
@@ -465,7 +465,7 @@
       "links": [
         "shareware",
         "mods",
-        "Quake."
+        "Quake"
       ],
       "sources": [
         "id Software — official site",
@@ -538,7 +538,7 @@
       "links": [
         "Quake",
         "Steam",
-        "immersive sim."
+        "immersive sim"
       ],
       "sources": [
         "Steam — Half-Life",
@@ -615,7 +615,7 @@
       "links": [
         "subscription",
         "raids",
-        "guilds."
+        "guilds"
       ],
       "sources": [
         "World of Warcraft — official site",
@@ -692,7 +692,7 @@
       "links": [
         "early access",
         "mods",
-        "Roblox."
+        "Roblox"
       ],
       "sources": [
         "Minecraft — Mojang articles",
@@ -705,7 +705,7 @@
         },
         {
           "title": "The world and technology",
-          "content": "The world is procedural and made of blocks: horizontally it is bounded by an impassable barrier at 30 million blocks from the centre, vertically by an unbreakable bedrock layer and a build limit several hundred blocks above it. Before the Far Lands bug was fixed, 12 million blocks from the centre the terrain turned into walls and fissures. Mod frameworks long relied on reverse-engineering the code, but Mojang released official tools for resource packs, add-ons and data packs (version 1.13). The Minecraft Realms service (announced in 2013) lets players rent a server: up to 10 players online in Java Edition and up to 50 in Bedrock."
+          "content": "The world is procedural and made of blocks: horizontally it is bounded by an impassable barrier at 30 million blocks from the centre, vertically by an unbreakable bedrock layer and a build limit several hundred blocks above it. Before the Far Lands bug was fixed, 12 million blocks from the centre the terrain turned into walls and fissures. Mod frameworks long relied on reverse-engineering the code, but Mojang released official tools for resource packs, add-ons and data packs (version 1.13). The Minecraft Realms service (announced in 2013) lets players rent a server: up to 10 players online in Java Edition and up to 10 on standard Bedrock Edition plans."
         },
         {
           "title": "Community and economy",
@@ -765,7 +765,7 @@
       "links": [
         "Cyberpunk 2077",
         "Anthem",
-        "Hello Games."
+        "Hello Games"
       ],
       "sources": [
         "Hello Games — official site",
@@ -807,7 +807,7 @@
             },
             {
               "label": "Platforms",
-              "value": "PlayStation 4 and Windows (2016), Xbox One (2018), Switch (2022), macOS (2023), iOS and Switch 2 (2026)"
+              "value": "PlayStation 4 and Windows (2016), Xbox One (2018), Switch (2022), macOS (2023), Switch 2 (2025), iOS (2026)"
             },
             {
               "label": "Universe",

@@ -77,13 +77,13 @@
     "cn-magnavox-odyssey": {
       "title": "Magnavox Odyssey",
       "what": "Magnavox Odyssey (1972) is the first commercial home video game console: it plugged into an ordinary television, had no processor at all and worked on discrete logic. The box included two analog controllers with knobs, a set of switch cartridges and transparent overlays placed on the TV screen.",
-      "who": "The console was released by Magnavox in September 1972. The project grew out of the «Brown Box» prototype, which engineer Ralph Baer and his colleagues built in 1966–1968 at Sanders Associates. Magnavox bought the rights and received a patent in 1973, having filed for «television gaming apparatus» back in 1969. In the US the novelty cost $99.95.",
+      "who": "The console was released by Magnavox in September 1972. The project grew out of the «Brown Box» prototype, which engineer Ralph Baer and his colleagues built in 1966–1968 at Sanders Associates. In 1971 Magnavox agreed to produce the console, and Baer and his co-authors received the US patent in 1973; they had filed for «television gaming apparatus» back in 1969. In the US the novelty cost $99.95.",
       "hook": "The console had no processor at all — only discrete logic — and the «games» were defined by transparent overlays placed on the TV screen. The electronics drew only glowing dots and lines, while switches in the cartridge selected the mode of movement. Two controllers with knobs moved a spot on the screen, the players kept score with a pencil on paper, and there was no sound at all.",
       "why": "The first commercial home console: simple electronics and an affordable price let it claim an empty niche in time. It is with Odyssey that the history of home video games begins, and its patents for a decade became a source of licensing revenue for Magnavox and a subject of lawsuits with competitors. The console showed that a living-room television could be not only a receiver but also a gaming device, and the very idea of playing on a screen stopped seeming strange to buyers and shops.",
       "links": [
         "Pong",
         "television",
-        "overlay films."
+        "overlay films"
       ],
       "sources": [
         "Wikipedia, Magnavox Odyssey",
@@ -159,7 +159,7 @@
       "links": [
         "crash of 1983",
         "Activision",
-        "cartridges."
+        "cartridges"
       ],
       "sources": [
         "Wikipedia, Atari 2600",
@@ -248,7 +248,7 @@
         },
         {
           "title": "How 10NES protected the platform",
-          "content": "The 10NES chip sat both in the console and in every licensed cartridge: on power-up they exchanged a code and started a game only on a match. The console would not run unlicensed cartridges. In 1988 Nintendo sued Atari Games: its subsidiary Tengen bypassed the chip by releasing unlicensed cartridges, and the case reached an appellate court in 1992. The court held that copying the 10NES code, obtained by deceit from the US Copyright Office, was not fair use; the case became one of the first major precedents on reverse engineering of software."
+          "content": "The 10NES chip sat both in the console and in every licensed cartridge: on power-up they exchanged a code and started a game only on a match. The console would not run unlicensed cartridges. In 1988 Atari Games sued Nintendo, and in 1989 Nintendo countered: Atari Games' subsidiary Tengen had bypassed the chip by releasing unlicensed cartridges, and the case reached an appellate court in 1992. The court held that copying the 10NES code, obtained by deceit from the US Copyright Office, was not fair use; the case became one of the first major precedents on reverse engineering of software."
         },
         {
           "title": "Market and legacy",
@@ -307,11 +307,11 @@
       "what": "PlayStation (PS1) is Sony's CD console, released in Japan on December 3, 1994 and in the US on September 9, 1995 at $299. Inside was an R3000A processor at 33.3 MHz, 2 MB of RAM and 1 MB of video memory, and the media was not a cartridge but a cheap compact disc.",
       "who": "The console was released by Sony Interactive Entertainment, then Sony Computer Entertainment, to the design led by Ken Kutaragi. Development began after the split with Nintendo: in 1988 the two companies agreed on a CD drive for the SNES, but in 1991 Nintendo announced an alliance with Philips, and Sony carried the project through to its own console. The US price was $299, and sales until the end of production were 102.49 million units.",
       "hook": "Sony entered the market after its split with Nintendo over the CD add-on project for the SNES and bet on the CD-ROM: cheap media lowered the cost of releasing games for publishers. A cartridge cost a publisher noticeably more than a disc, so the PlayStation promised big profits to both publishers and developers, and the large disc capacity allowed storing video clips and full music.",
-      "why": "A demonstration that media can matter no less than the processor: CD-ROM made games cheaper to produce and attracted more publishers, ensuring a broad library and a change of market leader. Square moved Final Fantasy VII from the Nintendo 64 to the PlayStation in 1997, and it became a symbol of the turning point: Nintendo 64 cartridges (1996) could not hold the volumes needed for big role-playing games. In addition, the bet on the compact disc lowered the price of a game for the buyer: new hits in retail cost less than the cartridge releases of competitors. It was the alliance with publishers and the bet on the disc that let Sony overtake Nintendo and Sega.",
+      "why": "A demonstration that media can matter no less than the processor: CD-ROM made games cheaper to produce and attracted more publishers, ensuring a broad library and a change of market leader. Square moved Final Fantasy VII from the Nintendo 64 to the PlayStation, and in 1997 the game became a symbol of the turning point: Nintendo 64 cartridges (1996) could not hold the volumes needed for big role-playing games. In addition, the bet on the compact disc lowered the price of a game for the buyer: new hits in retail cost less than the cartridge releases of competitors. It was the alliance with publishers and the bet on the disc that let Sony overtake Nintendo and Sega.",
       "links": [
         "CD-ROM",
         "Square",
-        "Final Fantasy VII."
+        "Final Fantasy VII"
       ],
       "sources": [
         "Sony Interactive Entertainment, history",
@@ -387,7 +387,7 @@
       "links": [
         "DVD",
         "backward compatibility",
-        "PS1."
+        "PS1"
       ],
       "sources": [
         "Sony — PlayStation history (sales data)",
@@ -464,7 +464,7 @@
       "links": [
         "Xbox Live",
         "RROD",
-        "HD."
+        "HD"
       ],
       "sources": [
         "Omdia (formerly iSuppli) — console cost estimates",
@@ -540,7 +540,7 @@
       "links": [
         "Cell",
         "Blu-ray",
-        "Wii."
+        "Wii"
       ],
       "sources": [
         "Sony Interactive Entertainment — history",
@@ -549,7 +549,7 @@
       "blocks": [
         {
           "title": "The price of technology",
-          "content": "The $599 version carried a Blu-ray drive, a 60 GB hard drive, Wi-Fi and memory card slots; for $499 an abbreviated configuration with 20 GB was offered. The Cell processor at 3.2 GHz was built from one main core and eight auxiliary ones, one of which was disabled to improve yields of good dies. Graphics were handled by the RSX chip developed with Nvidia, and memory amounted to 256 MB of XDR and 256 MB of GDDR3. For 2006 this was the most powerful home console, but the senior version cost 2.4 times the price of the Wii ($249.99) and $100 more than the Xbox 360."
+          "content": "The $599 version carried a Blu-ray drive, a 60 GB hard drive, Wi-Fi and memory card slots; for $499 an abbreviated configuration with 20 GB was offered. The Cell processor at 3.2 GHz was built from one main core and eight auxiliary ones, one of which was disabled to improve yields of good dies. Graphics were handled by the RSX chip developed with Nvidia, and memory amounted to 256 MB of XDR and 256 MB of GDDR3. For 2006 this was the most powerful home console, but the senior version cost 2.4 times the price of the Wii ($249.99) and $200 more than the senior Xbox 360 version ($399.99)."
         },
         {
           "title": "Launch and the format war",
@@ -616,7 +616,7 @@
       "links": [
         "Wii Remote",
         "Wii Sports",
-        "casual."
+        "casual"
       ],
       "sources": [
         "Nintendo IR — hardware sales",
@@ -692,7 +692,7 @@
       "links": [
         "Tetris",
         "cartridges",
-        "handheld."
+        "handheld"
       ],
       "sources": [
         "Nintendo IR, hardware sales",
@@ -768,7 +768,7 @@
       "links": [
         "Tegra X1",
         "Switch 2",
-        "hybrid."
+        "hybrid"
       ],
       "sources": [
         "Nintendo — Company Profile",
@@ -778,7 +778,7 @@
       "blocks": [
         {
           "title": "From playing cards to electronics",
-          "content": "Nintendo Koppai began with hanafuda cards in 1889, then moved to toys and in the 1970s to electronic games. The NES era began in 1983 with the Famicom in Japan, and the Game Boy in 1989 secured success in the portable segment. In the 1990s the Nintendo 64 and Game Boy Color faced growing competition from the PlayStation, but the Mario and The Legend of Zelda series kept player loyalty. Hiroshi Yamauchi took over the company in 1949 and led it for more than half a century; in 2002 Satoru Iwata became president. Under Yamauchi card production grew into a major maker of games and toys."
+          "content": "Nintendo Koppai began with hanafuda cards in 1889, then moved to toys and in the 1970s to electronic games. The NES era began in 1983 with the Famicom in Japan, and the Game Boy in 1989 secured success in the portable segment. In the 1990s the Nintendo 64 and Game Boy Color faced growing competition from the PlayStation, but the Mario and The Legend of Zelda series kept player loyalty. Hiroshi Yamauchi took over the company in 1949 and led it for more than half a century; in 2002 Satoru Iwata became president. Under Yamauchi the company grew from a card maker into a major producer of games and toys."
         },
         {
           "title": "Portfolio and financial performance",

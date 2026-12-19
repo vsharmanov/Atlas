@@ -166,7 +166,7 @@
       "title": "Apple II",
       "what": "The Apple II is the first mass-market personal computer with color graphics and open expansion slots. Eight slots allowed disk drives, printers, modems and laboratory cards to be connected, while the MOS 6502 processor addressed 64 KB of memory; the machine was sold from 1977 to 1993 and became one of the first personal computers with ready-made application software. The open slots made it a platform: instead of replacing the computer, the owner bought a new card.",
       "who": "1977, Apple, designed by Steve Wozniak. The machine grew out of the Apple-1 board (1976), which sold for $666.66. The base configuration of the Apple II with 4 KB of RAM cost $1298; BASIC (Integer BASIC) sat in ROM and was available immediately at power-on.",
-      "hook": "It was not graphics that sold the machine but a spreadsheet: VisiCalc (1979) turned the home computer into an accounting tool, and people bought the Apple II for one program. The expansion slots existed because Jobs proposed keeping two connectors — for a printer and a modem — while Wozniak insisted on eight. The first version got only 4 KB of RAM: 16-kilobyte chips cost about $500 each, and with them the machine would not have sold.",
+      "hook": "It was not graphics that sold the machine but a spreadsheet: VisiCalc (1979) turned the home computer into an accounting tool, and people bought the Apple II for one program. The expansion slots existed because Jobs proposed keeping two connectors — for a printer and a modem — while Wozniak insisted on eight. The first version got only 4 KB of RAM: 16-kilobit chips cost about $500 each, and with them the machine would not have sold.",
       "why": "VisiCalc shows that a single program can generate revenue without increasing the power of the machine: the ecosystem matters more than the clock speed. Open slots and documented input/output made the Apple II a platform for VisiCalc, games and laboratory cards — and the first computer bought for its ready-made software. The built-in disassembler in ROM let any owner read the machine code of other people's programs: the openness was not only in the hardware but also in the documentation.",
       "links": [
         "VisiCalc",
@@ -186,7 +186,7 @@
         },
         {
           "title": "Hardware and slots",
-          "content": "The MOS 6502 processor ran at 1.023 MHz and addressed 64 KB of memory; the chip cost $25 against $175 for the Motorola 6800, which is what made the machine affordable. The eight slots were a deliberate decision by Wozniak: without them the Apple II would have remained a closed machine. Each slot received 256 bytes of input/output and a 2 KB ROM window. The board accepted memory configurations of 4, 8, 12, 16, 20, 24, 32, 36 or 48 KB: jumper blocks told the system where the chips were installed, and two empty sockets for user ROM remained on the board. 16 KB chips cost about $500 while 4-kilobyte ones were cheaper, so Wozniak provided jumper blocks for both options."
+          "content": "The MOS 6502 processor ran at 1.023 MHz and addressed 64 KB of memory; the chip cost $25 against $175 for the Motorola 6800, which is what made the machine affordable. The eight slots were a deliberate decision by Wozniak: without them the Apple II would have remained a closed machine. Each slot received 256 bytes of input/output and a 2 KB ROM window. The board accepted memory configurations of 4, 8, 12, 16, 20, 24, 32, 36 or 48 KB: jumper blocks told the system where the chips were installed, and two empty sockets for user ROM remained on the board. 16-kilobit chips cost about $500 while 4-kilobit ones were cheaper, so Wozniak provided jumper blocks for both options."
         },
         {
           "title": "VisiCalc and the market",
@@ -321,7 +321,7 @@
     "pc-commodore-64": {
       "title": "Commodore 64",
       "what": "The Commodore 64 is the best-selling single computer model in history: an 8-bit home machine with 64 KB of RAM (65,536 bytes), the VIC-II video chip, the SID sound chip and built-in Commodore BASIC 2.0. It was produced from August 1982 to April 1994; sales estimates range from 12.5 to 17 million units.",
-      "who": "August 1982, Commodore Business Machines, launch price $595; the machine succeeded the VIC-20 and the Commodore PET. It was designed by a team led by Robert Russell and Bob Yannes with support from Jack Tramiel; the VIC-II and SID chips were developed by the MOS Technology subsidiary, and the company's own fab kept the price down.",
+      "who": "August 1982, Commodore Business Machines, launch price $595; the machine succeeded the VIC-20 and the Commodore PET. It was designed by a team led by Robert Russell and Bob Yannes with support from Al Charpentier and Charles Winterble; Commodore CEO Jack Tramiel approved the project. The VIC-II and SID chips were developed by the MOS Technology subsidiary, and the company's own fab kept the price down.",
       "hook": "Inside was the SID 6581 chip, which synthesized three voices with four waveforms, filters and an ADSR envelope — on a home machine cheaper than many competitors. It was the sound that made the Commodore 64 a cult machine: musicians and the demoscene used the SID as an instrument in its own right.",
       "why": "An example of how cheap hardware and one brilliant part create a cult status: sound becomes a resource in its own right. Vertical integration (the MOS Technology fab) gave a production cost of about $135 at a price of $595; by 1983 the price had fallen to $425 and by early 1985 to $149, and the machine outsold both the Apple II and IBM PC compatibles. Commodore published detailed hardware documentation and sold the machine not only in specialist shops but also in department stores.",
       "links": [
@@ -344,7 +344,7 @@
         },
         {
           "title": "Price, sales and the end",
-          "content": "The launch price of $595 in August 1982 rested on in-house production: the machine's cost was estimated at $135, so already in January 1983 the company cut the price to $425, and in April offered a $100 rebate for trading in old hardware. By early 1985 the price reached $149. In 1983–1986 the C64 held 30–40% of the US market, sales reached 2 million machines a year, and the line produced 400,000 units a month. Production stopped in April 1994 after Commodore's bankruptcy; by various estimates 12.5 to 17 million units were sold — status estimate."
+          "content": "The launch price of $595 in August 1982 rested on in-house production: the machine's cost was estimated at $135, so already in January 1983 the company cut the price to $425, and in April offered a $100 rebate for trading in old hardware. By early 1985 the price reached $149. In 1983–1986 the C64 held 30–40% of the US market, sales reached 2 million machines a year, and the line produced 400,000 units a month. Production stopped in April 1994 after Commodore's bankruptcy; by various estimates 12.5 to 17 million units were sold."
         }
       ],
       "artifacts": [
@@ -398,7 +398,7 @@
     "pc-compaq-portable": {
       "title": "Compaq Portable",
       "what": "The Compaq Portable is the first mass-produced portable computer fully compatible with the IBM PC: it ran the same programs and took the same expansion cards as IBM's desktop machine, yet fit into a carryable case with a handle and weighed about 12.5 kg. The model appeared in 1983 and became Compaq's first product.",
-      "who": "The creator is Compaq Computer Corporation, founded in 1982 in Houston by three former Texas Instruments engineers: Rod Canion, Jim Harris and Bill Murto. The premiere and start of sales fell in 1983, with a starting price of $3590. A team of engineers wrote the machine's BIOS anew, from scratch, without copying IBM's code: that is exactly what made the clone legally clean.",
+      "who": "The creator is Compaq Computer Corporation, founded in 1982 in Houston by three former Texas Instruments engineers: Rod Canion, Jim Harris and Bill Murto. The machine was announced in November 1982 and went on sale in March 1983; prices started at $2995, with the dual-drive version at $3590. A team of engineers wrote the machine's BIOS anew, from scratch, without copying IBM's code: that is exactly what made the clone legally clean.",
       "hook": "The main achievement of the Compaq Portable is not its case but its own BIOS: the engineers did not transfer IBM's code but re-implemented the required behaviour of the machine, including interrupts and video calls. This proved that a compatible clone could be built legally; the same MS-DOS, Lotus 1-2-3 and WordStar ran on it as on the IBM PC, and IBM could not contest the approach. On the road the machine offered a full working tool — screen, keyboard and disk drive in one case.",
       "why": "The Compaq Portable opened the market of IBM-compatible portable machines: before it a portable computer did not run mass-market IBM PC software, and afterwards compatibility became the main requirement. Betting on someone else's platform paid off better than developing its own OS: Compaq grew into a major manufacturer, and the principle of “compatibility through an independent implementation” became the norm of the PC industry. In 1994 Compaq became the world's largest manufacturer of personal computers.",
       "links": [
@@ -462,7 +462,7 @@
             },
             {
               "label": "Price",
-              "value": "$3590 (1983)"
+              "value": "from $2995; $3590 with two drives (1983)"
             },
             {
               "label": "OS",
@@ -576,7 +576,7 @@
         },
         {
           "title": "Legacy and market",
-          "content": "Commercially the NeXT Cube never became a mass product: the high price and the workstation niche limited demand, and in 1990 the company released the more affordable NeXTstation at $4,999 and in 1993 stopped making the cube. Initially NeXT sold the cubes directly to universities at a price of $6500 — the bet on the education market formed a developer community around NeXTSTEP. In December 1996 Apple acquired NeXT for about $429 million; NeXTSTEP turned into Rhapsody and then into Mac OS X 10.0 (2001). For the industry the cube remained proof that an object-oriented environment and standard Ethernet could be built in rather than optional."
+          "content": "Commercially the NeXT Cube never became a mass product: the high price and the workstation niche limited demand, and in 1990 the company released the more affordable NeXTstation at $4,995 and in 1993 stopped making the cube. Initially NeXT sold the cubes directly to universities at a price of $6500 — the bet on the education market formed a developer community around NeXTSTEP. In December 1996 Apple acquired NeXT for about $429 million; NeXTSTEP turned into Rhapsody and then into Mac OS X 10.0 (2001). For the industry the cube remained proof that an object-oriented environment and standard Ethernet could be built in rather than optional."
         }
       ],
       "artifacts": [
@@ -649,7 +649,7 @@
         },
         {
           "title": "Place in history",
-          "content": "The iMac G3 returned Apple to profit after the losses of the mid-1990s and became the first mass-market Mac without a floppy. The line was updated: in 1999 models appeared with a slot-loading CD/DVD drive and an AirPort module for Wi-Fi, in 2001 G3 production ended, and in 2002 it was replaced by the flat-panel iMac G4 on a swivel arm. The all-in-one layout and the rejection of legacy ports became standard for later iMacs and MacBooks. For Apple it was the first product where the bet on the internet user delivered mass sales, and for the industry a signal that obsolete drives can be dropped without losing the market."
+          "content": "The iMac G3 returned Apple to profit after the losses of the mid-1990s and became the first mass-market Mac without a floppy. The line was updated: in 1999 models appeared with a slot-loading CD/DVD drive and an AirPort module for Wi-Fi, in January 2002 the flat-panel iMac G4 on a swivel arm took over as flagship, and G3 models were sold until March 2003. The all-in-one layout and the rejection of legacy ports became standard for later iMacs and MacBooks. For Apple it was the first product where the bet on the internet user delivered mass sales, and for the industry a signal that obsolete drives can be dropped without losing the market."
         }
       ],
       "artifacts": [
@@ -678,7 +678,7 @@
             },
             {
               "label": "Ports",
-              "value": "2×USB, Ethernet, CD-ROM"
+              "value": "2×USB, Ethernet, infrared; CD-ROM"
             },
             {
               "label": "Floppy",
@@ -714,7 +714,7 @@
       "blocks": [
         {
           "title": "Specifications",
-          "content": "The processor is an Intel 486DX4 at 75 MHz; RAM is 8 MB; the screen is a 10.4-inch TFT with a resolution of 640×480; the hard drive holds 340–540 MB; the weight is about 2 kg. The pointer is the proprietary TrackPoint, a red stick between the keys. When opened, the keyboard is wider than the case and has a full-size key pitch that most subnotebooks of the time lacked. The release date is 1995, the manufacturer is IBM. The keyboard is complemented by three TrackPoint buttons below the space bar, and the machine itself remained lighter than most competitors with a full-size keyboard."
+          "content": "The processor is an Intel 486DX4 at 75 MHz; RAM is 8 MB; the screen is a 10.4-inch TFT with a resolution of 640×480; the hard drive holds 360–540 MB; the weight is about 2.25 kg. The pointer is the proprietary TrackPoint, a red stick between the keys. When opened, the keyboard is wider than the case and has a full-size key pitch that most subnotebooks of the time lacked. The release date is 1995, the manufacturer is IBM. The keyboard is complemented by three TrackPoint buttons below the space bar, and the machine itself remained lighter than most competitors with a full-size keyboard."
         },
         {
           "title": "The Butterfly mechanism",
@@ -722,7 +722,7 @@
         },
         {
           "title": "Place in the line",
-          "content": "The ThinkPad 701C appeared in 1995, soon after the launch of the ThinkPad line (1992) and amid the market's move to active TFT matrices and 486DX4 processors. The model did not last long: already in 1996 IBM focused on simpler subnotebooks, and the Butterfly remained a niche experiment. In the MoMA collection the machine stands beside examples of 20th-century industrial design; for engineers it is an example of the price of a non-standard layout. Buyers chose the 701C for its compactness and convenient keyboard, but mechanism repair and price made it noticeably more expensive than rivals with an ordinary keyboard; in the end the model did not influence mass subnotebooks. For collectors the 701C remains one of the most recognisable ThinkPads: its Butterfly is an example of industrial design becoming a museum exhibit."
+          "content": "The ThinkPad 701C appeared in 1995, soon after the launch of the ThinkPad line (1992) and amid the market's move to active TFT matrices and 486DX4 processors. The model did not last long: already in December 1995 IBM withdrew it, betting on laptops with larger screens, and the Butterfly remained a niche experiment. In the MoMA collection the machine stands beside examples of 20th-century industrial design; for engineers it is an example of the price of a non-standard layout. Buyers chose the 701C for its compactness and convenient keyboard, but mechanism repair and price made it noticeably more expensive than rivals with an ordinary keyboard; in the end the model did not influence mass subnotebooks. For collectors the 701C remains one of the most recognisable ThinkPads: its Butterfly is an example of industrial design becoming a museum exhibit."
         }
       ],
       "artifacts": [
@@ -751,11 +751,11 @@
             },
             {
               "label": "Storage",
-              "value": "HDD 340–540 MB"
+              "value": "HDD 360–540 MB"
             },
             {
               "label": "Weight",
-              "value": "about 2 kg"
+              "value": "about 2.25 kg"
             },
             {
               "label": "Date",
@@ -795,7 +795,7 @@
         },
         {
           "title": "Place in the transition",
-          "content": "Apple's move to its own processors was announced at WWDC on June 22, 2020 with a two-year estimate: the first wave included the MacBook Air, the 13-inch MacBook Pro and the Mac mini on M1. Apple promised an up to 2x faster SSD, up to 2x longer FaceTime sessions and record battery life; the MacBook Air M1 was discontinued in 2023, when the line had fully moved to Apple Silicon with the release of the Mac Pro on M2 Ultra. For the industry it is a signal: an ARM laptop without a fan can compete with x86 in the mass segment. For developers the transition meant building universal binaries for ARM and x86, while the Xcode and Metal tools supported M1 from day one."
+          "content": "Apple's move to its own processors was announced at WWDC on June 22, 2020 with a two-year estimate: the first wave included the MacBook Air, the 13-inch MacBook Pro and the Mac mini on M1. Apple promised an up to 2x faster SSD, up to 2x longer FaceTime sessions and record battery life; the MacBook Air M1 was discontinued in March 2024, when the line had already fully moved to Apple Silicon with the release of the Mac Pro on M2 Ultra. For the industry it is a signal: an ARM laptop without a fan can compete with x86 in the mass segment. For developers the transition meant building universal binaries for ARM and x86, while the Xcode and Metal tools supported M1 from day one."
         }
       ],
       "artifacts": [
