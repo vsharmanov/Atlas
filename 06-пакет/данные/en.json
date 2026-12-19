@@ -89,10 +89,10 @@
   "articles": {
     "net-arpanet-imp": {
       "title": "ARPANET IMP",
-      "what": "The first node of a packet-switched network — a dedicated minicomputer, not a host.",
-      "who": "1969, BBN Technologies, ARPA project; the first IMP was installed at UCLA in September.",
-      "hook": "The first message was meant to be the word \"LOGIN\", but the network crashed after two letters — \"LO\" — and this is still considered the first message on the internet.",
-      "why": "The point from which the network now called the internet began: just four nodes and manual routing. The modest scale did not prevent it from proving the very idea of packet switching on which modern communications rest.",
+      "what": "ARPANET IMP (Interface Message Processor) is the first node of a packet-switched network: a dedicated minicomputer that accepted, buffered and forwarded packets rather than an ordinary host.",
+      "who": "ARPA ran the project through BBN Technologies: the contract to build the network was signed in 1969, and the first IMP on a Honeywell DDP-516 was installed at UCLA on 2 September 1969. The second node, SRI, was connected on 29 October 1969, and by December 1969 four IMPs were running — UCLA, SRI, UCSB and the University of Utah. In 1971 BBN introduced the TIP, a terminal IMP that connected terminals without a separate host.",
+      "hook": "The first message was meant to be the word 'LOGIN', but the network crashed after two letters — 'LO'. On 29 October 1969 Charley Kline at UCLA typed it to log in to the SRI machine hundreds of kilometres away: the receiver accepted only L and O, and this string is still considered the first message on the internet.",
+      "why": "A network of four nodes with manual routing was a modest experiment, yet it proved the very idea of packet switching on which modern communications rest. The IMP showed that the network could be infrastructure in its own right: hosts do not know the topology, and the node itself decides where to send a packet. This boundary between application and transport later became familiar, and the idea of a separate network device was inherited by routers. ARPANET grew the NCP protocol and then TCP/IP, on which today's internet is built.",
       "links": [
         "NCP",
         "BBN",
@@ -100,12 +100,20 @@
       ],
       "sources": [
         "Computer History Museum — Internet History",
-        "Wikipedia \"ARPANET\""
+        "Wikipedia 'ARPANET'"
       ],
       "blocks": [
         {
-          "title": "What It Solves and Its Limitations",
-          "content": "The IMP separated hosts from the network: each node accepted and forwarded packets itself, while hosts only had to speak a common protocol. The first four IMPs proved packet switching in practice and became the basis of ARPANET, from which the internet grew."
+          "title": "Node architecture",
+          "content": "The IMP was built on a Honeywell DDP-516 with 24 KB of magnetic-core memory and a direct memory access unit. One node served up to four local hosts and could talk to six remote IMPs over leased telephone lines at 50 kbit/s. Hosts connected to it through their own protocol, while the IMP handled buffering, frame checks and retransmission of lost data. The designers deliberately chose 'dumb' hosts and a 'smart' network: applications did not need to know the topology, and adding a new host did not require changing the neighbours' software. This separation of duties proved so successful that its principle — the network itself delivers packets — outlived both the IMPs and ARPANET."
+        },
+        {
+          "title": "How the network worked",
+          "content": "The IMP accepted a message from a host or a neighbouring IMP, checked it, queued it and chose the outgoing line. If the line was busy or the packet did not arrive, the node retransmitted, so applications got a reliable channel over unreliable telephone lines. Routes were at first set by hand, and the network could not quickly route around failures. On top of the IMP, hosts received the NCP protocol in 1970, and on 1 January 1983 ARPANET switched to the TCP/IP stack. The node could serve several hosts at once and did not depend on their operating systems, and its program lived in its own memory, separate from applications."
+        },
+        {
+          "title": "Legacy and limitations",
+          "content": "The first IMP was an expensive experiment: a network of four nodes served a few laboratories and ran on leased lines. The limitations were obvious — manual routing, a handful of nodes and no common protocol standard for different hosts. Engineers had to check lines by hand, and 50 kbit/s looks ridiculous by modern standards. Nevertheless this construction proved that packet switching works in real operation, not only in papers. In 1990 ARPANET was decommissioned, and commercial networks on TCP/IP took its place, inheriting the principle of a node that forwards packets itself."
         }
       ],
       "artifacts": [
@@ -122,30 +130,34 @@
             },
             {
               "label": "Platform",
-              "value": "Honeywell DDP-516"
+              "value": "Honeywell DDP-516, 24 KB memory"
             },
             {
-              "label": "Function",
-              "value": "packet switching and routing for hosts"
+              "label": "Line speed",
+              "value": "50 kbit/s"
             },
             {
               "label": "First IMP",
-              "value": "UCLA, September 1969"
+              "value": "UCLA, 2 September 1969"
             },
             {
               "label": "First message",
-              "value": "October 29, 1969, \"LO\""
+              "value": "29 October 1969, 'LO'"
             },
             {
               "label": "Nodes by December 1969",
               "value": "UCLA, SRI, UCSB, University of Utah"
             },
             {
-              "label": "Links",
-              "value": "50 kbit/s"
+              "label": "Connections",
+              "value": "up to 4 local hosts, up to 6 remote IMPs"
+            },
+            {
+              "label": "Fate",
+              "value": "NCP, then TCP/IP; decommissioned in 1990"
             }
           ],
-          "source": "Computer History Museum — Internet History — https://www.computerhistory.org/internethistory/; Wikipedia \"ARPANET\" — https://en.wikipedia.org/wiki/ARPANET",
+          "source": "Computer History Museum — Internet History — https://www.computerhistory.org/internethistory/; Wikipedia 'ARPANET' — https://en.wikipedia.org/wiki/ARPANET",
           "author": "Atlas team",
           "license": "Atlas original work"
         }
@@ -153,10 +165,10 @@
     },
     "net-ethernet": {
       "title": "Ethernet",
-      "what": "A family of local area network technologies with a shared medium and collision control.",
-      "who": "1973, Xerox PARC, Robert Metcalfe; IEEE 802.3 standard — 1983.",
-      "hook": "In the first version all computers literally shouted down a single cable, and simultaneous transmissions caused a collision — hence the rule \"listen before transmitting\".",
-      "why": "The first mass-market way to connect computers in a local network: a shared medium gave high speed, but the more participants there were, the more often collisions occurred. The rule \"listen before transmitting\" became the basis of local networks for decades.",
+      "what": "Ethernet is a family of local area network technologies that grew out of the Xerox PARC experiment with a shared medium and CSMA/CD. Today the name denotes the link layer: frame format, MAC addresses and a set of physical standards from 10 Mbit/s to 800 Gbit/s.",
+      "who": "Robert Metcalfe invented Ethernet in 1973 at Xerox PARC, and in 1976 with David Boggs he published the paper 'Ethernet: Distributed Packet Switching for Local Computer Networks'. The DEC, Intel and Xerox alliance (DIX) issued the Ethernet specification in 1980, and the IEEE fixed it as standard 802.3 in 1983. The first version, 10BASE5, ran at 10 Mbit/s over a shared bus up to 500 metres long with thick coaxial cable; in 1990 10BASE-T moved networks to twisted pair.",
+      "hook": "In the first version all computers literally shouted down a single cable, and simultaneous transmissions caused a collision — hence the rule 'listen before transmitting'. A frame of 64 to 1518 bytes carries the sender's and receiver's addresses of 6 bytes each, a protocol type, data and a checksum; the minimum length of 64 bytes sets the collision detection window for a distance of up to 2500 metres.",
+      "why": "The first mass-market way to connect computers in a local network: a shared medium gave high speed, but the more participants there were, the more often collisions occurred. The rule 'listen before transmitting' became the basis of local networks for decades. Ethernet turned out cheaper and simpler than rivals such as Token Ring and FDDI, and the evolution of the standard — from 10 Mbit/s to 100, 400 and 800 Gbit/s — preserved compatibility of the frame format and MAC addresses. A shared-bus network demanded access discipline, and it was this discipline, not speed alone, that became Ethernet's main contribution to local network design.",
       "links": [
         "switch",
         "CSMA/CD",
@@ -164,12 +176,20 @@
       ],
       "sources": [
         "IEEE 802.3 Ethernet Working Group",
-        "Wikipedia \"Ethernet\""
+        "Wikipedia 'Ethernet'"
       ],
       "blocks": [
         {
-          "title": "What It Solves and Its Limitations",
-          "content": "Ethernet offered a simple way to share a common cable among computers, and standardization as IEEE 802.3 made it widespread. Modern networks have no collisions: switches provide dedicated full-duplex channels, and speeds have grown from 10 Mbit/s to hundreds of gigabits per second."
+          "title": "Frame format",
+          "content": "An Ethernet frame starts with a preamble and the SFD byte, followed by the receiver's and sender's MAC addresses of 6 bytes each, a 2-byte type field, a payload of up to 1500 bytes and a CRC-32 checksum. In total a frame occupies 64 to 1518 bytes, and up to 1522 bytes with a VLAN tag; an address is 48 bits, or 12 hexadecimal digits. Frames that are too short are called runts, and those too long are giants. A 2-byte length field distinguishes the IEEE 802.3 format from Ethernet II, where a protocol type is given here."
+        },
+        {
+          "title": "CSMA/CD and the shared bus",
+          "content": "On a shared cable a station first listens for a carrier, and if the medium is free it starts transmitting and watches for collisions at the same time. On a collision both stations send a jam signal, wait a random backoff and try again; after 16 failures the frame is dropped. This scheme worked at speeds up to 10 Mbit/s and scaled poorly: as the number of stations grew, useful throughput fell. Switches and full-duplex mode removed collisions and turned Ethernet into a network with a dedicated channel on every port."
+        },
+        {
+          "title": "Speeds and current state",
+          "content": "The first 10 Mbit/s gave way to Fast Ethernet (100 Mbit/s, 1995), Gigabit Ethernet (1998) and 10 Gigabit (2002); in 2010 the 100 Gigabit standard was adopted, in 2017 the 400 Gigabit one, and 800 Gigabit was standardised in 2024. The IEEE 802.3 standard today describes not only speed but also PoE power, energy efficiency and traffic priorities; the frame format and 48-bit MAC addresses have stayed the same. Instead of a shared bus, networks are built on switches and twisted pair, and on optical fibre for backbones; in a duplex switched network there are no collisions."
         }
       ],
       "artifacts": [
@@ -177,8 +197,8 @@
           "caption": "Technology fact sheet: standard, speed, medium access and evolution.",
           "rows": [
             {
-              "label": "Year",
-              "value": "1973, Xerox PARC"
+              "label": "Years",
+              "value": "1973, Xerox PARC; IEEE 802.3 — 1983"
             },
             {
               "label": "Author",
@@ -186,26 +206,34 @@
             },
             {
               "label": "Standard",
-              "value": "IEEE 802.3 (1983)"
+              "value": "IEEE 802.3 (1983); DIX specification (1980)"
             },
             {
               "label": "First version",
-              "value": "10BASE5, 10 Mbit/s, shared bus"
+              "value": "10BASE5, 10 Mbit/s, shared bus up to 500 m"
             },
             {
               "label": "Access method",
-              "value": "CSMA/CD in classic Ethernet"
+              "value": "CSMA/CD"
+            },
+            {
+              "label": "Frame",
+              "value": "64–1518 bytes (1522 with VLAN), MAC address 48 bits"
+            },
+            {
+              "label": "Speeds",
+              "value": "10 Mbit/s → 100 Mbit/s → 1/10/100/400/800 Gbit/s"
             },
             {
               "label": "Modern form",
-              "value": "switched full-duplex networks at 1/10/100/400/800 Gbit/s"
+              "value": "switched full-duplex networks, twisted pair and fibre"
             },
             {
-              "label": "Frame length",
-              "value": "64 to 1518 bytes (without VLAN tag)"
+              "label": "Extras",
+              "value": "PoE (802.3af/at/bt)"
             }
           ],
-          "source": "IEEE 802.3 Ethernet Working Group — https://www.ieee802.org/3/; Wikipedia \"Ethernet\" — https://en.wikipedia.org/wiki/Ethernet",
+          "source": "IEEE 802.3 Ethernet Working Group — https://www.ieee802.org/3/; Wikipedia 'Ethernet' — https://en.wikipedia.org/wiki/Ethernet",
           "author": "Atlas team",
           "license": "Atlas original work"
         }
@@ -213,10 +241,10 @@
     },
     "net-tcp": {
       "title": "TCP",
-      "what": "A transport protocol with acknowledgments, retransmissions and congestion control.",
-      "who": "1974 (paper by Kahn and Cerf), standard — RFC 793, 1981.",
-      "hook": "Reliability is not built from hardware but from an agreement: if the receiver stays silent, the sender repeats — and this is exactly what produces the effect that \"the worse the network, the slower everything is\".",
-      "why": "TCP was the first to make reliable data delivery a matter of agreement between nodes rather than a property of hardware. Its principle of acknowledgments and retransmissions protects data from loss, but also shows the price of reliability — latency.",
+      "what": "TCP (Transmission Control Protocol) is a transport protocol with connection establishment, acknowledgments, retransmission and congestion control. It turns an unreliable network into a reliable byte stream, delivering data in the correct order.",
+      "who": "Vint Cerf and Robert Kahn published the paper describing the protocol in 1974; the first standard, RFC 793, appeared in 1981, and the current document RFC 9293 with status STD 7 was published in 2022. Window scaling is described in RFC 1323 (1992): without it the 16-bit window field limits reception to 65,535 bytes. Congestion control goes back to Van Jacobson's work of 1988, and modern variants are CUBIC (RFC 8312, 2018) and Google's BBR (2016).",
+      "hook": "Reliability is not built from hardware but from an agreement: if the receiver stays silent, the sender repeats — and this is exactly what produces the effect that 'the worse the network, the slower everything is'. Before data transfer the sides exchange three messages (SYN, SYN-ACK, ACK), and when closing — up to four (FIN, ACK); a lost segment waits for the retransmission timer, and its timeout grows with every failure.",
+      "why": "TCP was the first to make reliable data delivery a matter of agreement between nodes rather than a property of hardware: the sequence number, acknowledgment and timer restore the stream even after packet loss. Its principles protect data but show the price of reliability — latency, connection state and degraded speed under loss. That is why games, voice and streaming video often run over UDP, while TCP remains the basis of web traffic, mail, SSH and file transfer. At the same time TCP guarantees neither minimum latency nor delivery within a given time — only the correctness and completeness of the stream.",
       "links": [
         "IP",
         "UDP",
@@ -228,8 +256,16 @@
       ],
       "blocks": [
         {
-          "title": "What It Solves and Its Limitations",
-          "content": "TCP creates a reliable byte stream over an unreliable network: the receiver acknowledges delivery, the sender retransmits lost data and slows down under congestion. Reliability costs latency and connection state, which is why games and streaming video often use UDP."
+          "title": "Header and connection",
+          "content": "The minimum TCP header is 20 bytes, up to 60 bytes with options. It carries 16-bit ports (0–65535), a 32-bit sequence number, a 32-bit acknowledgment field, the header length, the SYN, ACK, FIN, RST, PSH and URG flags and a 16-bit window; the maximum window value is 65,535 bytes, extended by the scaling option from RFC 7323 (2014). A connection is defined by a four-tuple: sender address and port, receiver address and port, and that is exactly how a server tells clients apart. A data segment may carry options and padding, and the checksum covers the header, the data and a pseudo-header with the IP addresses."
+        },
+        {
+          "title": "Congestion control",
+          "content": "The receiver limits the rate with its receive window, but the network may fail sooner, so the sender keeps a second window — the congestion window. Slow start doubles it on every round of acknowledgments, then growth becomes linear (congestion avoidance), and on loss or three duplicate ACKs the window drops sharply. This AIMD scheme (additive increase, multiplicative decrease) works without the network's participation and divides bandwidth roughly fairly among flows. Modern variants add a delay estimate (BBR) or adapt to large windows (CUBIC), and the choice of algorithm depends on the operating system and the application."
+        },
+        {
+          "title": "Cost and limitations",
+          "content": "Reliability costs latency: waiting for an acknowledgment, retransmission and buffering of data all take time, and the connection itself requires state on both sides. On long thin links TCP can lose: even a scaled window does not help under heavy loss, and head-of-line blocking delays the whole stream because of a single lost segment. Mobile and satellite networks added new questions — frequent interruptions, address changes and long delays. That is why research protocols such as QUIC over UDP moved part of TCP's functions to the application layer."
         }
       ],
       "artifacts": [
@@ -241,12 +277,12 @@
               "value": "1974, Vint Cerf and Robert Kahn"
             },
             {
-              "label": "RFC 793",
-              "value": "1981"
+              "label": "First standard",
+              "value": "RFC 793, 1981"
             },
             {
               "label": "Current standard",
-              "value": "RFC 9293 (2022)"
+              "value": "RFC 9293 (STD 7), 2022"
             },
             {
               "label": "Layer",
@@ -254,15 +290,23 @@
             },
             {
               "label": "Minimum header",
-              "value": "20 bytes"
+              "value": "20 bytes (up to 60 with options)"
             },
             {
               "label": "Ports",
               "value": "16-bit, 0–65535"
             },
             {
-              "label": "Functions",
-              "value": "acknowledgments, retransmission, congestion control"
+              "label": "Window",
+              "value": "16-bit, 65,535 bytes; scaling — RFC 7323 (2014)"
+            },
+            {
+              "label": "Congestion control",
+              "value": "slow start, AIMD; CUBIC (RFC 8312, 2018), BBR (2016)"
+            },
+            {
+              "label": "Window scaling",
+              "value": "RFC 1323, 1992"
             }
           ],
           "source": "RFC 793 — Transmission Control Protocol — https://www.rfc-editor.org/rfc/rfc793; RFC 9293 — Transmission Control Protocol (STD 7) — https://www.rfc-editor.org/rfc/rfc9293",
@@ -273,10 +317,10 @@
     },
     "net-quic": {
       "title": "QUIC",
-      "what": "A transport protocol over UDP with encryption and multiplexing.",
-      "who": "2012, Google; standard RFC 9000 — 2021.",
-      "hook": "It solves a problem TCP created itself: while one stream waits for a lost packet, the others stall — QUIC moves them onto independent streams.",
-      "why": "QUIC removed the head-of-line blocking typical of TCP: streams are transmitted independently, so the loss of one packet does not stop the others. The price is higher computational load, but modern HTTP/3 runs on QUIC.",
+      "what": "QUIC (Quick UDP Internet Connections) is a transport protocol over UDP with built-in TLS 1.3 encryption, independent streams and fast connection establishment. HTTP/3, the third major version of the hypertext transfer protocol, runs on it.",
+      "who": "The protocol was designed at Google: Jim Roskind proposed it in 2012, an experimental implementation appeared in Chrome in 2013, and in 2015 Google submitted the specification to the IETF. The IETF working group started in 2016, and in May 2021 RFC 9000 (transport), RFC 9001 (TLS) and RFC 9002 (loss recovery and congestion control) were published. HTTP/3 was standardised in RFC 9114 in June 2022.",
+      "hook": "QUIC solves a problem TCP created for itself: while one stream waits for a lost packet, the others stall. The protocol spreads data across independent streams, so a loss in one does not delay the others, and the connection survives a network change — the client continues the session from a new address with the same identifier.",
+      "why": "QUIC removed the head-of-line blocking typical of TCP and merged transport with TLS 1.3: the first handshake takes 1 RTT, and when resuming a session 0 RTT is possible. Almost all packet headers are encrypted, making it harder for middleboxes to tamper with them. The price is higher computational load and the displeasure of network administrators who have nothing to inspect in a UDP flow, yet modern HTTP/3 runs on QUIC.",
       "links": [
         "UDP",
         "HTTP/3",
@@ -284,12 +328,21 @@
       ],
       "sources": [
         "RFC 9000 — QUIC: A UDP-Based Multiplexed and Secure Transport",
-        "RFC 9114 — HTTP/3"
+        "RFC 9114 — HTTP/3",
+        "Wikipedia \"QUIC\""
       ],
       "blocks": [
         {
-          "title": "What It Solves and Its Limitations",
-          "content": "QUIC removed TCP's head-of-line blocking: losing a packet in one stream does not delay the others. The protocol encrypts almost all headers and combines transport with TLS 1.3, but demands more computation and complicates the work of intermediate network devices."
+          "title": "Protocol design",
+          "content": "QUIC consists of UDP datagrams carrying frames, and on top of them streams. A stream is identified by a number rather than by binding to a connection and can be unidirectional or bidirectional; HTTP/3 assigns a separate stream to each request. A connection rests on a Connection ID, so it survives an IP address or port change, which matters for mobile networks. TLS 1.3 is built in from the first packet, and headers are additionally protected (header protection). Frames describe data types: STREAM carries payload, ACK confirms what arrived, and service frames close the connection or change parameters. Streams are created as needed and need no new handshake, so one request does not wait for another to finish."
+        },
+        {
+          "title": "What it gives in practice",
+          "content": "On a first connection QUIC saves one round trip: 1 RTT versus 2 RTT and more for TCP with TLS, and when returning to a known server 0-RTT with early data is possible. A lost packet blocks only its own stream, so the protocol wins especially on lossy links. Loss recovery and congestion control are described in RFC 9002 and allow different algorithms, while losses are recovered by packet numbers. Another gain is connection migration: when switching from Wi-Fi to a mobile network the IP address changes, but the Connection ID does not, so a download or a call continues without a break. For video services and games this noticeably reduces the number of interruptions."
+        },
+        {
+          "title": "Cost and limitations",
+          "content": "QUIC is heavier on the CPU: encrypting every packet and processing in user space raise the load on servers and clients. Firewalls and load balancers see traffic worse because headers are encrypted, and some operators deliberately throttle UDP. Implementation is more complex than TCP: connection resumption, amplification protection with a limit of 3 times and migration are solved separately. That is why QUIC is rolled out gradually, while HTTP/1.1 and HTTP/2 remain the fallback. Diagnostics matter for servers too: encryption complicates latency monitoring, so load-balancer vendors add their own QUIC analysis tools. In corporate networks administrators often block UDP entirely, and then the browser falls back to HTTP/2."
         }
       ],
       "artifacts": [
@@ -297,11 +350,23 @@
           "caption": "Protocol fact sheet: standards, transport and properties.",
           "rows": [
             {
-              "label": "Year",
-              "value": "2012, Google"
+              "label": "Year introduced",
+              "value": "2012, Google (Jim Roskind)"
             },
             {
-              "label": "Standard",
+              "label": "Chrome",
+              "value": "2013, experimental version"
+            },
+            {
+              "label": "Submitted to IETF",
+              "value": "2015"
+            },
+            {
+              "label": "IETF working group",
+              "value": "since 2016"
+            },
+            {
+              "label": "Core standard",
               "value": "RFC 9000 (May 2021)"
             },
             {
@@ -309,23 +374,19 @@
               "value": "TLS 1.3 built in (RFC 9001)"
             },
             {
+              "label": "Loss and congestion",
+              "value": "RFC 9002"
+            },
+            {
               "label": "Transport",
               "value": "over UDP"
             },
             {
-              "label": "Streams",
-              "value": "independent, without cross-stream HOL blocking"
-            },
-            {
-              "label": "Handshake",
-              "value": "1-RTT and 0-RTT"
-            },
-            {
               "label": "HTTP/3",
-              "value": "RFC 9114 (2022)"
+              "value": "RFC 9114 (June 2022)"
             }
           ],
-          "source": "RFC 9000 — QUIC: A UDP-Based Multiplexed and Secure Transport — https://www.rfc-editor.org/rfc/rfc9000; RFC 9114 — HTTP/3 — https://www.rfc-editor.org/rfc/rfc9114",
+          "source": "RFC 9000 — QUIC: A UDP-Based Multiplexed and Secure Transport — https://www.rfc-editor.org/rfc/rfc9000; RFC 9114 — HTTP/3 — https://www.rfc-editor.org/rfc/rfc9114; Wikipedia \"QUIC\" — https://en.wikipedia.org/wiki/QUIC",
           "author": "Atlas team",
           "license": "Atlas original work"
         }
@@ -333,10 +394,10 @@
     },
     "net-dns": {
       "title": "DNS",
-      "what": "A distributed name system that turns a domain name into an IP address and back.",
-      "who": "1983–1984, Paul Mockapetris; RFC 1034/1035 published in 1987.",
-      "hook": "The whole system rests on 13 root servers, but physically there are hundreds of them — thanks to anycast, one address answers from dozens of locations worldwide.",
-      "why": "DNS saved users from memorizing numeric addresses and made the network convenient for people. Caching sped up connection setup, but brought a downside: records can lag behind reality for a while.",
+      "what": "DNS (Domain Name System) is a distributed hierarchical database that translates a domain name into an IP address and back: A and AAAA for addresses, CNAME for aliases, MX for mail, NS for zone delegation.",
+      "who": "Paul Mockapetris designed the system in 1983 at USC/ISI; the original specifications RFC 882 and RFC 883 appeared in November 1983, and the current RFC 1034 and RFC 1035 in November 1987. Before that, names were handed out from a single HOSTS.TXT file that Jon Postel maintained by hand, and the growth of the network made it unmanageable. DNSSEC is described in RFC 4033–4035 (2005), and query encryption in DoT (RFC 7858, 2016) and DoH (RFC 8484, 2018).",
+      "hook": "The whole system rests on 13 root servers, but physically there are hundreds: thanks to anycast one address answers from dozens of locations worldwide, and each root identifier is shared among independent operators. A name consists of labels: each no longer than 63 octets, and the whole domain name no longer than 255 octets, so a recursive query descends from the root to the needed zone and returns with an address.",
+      "why": "DNS saved users from memorizing numeric addresses and made the network convenient for people, while the hierarchy of zones allowed domain management to be delegated without a single centre. Caching sped up connection setup, but brought a downside: records lag behind reality for a while within the TTL, and cache poisoning remains an old vulnerability. DNSSEC protects the integrity of an answer but does not hide queries; confidentiality is provided only by separate channels such as DoT and DoH. A separate problem is trust in the resolver: it is the resolver that sees all of the user's queries.",
       "links": [
         "anycast",
         "root servers",
@@ -348,8 +409,16 @@
       ],
       "blocks": [
         {
-          "title": "What It Solves and Its Limitations",
-          "content": "DNS translates a domain name into an IP address and back, saving users from memorizing numeric addresses. Caching speeds up responses, but changes may take up to the TTL to propagate across servers; DNSSEC protects integrity but not the confidentiality of queries."
+          "title": "Hierarchy and records",
+          "content": "A query goes from the root to a top-level zone (com, org, ru), then to the authoritative server of the needed zone; a recursive resolver walks the chain for the client and remembers the answer for the TTL. A zone is described by records: A — an IPv4 address, AAAA — an IPv6 address, NS — delegation, MX — a mail server, CNAME — an alias, TXT — arbitrary text. Port 53 is used both by UDP for short queries (without EDNS usually up to 512 bytes) and by TCP for large answers, zone transfers and DNSSEC checks. A negative answer is cached too, so a new domain is sometimes invisible until the term expires."
+        },
+        {
+          "title": "Root servers and anycast",
+          "content": "Thirteen root identifiers are labelled with the letters a to m, and each is operated by a separate organisation; physically these are hundreds of instances around the world. Anycast announces the same address from many locations, so a query goes to the nearest site and a distributed attack is spread across copies. Root servers do not store all names: they return the addresses of top-level zone servers and delegate the query further. Thanks to this the root does not become a bottleneck, although it is the root that sets the start of the chain of trust for DNSSEC."
+        },
+        {
+          "title": "Security and limitations",
+          "content": "By default DNS neither authenticates answers nor encrypts queries: a middlebox can substitute a record, and a caching resolver can return someone else's answer. DNSSEC adds digital signatures and a chain of trust from the root, but does not hide the queries themselves from observation; DoT and DoH encrypt the channel to the resolver, leaving open the question of whom to trust. Caching and TTL limit how fast changes spread, and negative answers can mislead when a record changes. Operators face two tasks — signature validation and protection against cache poisoning."
         }
       ],
       "artifacts": [
@@ -358,11 +427,11 @@
           "rows": [
             {
               "label": "Dates",
-              "value": "1983–1984, RFC 1034/1035 — 1987"
+              "value": "1983–1984; RFC 1034/1035 — 1987"
             },
             {
               "label": "Authors",
-              "value": "Paul Mockapetris; Jon Postel contributed to its development"
+              "value": "Paul Mockapetris; Jon Postel"
             },
             {
               "label": "Layer",
@@ -374,15 +443,23 @@
             },
             {
               "label": "Root servers",
-              "value": "13 identifiers, hundreds of anycast instances"
+              "value": "13 identifiers (a–m), hundreds of anycast instances"
+            },
+            {
+              "label": "Records",
+              "value": "A, AAAA, CNAME, MX, NS, TXT"
             },
             {
               "label": "Security",
-              "value": "DNSSEC (RFC 4033–4035)"
+              "value": "DNSSEC (RFC 4033–4035, 2005), DoT (2016), DoH (2018)"
+            },
+            {
+              "label": "Name length",
+              "value": "label up to 63, name up to 255 octets"
             },
             {
               "label": "Caching",
-              "value": "TTL of the record, until expiry"
+              "value": "TTL, including negative answers"
             }
           ],
           "source": "RFC 1034 — https://www.rfc-editor.org/rfc/rfc1034; ICANN, root servers — https://root-servers.org/",
@@ -393,10 +470,10 @@
     },
     "net-http-1-1": {
       "title": "HTTP/1.1",
-      "what": "An application-layer protocol for transferring hypertext; version 1.1 established persistent connections and the Host header.",
-      "who": "1997 (RFC 2068; RFC 2616 — 1999), IETF working group.",
-      "hook": "Before HTTP/1.1, browsers opened a separate connection for almost every resource; keep-alive and pipelining simplified loading, but request queuing remained — solved later by HTTP/2 and HTTP/3.",
-      "why": "HTTP/1.1 became the basis of mass web traffic: caching and headers made it possible to serve millions of pages. At the same time, the problem of many connections per page emerged, which later led to HTTP/2.",
+      "what": "HTTP/1.1 is a version of the application-layer protocol for transferring hypertext that established persistent connections, the mandatory Host header, chunked transfer and caching. Its predecessor HTTP/1.0 appeared in 1996, while version 1.1 received its own RFC number in 1997 and remained the main web protocol for a decade and a half.",
+      "who": "HTTP/1.0 was described in RFC 1945 in May 1996. HTTP/1.1 appeared in RFC 2068 in January 1997, was revised in RFC 2616 in June 1999, split into six documents RFC 7230–7235 in June 2014 and finally rewritten in RFC 9110–9112 in June 2022. The work was done by the IETF HTTP working group, and today's specification divides the protocol into semantics (9110), caching (9111) and HTTP/1.1 itself (9112).",
+      "hook": "Before HTTP/1.1, a browser opened a separate connection for almost every resource: a page with 40 images meant 41 requests and just as many TCP handshakes. Keep-alive left the connection open, and pipelining allowed requests to be sent in batches, but responses still came back strictly in order — a slow first response blocked the whole queue. Browsers worked around this by keeping up to 6 connections per domain, and only HTTP/2 and HTTP/3 solved the problem completely.",
+      "why": "HTTP/1.1 became the basis of mass web traffic: caching with Cache-Control and ETag, compression, resumable downloads via Range and status codes from 100 to 505 made it possible to serve millions of pages with less load on the server. At the same time the price of the model 'one request, one ordered response' became clear: queuing in pipelining, extra handshakes and the limit of 6 connections per domain forced engineers to ship HTTP/2 with multiplexing in 2015 and then HTTP/3 over QUIC.",
       "links": [
         "WWW",
         "HTTP/2",
@@ -404,12 +481,21 @@
       ],
       "sources": [
         "RFC 9112 — HTTP/1.1",
+        "RFC 1945 — HTTP/1.0",
         "Wikipedia \"HTTP\""
       ],
       "blocks": [
         {
-          "title": "What It Solves and Its Limitations",
-          "content": "HTTP/1.1 introduced persistent connections and the Host header, allowing many requests to be served over a single TCP connection. The problem of request queuing and the browser limit of six parallel connections led to HTTP/2 with multiplexing and HTTP/3 over QUIC."
+          "title": "How it works",
+          "content": "The method states the intent: RFC 2616 defines eight of them — GET, HEAD, POST, PUT, DELETE, CONNECT, OPTIONS and TRACE — and in 2010 RFC 5789 added PATCH. Six methods are idempotent, meaning a repeated request does not change the result, so they can be safely retried after a failure. The Host header is mandatory: it lets several sites live on one IP address, while Content-Type, Accept and Accept-Language describe the body and format negotiation. Authorization, Cookie, ETag and Cache-Control handle access, state and caching. A response carries a three-digit code: 1xx is interim, 2xx success, 3xx redirection, 4xx client error and 5xx server error."
+        },
+        {
+          "title": "Connections, pipelining and caching",
+          "content": "By default in HTTP/1.1 a connection stays open until an explicit Connection: close header; keep-alive maintains it and saves a handshake on every request. Pipelining allows several requests to be sent without waiting for responses, but the server must answer in the order of arrival, so one heavy response delays the whole queue. As a result pipelining is scarcely used, and browsers open up to 6 connections per domain, creating 6 parallel streams and extra TLS sessions. Caching, Range requests with code 206 and conditional requests with If-None-Match and a 304 response cut traffic but do not remove the queue."
+        },
+        {
+          "title": "Legacy and place in the stack",
+          "content": "HTTP/1.1 still serves a large share of traffic: proxies, legacy devices, internal APIs and web sockets via Upgrade. Its semantics — methods, codes and headers — moved unchanged into HTTP/2 (RFC 7540, 2015) and HTTP/3 (RFC 9114, 2022), only the transport changed. The limit of 6 connections per domain and request queuing pushed forward multiplexing and QUIC, while the protocol itself remained a simple text format that is easy to read and debug."
         }
       ],
       "artifacts": [
@@ -417,20 +503,24 @@
           "caption": "Protocol fact sheet: versions, connections and successors.",
           "rows": [
             {
-              "label": "RFC 2068",
-              "value": "1997"
+              "label": "First HTTP/1.1 RFC",
+              "value": "RFC 2068 (January 1997)"
             },
             {
-              "label": "RFC 2616",
-              "value": "1999"
+              "label": "1999 revision",
+              "value": "RFC 2616 (June 1999)"
             },
             {
-              "label": "RFC 7230–7235",
-              "value": "2014"
+              "label": "Split into documents",
+              "value": "RFC 7230–7235 (June 2014)"
             },
             {
-              "label": "RFC 9110–9112",
-              "value": "2022"
+              "label": "Current specification",
+              "value": "RFC 9110–9112 (June 2022)"
+            },
+            {
+              "label": "Methods",
+              "value": "8 in RFC 2616; PATCH added in 2010"
             },
             {
               "label": "Connections",
@@ -438,14 +528,18 @@
             },
             {
               "label": "Pipelining",
-              "value": "pipelining with responses in request order (causes HOL blocking)"
+              "value": "pipelining with responses in request order (HOL blocking)"
             },
             {
               "label": "Successors",
-              "value": "HTTP/2 (2015), HTTP/3 (2022)"
+              "value": "HTTP/2 (RFC 7540, 2015) and HTTP/3 (RFC 9114, 2022)"
+            },
+            {
+              "label": "Browser limit",
+              "value": "up to 6 connections per domain"
             }
           ],
-          "source": "RFC 9112 — HTTP/1.1 — https://www.rfc-editor.org/rfc/rfc9112; Wikipedia \"HTTP\" — https://en.wikipedia.org/wiki/HTTP",
+          "source": "RFC 9112 — HTTP/1.1 — https://www.rfc-editor.org/rfc/rfc9112; RFC 1945 — HTTP/1.0 — https://www.rfc-editor.org/rfc/rfc1945; Wikipedia \"HTTP\" — https://en.wikipedia.org/wiki/HTTP",
           "author": "Atlas team",
           "license": "Atlas original work"
         }
@@ -453,10 +547,10 @@
     },
     "net-bgp": {
       "title": "BGP",
-      "what": "A routing protocol between autonomous systems, that is, between providers.",
-      "who": "1989, RFC 1105; BGP-4 — 1994, current standard RFC 4271 (2006).",
-      "hook": "It trusts its neighbors: if a provider announces someone else's addresses as its own, traffic will go to it — and there is no verification in the base protocol.",
-      "why": "BGP linked networks of different providers around the world, but it is built on trust: the base protocol does not verify others' route announcements. That is why a single error or malicious intent can send traffic the wrong way and disrupt other networks.",
+      "what": "BGP (Border Gateway Protocol) is a routing protocol between autonomous systems, that is, between providers and large networks. It does not look for a short path by a metric; instead it distributes prefix reachability (path-vector) and chooses a route by a set of attributes.",
+      "who": "Kirk Lougheed and Yakov Rekhter of IBM described the first version in RFC 1105 in June 1989; it grew out of the earlier EGP. BGP-4 appeared in RFC 1654 in 1994, and the current standard is RFC 4271 (January 2006). 32-bit autonomous system numbers were introduced by RFC 6793, and protection of route origin by RPKI (RFC 6480, 2012) and origin validation (RFC 6811, 2013). The protocol belongs to the path-vector class: a route carries the list of autonomous systems it has passed through, not just a metric.",
+      "hook": "It trusts its neighbors: if a provider announces someone else's addresses as its own, traffic will go to it — and there is no verification in the base protocol. In 2008 Pakistan Telecom mistakenly announced YouTube's prefix, and the site's traffic went to Pakistan for several hours; in 2021 a configuration error at Facebook withdrew its routes and disconnected its services worldwide. Such incidents show that routing on the internet rests on the shared responsibility of operators.",
+      "why": "BGP linked networks of different providers around the world, but it is built on trust: the base protocol does not verify others' route announcements. That is why a single error or malicious intent can send traffic the wrong way and disrupt other networks. The protocol carries only reachability and attributes rather than the whole topology, so the routing table grows with the internet and requires memory and convergence time; RPKI and filtering mitigate the problem but do not solve it completely. That is why BGP is called a 'protocol of trust': its security depends on the discipline of thousands of independent operators rather than on a single standard.",
       "links": [
         "AS",
         "RPKI",
@@ -468,8 +562,16 @@
       ],
       "blocks": [
         {
-          "title": "What It Solves and Its Limitations",
-          "content": "BGP exchanges prefix reachability between autonomous systems and selects routes by AS-path and attributes. The base protocol does not check who owns a prefix, so RPKI and filtering are increasingly used for protection; the trust problem is not fully solved."
+          "title": "How it works",
+          "content": "BGP sessions are established over TCP on port 179 between neighbors (eBGP between autonomous systems, iBGP inside), and the sides exchange OPEN, UPDATE, KEEPALIVE and NOTIFICATION messages. A route is described by a prefix and attributes: AS_PATH, NEXT_HOP, LOCAL_PREF, MED, ORIGIN, COMMUNITY. Selection goes in order: highest LOCAL_PREF, shortest AS_PATH, then other attributes and the neighbor address; AS_PATH also prevents loops, because a route is rejected if the path already contains the local AS. KEEPALIVE confirms that the session is alive, and NOTIFICATION reports an error and closes it."
+        },
+        {
+          "title": "The trust vulnerability",
+          "content": "Base BGP does not check who owns a prefix and who may announce it: an announcement is accepted from a neighbor if it looks better than the current one. Hence three scenarios: a route leak, when someone's own prefixes are given to others, prefix hijacking by an attacker or by mistake, and route withdrawal during a configuration failure. Protection is built in layers: strict neighbor filtering, limiting announcement length, IRR databases, RPKI with cryptographically signed ROA and origin validation; BGPsec protects the path itself but is rarely deployed in practice."
+        },
+        {
+          "title": "Scale and economics",
+          "content": "BGP is not only a technical but also a contractual system: who pays whom is set by commercial agreements (peering and transit), and routes spread along the chain of neighbors. The global routing table contains hundreds of thousands of IPv4 prefixes and grows year by year, so convergence after a failure takes noticeable time. An error at one large provider or in a filter can withdraw thousands of routes and cut off whole networks; that is why announcement monitoring, a maximum prefix limit from a neighbor and public incident logs have become part of the internet's engineering culture."
         }
       ],
       "artifacts": [
@@ -478,23 +580,35 @@
           "rows": [
             {
               "label": "First version",
-              "value": "1989, RFC 1105"
+              "value": "1989, RFC 1105 (Lougheed, Rekhter)"
             },
             {
               "label": "BGP-4",
-              "value": "1994, RFC 1654; current RFC 4271 (2006)"
+              "value": "1994, RFC 1654"
+            },
+            {
+              "label": "Current standard",
+              "value": "RFC 4271 (2006)"
             },
             {
               "label": "Transport",
               "value": "TCP, port 179"
             },
             {
-              "label": "Unit of exchange",
-              "value": "route announcements and AS-path"
+              "label": "Attributes",
+              "value": "AS_PATH, NEXT_HOP, LOCAL_PREF, MED, COMMUNITY"
+            },
+            {
+              "label": "Autonomous systems",
+              "value": "16-bit historically; 32-bit per RFC 6793 (2012)"
             },
             {
               "label": "Protection",
-              "value": "RPKI (RFC 6480, 2012) and origin validation"
+              "value": "RPKI (RFC 6480, 2012), origin validation (RFC 6811, 2013)"
+            },
+            {
+              "label": "Known incidents",
+              "value": "YouTube, 2008; Facebook outage, 2021"
             },
             {
               "label": "Use",
@@ -509,10 +623,10 @@
     },
     "net-akamai": {
       "title": "Akamai",
-      "what": "A content delivery network that places copies of data closer to the user.",
-      "who": "1998, Massachusetts Institute of Technology; founders — Tom Leighton and Daniel Lewin.",
-      "hook": "The problem was framed as mathematics: how to distribute copies across thousands of servers so that the average distance to the user becomes minimal.",
-      "why": "The first experience of cutting latency not through channel bandwidth but through geography — copies of data were placed closer to the user. The idea of a content delivery network changed the face of the modern web and became the basis for similar systems such as Netflix Open Connect.",
+      "what": "Akamai Technologies is an American content delivery network (CDN) that places copies of data on edge servers closer to the user and chooses routes based on network conditions.",
+      "who": "The company was founded on August 20, 1998 in Cambridge, Massachusetts, by MIT professor Tom Leighton and graduate student Daniel Lewin, together with Jonathan Seelig and Randall Kaplan. Its NASDAQ listing (ticker AKAM) took place on October 29, 1999: shares were priced at $26 and closed above $145 — a gain of more than 458% on the first day. Daniel Lewin died on September 11, 2001 aboard American Airlines flight 11.",
+      "hook": "The problem was framed as mathematics: how to distribute copies across thousands of servers so that the average distance to the user becomes minimal. The solution grew out of 1997 MIT research on consistent hashing: when a node leaves, only a small part of the keys is redistributed rather than the whole cache. The name 'Akamai' is a Hawaiian word meaning 'smart, clever'.",
+      "why": "Akamai was the first to show that latency can be cut not through channel bandwidth but through geography: a copy of content on a server next to the user saves tens of milliseconds on every request. The idea of a content delivery network changed the web: Cloudflare, Amazon CloudFront and Netflix Open Connect work on this model. At the same time the concentration risk appeared: an outage of one large CDN in 2021 knocked out hundreds of sites for an hour, and that became as much a lesson as the technology itself. The technology became infrastructure long ago: no large service manages without a CDN today, and the network itself has turned into a separate industry.",
       "links": [
         "cache",
         "anycast",
@@ -524,8 +638,16 @@
       ],
       "blocks": [
         {
-          "title": "What It Solves and Its Limitations",
-          "content": "Akamai places copies of content on servers closer to users and chooses routes based on network conditions, reducing latency and load on origin servers. Dependence on a single CDN creates a concentration risk: a major outage affects many websites at once."
+          "title": "How the network works",
+          "content": "Akamai does not own the content: it leases sites from operators, installs servers there and solves two tasks — routing and caching. DNS balancing and anycast direct the user to the nearest node, and if a node or link degrades, traffic switches to a neighbour. At the edge, HTTP cache rules, connection acceleration, DDoS protection and, in recent years, edge computing are enabled. The client side is a DNS answer pointing to the nearest node and caching rules for the browser: static assets are served with a long lifetime, while dynamic responses get a short one so they do not go stale. Nodes are connected by an internal network that updates copies and collects telemetry."
+        },
+        {
+          "title": "Economics and scale",
+          "content": "A CDN changes the economics of traffic: operators are paid for hosting servers, while sites get less load on origin servers and fewer peaks. Akamai earns from subscriptions for traffic and services, and in 2014, after buying Prolexic, added DDoS protection. The company publishes the exact number of nodes and countries itself; these figures change from year to year, so they must be checked at the date of access. For large customers, not only the price per gigabyte matters but also predictability: the contract fixes bandwidth and acceptable latency, and under peak loads traffic is spread across several nodes."
+        },
+        {
+          "title": "Limitations and risks",
+          "content": "The main risk is concentration: one CDN serves thousands of sites, so its outage becomes a shared one. The second is trust: an edge node sees decrypted TLS traffic if it serves the certificate, and thus turns into an attractive target. The third is the complexity of caching: stale copies and rule mistakes lead to old content being served. That is why large services keep several CDNs and their own networks such as Netflix Open Connect. Finally, there is a legal aspect: copies of data may end up in another country, and data-residency requirements have to be taken into account when choosing nodes."
         }
       ],
       "artifacts": [
@@ -534,31 +656,39 @@
           "rows": [
             {
               "label": "Founded",
-              "value": "1998"
+              "value": "August 20, 1998"
             },
             {
               "label": "Founders",
-              "value": "Tom Leighton and Daniel Lewin"
+              "value": "Tom Leighton and Daniel Lewin (co-founders Jonathan Seelig, Randall Kaplan)"
             },
             {
               "label": "Origin",
-              "value": "MIT research on content placement algorithms"
+              "value": "consistent hashing, MIT research of 1997"
             },
             {
               "label": "Headquarters",
               "value": "Cambridge, Massachusetts"
             },
             {
-              "label": "Model",
-              "value": "content delivery network (CDN) and edge computing"
+              "label": "IPO",
+              "value": "October 29, 1999, NASDAQ: AKAM"
             },
             {
-              "label": "IPO",
-              "value": "1999"
+              "label": "Offer price",
+              "value": "$26; closed above $145 (+458%)"
+            },
+            {
+              "label": "Model",
+              "value": "CDN, edge computing, DDoS protection (Prolexic, 2014)"
             },
             {
               "label": "Role",
               "value": "caching and routing traffic closer to the user"
+            },
+            {
+              "label": "Related systems",
+              "value": "Cloudflare, Amazon CloudFront, Netflix Open Connect"
             }
           ],
           "source": "Akamai — company history — https://www.akamai.com/company/company-history; Wikipedia \"Akamai Technologies\" — https://en.wikipedia.org/wiki/Akamai_Technologies",
@@ -569,10 +699,10 @@
     },
     "net-cherv-morrisa-1988": {
       "title": "Morris worm (1988)",
-      "what": "The first mass network worm, which brought down a significant part of the early internet.",
-      "who": "November 2, 1988, Robert Morris, Cornell.",
-      "hook": "The mistake was in the program itself: it replicated faster than the author expected and filled machines with copies.",
-      "why": "The first mass incident of its kind: it showed how vulnerable the early network was when a single program could take down many machines at once. After this case, network security stopped being treated as a theoretical problem.",
+      "what": "The Morris worm was the first mass network worm: on November 2, 1988 it infected about 6,000 machines and became the first major network security incident in the history of the internet.",
+      "who": "November 2, 1988, around 20:30 US Eastern Time. The author was Robert Tappan Morris, a Cornell University graduate student who released the program from a machine at MIT. In 1990 a court found him guilty under the Computer Fraud and Abuse Act; the sentence was 3 years of probation, 400 hours of community service and a $10,050 fine. An appellate court upheld the conviction in 1991.",
+      "hook": "The mistake was in the program itself: Morris built in a reinfection probability of 1 in 7 so that the worm would not stop on already infected machines, and miscalculated. Copies multiplied faster than he expected, filled memory and CPU, and the machines simply stopped responding.",
+      "why": "The incident showed how vulnerable the early network was when one program could bring down many machines at once. Machines froze and dropped off the network, the investigation took several days, and the public first learned about the worm from newspapers. After that, network security stopped being treated as a theoretical problem: CERT/CC appeared in December 1988, and the Computer Fraud and Abuse Act of 1986 got its first high-profile defendant.",
       "links": [
         "Sendmail",
         "finger",
@@ -580,12 +710,21 @@
       ],
       "sources": [
         "CERT/CC, 1988 report",
-        "United States v. Morris — court documents"
+        "United States v. Morris — court documents",
+        "Wikipedia \"Morris worm\""
       ],
       "blocks": [
         {
-          "title": "Timeline and Lessons",
-          "content": "The worm deliberately exploited bugs in sendmail and finger, but a miscalculation in reinfection turned it into a self-destructing attack. The incident showed the need for coordination and led to the creation of CERT/CC in December 1988."
+          "title": "How the worm worked",
+          "content": "The worm used three vectors: the debug mode of sendmail, a buffer overflow in fingerd and rsh login with trusted hosts and dictionary-based password guessing. On an infected machine it spawned copies, encrypted them to hide process names and sent new copies across the network. Morris tried to stop the spread by posting an anonymous message to Usenet, but it was already too late. Curiously, the program did not destroy files directly: the harm came from load — every copy consumed memory and CPU, and reinfection started new chains. By his own account, Morris only wanted to measure the size of the network."
+        },
+        {
+          "title": "Scale and consequences",
+          "content": "Morris's estimate is about 6,000 machines, roughly 10% of the internet at the time, on the order of 60,000 nodes. Some computers had to be rebooted, mail queues stalled, research was interrupted; damage was estimated at different sums. The incident prompted the creation in December 1988 of the CERT/CC coordination centre at Carnegie Mellon University and accelerated work on security standards and an administrators' code of conduct. Estimates of the number of infected machines differ: most often the same 6,000 out of about 60,000 connected computers are cited. An exact count was impossible, because the network had no single registry of nodes and administrators disconnected machines from the network."
+        },
+        {
+          "title": "Trial and lessons",
+          "content": "Morris became the first person convicted under the Computer Fraud and Abuse Act of 1986. The 1990 sentence was 3 years of probation, 400 hours of community service and a $10,050 fine; the 1991 appeal failed. The case showed that the law lags behind technology and that the scale of an attack depends not only on intent but also on a one-line mistake. The security lesson is simple: a program must check whether a machine is already infected, and administrators must filter incoming connections. The response was built hot on the trail: administrators shut down mail and network services, and recommendations followed to check suspicious processes and limit trust between machines. The Morris case was discussed as the first time a program, rather than a person, became the instrument of a crime."
         }
       ],
       "artifacts": [
@@ -594,30 +733,42 @@
           "rows": [
             {
               "label": "Date",
-              "value": "November 2, 1988"
+              "value": "November 2, 1988, around 20:30 US Eastern Time"
             },
             {
               "label": "Author",
-              "value": "Robert Tappan Morris, Cornell"
+              "value": "Robert Tappan Morris, Cornell graduate student"
             },
             {
               "label": "Vectors",
-              "value": "sendmail, finger, rsh/exec, weak passwords"
+              "value": "sendmail, buffer overflow in fingerd, rsh, password guessing"
             },
             {
               "label": "Scale",
-              "value": "about 6,000 machines (about 10% of the early internet)"
+              "value": "about 6,000 machines (roughly 10% of the internet, on the order of 60,000 nodes)"
+            },
+            {
+              "label": "Author's mistake",
+              "value": "reinfection probability of 1 in 7"
             },
             {
               "label": "Consequences",
-              "value": "ARPANET down for a day, creation of CERT/CC"
+              "value": "machines froze, CERT/CC created in December 1988"
             },
             {
               "label": "Trial",
-              "value": "US v. Morris, 1991, probation and fine"
+              "value": "1990: 3 years probation, 400 hours of service, $10,050 fine"
+            },
+            {
+              "label": "Appeal",
+              "value": "1991, conviction upheld"
+            },
+            {
+              "label": "Significance",
+              "value": "first major network incident; first conviction under the CFAA of 1986"
             }
           ],
-          "source": "CERT/CC, 1988 report — https://www.cert.org/historical/advisories/CA-1988-01.cfm; United States v. Morris — court documents — https://law.justia.com/cases/federal/appellate-courts/F2/928/504/",
+          "source": "CERT/CC, 1988 report — https://www.cert.org/historical/advisories/CA-1988-01.cfm; United States v. Morris — court documents — https://law.justia.com/cases/federal/appellate-courts/F2/928/504/; Wikipedia \"Morris worm\" — https://en.wikipedia.org/wiki/Morris_worm",
           "author": "Atlas team",
           "license": "Atlas original work"
         }
@@ -625,10 +776,10 @@
     },
     "net-bgp-haydzhek-youtube-2008": {
       "title": "YouTube BGP hijack (2008)",
-      "what": "An incident in which a Pakistani provider accidentally announced YouTube routes to the whole world.",
-      "who": "February 24, 2008, Pakistan Telecom and PCCW.",
-      "hook": "Instead of blocking one site inside the country, YouTube traffic went to Pakistan for several hours and \"disappeared\" for half the planet.",
-      "why": "The best-known object lesson on trust in the internet: the network relies on providers' statements, not on verification of them. The incident showed how a single local routing error can cut half the world off from a site for several hours.",
+      "what": "The February 24, 2008 YouTube BGP hijack was an incident in which the Pakistani operator Pakistan Telecom (AS17557), trying to block the site inside the country, announced a more specific route to YouTube's network to the whole world.",
+      "who": "February 24, 2008, around 18:47 UTC. Pakistan Telecom (PTCL, AS17557) announced the prefix 208.65.153.0/24, while YouTube (AS36561) announced the network 208.65.152.0/22. The upstream PCCW Global (AS3491) passed the announcement on, and traffic from a large part of the world went to Pakistan.",
+      "hook": "The Pakistani authorities demanded that YouTube be blocked, but instead of filtering, the provider announced a subnet of the site via BGP. The longer /24 prefix beat /22 in routing tables around the world, and for several hours the site was unavailable to a large share of users.",
+      "why": "The incident became the clearest lesson in trust on the internet: BGP accepts route announcements on faith, without checking the right to a prefix. One local mistake at an operator cut part of the world off from YouTube for a couple of hours and pushed the industry toward RPKI and prefix filtering. Years later the story repeated in other countries, but the scheme remained the same: whoever announces the more specific route gets the traffic. For operators this is a lesson about the price of trust: a route to someone else's network cannot be verified without external data, and one engineer's local decision turns into a global outage.",
       "links": [
         "BGP",
         "RPKI",
@@ -636,12 +787,21 @@
       ],
       "sources": [
         "RIPE NCC — YouTube hijacking: a RIS case study",
-        "Wikipedia \"Border Gateway Protocol\""
+        "Wikipedia \"Border Gateway Protocol\"",
+        "Renesys Blog — Pakistan hijacks YouTube (University of Waterloo archive)"
       ],
       "blocks": [
         {
-          "title": "Timeline and Lessons",
-          "content": "A Pakistani provider tried to block YouTube inside the country but announced a route globally. Hong Kong PCCW accepted and propagated the announcement, after which a significant share of users could not open the site; the incident became an argument for RPKI and prefix filtering."
+          "title": "Timeline",
+          "content": "The trigger was an order of the Pakistani authorities to block YouTube because of a video insulting Islam. The operator Pakistan Telecom (AS17557) began announcing the prefix 208.65.153.0/24 — a subnet of YouTube's network (208.65.152.0/22, AS36561). The upstream PCCW Global (AS3491) accepted the announcement and propagated it, and other operators chose the more specific route by the longest prefix match rule. Traffic from many countries went to Pakistan and dropped there; about two hours later the announcement was withdrawn and access returned. Notably, the announcement came not from an attacker but from an operator carrying out a regulator's order: the filtering configuration itself was wrong and affected not only domestic users but also users abroad."
+        },
+        {
+          "title": "Why BGP trusts",
+          "content": "BGP is a path-vector protocol: routers exchange network announcements and choose a path by prefix length, AS path length, local preferences and other attributes. It has no built-in proof of the right to announce a network: any participant can claim someone else's network. Protection appeared later in the form of RPKI — records signed with a cryptographic key about the owner of a prefix — as well as border filters: reject overly long prefixes and discard private and foreign addresses. That is why the length of an announced prefix is the first thing to watch: the longest match rule was designed for convenient route aggregation, but without verification it also allows anyone to hijack another network by announcing it with greater precision."
+        },
+        {
+          "title": "Lessons and consequences",
+          "content": "The case showed that country-level blocking easily turns into a global outage: a national operator announces a route not locally but to all its upstreams. After 2008, monitoring systems such as RIPE RIS and BGPStream and public post-mortems of hijacks appeared. The measures are inexpensive: sign an ROA for your prefixes, enable origin validation on routers, limit the number of prefixes accepted from customers. They do not rule out mistakes, but they raise the price of an accidental announcement. A separate conclusion concerns transparency: without public BGP monitoring data such an incident would be noticed only from user complaints. Today routing tables and prefix changes are available to researchers, which makes it possible to investigate hijacks while they are fresh and to identify those responsible."
         }
       ],
       "artifacts": [
@@ -650,15 +810,27 @@
           "rows": [
             {
               "label": "Date",
-              "value": "February 24, 2008"
+              "value": "February 24, 2008, around 18:47 UTC"
             },
             {
               "label": "Participants",
-              "value": "Pakistan Telecom (PTCL) and PCCW"
+              "value": "Pakistan Telecom (PTCL, AS17557) and PCCW Global (AS3491)"
+            },
+            {
+              "label": "YouTube network",
+              "value": "AS36561, 208.65.152.0/22"
+            },
+            {
+              "label": "Hijacked prefix",
+              "value": "208.65.153.0/24"
             },
             {
               "label": "Cause",
-              "value": "announcement of a more specific YouTube prefix"
+              "value": "order of the Pakistani authorities to block YouTube; announcement of a more specific prefix"
+            },
+            {
+              "label": "Mechanism",
+              "value": "longest prefix match rule in BGP"
             },
             {
               "label": "Duration",
@@ -666,14 +838,14 @@
             },
             {
               "label": "Consequences",
-              "value": "YouTube traffic went to Pakistan and became unavailable to part of the world"
+              "value": "traffic went to Pakistan; the site became unavailable to part of the world"
             },
             {
               "label": "Lesson",
-              "value": "BGP trust without RPKI and filtering"
+              "value": "RPKI origin validation, prefix filtering, max-prefix"
             }
           ],
-          "source": "RIPE NCC — YouTube hijacking: a RIS case study — https://www.ripe.net/publications/news/industry-developments/youtube-hijacking-a-ripe-ncc-ris-case-study; Wikipedia \"Border Gateway Protocol\" — https://en.wikipedia.org/wiki/Border_Gateway_Protocol",
+          "source": "RIPE NCC — YouTube hijacking: a RIS case study — https://www.ripe.net/publications/news/industry-developments/youtube-hijacking-a-ripe-ncc-ris-case-study; Wikipedia \"Border Gateway Protocol\" — https://en.wikipedia.org/wiki/Border_Gateway_Protocol; Renesys Blog — Pakistan hijacks YouTube — https://crysp.uwaterloo.ca/courses/cs458/W11-lectures/local/www.renesys.com/blog/2008/02/pakistan_hijacks_youtube_1.shtml.html",
           "author": "Atlas team",
           "license": "Atlas original work"
         }

@@ -76,23 +76,31 @@
   "articles": {
     "cn-magnavox-odyssey": {
       "title": "Magnavox Odyssey",
-      "what": "The first commercial home video game console.",
-      "who": "September 1972, Magnavox, Ralph Baer.",
-      "hook": "The console had no processor at all — only discrete logic — and the \"games\" were defined by transparent overlays placed on the TV screen.",
-      "why": "The first commercial home console: simple electronics and an affordable price let it claim an empty niche in time. It is with Odyssey that the history of home video games begins.",
+      "what": "Magnavox Odyssey (1972) is the first commercial home video game console: it plugged into an ordinary television, had no processor at all and worked on discrete logic. The box included two analog controllers with knobs, a set of switch cartridges and transparent overlays placed on the TV screen.",
+      "who": "The console was released by Magnavox in September 1972. The project grew out of the «Brown Box» prototype, which engineer Ralph Baer and his colleagues built in 1966–1968 at Sanders Associates. Magnavox bought the rights and received a patent in 1973, having filed for «television gaming apparatus» back in 1969. In the US the novelty cost $99.95.",
+      "hook": "The console had no processor at all — only discrete logic — and the «games» were defined by transparent overlays placed on the TV screen. The electronics drew only glowing dots and lines, while switches in the cartridge selected the mode of movement. Two controllers with knobs moved a spot on the screen, the players kept score with a pencil on paper, and there was no sound at all.",
+      "why": "The first commercial home console: simple electronics and an affordable price let it claim an empty niche in time. It is with Odyssey that the history of home video games begins, and its patents for a decade became a source of licensing revenue for Magnavox and a subject of lawsuits with competitors. The console showed that a living-room television could be not only a receiver but also a gaming device, and the very idea of playing on a screen stopped seeming strange to buyers and shops.",
       "links": [
         "Pong",
         "television",
         "overlay films."
       ],
       "sources": [
-        "Wikipedia, \"Magnavox Odyssey\"",
+        "Wikipedia, Magnavox Odyssey",
         "Computer History Museum, catalog"
       ],
       "blocks": [
         {
-          "title": "Features and Legacy",
-          "content": "Odyssey had no processor: game objects were drawn by electronics, and the field was defined by a film placed over the TV screen. It was the first commercial home console, opening the market for consumer video games."
+          "title": "Origin and patent",
+          "content": "Ralph Baer first formulated the idea of television games in 1951 while working at Loral Corporation, but he could implement it only at Sanders Associates: in 1966 the «Brown Box» prototype appeared, and by 1968 it had seven play modes and a light gun. Magnavox bought the rights to the device and released it in September 1972 under the name Odyssey. In April 1973 Baer and his co-authors received a US patent, which later became the subject of long licensing disputes. At first Magnavox sold the console only through its own stores, and in 1975 it released the simplified Odyssey 100 model, which started a line of budget consoles."
+        },
+        {
+          "title": "How it worked",
+          "content": "The overlay film set the layout: a tennis court, a hockey rink or a track. The console stored neither score nor rules: the players themselves followed the result by the cells drawn on the film. The electronics drew only a few rectangles and moving spots on the screen, and a player adjusted the position of his spot with a knob on the controller; the second knob adjusted the trajectory of the ball. Because of this, the field and the objects looked different in every game, although the set of electronic blocks remained the same; additional sets of overlays with new games were sold separately. The light gun for the shooting gallery had to be bought separately."
+        },
+        {
+          "title": "Market and legacy",
+          "content": "At first sales were slow: Magnavox dealers often convinced buyers that the console worked only with televisions of the same brand, and shops were in no hurry to put the unusual product on their shelves. On the other hand, other manufacturers, including Atari, acquired licences to the Magnavox patents in the mid-1970s: Atari settled its dispute with Magnavox and began paying royalties. In total Odyssey sold about 350,000 units — modest by the standards of the Atari 2600, yet enough to prove that home games had a market. Then came Home Pong (1975) and the Odyssey 100 line, and for the industry it was the first lesson in how much good advertising and retail matter."
         }
       ],
       "artifacts": [
@@ -130,9 +138,13 @@
             {
               "label": "Sales",
               "value": "about 350,000 (estimate)"
+            },
+            {
+              "label": "Patent",
+              "value": "granted in 1973"
             }
           ],
-          "source": "Wikipedia \"Magnavox Odyssey\" — https://en.wikipedia.org/wiki/Magnavox_Odyssey; Computer History Museum, catalog — https://www.computerhistory.org/collections/catalog/?q=Magnavox+Odyssey",
+          "source": "Wikipedia, Magnavox Odyssey — https://en.wikipedia.org/wiki/Magnavox_Odyssey; Computer History Museum, catalog — https://www.computerhistory.org/collections/catalog/?q=Magnavox+Odyssey",
           "author": "Atlas team",
           "license": "Atlas original work"
         }
@@ -140,23 +152,31 @@
     },
     "cn-atari-2600": {
       "title": "Atari 2600",
-      "what": "A cartridge console that set the format of home gaming for a decade.",
-      "who": "September 1977, Atari, $199.",
-      "hook": "At first Atari did not allow third-party developers; programmers who left the company founded Activision in 1979, and the flood of third-party cartridges became one of the causes of the 1983 crisis.",
-      "why": "An example of how platform openness can backfire: third-party developers drove rapid growth, but the lack of quality control and overproduction led to the market crash of 1983.",
+      "what": "Atari 2600 (Atari VCS) is a cartridge console that set the format of home video games for a decade. Inside it had a MOS 6507 processor at 1.19 MHz, only 128 bytes of RAM and the TIA video chip: games were stored on 2–4 KB cartridges, and they were controlled by one-button joysticks.",
+      "who": "The console was released by Atari in September 1977 at $199: the hardware was designed by Jay Miner, Steve Mayer, Joe Decuir and Ron Milner, and the working name was «Stella». At first the machine was called Atari VCS, and the name Atari 2600 took hold in 1982. In total about 30 million consoles were sold, and production continued until 1992.",
+      "hook": "At first Atari did not allow third-party developers: programmers who left the company founded Activision in 1979 and began releasing cartridges on their own. The flood of third-party games filled the shelves, but the lack of quality control and cartridge overproduction became one of the causes of the 1983 video game crash. The bundled game was Combat, a simple two-player tank battle that became a model for a whole genre.",
+      "why": "An example of how platform openness can backfire: third-party developers drove rapid growth, but the lack of quality control and overproduction led to the market crash of 1983. Yet the machine itself remained affordable and easy to understand: a cheap processor, cartridges and one joystick per player made games a mass product, and the lesson about quality control was later learned by Nintendo and Sony.",
       "links": [
         "crash of 1983",
         "Activision",
         "cartridges."
       ],
       "sources": [
-        "Wikipedia \"Atari 2600\"",
+        "Wikipedia, Atari 2600",
         "Computer History Museum, catalog"
       ],
       "blocks": [
         {
-          "title": "Promise vs. Reality",
-          "content": "Platform openness drove rapid growth: programmers who left Atari founded Activision in 1979, and third-party publishers filled the shelves. But the flood of low-quality games and cartridge overproduction became one of the causes of the 1983 video game crash."
+          "title": "Hardware and price",
+          "content": "The MOS 6507 processor was a simplified version of the 6502: its address space and pin count were cut to make assembly cheaper. The TIA video chip handled picture and sound, while the 6532 chip handled input and 128 bytes of memory. Programmers wrote games almost as in 6502 assembly: every screen line was updated by hand, and sprites consisted of a few bands. The $199 price and 2–4 KB cartridges made the console affordable for the mass buyer. The cartridge itself played the role of an operating system: it held both code and data, while the console only supplied power and read addresses."
+        },
+        {
+          "title": "Open platform and Activision",
+          "content": "For a long time Atari did not grant licences to third-party publishers and required that games be made only by its own teams. In 1979 four programmers — David Crane, Larry Kaplan, Alan Miller and Bob Whitehead — left and founded Activision, the first independent studio for home consoles. Atari sued, but in 1982 the dispute ended in a settlement, and third-party cartridges poured onto the market. Within a few years their share became noticeable, the shelves filled with knock-offs and mediocre games, and buyers stopped telling what was worth buying."
+        },
+        {
+          "title": "The 1983 crash and the lesson",
+          "content": "The peak came in 1982: Atari released the Pac-Man port and a game based on the film «E.T.», on which it staked huge hopes, but the print runs did not pay off fully, and warehouses filled with unsold cartridges. In 1983 the North American video game market collapsed: retail chains stopped ordering new titles, Atari itself suffered multimillion losses, and in 1984 Warner Communications sold the loss-making console business to Jack Tramiel. The lesson was simple: openness of a platform without quality control and without limits on output inflates the market faster than the buyer can digest it. Nintendo took this into account, returning in 1985 with strict licensing and a protection chip, while the Atari 2600 stayed on sale for several more years as a cheap console for children."
         }
       ],
       "artifacts": [
@@ -194,9 +214,13 @@
             {
               "label": "Sales",
               "value": "about 30 million"
+            },
+            {
+              "label": "Name",
+              "value": "Atari VCS, renamed Atari 2600 in 1982"
             }
           ],
-          "source": "Wikipedia \"Atari 2600\" — https://en.wikipedia.org/wiki/Atari_2600; Computer History Museum, catalog — https://www.computerhistory.org/collections/catalog/?q=Atari+2600",
+          "source": "Wikipedia, Atari 2600 — https://en.wikipedia.org/wiki/Atari_2600; Computer History Museum, catalog — https://www.computerhistory.org/collections/catalog/?q=Atari+2600",
           "author": "Atlas team",
           "license": "Atlas original work"
         }
@@ -204,23 +228,31 @@
     },
     "cn-nes-famicom": {
       "title": "NES / Famicom",
-      "what": "The console that restored the market after the 1983 crash.",
-      "who": "July 15, 1983 (Japan), October 18, 1985 (US), Nintendo, $179.99.",
-      "hook": "The 10NES chip blocked unlicensed cartridges, and licensed NES cartridges were manufactured at Nintendo's facilities — this is how the platform-control model was born.",
-      "why": "A turning point: to restore trust in the market after the crash, Nintendo introduced strict quality control and licensing. Controversial as it was, this model revived the industry and set the rules for the platforms that followed.",
+      "what": "NES (Nintendo Entertainment System, in Japan — Famicom) is the console that restored trust in the market after the 1983 crash. The Ricoh 2A03 processor ran at 1.79 MHz, there were 2 KB of RAM, and games were supplied on cartridges that Nintendo manufactured at its own facilities and protected with the 10NES chip.",
+      "who": "Famicom was released in Japan on July 15, 1983, and the NES on October 18, 1985 in New York as a test launch; nationwide sales unfolded in 1986. In the US the console cost $179.99. The console was designed by Masayuki Uemura's team at Nintendo R&D2. The final total for NES and Famicom was 61.91 million units.",
+      "hook": "The 10NES chip blocked unlicensed cartridges, and licensed NES cartridges were manufactured at Nintendo's facilities — this is how the platform-control model was born. A publisher paid for a licence and ordered the print run from Nintendo itself, receiving a seal of quality; in return the company guaranteed to stores that no low-quality game would appear on the shelf.",
+      "why": "A turning point: to restore trust in the market after the crash, Nintendo introduced strict quality control and licensing. Controversial as it was, this model revived the industry and set the rules for the platforms that followed: a licence, a share of sales, a ban on unofficial cartridges. At the same time the console received a large game library — from Super Mario Bros. to The Legend of Zelda — and third-party publishers had to play by Nintendo's rules. For publishers this meant stable sales and clear deadlines, and for buyers predictable quality.",
       "links": [
         "Seal of Quality",
         "10NES",
         "Super Mario Bros."
       ],
       "sources": [
-        "Wikipedia \"Nintendo Entertainment System\"",
+        "Wikipedia, Nintendo Entertainment System",
         "Atari Games v. Nintendo — court documents"
       ],
       "blocks": [
         {
-          "title": "Promise vs. Reality",
-          "content": "After the 1983 crash, Nintendo restored retailer confidence through quality control and licensing: NES cartridges were manufactured at Nintendo's facilities, and the 10NES chip blocked unlicensed cartridges. The model restored the market but gave Nintendo enormous power over publishers."
+          "title": "Quality control and licence",
+          "content": "Before the NES, retail was afraid to order games after 1983, when the shelves ended up crammed with unsold cartridges. Nintendo offered stores a deal: the company itself selected the games, printed the cartridges on its own lines and put a seal of quality on the box. A licensee could release a limited number of games a year and had no right to make cartridges for other platforms. Such a contract gave Nintendo control over the library and a share of the revenue from every cartridge sold, while publishers gained access to a market that was growing again. Retail got a simple argument in favour of Nintendo: less risk that goods would stay in the warehouse. Printing on its own lines also allowed faster print runs and more accurate planning of deliveries to stores."
+        },
+        {
+          "title": "How 10NES protected the platform",
+          "content": "The 10NES chip sat both in the console and in every licensed cartridge: on power-up they exchanged a code and started a game only on a match. The console would not run unlicensed cartridges. In 1988 Nintendo sued Atari Games: its subsidiary Tengen bypassed the chip by releasing unlicensed cartridges, and the case reached an appellate court in 1992. The court held that copying the 10NES code, obtained by deceit from the US Copyright Office, was not fair use; the case became one of the first major precedents on reverse engineering of software."
+        },
+        {
+          "title": "Market and legacy",
+          "content": "The NES brought buyers' interest back and set the bar for the industry for a decade. Nintendo sold 61.91 million NES and Famicom units and released a whole string of hits: Super Mario Bros. (1985), The Legend of Zelda (1986), Metroid (1986). Sega and later Sony took up the control model: a licensing contract, in-house manufacturing of media and a fee on every cartridge. On the other hand, Nintendo's monopoly on manufacturing NES cartridges became the first loud dispute over where platform protection ends and unfair competition begins; some of the lawsuits dragged on for years."
         }
       ],
       "artifacts": [
@@ -252,6 +284,10 @@
               "value": "256×240, 54 colors"
             },
             {
+              "label": "US price",
+              "value": "$179.99"
+            },
+            {
               "label": "Sales",
               "value": "61.91 million NES/Famicom"
             },
@@ -260,7 +296,7 @@
               "value": "10NES lockout chip"
             }
           ],
-          "source": "Wikipedia \"Nintendo Entertainment System\" — https://en.wikipedia.org/wiki/Nintendo_Entertainment_System; Atari Games v. Nintendo — court documents — https://law.justia.com/cases/federal/appellate-courts/F2/975/832/",
+          "source": "Wikipedia, Nintendo Entertainment System — https://en.wikipedia.org/wiki/Nintendo_Entertainment_System; Atari Games v. Nintendo — court documents — https://law.justia.com/cases/federal/appellate-courts/F2/975/832/",
           "author": "Atlas team",
           "license": "Atlas original work"
         }
@@ -268,10 +304,10 @@
     },
     "cn-playstation": {
       "title": "PlayStation",
-      "what": "The CD console that changed the market leader.",
-      "who": "December 3, 1994 (Japan), September 9, 1995 (US), Sony, $299.",
-      "hook": "Sony entered the market after its split with Nintendo over the CD add-on project for the SNES and bet on the CD-ROM: cheap media lowered the cost of releasing games for publishers.",
-      "why": "A demonstration that media can matter no less than the processor: CD-ROM made games cheaper to produce and attracted more publishers, ensuring a broad library and a change of market leader.",
+      "what": "PlayStation (PS1) is Sony's CD console, released in Japan on December 3, 1994 and in the US on September 9, 1995 at $299. Inside was an R3000A processor at 33.3 MHz, 2 MB of RAM and 1 MB of video memory, and the media was not a cartridge but a cheap compact disc.",
+      "who": "The console was released by Sony Interactive Entertainment, then Sony Computer Entertainment, to the design led by Ken Kutaragi. Development began after the split with Nintendo: in 1988 the two companies agreed on a CD drive for the SNES, but in 1991 Nintendo announced an alliance with Philips, and Sony carried the project through to its own console. The US price was $299, and sales until the end of production were 102.49 million units.",
+      "hook": "Sony entered the market after its split with Nintendo over the CD add-on project for the SNES and bet on the CD-ROM: cheap media lowered the cost of releasing games for publishers. A cartridge cost a publisher noticeably more than a disc, so the PlayStation promised big profits to both publishers and developers, and the large disc capacity allowed storing video clips and full music.",
+      "why": "A demonstration that media can matter no less than the processor: CD-ROM made games cheaper to produce and attracted more publishers, ensuring a broad library and a change of market leader. Square moved Final Fantasy VII from the Nintendo 64 to the PlayStation in 1997, and it became a symbol of the turning point: Nintendo 64 cartridges (1996) could not hold the volumes needed for big role-playing games. In addition, the bet on the compact disc lowered the price of a game for the buyer: new hits in retail cost less than the cartridge releases of competitors. It was the alliance with publishers and the bet on the disc that let Sony overtake Nintendo and Sega.",
       "links": [
         "CD-ROM",
         "Square",
@@ -279,12 +315,20 @@
       ],
       "sources": [
         "Sony Interactive Entertainment, history",
-        "Wikipedia \"PlayStation\""
+        "Wikipedia, PlayStation"
       ],
       "blocks": [
         {
-          "title": "Promise vs. Reality",
-          "content": "Sony entered the market after its split with Nintendo over the CD add-on project for the SNES and bet on the CD-ROM. Cheap media lowered publishers' costs of releasing games and helped PlayStation become the leader of its generation."
+          "title": "From SNES CD to PlayStation",
+          "content": "In 1988 Sony and Nintendo signed an agreement to develop a CD drive for the Super Nintendo, called the SNES CD-ROM. At the Consumer Electronics Show in June 1991, Nintendo unexpectedly announced a partnership with Philips, and Sony was left without a partner. Instead of the drive, Sony with Ken Kutaragi decided to release its own console and founded Sony Computer Entertainment in November 1993. The Japanese launch took place on December 3, 1994; by that time the game library was only taking shape, but the bet on the disc and three-dimensional graphics had already been made."
+        },
+        {
+          "title": "Hardware and 3D graphics",
+          "content": "The PlayStation was built around the MIPS R3000A processor at 33.3 MHz, to which a GTE geometry coprocessor and a compression engine were added. The console could compute three-dimensional polygons and apply textures, and the CD-ROM held hundreds of megabytes — enough for music and video. Developers received cheap media and a clear set of libraries, so porting games from arcades and the PC became easier. A gamepad with two analog sticks and vibration appeared in 1997 and also became a standard for the consoles that followed. The console's memory was small, but developers learned to save it through streaming data from the disc."
+        },
+        {
+          "title": "Library and change of leader",
+          "content": "Publishers decided the success: Square, Enix, Capcom, Konami and Namco readily released games on CD, because printing discs cost less than cartridges. Final Fantasy VII came out on January 31, 1997 and became one of the first big role-playing games on discs: it was also the title that pushed the Japanese audience to buy a PlayStation. In total Sony sold 102.49 million PlayStation units, beating the Nintendo 64 (1996) and the Sega Saturn (1994): the latter also used a CD, but its complex architecture and weak publisher support did not let it take off. Thus the medium became not a detail but a strategic decision."
         }
       ],
       "artifacts": [
@@ -298,6 +342,10 @@
             {
               "label": "US",
               "value": "September 9, 1995"
+            },
+            {
+              "label": "Europe",
+              "value": "September 29, 1995"
             },
             {
               "label": "Manufacturer",
@@ -324,7 +372,7 @@
               "value": "102.49 million"
             }
           ],
-          "source": "Sony Interactive Entertainment, history — https://www.sie.com/en/corporate/history.html; Wikipedia \"PlayStation\" — https://en.wikipedia.org/wiki/PlayStation_(console)",
+          "source": "Sony Interactive Entertainment, history — https://www.sie.com/en/corporate/history.html; Wikipedia, PlayStation — https://en.wikipedia.org/wiki/PlayStation_(console)",
           "author": "Atlas team",
           "license": "Atlas original work"
         }
@@ -332,23 +380,32 @@
     },
     "cn-playstation-2": {
       "title": "PlayStation 2",
-      "what": "The best-selling console in history.",
-      "who": "March 4, 2000 (Japan), Sony, $299.",
-      "hook": "People bought it as a DVD player: at launch it was one of the most affordable DVD players on the market, and games came as a bonus.",
-      "why": "A classic \"Trojan horse\": the console was bought primarily as an inexpensive DVD player, with games as a pleasant extra. That is exactly what delivered the record 160 million consoles sold.",
+      "what": "PlayStation 2 (PS2) is Sony's home console, released in 2000 and still the best-selling game console in history: by 2024 Sony confirmed 160 million units sold.",
+      "who": "Sony released the console on March 4, 2000 in Japan, October 26, 2000 in the US and November 24, 2000 in Europe at $299.99 for the base version. The \"father of PlayStation\" was engineer Ken Kutaragi, and Sony developed the Emotion Engine processor together with Toshiba.",
+      "hook": "At launch the PS2 was one of the most affordable DVD players on the market: in Japan it cost ¥39,800 — cheaper than many standalone players of the time — and games came as a pleasant bonus. That is exactly what turned the console into a mass-market living-room device.",
+      "why": "The PS2 is a classic \"Trojan horse\": Sony sold the console as an inexpensive DVD player and media centre, while games and backward compatibility with the PlayStation were a pleasant addition. The cheap entry point took the console far beyond the gamer audience, and a huge library kept it on the market for more than a decade. That is exactly what delivered the record 160 million sales — a result the original Switch approached by 2026 with 157.2 million.",
       "links": [
         "DVD",
         "backward compatibility",
         "PS1."
       ],
       "sources": [
-        "Sony — PlayStation 2 sales data",
-        "Wikipedia \"PlayStation 2\""
+        "Sony — PlayStation history (sales data)",
+        "Wikipedia: PlayStation 2",
+        "Push Square — Sony confirms PS2 sold 160 million units (November 2024)"
       ],
       "blocks": [
         {
-          "title": "Promise vs. Reality",
-          "content": "At launch the PS2 was one of the most affordable DVD players, so it was bought not only for games. Backward compatibility with the PlayStation and a huge library delivered 160 million consoles sold — a record the original Switch approached by 2026 (157.2 million)."
+          "title": "A Trojan horse in the living room",
+          "content": "By 2000 the DVD format was only just entering homes, and a standalone player cost noticeably more than ¥39,800. Sony put a DVD-ROM drive into the PS2 and made the console one of the cheapest ways to get a DVD player: people bought it as a device for the whole family, not just for teenagers. This widened the audience: parents who did not need video games bought the console. Backward compatibility with discs and games of the first PlayStation gave existing owners another reason to upgrade, and in 2004 Sony released an updated slim version of the PS2 that extended the platform's life. The console played the DVD-Video format without extra modules, so one device covered two needs at once — movies and games."
+        },
+        {
+          "title": "Hardware and library",
+          "content": "The heart of the console is the 128-bit Emotion Engine processor at 294.9 MHz; paired with the Graphics Synthesizer at 147 MHz and 32 MB of RDRAM, it produced visuals unavailable on either the Dreamcast or the first PlayStation. The console read DVD-ROM and CD-ROM, supported memory cards and a network adapter with a hard drive, and offered online play from 2001. The PS2 library numbered several thousand titles: Grand Theft Auto, Gran Turismo, Metal Gear Solid, Final Fantasy and God of War. The platform's best-selling game is Grand Theft Auto: San Andreas with about 17.3 million copies sold. Backward compatibility let it run PlayStation discs, while memory cards of the first console carried save data over."
+        },
+        {
+          "title": "Legacy and the dispute over the record",
+          "content": "The PS2 outlived its rivals: the Xbox and GameCube left the market earlier, while Sony kept producing the console until 2013. For a long time the official total was considered 155 million units, and only after Jim Ryan's statement in 2024 did Sony confirm 160 million. Because of that, the PS2 record remains disputed: Nintendo is counting on beating it, and on September 30, 2026 the Switch was only 2.8 million behind. At the same time, the PS2 secured PlayStation's role as the home of Japanese role-playing games and exclusives, and showed that a console can sell as a media device rather than just a game machine. It was the library and the low entry price that made the PS2 the benchmark mass-market home console for a whole generation of players."
         }
       ],
       "artifacts": [
@@ -362,6 +419,10 @@
             {
               "label": "US",
               "value": "October 26, 2000"
+            },
+            {
+              "label": "Europe",
+              "value": "November 24, 2000"
             },
             {
               "label": "Manufacturer",
@@ -388,7 +449,7 @@
               "value": "160 million (Sony, 2024)"
             }
           ],
-          "source": "Sony — PlayStation 2 sales data — https://www.sie.com/en/corporate/history.html; Wikipedia \"PlayStation 2\" — https://en.wikipedia.org/wiki/PlayStation_2",
+          "source": "Sony — PlayStation history — https://www.sie.com/en/corporate/history.html; Wikipedia \"PlayStation 2\" — https://en.wikipedia.org/wiki/PlayStation_2; Push Square — Sony confirms PS2 sold 160 million units (November 2024) — https://www.pushsquare.com/news/2024/11/as-the-switch-closes-in-sony-confirms-ps2-sold-160-million-units",
           "author": "Atlas team",
           "license": "Atlas original work"
         }
@@ -396,23 +457,31 @@
     },
     "cn-xbox-360": {
       "title": "Xbox 360",
-      "what": "The console that began the HD era and the online generation.",
-      "who": "2005, Microsoft, $299.99 / $399.99.",
-      "hook": "At launch each console cost Microsoft about $126 more than buyers paid, and the widespread failure (the \"Red Ring of Death\") cost more than a billion dollars extra.",
-      "why": "A textbook example of selling at a loss: each console cost Microsoft more than its price, and the money came back through games and the Xbox Live subscription. The model became the standard for game consoles, though it requires a large user base.",
+      "what": "Xbox 360 is Microsoft's second home console, released in 2005 in the US, which opened the HD era and the age of the mass-market Xbox Live service. It was sold at a loss in order to earn on games and subscriptions.",
+      "who": "On November 22, 2005 in the US, December 2, 2005 in Europe and December 10, 2005 in Japan, Microsoft released the Xbox 360 in two versions: Core at $299.99 and Premium with a 20 GB hard drive at $399.99. The Xenon processor has three cores at 3.2 GHz, and memory is 512 MB of GDDR3.",
+      "hook": "At launch each console cost Microsoft about $126 more than buyers paid: according to iSuppli, the bill of materials exceeded the retail price. And the widespread \"Red Ring of Death\" (RROD) failure forced the company in 2007 to extend the warranty from 1 year to 3 years and set aside more than $1 billion.",
+      "why": "The Xbox 360 is a textbook example of selling at a loss: Microsoft subsidised every console, expecting to recover the money on games, accessories and the Xbox Live subscription. The model worked: the service became the standard for console online play, and digital purchases and subscriptions turned into the platform's main source of income. The cost of the hardware quality mistake was high — the widespread \"Red Ring of Death\" failure and the extended warranty cost more than $1 billion — but by 2014 the Xbox 360 had sold about 84 million units and secured Microsoft a place in the home console market.",
       "links": [
         "Xbox Live",
         "RROD",
         "HD."
       ],
       "sources": [
-        "Omdia (formerly iSuppli)",
-        "Wikipedia \"Xbox 360\""
+        "Omdia (formerly iSuppli) — console cost estimates",
+        "Wikipedia: Xbox 360"
       ],
       "blocks": [
         {
-          "title": "Promise vs. Reality",
-          "content": "Microsoft sold the console below cost, expecting to recover the money on games and Xbox Live. The widespread \"Red Ring of Death\" failure forced an extended warranty and more than $1 billion in spending, but the online service and game library made the platform a success."
+          "title": "The economics of a loss",
+          "content": "Microsoft deliberately sold the Xbox 360 below cost: the launch versions had recommended prices of $299.99 and $399.99, while according to iSuppli their production cost more. The company planned to recover the difference on games and accessories: licence fees on every disc sold, hard drives, controllers and subscriptions. Such a model needs a large and growing base: the more consoles in homes, the faster the investment pays off. For the buyer this meant good hardware at a moderate price, for Microsoft a bet on a long life cycle. In the following years the approach became the industry norm, and the Xbox 360 showed that a console can be a platform for a service, not just for discs."
+        },
+        {
+          "title": "The Red Ring",
+          "content": "Mass failures appeared as early as 2006: overheating and poor solder caused an error that players called the \"Red Ring of Death\" — three of the four segments of the ring on the power button lit up red. According to SquareTrade, by 2009 the failure rate reached 54.2%. In July 2007 Microsoft admitted the problem, extended the warranty from 1 year to 3 years and set aside $1.05 billion to $1.15 billion. Later revisions and the redesigned model of 2010 reduced heat; in total the defect cost the company about $1.15 billion and reputational damage."
+        },
+        {
+          "title": "Xbox Live and the library",
+          "content": "The key to payback was the Xbox Live Gold subscription: the service had appeared on the first Xbox back in 2002, and on the 360 it gained achievements, player cards, the Xbox Live Arcade store and downloadable games. A $50-a-year subscription turned a one-off purchase into regular income. The library included Halo 3, Gears of War, Forza Motorsport and Mass Effect; in 2010 the Kinect sensor was added to the console, selling 8 million units in the first 60 days. The console output HD video up to 1080p, and in 2008 it received an updated interface. Networked matches and digital distribution made the Xbox 360 the benchmark of the online generation."
         }
       ],
       "artifacts": [
@@ -420,8 +489,16 @@
           "caption": "Console fact sheet: dates, hardware, prices and failures.",
           "rows": [
             {
-              "label": "Date",
-              "value": "November 22, 2005 (US)"
+              "label": "US",
+              "value": "November 22, 2005"
+            },
+            {
+              "label": "Europe",
+              "value": "December 2, 2005"
+            },
+            {
+              "label": "Japan",
+              "value": "December 10, 2005"
             },
             {
               "label": "Manufacturer",
@@ -436,16 +513,12 @@
               "value": "512 MB GDDR3"
             },
             {
-              "label": "Media",
-              "value": "DVD"
-            },
-            {
               "label": "Launch prices",
               "value": "$299.99 / $399.99"
             },
             {
               "label": "Sales",
-              "value": "about 84 million"
+              "value": "about 84 million (2014)"
             },
             {
               "label": "Issue",
@@ -460,10 +533,10 @@
     },
     "cn-playstation-3": {
       "title": "PlayStation 3",
-      "what": "The most expensive console of its generation and the best-known example of a loss-making launch.",
-      "who": "2006, Sony, $499 / $599.",
-      "hook": "The $599 version was estimated to cost $840 to build — meaning Sony lost about $241 on every console sold, and about $307 on the $499 version.",
-      "why": "A clear example of an unfavorable trade-off between power and price: high manufacturing cost made the launch loss-making, and the more affordable Wii won the generation. The story shows how costly a bet on technology at the expense of price can be.",
+      "what": "PlayStation 3 is Sony's third home console, released in 2006: the most expensive console of its generation and the best-known example of a loss-making launch. It carried Blu-ray and the Cell processor but lost on price to the more affordable Wii.",
+      "who": "On November 11, 2006 in Japan, November 17, 2006 in the US and March 23, 2007 in Europe, Sony released the PS3 in two versions — with 20 GB and 60 GB drives at $499 and $599. Sony developed the Cell processor at 3.2 GHz together with IBM and Toshiba, and memory is split between 256 MB of XDR and 256 MB of GDDR3.",
+      "hook": "According to iSuppli, the $599 version was estimated to cost about $840 to build and the $499 version about $806: Sony lost roughly $241 and $307 on every console sold. The European launch had to be moved to 2007 because of a shortage of laser diodes for the Blu-ray drive.",
+      "why": "The PS3 is a clear example of an unfavourable trade-off between power and price: the bet on Blu-ray and the Cell processor inflated the bill of materials, the launch was loss-making, and the more affordable Wii won the generation in sales. Sony recovered only after price cuts and strong exclusives: by the end of its life the PS3 had sold about 87.4 million units and helped Blu-ray win the format war against HD DVD. The story shows how costly a bet on technology at the expense of price can be — and how technological leadership pays off in the long run.",
       "links": [
         "Cell",
         "Blu-ray",
@@ -475,8 +548,16 @@
       ],
       "blocks": [
         {
-          "title": "Promise vs. Reality",
-          "content": "The PS3 carried Blu-ray and the Cell processor, but launched at $499–599 and sold at a loss. The more affordable Wii won the generation, and the PS3 only caught up with its rivals after price cuts and strong exclusives."
+          "title": "The price of technology",
+          "content": "The $599 version carried a Blu-ray drive, a 60 GB hard drive, Wi-Fi and memory card slots; for $499 an abbreviated configuration with 20 GB was offered. The Cell processor at 3.2 GHz was built from one main core and eight auxiliary ones, one of which was disabled to improve yields of good dies. Graphics were handled by the RSX chip developed with Nvidia, and memory amounted to 256 MB of XDR and 256 MB of GDDR3. For 2006 this was the most powerful home console, but the senior version cost 2.4 times the price of the Wii ($249.99) and $100 more than the Xbox 360."
+        },
+        {
+          "title": "Launch and the format war",
+          "content": "The European launch was delayed until March 23, 2007 because of a shortage of Blu-ray components, and the one-year head start of the Xbox 360 gave the rival an advantage. On the other hand, the Blu-ray drive helped Sony's format win the war against HD DVD: in February 2008 Toshiba announced it would stop producing HD DVD. In 2009 Sony released the lighter PS3 Slim at $299 and cut the price, after which sales went up. Buyers gained access to Blu-ray movies and large-capacity game discs, which justified the price. By the end of the generation the PS3 caught up with the Xbox 360, and its total came to about 87.4 million consoles sold."
+        },
+        {
+          "title": "Service and legacy",
+          "content": "Along with the PS3, Sony launched the PlayStation Network — a free online service, the PlayStation Store and the PlayStation Plus subscription, which later became the backbone of the ecosystem. The console supported a replaceable hard drive, firmware updates and backward compatibility with PlayStation and PlayStation 2 games, although in the second case it was later removed. Exclusives such as Uncharted, The Last of Us and Gran Turismo 5 sold the platform after the price cut. Sony took the lesson of the loss-making launch into the PlayStation 4: it came out in 2013 at $399 with an architecture close to an ordinary PC, which sharply simplified development."
         }
       ],
       "artifacts": [
@@ -490,6 +571,10 @@
             {
               "label": "US",
               "value": "November 17, 2006"
+            },
+            {
+              "label": "Europe",
+              "value": "March 23, 2007"
             },
             {
               "label": "Manufacturer",
@@ -524,23 +609,31 @@
     },
     "cn-wii": {
       "title": "Wii",
-      "what": "A motion-controlled console that won its generation with weak hardware.",
-      "who": "November 19, 2006, Nintendo, $249.99.",
-      "hook": "By most estimates, it was roughly ten times weaker than its competitors in graphics — and sold 101.6 million units, because it was bought by families that had not been interested in games before.",
-      "why": "It proved that victory comes not from a specs race but from choosing the right audience: a bet on simplicity and motion controls attracted families who had not played before. The generation was won by the console with the weakest graphics.",
+      "what": "The Wii is Nintendo's home console, released in 2006 with motion controls; it won its generation despite having the weakest hardware. The name emphasised accessibility: everyone could play, from children to grandparents.",
+      "who": "On November 19, 2006 in the US, December 2, 2006 in Japan and December 8, 2006 in Europe, Nintendo released the Wii at $249.99. Inside are a Broadway processor at 729 MHz, 88 MB of memory, 512 MB of flash memory and graphics output up to 480p; controls are the Wii Remote with an accelerometer and an infrared pointer.",
+      "hook": "By most estimates, the Wii was roughly 10 times weaker than its competitors in graphics, yet it sold 101.63 million units. The secret was the audience: the console was bought by families that had not been interested in games before, and the box included Wii Sports — the best-selling game for a single platform with about 82.9 million copies sold.",
+      "why": "The Wii proved that victory comes not from a specs race but from choosing the right audience. A bet on simplicity, motion controls and a low price attracted families, women and older generations who did not need photorealistic shooters. Nintendo deliberately did not compete with Sony and Microsoft in power, but built a separate market where rivals could not answer in kind. As a result the generation was won by the console with the weakest graphics, and Wii sales exceeded both the Xbox 360 (about 84 million) and the PS3 (about 87.4 million).",
       "links": [
         "Wii Remote",
         "Wii Sports",
         "casual."
       ],
       "sources": [
-        "Nintendo IR, hardware sales",
-        "Wikipedia \"Wii\""
+        "Nintendo IR — hardware sales",
+        "Wikipedia: Wii"
       ],
       "blocks": [
         {
-          "title": "Promise vs. Reality",
-          "content": "The Wii lagged behind its competitors in graphics but offered intuitive motion controls and remained cheap. The bet on families and the casual audience made it the sales leader of its generation."
+          "title": "Gestures instead of graphics",
+          "content": "The main idea of the Wii was the controller: the Wii Remote let you control things with a hand movement, play tennis, bowling and boxing, while the infrared pointer worked like a mouse. The console could stand upright and connected to an ordinary TV without extra expense. The hardware stayed modest — Broadway at 729 MHz and 88 MB of memory — but the $249.99 price was lower than the Xbox 360 ($299.99) and PS3 ($499). The company bet on simplicity and gained an audience for which a clear gesture matters more than frames per second. Movement in games became as natural as pressing a button."
+        },
+        {
+          "title": "Blue ocean",
+          "content": "Nintendo called the strategy \"blue ocean\": instead of fighting rivals over the same player, it looked for people who did not play at all. Wii Sports came bundled in most regions and explained the controls in minutes, while Wii Fit with the balance board fixed the image of a useful family console. Nintendo president Satoru Iwata publicly demonstrated the new model, and the launch received wide press coverage. Casual games and parties became the hallmark of the platform, and the Wii sold 101.63 million units — more than any rival of that generation."
+        },
+        {
+          "title": "Legacy",
+          "content": "The success of the Wii proved hard to repeat: its successor Wii U came out in 2012 and failed, and only the hybrid Switch in 2017 brought Nintendo back to the lead. The ideas of the Wii were adopted by rivals — from Kinect and PlayStation Move to modern VR controllers. After the Wii, Nintendo changed strategy: instead of a separate casual console it bet on hybrid design and a single game library. Today the Wii remains one of the best-selling consoles in history, and the Virtual Console with Nintendo classics and the simple architecture explain why the platform is still studied as an example of a successful choice of audience. The experience of the Wii and its unusual controller is still taken into account when developing new Nintendo consoles and games."
         }
       ],
       "artifacts": [
@@ -548,8 +641,16 @@
           "caption": "Console fact sheet: date, hardware, controls and sales.",
           "rows": [
             {
-              "label": "Date",
+              "label": "US",
               "value": "November 19, 2006"
+            },
+            {
+              "label": "Japan",
+              "value": "December 2, 2006"
+            },
+            {
+              "label": "Europe",
+              "value": "December 8, 2006"
             },
             {
               "label": "Manufacturer",
@@ -564,23 +665,19 @@
               "value": "88 MB"
             },
             {
-              "label": "Storage",
-              "value": "512 MB flash memory"
-            },
-            {
-              "label": "Video",
-              "value": "up to 480p"
-            },
-            {
               "label": "Controls",
               "value": "Wii Remote with accelerometer"
+            },
+            {
+              "label": "Launch price",
+              "value": "$249.99"
             },
             {
               "label": "Sales",
               "value": "101.63 million"
             }
           ],
-          "source": "Nintendo IR, hardware sales — https://www.nintendo.co.jp/ir/en/finance/hard_soft/; Wikipedia \"Wii\" — https://en.wikipedia.org/wiki/Wii",
+          "source": "Nintendo IR — hardware sales — https://www.nintendo.co.jp/ir/en/finance/hard_soft/; Wikipedia \"Wii\" — https://en.wikipedia.org/wiki/Wii",
           "author": "Atlas team",
           "license": "Atlas original work"
         }
@@ -588,10 +685,10 @@
     },
     "cn-game-boy": {
       "title": "Game Boy",
-      "what": "A battery-powered handheld console with a green screen.",
-      "who": "April 21, 1989 (Japan), Nintendo, $89.95.",
-      "hook": "It had a weak screen with no backlight, yet sold 118.7 million units: Western bundles included Tetris, and the batteries lasted dozens of hours.",
-      "why": "It showed that in the handheld segment what matters is not specs but battery life and a good set of games. The weak screen did not stop the Game Boy from becoming one of the most popular consoles in history.",
+      "what": "Game Boy is a handheld console running on ordinary batteries with a green screen: it was released in Japan on April 21, 1989, and was equipped with a Sharp LR35902 processor at 4.19 MHz, 8 KB of RAM and a 160×144 screen with four shades of green.",
+      "who": "The console was released by Nintendo: in Japan on April 21, 1989, in the US on July 31, 1989 for $89.95, and in Europe in 1990. The project was handled by the Nintendo R&D1 team under Gunpei Yokoi, and the working name «Dot Matrix Game» gave the designation DMG on the board. The final sales of the model amounted to 118.69 million units.",
+      "hook": "It had a weak screen with no backlight, yet sold 118.7 million units: Western bundles included Tetris, and the batteries lasted dozens of hours. While rivals — Game Gear from Sega and Atari Lynx — offered colour backlit screens, the Game Boy won on battery life: four penlight batteries provided up to 30 hours of play, and the console could be taken to school or into the car.",
+      "why": "It showed that in the handheld segment what matters is not specs but battery life and a good set of games. The weak screen did not stop the Game Boy from becoming one of the most popular consoles in history. The bundled Tetris added a simple, clear game to the purchase, one that worked alone and for two players through a link cable, while the price and the battery endurance made the console the parents' choice. For the market this meant that a handheld could sell in millions without a colour screen and a powerful processor.",
       "links": [
         "Tetris",
         "cartridges",
@@ -599,12 +696,20 @@
       ],
       "sources": [
         "Nintendo IR, hardware sales",
-        "Wikipedia \"Game Boy\""
+        "Wikipedia, Game Boy"
       ],
       "blocks": [
         {
-          "title": "Promise vs. Reality",
-          "content": "The Game Boy had no backlight and no color screen, but ran for dozens of hours on ordinary batteries and was inexpensive. Western bundles included Tetris, which made the console a mass-market hit."
+          "title": "Hardware and screen",
+          "content": "The Sharp LR35902 processor was a hybrid: it resembled the Intel 8080 and the Z80, but with a simplified instruction set and lower power consumption. The 160×144 screen could show only four shades of green and had no backlight, so in dim light the picture had to be made out with difficulty. On the other hand, 8 KB of memory and a cartridge with a battery allowed saving progress in games like The Legend of Zelda: Link's Awakening. Four AA batteries gave about 30 hours of play, and the console itself weighed little and fitted into a pocket or a school bag."
+        },
+        {
+          "title": "Tetris and the bundle",
+          "content": "Western Game Boy bundles included Tetris, the puzzle game by Alexey Pajitnov created in 1984 in Moscow. It was an exact calculation: the game needed no colour or complex graphics, looked great on a monochrome screen and kept players hooked for long. The box included headphones and a link cable for two players, and Tetris gave a simple reason to buy the console for the whole family. Later Tetris was released on separate cartridges and on other platforms, but it was the link with the Game Boy that made it a global bestseller. Tetris became the main argument in advertising and one of the most recognisable game brands of the late 1980s."
+        },
+        {
+          "title": "Handheld league and legacy",
+          "content": "Rivals offered more powerful hardware: the Atari Lynx came out in 1989 with a colour screen and landscape orientation, the Sega Game Gear in 1990 with a colour screen and a backlight. Both consoles lost to the Game Boy on price and battery life, so it was Nintendo's modest screen that became the mass choice. In 1996 the Game Boy Pocket appeared, in 1998 the Game Boy Color, and total sales of the family reached 118.69 million units. The tradition was continued by the Game Boy Advance (2001) and the Nintendo DS line (2004), which kept the emphasis on battery life and clear games."
         }
       ],
       "artifacts": [
@@ -614,6 +719,10 @@
             {
               "label": "Japan",
               "value": "April 21, 1989"
+            },
+            {
+              "label": "US",
+              "value": "July 31, 1989"
             },
             {
               "label": "Manufacturer",
@@ -644,7 +753,7 @@
               "value": "118.69 million"
             }
           ],
-          "source": "Nintendo IR, hardware sales — https://www.nintendo.co.jp/ir/en/finance/hard_soft/; Wikipedia \"Game Boy\" — https://en.wikipedia.org/wiki/Game_Boy",
+          "source": "Nintendo IR, hardware sales — https://www.nintendo.co.jp/ir/en/finance/hard_soft/; Wikipedia, Game Boy — https://en.wikipedia.org/wiki/Game_Boy",
           "author": "Atlas team",
           "license": "Atlas original work"
         }
@@ -652,10 +761,10 @@
     },
     "cn-nintendo": {
       "title": "Nintendo",
-      "what": "A Japanese company founded in 1889 as a playing card maker that became one of the world leaders in video games.",
-      "who": "September 23, 1889, Fusajiro Yamauchi, Kyoto; the modern Nintendo Co., Ltd. was registered in November 1947. President — Shuntaro Furukawa.",
-      "hook": "By September 30, 2026, Switch 2 had sold 26.35 million units, and the original Switch 157.2 million; both figures come from Nintendo's financial reports.",
-      "why": "Nintendo's history shows how a company from the playing card market came to set the standards for home and handheld games — from NES and Game Boy to the hybrid Switch and Switch 2. Current console sales and financial reports make it one of the industry's major players.",
+      "what": "Nintendo is a Japanese company founded in 1889 as a maker of hanafuda playing cards that became one of the world leaders in video games. Today its main products are the hybrid Switch and Switch 2 consoles and its own game franchises.",
+      "who": "On September 23, 1889, Fusajiro Yamauchi started hanafuda card production in Kyoto; the modern Nintendo Co., Ltd. was registered in November 1947. Since 2018 the president has been Shuntaro Furukawa, the headquarters is in Kyoto, and the number of employees in September 2026 is 8,964 people.",
+      "hook": "By September 30, 2026, Switch 2 had sold 26.35 million units and the original Switch 157.2 million: both figures come from Nintendo's financial reports. With that, the Switch almost caught up with the PlayStation 2 record (160 million) and brought the company revenue of 2,313.0 billion yen for the fiscal year ended March 31, 2026.",
+      "why": "Nintendo's history shows how a company from the playing card market came to set the standards for home and handheld games — from NES and Game Boy to the hybrid Switch and Switch 2. It survived the Wii U failure and returned to the lead thanks to a bet on hybrid design and strong franchises. Revenue for the fiscal year grew by 98.6%, and operating profit reached 360.1 billion yen, which makes Nintendo one of the industry's major players.",
       "links": [
         "Tegra X1",
         "Switch 2",
@@ -668,8 +777,16 @@
       ],
       "blocks": [
         {
-          "title": "The Company Today",
-          "content": "Nintendo began with hanafuda playing cards in Kyoto and, in the second half of the 20th century, became one of the leaders of the video game industry. Its modern portfolio includes the Switch and Switch 2 consoles and the Mario, The Legend of Zelda, Pokémon and Animal Crossing franchises; for the fiscal year ended March 31, 2026, Nintendo reported revenue of 2,313.0 billion yen and operating profit of 360.1 billion yen."
+          "title": "From playing cards to electronics",
+          "content": "Nintendo Koppai began with hanafuda cards in 1889, then moved to toys and in the 1970s to electronic games. The NES era began in 1983 with the Famicom in Japan, and the Game Boy in 1989 secured success in the portable segment. In the 1990s the Nintendo 64 and Game Boy Color faced growing competition from the PlayStation, but the Mario and The Legend of Zelda series kept player loyalty. Hiroshi Yamauchi took over the company in 1949 and led it for more than half a century; in 2002 Satoru Iwata became president. Under Yamauchi card production grew into a major maker of games and toys."
+        },
+        {
+          "title": "Portfolio and financial performance",
+          "content": "For Nintendo, the fiscal year ended March 31, 2026 was a record in revenue: sales grew by 98.6% to 2,313.0 billion yen, operating profit was 360.1 billion yen and net profit reached 424.0 billion yen. The main driver was the launch of Switch 2 on June 5, 2025: in its first year the new console sold more than 19 million units, and by September 30, 2026 its sales reached 26.35 million. The portfolio includes the Mario, The Legend of Zelda, Pokémon, Animal Crossing and Splatoon franchises, as well as licensing and mobile games. The company also develops theme parks and films based on its franchises."
+        },
+        {
+          "title": "Why it matters",
+          "content": "Nintendo clung to its own hardware and games sold only on its platforms longer than many rivals. The hybrid Switch, released in 2017, merged the home and handheld console and allowed one library for both modes. After the Wii U failure (2012) this became a turning point: Switch sales by 2026 exceeded 157 million, and backward compatibility with Switch games became a trump card of Switch 2. The company rarely joins price wars, preferring strong franchises and a reasonable device price, which makes its profit resilient. Nintendo's game ecosystem is built around recognisable characters, so its audience depends less on the specs race."
         }
       ],
       "artifacts": [
@@ -711,10 +828,6 @@
             {
               "label": "Switch 2",
               "value": "launched June 5, 2025; 26.35 million sold by September 30, 2026"
-            },
-            {
-              "label": "Switch (original)",
-              "value": "157.2 million sold by September 30, 2026"
             }
           ],
           "source": "Nintendo — Company Profile — https://www.nintendo.co.jp/corporate/en/outline/index.html; Nintendo — Financial Results FY2026 (May 8, 2026) — https://www.nintendo.co.jp/ir/pdf/2026/260508_4e.pdf; Gematsu — Switch 2 sales top 26.35 million (November 2026) — https://www.gematsu.com/2026/11/switch-2-worldwide-sales-top-26-35-million-switch-tops-157-20-million",
