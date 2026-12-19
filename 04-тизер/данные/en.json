@@ -89,10 +89,10 @@
   "articles": {
     "gm-spacewar": {
       "title": "Spacewar!",
-      "what": "One of the first true video games: two ships fire at each other near a star.",
-      "who": "1962, MIT, Steve Russell and students on a PDP-1.",
-      "hook": "The game was never sold: it spread to university machines together with its source code, and the first tournament for it was held in 1972.",
-      "why": "The starting point of video games: an experiment with no market, genre or mass audience showed that a computer could be a playing ground. Its free distribution with source code became an example of early hacker culture.",
+      "what": "Spacewar! is one of the first true computer games: two players control spaceships that fire torpedoes at each other near a star. Steve Russell wrote it in 1962 on a DEC PDP-1 minicomputer at the Massachusetts Institute of Technology (MIT): the action runs in real time on a vector display, and the star's gravity at the centre of the screen bends the ships' trajectories.",
+      "who": "The authors are Steve Russell with Martin Graetz and Wayne Wiitanen, who had formed around the Hingham Institute; Dan Edwards later added the star's gravity, Peter Samson the star map «Expensive Planetarium», Bob Saunders hyperspace, and Alan Kotok the PDP-1 joysticks. Russell estimated his work at about 200 man-hours. In 1972 the Stanford Artificial Intelligence Laboratory (SAIL) hosted the Intergalactic Spacewar Olympics organised by Stewart Brand of Rolling Stone; Bruce Baumgart won.",
+      "hook": "The game was never sold: it was copied together with its source code to other PDP-1 machines, and it spread through university computing centres before a video game market existed. The first known video game tournament — those very Olympic Games of 1972 — brought the winner a one-year subscription to Rolling Stone, and an essay about the game appeared in the magazine in December 1972.",
+      "why": "Spacewar! is the starting point of video games: an experiment with no market, genre or mass audience showed that a computer could be a playing ground. Its free distribution with source code became an example of early hacker culture, and its direct heirs — the paid Galaxy Game (1971) by Stanford students and the arcade Computer Space (1971) by Nolan Bushnell — opened the commercial era. In 2015 the game joined the inaugural class of the World Video Game Hall of Fame.",
       "links": [
         "PDP-1",
         "hacker culture",
@@ -104,13 +104,25 @@
       ],
       "blocks": [
         {
-          "title": "Features and legacy",
-          "content": "Spacewar! used the PDP-1 vector display and the physics of attraction to a star. The game was never sold: it was copied with its source code to other PDP-1s, making it the first example of open distribution of game code."
+          "title": "Technical breakdown",
+          "content": "The game needed a PDP-1 minicomputer, a vector display and two joysticks. Russell wrote in PDP-1 assembly, relying on DEC subroutines for trajectory calculation: the screen shows a star field, a star at the centre and two ships that are constantly pulled towards it and burn up without thrust. The ships rotate, fire a limited supply of torpedoes and can enter hyperspace — a random jump through space. Peter Samson put on the display the star map «Expensive Planetarium», compiled from a star catalogue. The source code was passed to other PDP-1 machines on paper tape, and the game became the standard test for the machine."
+        },
+        {
+          "title": "People and the tournament",
+          "content": "A circle of MIT programmers formed around the game: Russell, Graetz, Wiitanen, Edwards, Samson, Saunders and Kotok. On 19 October 1972 Stewart Brand, who was preparing a piece for Rolling Stone, held the Intergalactic Spacewar Olympics at SAIL: the players competed on a PDP-10, and Bruce Baumgart became the winner. This contest is considered the first public computer game tournament. In December 1972 the magazine published a long essay about Spacewar! and its players, after which the game became known to a wide public."
+        },
+        {
+          "title": "Legacy",
+          "content": "The heirs appeared quickly: in 1971 Stanford students Bill Pitts and Hugh Tuck built the paid Galaxy Game machine on a PDP-11, and Nolan Bushnell and Ted Dabney released Computer Space, the first mass-produced arcade cabinet. In 2015 Spacewar! joined the inaugural class of the World Video Game Hall of Fame alongside Pong and Computer Space, and a restored PDP-1 at the Computer History Museum in Mountain View still runs the original code. For historians the game remains a textbook example of early game design: physics, a limited screen resource and rules that need no words."
         }
       ],
       "artifacts": [
         {
-          "caption": "Game profile: platform, authors, genre and distribution method.",
+          "caption": "Game profile: platform, authors, genre, distribution method and tournament.",
+          "source": "Computer History Museum, catalog; Wikipedia: Spacewar!",
+          "author": "Atlas team",
+          "license": "Atlas original work",
+          "allowed": true,
           "rows": [
             {
               "label": "Year",
@@ -133,26 +145,31 @@
               "value": "2"
             },
             {
+              "label": "Input device",
+              "value": "PDP-1 control boxes (joysticks)"
+            },
+            {
               "label": "Distribution",
               "value": "open source, never sold"
             },
             {
+              "label": "Tournament",
+              "value": "1972, SAIL, winner Bruce Baumgart"
+            },
+            {
               "label": "Legacy",
-              "value": "one of the first widely distributed video games"
+              "value": "World Video Game Hall of Fame, 2015"
             }
-          ],
-          "source": "Computer History Museum, catalog — https://www.computerhistory.org/collections/catalog/?q=Spacewar; Wikipedia: Spacewar! — https://en.wikipedia.org/wiki/Spacewar!",
-          "author": "Atlas team",
-          "license": "Atlas original work"
+          ]
         }
       ]
     },
     "gm-pong": {
       "title": "Pong",
-      "what": "An arcade machine with two paddles and a ball.",
-      "who": "1972, Atari, Nolan Bushnell and Allan Alcorn.",
-      "hook": "The first prototype was placed in a bar, and a few days later the machine stopped working: the coin mechanism had overflowed with coins, not the game.",
-      "why": "It was with Pong that video games became a market in their own right: an ordinary machine in a bar made money without the developer's involvement. Its success showed that a game could earn steadily and gave rise to the arcade industry.",
+      "what": "Pong is a 1972 arcade machine that simulates table tennis: two players move paddles vertically and return the ball, and a game runs to 11 points. Atari developed and published it, the designer was Allan Alcorn, and the prototype was built on a black-and-white Hitachi television bought for 75 dollars and set in a 4-foot (1.2 m) wooden cabinet.",
+      "who": "1972, Atari: Nolan Bushnell assigned the game to engineer Allan Alcorn as a training exercise, disguised as an order from General Electric; co-founder Ted Dabney launched production together with Bushnell. Alcorn divided the paddle into eight segments to change the ball's return angle, made the ball accelerate during a long rally, and left the paddles unable to reach the top of the screen — a circuit defect that was kept as added difficulty.",
+      "hook": "In August 1972 the prototype was placed in the bar Andy Capp's Tavern. A week and a half later the machine broke down: Alcorn found the coin bag overflowing with quarters. The bar's owner Bill Gaddis called him, and the breakdown became the first signal of success: people came to the bar only for the game. By Bushnell's estimate the machine earned 35–40 dollars a day — about 140–160 plays at 25 cents.",
+      "why": "Pong turned video games into a sustainable business: the machine made money without the developer's involvement. By 1973 Atari had filled 2500 orders, and by the end of 1974 it had sold more than 8000 machines, selling them at three times the cost of production. The authors did not patent the technology at once, and the market filled with clones: Steven Kent estimated Atari's share at less than a third of the machines. In 2015 Pong joined the inaugural class of the World Video Game Hall of Fame, and a unit is held in the Smithsonian Institution collection.",
       "links": [
         "Computer Space",
         "Magnavox Odyssey",
@@ -164,13 +181,25 @@
       ],
       "blocks": [
         {
-          "title": "Features and legacy",
-          "content": "Pong consisted of two paddles, a ball and a score on screen, yet it turned video games into a sustainable business: the machine made money without the developer's involvement. The prototype in the bar stopped working because its coin mechanism overflowed."
+          "title": "How the machine worked",
+          "content": "The screen showed two vertical paddles, a ball and a score at the top; a game ran to 11 points. Alcorn built the logic on transistor-transistor logic chips: a paddle of eight segments set the return angle, the ball accelerated as a rally went on, and the top of the screen stayed out of reach. Sound came from the sync generator — short tones instead of recorded effects. The game was announced on 29 November 1972; in Japan Pong appeared in November 1973, but it had already been beaten by the clones Sega Pong Tron and Taito Elepong, released in July 1973."
+        },
+        {
+          "title": "Business and clones",
+          "content": "The first units took four times more revenue than other coin-operated machines; Bushnell counted on 35–40 dollars a day, that is 140–160 plays at a quarter each. By 1973 Atari had filled 2500 orders, and by the end of 1974 it had sold more than 8000 cabinets. Magnavox filed suit in April 1974, citing Ralph Baer's patents; in June 1976 Atari became a licensee for 1.5 million dollars paid in eight instalments. The home version Home Pong appeared in 1975 through Sears at 98.95 dollars with an adapter for 7.95 dollars, and about 150,000 units sold over the holiday season; Atari's own 1976 version added another 50,000."
+        },
+        {
+          "title": "Legacy",
+          "content": "Atari released sequels — the four-player Pong Doubles, Super Pong, Quadrapong and Pin-Pong — and in 1976 spun off the single-player Breakout. In 1977 Pong and its variants entered the Video Olympics compilation for the Atari 2600. For the game's 40th anniversary in 2012 Atari released Pong World for iOS. The cabinet itself became a collector's item: cocktail cabinets are the rarest, and in 2015 the game was inducted into the World Video Game Hall of Fame."
         }
       ],
       "artifacts": [
         {
           "caption": "Game profile: year, authors, platform and commercial result.",
+          "source": "Atari — official site; Wikipedia: Pong",
+          "author": "Atlas team",
+          "license": "Atlas original work",
+          "allowed": true,
           "rows": [
             {
               "label": "Year",
@@ -190,29 +219,30 @@
             },
             {
               "label": "Prototype",
-              "value": "Andy Capp's Tavern bar"
+              "value": "Andy Capp's Tavern bar, August 1972"
+            },
+            {
+              "label": "Result by the end of 1974",
+              "value": "over 8000 machines sold"
             },
             {
               "label": "Home version",
-              "value": "1975, Home Pong"
+              "value": "1975, Home Pong; 98.95 dollars through Sears"
             },
             {
               "label": "Legacy",
               "value": "the first mass-market arcade hit"
             }
-          ],
-          "source": "Atari — official site — https://atari.com/; Wikipedia: Pong — https://en.wikipedia.org/wiki/Pong",
-          "author": "Atlas team",
-          "license": "Atlas original work"
+          ]
         }
       ]
     },
     "gm-e-t": {
       "title": "E.T",
-      "what": "A movie tie-in game made in five weeks.",
-      "who": "1982, Atari, Howard Scott Warshaw, Atari 2600.",
-      "hook": "About 5 million cartridges were printed, roughly 1.5 million were sold, and the rest was, by legend, buried in the New Mexico desert — and the 2014 excavations confirmed it.",
-      "why": "A classic example of the gap between expectations and results: the film's big name and five weeks of development turned into a failure often linked to the 1983 market crash. It is also the best-known symbol of unsold cartridges buried in the desert.",
+      "what": "E.T. the Extra-Terrestrial is an adventure game based on Steven Spielberg's film, released by Atari in December 1982 for the Atari 2600 console. Programmer Howard Scott Warshaw made the project in a tight deadline, and the game became a symbol of failed licensed products.",
+      "who": "1982, Atari: the author is Howard Scott Warshaw, who had earlier written Yars' Revenge; a Christmas 1982 release was demanded by Warner Communications executive Steve Ross, and the release was announced by Atari head Ray Kassar. According to Kassar in Steven Kent's book, about six weeks remained for development instead of the usual six months or more, while Atari itself spoke of five weeks.",
+      "hook": "About 5 million cartridges were shipped to shops and roughly 1.5 million were sold. In September 1983, from Atari's El Paso factory to a landfill in Alamogordo (New Mexico, about 90 miles north of El Paso) fourteen trucks of merchandise were taken and covered with concrete so that local children would not salvage the goods. In April 2014 excavations confirmed the legend: E.T. cartridges were there, but by the archaeologists' estimate they numbered in the thousands, not the millions.",
+      "why": "The failure of E.T. was not the only cause of the 1983 crash, but it became its most recognisable image. In 1982 Atari controlled about 80 % of the video game market, and on 7 December 1982 Warner reported 10–15 % sales growth in the fourth quarter instead of the expected 50 %. The next day the shares fell, and Kassar was accused of insider trading: he had sold 5000 of his shares minutes before the announcement, but the SEC cleared him. In 1984–1985 Warner split Atari into three parts — home computers, game consoles and arcades — and sold them off.",
       "links": [
         "1983 crash",
         "licensed games",
@@ -225,12 +255,24 @@
       "blocks": [
         {
           "title": "Promise vs. fact",
-          "content": "Made in five weeks to tie in with Spielberg's film, the game fell short of expectations: its limited time budget did not allow a full adventure project. Rumours of buried unsold cartridges were confirmed in 2014, when archaeologists and journalists found them at a landfill in New Mexico."
+          "content": "Warner wanted the game on shelves for Christmas 1982, and Warshaw worked under severe time pressure: according to Kassar, about six weeks were allotted against the usual six months or more. The result came out primitive, and Warshaw himself came to the Alamogordo excavation to explain to the crowd why the game had turned out weak. In December 1982 Warner cut its forecast, and the failure of E.T. together with Pac-Man became the main argument in the story of Atari's end."
+        },
+        {
+          "title": "The burial case",
+          "content": "Rumours of millions of cartridges in the New Mexico desert circulated for more than thirty years. In 2014 Mike Burns's marketing company Fuel Entertainment secured permits (which took eighteen months) and funding from Microsoft Xbox Entertainment Studios, and director Zak Penn made a documentary about the dig. The excavation turned up not only E.T. but also Centipede, Space Invaders and Asteroids — successful games that had gone to the same landfill. Archaeologists estimated the number of E.T. cartridges in the thousands, not millions, so the legend of millions remains an exaggeration."
+        },
+        {
+          "title": "The economics of failure",
+          "content": "In 1982 Atari held about 80 % of the video game market, while its consoles competed with each other: the Atari 5200, released in 1982, took buyers from the Atari 2600 without offering a sufficient technical leap. For Pac-Man on the 2600, 12 million copies were produced while 10 million consoles had been sold; 7 million copies were sold — a record for the time — and 5 million copies stayed in warehouses. Atari's rivals in the United States — Coleco, Mattel and others — failed to take over the vacated place and went down with it, and the market recovered only after Nintendo arrived at the end of 1985."
         }
       ],
       "artifacts": [
         {
           "caption": "Game profile: development, print run and confirmed burial.",
+          "source": "Wikipedia: Atari video game burial; The New Yorker, 2014",
+          "author": "Atlas team",
+          "license": "Atlas original work",
+          "allowed": true,
           "rows": [
             {
               "label": "Year",
@@ -249,30 +291,35 @@
               "value": "Howard Scott Warshaw"
             },
             {
+              "label": "Owner",
+              "value": "Warner Communications"
+            },
+            {
               "label": "Development time",
-              "value": "about 5 weeks"
+              "value": "5–6 weeks (estimate from sources)"
             },
             {
               "label": "Print run",
               "value": "about 5 million cartridges"
             },
             {
+              "label": "Sales",
+              "value": "about 1.5 million copies (estimate)"
+            },
+            {
               "label": "Burial",
-              "value": "confirmed by excavations in Alamogordo in 2014"
+              "value": "confirmed by excavations in Alamogordo in April 2014"
             }
-          ],
-          "source": "Wikipedia: Atari video game burial — https://en.wikipedia.org/wiki/Atari_video_game_burial; The New Yorker, 2014 — https://www.newyorker.com/business/currency/excavating-the-video-game-industrys-past",
-          "author": "Atlas team",
-          "license": "Atlas original work"
+          ]
         }
       ]
     },
     "gm-tetris": {
       "title": "Tetris",
-      "what": "A puzzle game with falling pieces and the game that sold a handheld console.",
-      "who": "1984, Alexey Pajitnov, Elektronika-60; Game Boy bundle — 1989.",
-      "hook": "The game was born in the USSR in 1984, and Western market rights went through the state association Elorg; the Game Boy version became one of the decade's best-selling games.",
-      "why": "A game perfectly suited to the portable format: a short session fits into a few minutes and needs no long concentration. Paired with the Game Boy, it showed that a puzzle and autonomy matter more than graphical power.",
+      "what": "Tetris is a puzzle game with falling four-block pieces, tetrominoes: they are stacked up, completed horizontal lines disappear, and the falling speed increases. Soviet programmer Alexey Pajitnov created it in 1984 at the Dorodnitsyn Computing Centre of the Academy of Sciences on an Elektronika-60; paired with the Game Boy in 1989 it became one of the best-selling games in history: the portable version sold about 35 million copies.",
+      "who": "1984, Alexey Pajitnov, Elektronika-60 (a PDP-11 clone); Game Boy bundle — 1989. Pajitnov wrote the first version in Pascal under RT-11 in about three weeks; the port to the IBM PC took about two months and was done by Dmitry Pavlovsky and 16-year-old Vadim Gerasimov in Turbo Pascal. Rights to the West went through the foreign trade association Elorg (Electronorgtechnica): in 1988 licences went to Mirrorsoft and Spectrum HoloByte, and in 1989 Henk Rogers of Bullet-Proof Software agreed with Elorg on a five-year licence for Nintendo.",
+      "hook": "Pajitnov hardly saw the first version: the Elektronika-60 had no graphical display, and the pieces were drawn with brackets and spaces. In 1986 the game was sent to the SZKI institute in Budapest, where British businessman Robert Stein saw it and sold the rights to Mirrorsoft and Spectrum HoloByte for 3000 pounds and royalties of 7.5–15 %. Pajitnov made up the name Tetris from «tetra» — four — and the word «tennis».",
+      "why": "A short session and simple mechanics created a mass market: the Game Boy version in 1989 sold 35 million copies, brought in 80 million dollars and became the main argument for buying Nintendo's handheld console. In 2015 Tetris joined the inaugural class of the World Video Game Hall of Fame.",
       "links": [
         "Game Boy",
         "Elorg",
@@ -284,13 +331,25 @@
       ],
       "blocks": [
         {
-          "title": "Features and legacy",
-          "content": "Falling tetrominoes demanded instant planning and fitted into a short session. The 1989 Game Boy bundle made Tetris the defining game of the handheld console and one of the most widely replicated game brands."
+          "title": "Rules and mechanics",
+          "content": "The field is a rectangle into which seven kinds of tetromino fall from above; when a horizontal line is filled, it disappears and the blocks above drop by a row. Points grow with speed, and the best score is for a «Tetris» — four lines at once made with the I piece. The game ends when a piece has nowhere to go. The standard mechanics of modern versions — the queue of upcoming pieces, soft and hard drop, holding — settled after The New Tetris (1999) and Tetris Worlds (2001). In the Game Boy version the main theme became the Russian folk song «Korobeiniki», and the B track was written by Hirokazu Tanaka."
+        },
+        {
+          "title": "Rights and lawsuits",
+          "content": "Commercial release began in 1988: Mirrorsoft released the game in Britain on 27 January, Spectrum HoloByte in the United States on 29 January, and about 100,000 copies sold in a year. The Famicom version sold 130,000 copies a month in December 1988. On 17 May 1989 Tengen released its own NES version, but on 22 June a court banned its sales, and on 13 November 1989 and finally on 23 April 1990 the console rights went to Nintendo. The Game Boy version appeared in Japan on 14 June 1989 and in the United States on 31 July 1989 as a built-in game. In 1995 Nintendo's licence expired, and in 1996 Pajitnov and Rogers founded The Tetris Company."
+        },
+        {
+          "title": "Place in culture",
+          "content": "By The Tetris Company's estimate, 520 million copies of Tetris had been sold by 2022, making it the best-selling video game in history; the BBC disputes this figure, pointing to Minecraft. Guinness World Records calls Tetris the most ported game — at least 70 platforms and about 220 versions. Since 2010 the Classic Tetris World Championship has been held, Jonas Neubauer won the first tournament, and in December 2023 Willis Gibson drove the NES version to a crash on a live stream. The term «Tetris effect» appeared in Wired in 1994, and in 2023 a film about the battle for the rights to the game was released."
         }
       ],
       "artifacts": [
         {
-          "caption": "Game profile: author, platforms and rights.",
+          "caption": "Game profile: author, platforms, rights and sales.",
+          "source": "Encyclopaedia Britannica: Tetris; Wikipedia: Tetris",
+          "author": "Atlas team",
+          "license": "Atlas original work",
+          "allowed": true,
           "rows": [
             {
               "label": "Year",
@@ -319,20 +378,21 @@
             {
               "label": "Game Boy version sales",
               "value": "about 35 million copies"
+            },
+            {
+              "label": "Total sales",
+              "value": "520 million copies (The Tetris Company estimate, 2022)"
             }
-          ],
-          "source": "Encyclopaedia Britannica: Tetris — https://www.britannica.com/topic/Tetris; Wikipedia: Tetris — https://en.wikipedia.org/wiki/Tetris",
-          "author": "Atlas team",
-          "license": "Atlas original work"
+          ]
         }
       ]
     },
     "gm-super-mario-bros": {
       "title": "Super Mario Bros",
-      "what": "The platformer that sold a console.",
-      "who": "13 September 1985 (Japan), Nintendo, Shigeru Miyamoto.",
-      "hook": "The first level is designed so the player learns to jump without reading a single word of instructions.",
-      "why": "A game people bought a console for: its success made the Famicom and NES the backbone of Nintendo and showed that one vivid hero could sell a platform. Mario became the benchmark mascot the industry measured itself against for decades.",
+      "what": "Super Mario Bros. is a 1985 platformer by Nintendo: Mario (or Luigi in the second slot) runs to the right through eight worlds, jumps on enemies, collects mushrooms and fire flowers and rescues Princess Toadstool from Bowser's castle. The game was released on 13 September 1985 in Japan for the Famicom and became the very project people bought a console for.",
+      "who": "13 September 1985 (Japan), Nintendo: director and producer Shigeru Miyamoto, designer Takashi Tezuka, programmers Toshihiko Nakago of SRD and Kazuaki Morita, music by Koji Kondo — six tracks and all sound effects. Development began in the autumn of 1984; in December 1984 the prototype was a 16x32-pixel rectangle on a single screen, the name Super Mario Bros. was chosen in February 1985, and the game went to manufacturing in August 1985.",
+      "hook": "The cartridge held 256 kilobits (32 KiB) of code and data and 64 kilobits (8 KiB) of sprite and background graphics. After the music was added, about 20 bytes remained free — and Miyamoto put a crown sprite for the life counter there. Clouds and bushes in the background are one sprite in different colours, and the first level, 1-1, is designed as a hidden tutorial: the mushroom is hard to avoid, enemies and pits increase gradually, and there is not a single word of instructions.",
+      "why": "A game people bought a console for: 40.24 million copies of the original NES release and more than 58 million including ports and re-releases made it the best-selling video game of its time. It held the Guinness record for more than 20 years, until Wii Sports (2006) overtook it. In Japan 1.2 million copies sold in the first month, and the game's success lifted Famicom sales to 6.2 million consoles by January 1986. In 2015 Super Mario Bros. joined the inaugural class of the World Video Game Hall of Fame.",
       "links": [
         "Famicom/NES",
         "Donkey Kong",
@@ -344,13 +404,25 @@
       ],
       "blocks": [
         {
-          "title": "Features and legacy",
-          "content": "The first level, 1-1, works as a hidden tutorial: the mushroom, the enemy and the pit teach the mechanics without words. The game set the platformer standard and made Mario Nintendo's mascot."
+          "title": "The world and the first level",
+          "content": "The game consists of eight worlds of four levels each; in every world the final stage is an underground castle where Bowser and seven of his doubles wait on a bridge above lava. The first level, 1-1, is designed as a tutorial: a Super Mushroom doubles Mario and lets him break bricks, a Fire Flower gives fireballs, a Starman gives temporary invincibility. Goombas flatten under a jump, Koopa Troopas hide in a shell and become a projectile. Running speed increases smoothly, so a jump can be stretched in height and length — this is regarded as the benchmark of precise control."
+        },
+        {
+          "title": "Production and memory",
+          "content": "Nintendo R&D4 released the game, and Toshihiko Nakago of SRD did most of the programming; Miyamoto led a team of seven programmers and artists. The hard cartridge limit — 32 KiB of code and data and 8 KiB of sprites and background — forced the team to save every byte: background tiles were generated by an algorithm, the Goomba is a single static image flipped back and forth, and the sound of entering a pipe matched the damage sound. Level 1-1 teaches the mechanics through repetition, escalation and error, while the Japanese Famicom Disk System version appeared on 21 February 1986."
+        },
+        {
+          "title": "Sales and legacy",
+          "content": "In 1985 the game appeared in Japan and became a reason to buy a Famicom; in the United States the NES version came out in October 1985, in Europe on 15 May 1987, and in arcades the VS. Super Mario Bros. version appeared in 1986 and delivered 20,000 cabinets in a few months — the best result of the Nintendo VS. system. Together with re-releases, more than 58 million copies were sold; alongside the NES the game is called the main factor in reviving the industry after the 1983 crash. In 2020 a sealed copy went at auction for 114,000 dollars, and in June 2026 for 3 million dollars."
         }
       ],
       "artifacts": [
         {
           "caption": "Game profile: date, authors, platform and first-level design.",
+          "source": "Nintendo — official site; Wikipedia: Super Mario Bros.",
+          "author": "Atlas team",
+          "license": "Atlas original work",
+          "allowed": true,
           "rows": [
             {
               "label": "Date",
@@ -373,22 +445,23 @@
               "value": "teaches jumping without text instructions"
             },
             {
+              "label": "Cartridge capacity",
+              "value": "32 KiB of code and data, 8 KiB of graphics"
+            },
+            {
               "label": "Sales",
-              "value": "over 40 million copies including bundles"
+              "value": "40.24 million NES copies; over 58 million with ports"
             }
-          ],
-          "source": "Nintendo — official site — https://www.nintendo.com/; Wikipedia: Super Mario Bros. — https://en.wikipedia.org/wiki/Super_Mario_Bros.",
-          "author": "Atlas team",
-          "license": "Atlas original work"
+          ]
         }
       ]
     },
     "gm-doom": {
       "title": "Doom",
-      "what": "A first-person shooter distributed on a shareware model.",
-      "who": "10 December 1993, id Software.",
-      "hook": "Doom's first episode was given away free while the full game was sold separately: the shareware model gave the game millions of installs and produced the term 'doom clone' for shooters.",
-      "why": "DOOM turned shareware into an exemplary distribution scheme: the free first episode introduced the game, and those who wanted more paid. Its success showed that a demo could be not an expense but the main sales channel.",
+      "what": "Doom is a first-person shooter released by id Software on 10 December 1993 for MS-DOS and distributed on a shareware model: the first episode was given away free while the full game was sold separately. It was the studio's third major independent release after Commander Keen (1990–1991) and Wolfenstein 3D (1992), and it established 2.5D graphics as a genre standard.",
+      "who": "Developer and publisher — id Software: programmers John Carmack and John Romero, artists Adrian Carmack and Kevin Cloud, designers Tom Hall and Sandy Petersen, third programmer Dave Taylor; the music was written by Robert Prince. In 2004 Carmack estimated development cost at less than $1 million.",
+      "hook": "At midnight on 10 December 1993 id uploaded the first episode to an FTP archive at the University of Wisconsin–Madison: 10,000 people tried to download the game at once and crashed the university network. The studio turned a profit within the first day — up to $100,000 a day, although by estimate only 1% of shareware downloaders bought the full version. The morning after release Carmack issued a patch against network congestion.",
+      "why": "Doom cemented shareware as a sales channel: the free episode 'Knee-Deep in the Dead' led to buying the full version, and data stored in separate WAD files opened the door to modding. Its success spawned dozens of imitators and the term 'doom clone'; by 1998 the name 'first-person shooter' had displaced it, while deathmatch and speedrunning grew into multi-year communities.",
       "links": [
         "shareware",
         "mods",
@@ -401,12 +474,24 @@
       "blocks": [
         {
           "title": "Distribution model",
-          "content": "Doom's first episode was distributed free over BBSs and on floppy disks, while the full version was bought separately. This model gave the game millions of installs and showed that a demo could work as the main sales channel."
+          "content": "The retail release consisted of three episodes of eight levels each: 'Knee-Deep in the Dead', 'The Shores of Hell' and 'Inferno'. The first episode was given away free — retailers could sell it at any price — while the full version was ordered directly from id, which received up to 85% of the $40 price. In 1995 GT Interactive published The Ultimate Doom with a fourth episode, 'Thy Flesh Consumed'. By estimate all versions had sold 3.5 million copies by the end of 1999; according to CEO Jay Wilbur, the game had been downloaded 20 million times by June 1996. PC Data recorded in April 1998 1.36 million shareware units sold in the US and $8.74 million in revenue."
+        },
+        {
+          "title": "Engine and modding",
+          "content": "The game was written in C with some assembly on NeXT workstations under NeXTSTEP. Levels and graphics were stored in separate WAD files (from 'Where's All the Data?'), so data could be changed without touching the engine: Carmack deliberately kept this option for modders. Space is so-called 2.5D: floors and walls cannot stack vertically, and enemies and objects are 2D sprites (billboarding). Rendering speed was provided by binary space partitioning (BSP). The source code was released in 1997 under a non-commercial licence and in 1999 under the GNU GPL, after which Doom was ported to dozens of platforms, down to thermostats."
+        },
+        {
+          "title": "Legacy and controversy",
+          "content": "Multiplayer ran over IPX: co-op and deathmatch for 2–4 players; a year later the DWANGO service added online play for four people. The violence caused scandals: the Sega 32X version was one of the first to receive the Mature 17+ rating from the ESRB, and in Germany the game, classed as harmful to minors, was not sold to children until 2011. In 2007 Doom entered the first ten 'game canon' games of the US Library of Congress, in 2015 it was inducted into the World Video Game Hall of Fame, and in 2026 its soundtrack was added to the National Recording Registry. The sequel Doom II was released on 10 October 1994 and sold more than 1.2 million copies within a year."
         }
       ],
       "artifacts": [
         {
           "caption": "Game profile: date, engine and distribution model.",
+          "source": "id Software — official site, Wikipedia: Doom (1993)",
+          "author": "Atlas team",
+          "license": "Atlas original work",
+          "allowed": true,
           "rows": [
             {
               "label": "Date",
@@ -418,7 +503,7 @@
             },
             {
               "label": "Platform",
-              "value": "MS-DOS"
+              "value": "MS-DOS; ports for 32X, Jaguar, SNES, PlayStation and others"
             },
             {
               "label": "Model",
@@ -426,29 +511,30 @@
             },
             {
               "label": "Engine",
-              "value": "id Tech 1 (BSP, sectors)"
+              "value": "id Tech 1 (BSP, 2.5D sprites, WAD data)"
             },
             {
               "label": "Genre",
               "value": "first-person shooter"
             },
             {
+              "label": "Sales",
+              "value": "about 3.5 million copies (1999, estimate)"
+            },
+            {
               "label": "Influence",
-              "value": "the term 'doom clone' for 1990s FPS games"
+              "value": "the term 'doom clone' for 1990s FPS games; source code released in 1999 (GNU GPL)"
             }
-          ],
-          "source": "id Software — official site — https://www.idsoftware.com/; Wikipedia: Doom (1993) — https://en.wikipedia.org/wiki/Doom_(1993_video_game)",
-          "author": "Atlas team",
-          "license": "Atlas original work"
+          ]
         }
       ]
     },
     "gm-half-life": {
       "title": "Half-Life",
-      "what": "A shooter that told its story without cutscenes.",
-      "who": "19 November 1998, Valve, on the Quake engine.",
-      "hook": "The entire game runs in first person without a single cutscene: the plot is delivered through the environment and scripts, not video.",
-      "why": "Half-Life showed that a game's story could be told without cutscenes — through the environment, scripts and what happens before your eyes. This technique became a benchmark for narrative shooters but made production more complex and expensive.",
+      "what": "Half-Life is a first-person shooter, Valve's debut product, released on 19 November 1998 for Windows and published by Sierra Studios. The game follows theoretical physicist Gordon Freeman escaping the Black Mesa research facility after a failed experiment with a 'resonance cascade' brings aliens and government special forces.",
+      "who": "Valve was founded in 1996 in Kirkland, Washington by former Microsoft employees Gabe Newell and Mike Harrington; Half-Life became its first product. The script was written by science fiction novelist Marc Laidlaw and the music by Kelly Bailey. The GoldSrc engine was licensed from id Software and, by Newell's estimate, reworked with 75% Valve's own code.",
+      "hook": "Half-Life has almost no cutscenes: the story is told through scripted scenes, dialogue and the space of Black Mesa itself, while the player hardly ever loses control of the hero. One of the first mainstream shooters to make WASD the default controls, it replaced levels with chapters joined by continuous transitions. The expected sales were about 180,000 copies, but by the end of 1998 the US had already sold 212,173 copies, and by 2008 worldwide sales reached 9.3 million.",
+      "why": "Half-Life proved that a story could be told without videos — through the environment and scripts — and set the bar for narrative shooters. The GoldSrc engine and SDK opened the way to modding: out of mods grew Counter-Strike (2000), Team Fortress Classic and Day of Defeat, and the studio later launched Steam. The game won more than 50 PC 'Game of the Year' awards and a score of 96 out of 100 on Metacritic.",
       "links": [
         "Quake",
         "Steam",
@@ -460,13 +546,25 @@
       ],
       "blocks": [
         {
-          "title": "Features and legacy",
-          "content": "Half-Life never interrupted the action with cutscenes: the plot came through scenes, dialogue and the environment of the Black Mesa research facility. The technique became a benchmark for narrative shooters, though it complicated production and staging."
+          "title": "Narrative and structure",
+          "content": "The action runs in first person: Gordon Freeman never speaks and is never shown, seeing the world through the player's eyes. After the 'resonance cascade' the facility fills with aliens, while a Marine detachment eliminates survivors to cover up the incident. The game is divided into chapters whose titles appear on screen; maps connect directly and progress is interrupted only by short loading pauses. Besides combat there are puzzles — steam valves, crate stairs, the 'long jump' in the HEV suit. In the finale on Xen the hero defeats the Nihilanth and falls into the hands of the G-Man."
+        },
+        {
+          "title": "Development and sales",
+          "content": "The working title was Quiver; Sierra advanced about $1 million in exchange for 30% of revenue and 100% of the intellectual property, and after poor playtests Newell took out a loan and delayed the release. By the end of 1998 the US had sold 212,173 copies for $8.6 million; on 19 January 1999 worldwide sales passed 500,000, by 23 April 1999 almost a million, by July 2001 2.5 million, and by November 2004 8 million. The PlayStation 2 version arrived in 2001 with the co-op expansion Decay; macOS and Linux ports followed in 2013. For the 25th anniversary, in November 2023, the Steam version was updated and concurrent players peaked at 33,471."
+        },
+        {
+          "title": "Legacy and mods",
+          "content": "Half-Life won more than 50 PC 'Game of the Year' awards, a score of 96 out of 100 on Metacritic and AIAS prizes for Computer Entertainment Title of the Year and PC Action Game of the Year. Its SDK produced Counter-Strike (2000), Day of Defeat (2003), Sven Co-op (1999) and Team Fortress Classic; the official expansions Opposing Force (1999) and Blue Shift (2001) were made by Gearbox Software. Valve bought the rights to the game in 2001. Half-Life: Source appeared on the Source engine in 2004, the fan remake Black Mesa in 2020, and the sequels are Half-Life 2 (2004) and Half-Life: Alyx (2020)."
         }
       ],
       "artifacts": [
         {
           "caption": "Game profile: date, engine and narrative method.",
+          "source": "Steam — Half-Life, Wikipedia: Half-Life",
+          "author": "Atlas team",
+          "license": "Atlas original work",
+          "allowed": true,
           "rows": [
             {
               "label": "Date",
@@ -477,12 +575,16 @@
               "value": "Valve"
             },
             {
+              "label": "Publisher",
+              "value": "Sierra Studios"
+            },
+            {
               "label": "Engine",
               "value": "GoldSrc (based on Quake)"
             },
             {
               "label": "Platform",
-              "value": "Windows"
+              "value": "Windows; later PlayStation 2 (2001), macOS and Linux (2013)"
             },
             {
               "label": "Genre",
@@ -495,20 +597,21 @@
             {
               "label": "Protagonist",
               "value": "Gordon Freeman"
+            },
+            {
+              "label": "Score",
+              "value": "96 out of 100 on Metacritic (PC)"
             }
-          ],
-          "source": "Steam — Half-Life — https://store.steampowered.com/app/70/Half-Life/; Wikipedia: Half-Life — https://en.wikipedia.org/wiki/Half-Life_(video_game)",
-          "author": "Atlas team",
-          "license": "Atlas original work"
+          ]
         }
       ]
     },
     "gm-world-of-warcraft": {
       "title": "World of Warcraft",
-      "what": "A subscription MMO, the most successful in the genre's history.",
-      "who": "23 November 2004, Blizzard.",
-      "hook": "The peak was about 12 million subscribers in 2010: more than the population of many countries, all paid for monthly.",
-      "why": "WoW cemented the 'game as a service' model: developers earned money not from a box sold but from a monthly subscription. Millions of subscribers showed that an online world could live for years and bring steady income.",
+      "what": "World of Warcraft is a massively multiplayer online role-playing game (MMORPG) by Blizzard Entertainment, released on 23 November 2004 for Windows and macOS on the 10th anniversary of the Warcraft franchise. Announced in 2001 and developed over about 4–5 years, it still earns from subscriptions and expansions today.",
+      "who": "Developer and publisher — Blizzard Entertainment. Released on the 10th anniversary of Warcraft, the game became the most popular MMORPG of its time: by 2010 subscribers peaked at 12 million. By 2026 eleven major expansions have been released, from The Burning Crusade (2007) to Midnight (2026).",
+      "hook": "In October 2010 WoW had 12 million subscribers — more than the population of many countries; back in January 2008 it had more than 10 million (2 million in Europe, 2.5 million in North America, 5.5 million in Asia). By 2014 more than 100 million accounts had been created, and by 2017 the game had earned over $9.23 billion.",
+      "why": "WoW cemented the 'game as a service' model: revenue comes not only from the box but from a monthly subscription with updates. Expansions every 1–2 years kept the audience: in November 2014 there were more than 10 million active subscribers, and in 2015 the figure was 7.1 million. In 2008 the game was honoured with a Technology & Engineering Emmy, and its payment model became an industry template.",
       "links": [
         "subscription",
         "raids",
@@ -520,13 +623,25 @@
       ],
       "blocks": [
         {
-          "title": "Features and legacy",
-          "content": "WoW cemented the 'game as a service' model: revenue came not only from box sales but from the subscription, while updates and expansions kept players for years. The peak of about 12 million subscribers in 2010 remains a benchmark for the genre."
+          "title": "Subscription and sales",
+          "content": "In the US, 1.4 million copies worth $68.1 million had been sold by August 2006. On 22 January 2008 the game had more than 10 million subscribers: over 2 million in Europe, over 2.5 million in North America and about 5.5 million in Asia. The peak was 12 million in October 2010. On 28 January 2014 Blizzard reported 100 million accounts created; on 7 May 2015 active subscriptions stood at 7.1 million. By 2017 cumulative revenue had exceeded $9.23 billion. In China NetEase ran the game from June 2009, and after a break the service returned in summer 2024."
+        },
+        {
+          "title": "Expansions and payment model",
+          "content": "Eleven major expansions appear almost yearly: The Burning Crusade (January 2007), Wrath of the Lich King (November 2008), Cataclysm (December 2010), Mists of Pandaria (September 2012), Warlords of Draenor (November 2014), Legion (August 2016), Battle for Azeroth (August 2018), Shadowlands (November 2020), Dragonflight (November 2022), The War Within (August 2024) and Midnight (March 2026). Blizzard regularly folds old expansions into the base game for free — so The Burning Crusade (28 June 2011), Wrath of the Lich King (19 September 2012) and Cataclysm (15 October 2013) became available. In 2019 'classic' servers appeared, and in 2026 the WoW: Forever branch followed. The WoW Token sells for $20 (North America) and grants 30 days of playtime; since February 2017 it can be exchanged for $15 of Battle.net balance."
+        },
+        {
+          "title": "Recognition and influence",
+          "content": "Awards: Computer Games Magazine best computer game of 2004, Spike TV Video Game Awards 2005 prizes for Best PC Game, Best Multiplayer Game, Best RPG and Most Addictive Game, MMORPG of the Year at the 8th Interactive Achievement Awards, and a Technology & Engineering Emmy in 2008 (with Neverwinter Nights and EverQuest). The 'subscription + regular expansions' model became an industry template, and the Warcraft fantasy world one of the largest media franchises: the game is still running and has already seen eleven expansions."
         }
       ],
       "artifacts": [
         {
           "caption": "Game profile: date, payment model and peak figures.",
+          "source": "World of Warcraft — official site, Wikipedia: World of Warcraft",
+          "author": "Atlas team",
+          "license": "Atlas original work",
+          "allowed": true,
           "rows": [
             {
               "label": "Date",
@@ -546,29 +661,34 @@
             },
             {
               "label": "Peak subscribers",
-              "value": "about 12 million (2010)"
+              "value": "about 12 million (October 2010)"
+            },
+            {
+              "label": "Accounts",
+              "value": "over 100 million (2014)"
+            },
+            {
+              "label": "Revenue",
+              "value": "over $9.23 billion (2017)"
+            },
+            {
+              "label": "Expansions",
+              "value": "eleven, from The Burning Crusade (2007) to Midnight (2026)"
             },
             {
               "label": "Platforms",
               "value": "Windows, macOS"
-            },
-            {
-              "label": "Status",
-              "value": "active project"
             }
-          ],
-          "source": "World of Warcraft — official site — https://worldofwarcraft.blizzard.com/en-us/; Wikipedia: World of Warcraft — https://en.wikipedia.org/wiki/World_of_Warcraft",
-          "author": "Atlas team",
-          "license": "Atlas original work"
+          ]
         }
       ]
     },
     "gm-minecraft": {
       "title": "Minecraft",
-      "what": "A sandbox sold in early access before it became a 'proper' game.",
-      "who": "Alpha in 2009, release on 18 November 2011, Mojang, Markus Persson.",
-      "hook": "People paid for an unfinished game and decided for themselves what it would become; in 2014 Microsoft bought Mojang for $2.5 billion.",
-      "why": "Minecraft showed the power of early access and user content: people paid for an unfinished game and determined what it would become. The experience became a benchmark for independent developers and platforms such as Roblox.",
+      "what": "Minecraft is a sandbox game by the Swedish studio Mojang Studios: the player mines blocks, builds and explores a procedurally generated world. The public alpha came out on 17 May 2009 and the full release for personal computers on 18 November 2011. With more than 425 million copies sold it is the best-selling video game in history.",
+      "who": "The game was created by Markus 'Notch' Persson in Java; on 1 December 2011 Jens 'Jeb' Bergensten took over development. In November 2014 Microsoft bought Mojang and the Minecraft intellectual property for $2.5 billion; the deal was announced on 15 September 2014 and closed on 6 November 2014. The publishing rights to Bedrock Edition belong to Xbox Game Studios.",
+      "hook": "Players paid for a game in early access and decided its content themselves: the public alpha appeared on 17 May 2009 on TIGSource, while the full release came only on 18 November 2011. The world is bounded by a barrier at 30 million blocks horizontally; before the 'Far Lands' bug was fixed they began as close as 12 million blocks from the centre. By 2022 the Marketplace had brought more than 1.7 billion content downloads and over $500 million in revenue.",
+      "why": "Minecraft showed the power of early access and user content: players paid for an unfinished version and took part in its development. Two editions — the PC-exclusive Java Edition and the cross-platform Bedrock — mods, cross-play since 31 July 2017 and servers such as Hypixel with over 14 million players turned the game into a decade-long platform. The $2.5 billion Microsoft deal made it an asset of the largest gaming company.",
       "links": [
         "early access",
         "mods",
@@ -580,17 +700,29 @@
       ],
       "blocks": [
         {
-          "title": "Features and legacy",
-          "content": "Minecraft was sold in early access: players paid for an unfinished game and took part in its development. The sandbox with a procedural world and mods became a model for independent developers and platforms such as Roblox."
+          "title": "Early access and editions",
+          "content": "The first public alpha build appeared on 17 May 2009 on the TIGSource forum; the full PC release took place on 18 November 2011. The game grew out of Persson's Java prototype inspired by the block game Infiniminer (April 2009). On 1 December 2011 Persson handed lead development to Jens Bergensten. In August and October 2012 Java Edition added adventure mode and command blocks for custom maps. Two main editions exist today: the PC-exclusive Java Edition and the cross-platform Bedrock Edition that grew out of Pocket Edition; cross-play between platforms was launched in beta on 31 July 2017. In September 2026 a new dimension, The Sift, was announced for Java and Bedrock in 2027."
+        },
+        {
+          "title": "The world and technology",
+          "content": "The world is procedural and made of blocks: horizontally it is bounded by an impassable barrier at 30 million blocks from the centre, vertically by an unbreakable bedrock layer and a build limit several hundred blocks above it. Before the Far Lands bug was fixed, 12 million blocks from the centre the terrain turned into walls and fissures. Mod frameworks long relied on reverse-engineering the code, but Mojang released official tools for resource packs, add-ons and data packs (version 1.13). The Minecraft Realms service (announced in 2013) lets players rent a server: up to 10 players online in Java Edition and up to 50 in Bedrock."
+        },
+        {
+          "title": "Community and economy",
+          "content": "Minecraft is a record holder in sales: more than 425 million copies worldwide. The largest server, Hypixel, has been visited by over 14 million unique players. In June 2017 Mojang opened the Marketplace with creator content: by 2022 it had more than 1.7 billion downloads and over $500 million in revenue. In April 2018 malware was found in downloaded Java Edition skins, affecting about 50,000 accounts; Mojang patched it quickly. The soundtrack album Volume Alpha was released on 4 March 2011."
         }
       ],
       "artifacts": [
         {
           "caption": "Game profile: early access, release and ownership.",
+          "source": "Minecraft — Mojang articles, Wikipedia: Minecraft",
+          "author": "Atlas team",
+          "license": "Atlas original work",
+          "allowed": true,
           "rows": [
             {
               "label": "Alpha",
-              "value": "2009"
+              "value": "17 May 2009 (early access)"
             },
             {
               "label": "Release",
@@ -598,7 +730,7 @@
             },
             {
               "label": "Developer",
-              "value": "Mojang"
+              "value": "Mojang Studios (since 2014 — Microsoft / Xbox Game Studios)"
             },
             {
               "label": "Author",
@@ -609,6 +741,10 @@
               "value": "2014, $2.5 billion"
             },
             {
+              "label": "Editions",
+              "value": "Java Edition (PC) and Bedrock Edition (cross-platform)"
+            },
+            {
               "label": "Platforms",
               "value": "Windows, macOS, Linux, consoles, mobile"
             },
@@ -616,19 +752,16 @@
               "label": "Sales",
               "value": "over 425 million copies (2026)"
             }
-          ],
-          "source": "Minecraft — Mojang articles — https://www.minecraft.net/en-us/article; Wikipedia: Minecraft — https://en.wikipedia.org/wiki/Minecraft",
-          "author": "Atlas team",
-          "license": "Atlas original work"
+          ]
         }
       ]
     },
     "gm-no-man-s-sky": {
       "title": "No Man's Sky",
-      "what": "A space sandbox with procedural planets that became a symbol of broken promises.",
-      "who": "August 2016, Hello Games, Sean Murray.",
-      "hook": "At its 2016 launch it had neither the promised multiplayer nor some features; the 2018 NEXT update added full multiplayer and expanded base building, and subsequent free updates expanded the content.",
-      "why": "The best-known example of a failed launch being fixed: years of free updates gave the game back its promised content. The story shows that trust can be rebuilt, but it costs years of work and reputation.",
+      "what": "No Man's Sky is an action-adventure survival game by Hello Games: the player explores a procedural universe of more than 18 quintillion planets, mines resources and builds bases. Made in three years by a small team with help from Sony Interactive Entertainment, it was released on 9 August 2016 for PlayStation 4 and Windows.",
+      "who": "Developer and publisher — the British studio Hello Games, founder Sean Murray. The game was announced at the VGX awards in December 2013; the music was created by sound designer Paul Weir and the band 65daysofstatic. The project took about three years and was presented as an example of what a small studio can do.",
+      "hook": "The universe is generated procedurally from a single 64-bit seed: there are more than 18 quintillion planets, and within a day of launch players had registered over 10 million species, exceeding the estimate of 8.7 million known species on Earth. At launch the promised multiplayer was missing; the NEXT update in July 2018 added co-op play and an Xbox One version, while Beyond in August 2019 added VR. For the tenth anniversary, in August 2026, Murray reported that players had visited less than 1% of the planets.",
+      "why": "No Man's Sky is the best-known case of recovery after a failed launch: free updates returned the promised features. While the first week's physical sales in the UK made it the second-biggest Sony PlayStation 4 release after Uncharted 4, a week later they had fallen by 81% and Steam concurrents dropped below 23,000 people. Years of updates and cross-play since July 2020 brought the audience back and turned the game into a long-running project.",
       "links": [
         "Cyberpunk 2077",
         "Anthem",
@@ -640,17 +773,29 @@
       ],
       "blocks": [
         {
-          "title": "Promise vs. fact",
-          "content": "At its 2016 launch the game lacked the promised multiplayer and some mechanics. The NEXT update in 2018 added full multiplayer and expanded base building, and subsequent free updates expanded the content; rebuilding trust took years."
+          "title": "Procedural universe",
+          "content": "Almost everything in the galaxy — stars, planets, flora, fauna and sentient aliens — is created by deterministic algorithms from a single 64-bit seed, so the universe holds more than 18 quintillion planets. The player mines resources, trades, builds bases and fleets, and travels toward the galactic centre following the hints of the entity called the Atlas. Multiplayer arrived in the NEXT update (July 2018) and cross-play in July 2020; Beyond (August 2019) added VR, Next Generation (November 2020) PlayStation 5 and Xbox Series X, Series S versions, and Waypoint (October 2022) Nintendo Switch. In April 2019 the Windows version moved from OpenGL to Vulkan."
+        },
+        {
+          "title": "Launch and sales",
+          "content": "Two weeks before release a PS4 copy of the game was resold on eBay for about $1250. At the 9 August 2016 launch reviews were mixed: the technology was praised, but gameplay and the missing promised multiplayer were criticised; Sony did not even require a PlayStation Plus subscription. On the first day more than 212,000 people played simultaneously on Steam, and in the UK the first week of physical sales was the second among Sony's PlayStation 4 releases after Uncharted 4. A week later UK sales had fallen by 81% and Steam concurrents below 23,000; by the end of September 2016 about 2,100 players remained. Steam Spy estimated 2016 sales at more than 823,000 copies and over $43 million in revenue; in August 2016 NPD called the game the second-highest-grossing in North America."
+        },
+        {
+          "title": "Updates and rebuilt trust",
+          "content": "The first free updates Foundation, Pathfinder and Atlas Rises added base building, vehicles and a story line. The turning point was NEXT in July 2018: it brought multiplayer and Xbox One; by SuperData's estimate, in July 2018 the game earned about $24 million. Then came Beyond (August 2019, VR), Origins, Sentinel (February 2022), Waypoint (October 2022, Switch), Fractal (February 2023, PlayStation VR2 support), Worlds Part One and Echoes. Hello Games abandoned paid DLC in favour of large free updates and is preparing its next game Light No Fire."
         }
       ],
       "artifacts": [
         {
           "caption": "Game profile: launch promises and subsequent updates.",
+          "source": "Hello Games — official site, Wikipedia: No Man's Sky",
+          "author": "Atlas team",
+          "license": "Atlas original work",
+          "allowed": true,
           "rows": [
             {
               "label": "Date",
-              "value": "August 2016"
+              "value": "9 August 2016"
             },
             {
               "label": "Developer",
@@ -662,11 +807,15 @@
             },
             {
               "label": "Platforms",
-              "value": "PC, PlayStation 4, later Xbox and Nintendo Switch"
+              "value": "PlayStation 4 and Windows (2016), Xbox One (2018), Switch (2022), macOS (2023), iOS and Switch 2 (2026)"
+            },
+            {
+              "label": "Universe",
+              "value": "more than 18 quintillion planets from a 64-bit seed"
             },
             {
               "label": "NEXT update",
-              "value": "2018: multiplayer and expanded base building"
+              "value": "July 2018: multiplayer and Xbox One"
             },
             {
               "label": "Model",
@@ -674,12 +823,9 @@
             },
             {
               "label": "Genre",
-              "value": "space sandbox with procedural planets"
+              "value": "action-adventure survival with procedural planets"
             }
-          ],
-          "source": "Hello Games — official site — https://www.hellogames.org/; Wikipedia: No Man's Sky — https://en.wikipedia.org/wiki/No_Man%27s_Sky",
-          "author": "Atlas team",
-          "license": "Atlas original work"
+          ]
         }
       ]
     }

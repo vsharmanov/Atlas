@@ -88,10 +88,10 @@
   "articles": {
     "pl-plankalkyul": {
       "title": "Plankalkül",
-      "what": "The first designed high-level programming language.",
-      "who": "1942–1945, Konrad Zuse; first published in 1948, fully in 1972.",
-      "hook": "The language ran ahead of the computers it could have run on: its first compiler appeared only in 2000, 55 years later.",
-      "why": "A language can exist before the machine: a program is written on paper and runs on nothing.",
+      "what": "Plankalkül («calculus of plans») is the first designed high-level programming language and the first formal system for writing algorithms with branches and loops. Engineer Konrad Zuse created it in 1942–1945, when no compilers existed and the only working computers were ENIAC and Harvard Mark I.",
+      "who": "The author is Konrad Zuse. Notes about the future language appeared in his notebook in May 1939, the system took shape by 1942–1945, a short paper was published in 1948 in Archiv der Mathematik, and the full text of the 1945 manuscript only in 1972. The language was never implemented on either the Z3 or the Z4: the first compiler was described in Joachim Hohmann's dissertation in 1975, and the working compiler at the Free University of Berlin appeared in 2000 — 55 years after the 1945 manuscript.",
+      "hook": "The language ran ahead of the machines: Plankalkül programs stayed on paper and waited decades for a compiler. Its two-dimensional notation spreads every statement over several lines — type and indexes are written under the variable name like parts of a fraction, and assignment uses the sign «⇒», which did not exist in mathematics before Zuse.",
+      "why": "Plankalkül proves that a language can exist before the machine: assignment, arrays, records, conditional expressions and loops were thought through in the 1940s. Zuse introduced the assignment sign «⇒» that separates a program from an equation; at the ALGOL 58 conference in Zurich the Europeans proposed this sign, but the American delegation insisted on «:=». For Zuse it is assignment that separates programming from mathematics: on the left is an expression, on the right a variable that receives the value.",
       "links": [
         "Z3",
         "data structures",
@@ -103,8 +103,16 @@
       ],
       "blocks": [
         {
-          "title": "Features and limitations",
-          "content": "Plankalkül ran ahead of computing hardware: the language was designed for future machines, first published in 1948 and fully in 1972. The first compiler implementation appeared only in 2000."
+          "title": "Data model and syntax",
+          "content": "The only primitive type is the bit S0 with values 0 and L (yes-no), and everything else is built from arrays and records: a byte is written as 8×S0, a record as the pair (σ,τ), and the coordinate of a chess square on an 8×8 board is stored by Zuse in three bits of type S1⋅3. Variable names show their role: V for inputs, Z for intermediate values, C for constants, R for results, P for programs. There are no global variables, parameters are passed only by value, recursion is forbidden and goto is absent; a condition is written as the guarded statement A → B, and iteration as W { A → X; B → Y }, repeated while the conditions hold. The notation is two-dimensional: type and indexes are written above the statement line, so the record does not reduce to an ordinary line as in modern languages."
+        },
+        {
+          "title": "Publication and implementations",
+          "content": "The 1945 manuscript saw the light only in 1972: Bauer and Wössner described it in Communications of the ACM as a forerunner of modern languages, and the full annotated text appeared as a separate book. The 1948 paper in Archiv der Mathematik drew almost no notice; Rutishauser, one of the creators of ALGOL, called the project the first attempt at an algorithmic language. Hohmann's compiler remained a dissertation, independent implementations appeared in 1998 and 2000, and for them the two-dimensional notation had to be converted into a linear form. Zuse was finishing the manuscript in the Alpine village of Hinterstein, where he had moved the surviving Z4 machine."
+        },
+        {
+          "title": "Legacy",
+          "content": "Zuse called a program a Rechenplan and imagined a Planfertigungsgerät that would translate the mathematical description of a program into punched tape — in effect a compiler. Arrays and records, conditional expressions, loops and output results under a separate identifier appeared decades later in Superplan and ALGOL 58. Plankalkül notation is compared with APL and relational algebra, and in 1972 Bauer and Wössner assessed the language as a forerunner of modern programming languages."
         }
       ],
       "artifacts": [
@@ -116,27 +124,39 @@
               "value": "Konrad Zuse"
             },
             {
-              "label": "Dates",
-              "value": "1942–1945; first published in 1948, fully in 1972"
+              "label": "Development dates",
+              "value": "1942–1945"
+            },
+            {
+              "label": "Publications",
+              "value": "1948 — first, 1972 — full"
             },
             {
               "label": "Paradigm",
               "value": "imperative, high-level"
             },
             {
-              "label": "Data structures",
-              "value": "arrays, records, lists"
+              "label": "Data types",
+              "value": "bit S0, arrays, records; byte 8×S0"
             },
             {
-              "label": "First compiler",
-              "value": "2000"
+              "label": "Limitations",
+              "value": "only local variables, no recursion, call by value"
+            },
+            {
+              "label": "Compiler",
+              "value": "Hohmann's dissertation of 1975; FU Berlin — 2000"
+            },
+            {
+              "label": "Notation",
+              "value": "two-dimensional, assignment sign ⇒"
             },
             {
               "label": "Legacy",
-              "value": "the first high-level language design"
+              "value": "Superplan, ALGOL 58"
             }
           ],
-          "source": "Wikipedia: Plankalkül — https://en.wikipedia.org/wiki/Plankalk%C3%BCl; Konrad Zuse Internet Archive — https://zuse.zib.de/",
+          "source": "Wikipedia: Plankalkül, Konrad Zuse Internet Archive",
           "author": "Atlas team",
           "license": "Atlas original work"
         }
@@ -144,10 +164,10 @@
     },
     "pl-fortran": {
       "title": "FORTRAN",
-      "what": "The first commercially successful high-level language with an optimizing compiler.",
-      "who": "1957, IBM, John Backus.",
-      "hook": "Customers did not believe that generated code could match hand-written assembly, and the first thing they checked was exactly that, not convenience.",
-      "why": "With the compiler, what is written begins to execute without human involvement.",
+      "what": "FORTRAN (Formula Translating System; the spelling Fortran was fixed by the Fortran 90 standard) is the first commercially successful high-level language: compiled, imperative and built for numerical and scientific computation. Developed at IBM under John Backus, released in 1957 for the IBM 704, it proved that compiler-generated code could match hand-written assembly.",
+      "who": "Backus submitted the project proposal to IBM in December 1953, IBM published the first manual in October 1956 and delivered the first compiler in April 1957; the team had ten programmers, among them Richard Goldberg, Roy Nutt, Robert Nelson and Lois Haibt. Backus received the Turing Award in 1977. By 1960 FORTRAN ran on the IBM 709, 650, 1620 and 7090, and by 1963 there were more than 40 compilers and over 220,000 distributed manuals.",
+      "hook": "The first version had 32 statement types: the three-way arithmetic IF, the FREQUENCY statement with optimisation hints, DO loops and formatted input and output. Programs were punched on 80-column cards: labels took columns 1–5, the continuation mark column 6, the statement columns 7–72, and columns 73–80 were kept for sequence numbers; early compilers did not support recursion.",
+      "why": "FORTRAN made programming accessible to engineers and scientists and became the language of numerical methods for decades: LAPACK and IMSL libraries, SPEC benchmarks and climate models are written in it. The first compiler used the Monte Carlo method to place basic blocks in memory, while the FREQUENCY statement reported branch probabilities. The ISO/IEC 1539 standard is still evolving, keeping the language at the centre of high-performance computing. Meanwhile the language kept expanding: from subroutines in FORTRAN II to parallel models and object types in the new standards.",
       "links": [
         "IBM 704",
         "formula notation",
@@ -159,8 +179,16 @@
       ],
       "blocks": [
         {
-          "title": "Features and limitations",
-          "content": "FORTRAN proved that an optimizing compiler could generate code comparable to hand-written assembly. Arrays and formulas made the language the mainstay of numerical computing for decades."
+          "title": "Standards and versions",
+          "content": "FORTRAN II (1958) added subroutines and the COMMON block, FORTRAN IV (1961) added the LOGICAL type and IMPLICIT; the first standard ANSI X3.9-1966 fixed the common language, and FORTRAN 77 (X3.9-1978) introduced CHARACTER, the block IF and seven array dimensions. Fortran 90 (ISO/IEC 1539:1991) changed the spelling of the name, dropped fixed format and added modules, allocatable arrays and whole-array operations. It was followed by Fortran 95 (1997), Fortran 2003 (object-oriented programming, C interoperability), Fortran 2008 (Coarray Fortran, DO CONCURRENT), Fortran 2018 (28 November 2018, arithmetic IF deleted) and Fortran 2023 (November 2023, ISO/IEC 1539:2023)."
+        },
+        {
+          "title": "Memory model and syntax",
+          "content": "Fortran is statically typed: INTEGER, REAL, DOUBLE PRECISION, COMPLEX, LOGICAL, CHARACTER. Arrays are stored in column-major order, the first index changes fastest, so they are passed to subroutines without copying; parameters are passed by reference, and shared data is described in COMMON and EQUIVALENCE. In fixed form blanks inside a statement were ignored, hence names like AVG OF X. Fortran 90 brought pointers, allocatable arrays and modules, Fortran 2003 derived types with inheritance and polymorphism, and Fortran 2008 the Coarray Fortran parallel model."
+        },
+        {
+          "title": "Applications",
+          "content": "Fortran is used for numerical weather prediction, finite element and computational fluid dynamics models, plasma physics and geophysics codes; gfortran, Intel Fortran and Cray compilers support OpenMP and MPI. The language remains the mainstay of supercomputer benchmarks and of the BLAS, LAPACK and ScaLAPACK linear algebra libraries, and C interoperability since 2003 lowers the barrier for new projects. In the words of Cecil Leith (1993), Fortran is the «mother tongue of scientific computing». Old programs keep the fixed source format, while new code is written in free form with the .f90 extension."
         }
       ],
       "artifacts": [
@@ -173,7 +201,7 @@
             },
             {
               "label": "Authors",
-              "value": "IBM, John Backus and team"
+              "value": "IBM, John Backus and a team of ten programmers"
             },
             {
               "label": "Platform",
@@ -185,21 +213,22 @@
             },
             {
               "label": "Standards",
-              "value": "FORTRAN 77, Fortran 90/95/2003/2008/2018/2023"
+              "value": "FORTRAN 66, FORTRAN 77, Fortran 90/95/2003/2008/2018/2023"
+            },
+            {
+              "label": "Memory model",
+              "value": "static typing, column-major arrays, COMMON"
             },
             {
               "label": "Applications",
-              "value": "scientific computing and HPC"
+              "value": "scientific computing, HPC, climate models"
+            },
+            {
+              "label": "Compilers",
+              "value": "gfortran, Intel Fortran, Cray"
             }
           ],
-          "source": "IBM, history of FORTRAN — https://www.ibm.com/history/fortran; Computer History Museum, catalog — https://www.computerhistory.org/collections/catalog/?q=FORTRAN",
-          "author": "Atlas team",
-          "license": "Atlas original work"
-        },
-        {
-          "caption": "Hello, world! in modern Fortran.",
-          "content": "program hello\n  print *, 'Hello, world!'\nend program hello",
-          "source": "IBM, history of FORTRAN — https://www.ibm.com/history/fortran; Computer History Museum, catalog — https://www.computerhistory.org/collections/catalog/?q=FORTRAN",
+          "source": "IBM, history of FORTRAN, Computer History Museum, catalog",
           "author": "Atlas team",
           "license": "Atlas original work"
         }
@@ -207,10 +236,10 @@
     },
     "pl-lisp": {
       "title": "LISP",
-      "what": "A symbolic computation language with lists, recursion and garbage collection.",
-      "who": "1958, MIT, John McCarthy.",
-      "hook": "Code and data are written the same way — so a program can generate a program, and that was built in from the start.",
-      "why": "It shows that a program can generate a program: metaprogramming, at once the most powerful and the riskiest technique.",
+      "what": "LISP (List Processor) is a family of symbolic computation languages in which code and data are written as the same S-expressions — lists in prefix parenthesised notation. Created by John McCarthy in 1958 at the Massachusetts Institute of Technology, it is the second-oldest high-level language still in continuous use after Fortran.",
+      "who": "McCarthy began work in 1958 for the IBM 704, because Fortran lacked recursion and branching without goto. Steve Russell wrote the first interpreter on punched cards, translating eval into machine code; in 1962 Tim Hart and Mike Levin released the first compiler written in Lisp itself, which ran about 40 times faster. McCarthy's paper «Recursive Functions of Symbolic Expressions…» appeared on 1 April 1960 in Communications of the ACM, and the ANSI Common Lisp standard in 1994.",
+      "hook": "Code and data in Lisp are the same lists: a program can generate and rewrite another program, and this property (homoiconicity) was built in from the start. Macro systems rest on it, where extending the syntax is an ordinary function. Automatic garbage collection was invented here too: Daniel Edwards wrote it before 1962.",
+      "why": "Lisp introduced almost the whole set of ideas of modern programming: conditional expressions instead of goto, functions as values, recursion, dynamic typing, automatic memory management, the REPL and a compiler that compiles itself. In the 1970s it became the language of artificial intelligence research and Lisp machines, and its macro systems and homoiconicity made it the ancestor of extensible languages and object systems with a metaobject protocol. Before Lisp functions and data lived apart, and control went through goto; McCarthy proposed to evaluate expressions rather than execute statements.",
       "links": [
         "lambda calculus",
         "GC",
@@ -223,8 +252,16 @@
       ],
       "blocks": [
         {
-          "title": "Features and limitations",
-          "content": "LISP represents code and data as lists, so a program can generate and restructure itself. Garbage collection and recursion became its hallmarks; the price is an unusual syntax and a historical fragmentation of dialects."
+          "title": "Syntax and evaluation",
+          "content": "A program is made of S-expressions: a call is written as (f arg1 arg2 arg3), and addition is the variadic function (+ 1 2 3 4) with the result 10. The special forms quote and quasiquote switch evaluation off, and macros build code as lists. Lists are made of cons cells with two pointers, car and cdr, so car returns the first element, cdr the rest, and the empty list is nil. The REPL reads expressions, evaluates them and prints the result; at its core it is one line, (loop (print (eval (read)))). Expressions can be quoted, and lists built with list, cons and append: (list 1 2 'a 3) yields the list (1 2 a 3)."
+        },
+        {
+          "title": "Memory model and scope",
+          "content": "Lists are linked lists of cons cells, and two lists can share a common tail: altering one through rplaca or set-car! changes both. Memory is freed by the garbage collector first described for Lisp; generational collection algorithms grew largely on this language. Typing is dynamic, scope is lexical in Common Lisp and Scheme, while in Emacs Lisp it was dynamic until version 24.1 and both after that; Scheme requires tail-call optimisation, ANSI Common Lisp does not. Reference counting is not used: it was Lisp that stimulated generational garbage collection."
+        },
+        {
+          "title": "Dialects and legacy",
+          "content": "After LISP 1.5 came Maclisp and Interlisp, in 1975 Scheme with minimalist semantics and full call/cc continuations, in 1984 Common Lisp, standardised as ANSI X3.226-1994 with the CLOS object system. Today Common Lisp, Scheme, Racket, Emacs Lisp, Clojure on the JVM and AutoLISP are alive; in 2010 there were 11 actively maintained Common Lisp implementations. The 50th anniversary of Lisp (1958–2008) was marked at LISP50@OOPSLA in 2008. The Quicklisp library manager and the CLiki wiki support the Common Lisp community today."
         }
       ],
       "artifacts": [
@@ -240,6 +277,14 @@
               "value": "John McCarthy, MIT"
             },
             {
+              "label": "First interpreter",
+              "value": "Steve Russell, IBM 704"
+            },
+            {
+              "label": "First compiler",
+              "value": "1962, Tim Hart and Mike Levin"
+            },
+            {
               "label": "Paradigm",
               "value": "functional, symbolic computation"
             },
@@ -253,17 +298,10 @@
             },
             {
               "label": "Dialects",
-              "value": "Common Lisp, Scheme, Clojure"
+              "value": "Common Lisp, Scheme, Racket, Clojure, Emacs Lisp"
             }
           ],
-          "source": "Wikipedia: Lisp — https://en.wikipedia.org/wiki/Lisp_(programming_language); McCarthy, 'Recursive Functions of Symbolic Expressions…' (1960) — https://dl.acm.org/doi/10.1145/367177.367199",
-          "author": "Atlas team",
-          "license": "Atlas original work"
-        },
-        {
-          "caption": "Factorial in LISP.",
-          "content": "(defun fact (n)\n  (if (<= n 1) 1 (* n (fact (- n 1)))))",
-          "source": "Wikipedia: Lisp — https://en.wikipedia.org/wiki/Lisp_(programming_language); McCarthy, 'Recursive Functions of Symbolic Expressions…' (1960) — https://dl.acm.org/doi/10.1145/367177.367199",
+          "source": "Wikipedia: Lisp, McCarthy, 'Recursive Functions of Symbolic Expressions…' (1960)",
           "author": "Atlas team",
           "license": "Atlas original work"
         }
@@ -271,10 +309,10 @@
     },
     "pl-algol-60": {
       "title": "ALGOL 60",
-      "what": "The language that set the syntax for almost all that followed.",
-      "who": "1960, an international committee (Backus, Naur and others).",
-      "hook": "It gave the world BNF — a formal notation for grammar — which the language used to describe its own syntax.",
-      "why": "The language describes its own grammar mathematically, making it possible to specify the syntax of other languages formally.",
+      "what": "ALGOL 60 (Algorithmic Language) is a high-level language first described by an international committee in 1960, and it set the syntax for almost all later imperative languages. Its report introduced a formal description of grammar — the Backus–Naur form (BNF), in which syntax is written as mathematical rules.",
+      "who": "The report was prepared by a committee of 13 authors: John Backus, Friedrich Bauer, John McCarthy, Alan Perlis, Peter Naur, Heinz Rutishauser, Klaus Samelson, Adriaan van Wijngaarden, Michael Woodger and their colleagues; it appeared in Communications of the ACM in 1960. Its predecessor ALGOL 58 was presented in 1958 in Zurich, the revised report was adopted in 1963, and the successor ALGOL 68 appeared in 1968. The work was done in an international committee, and the report became a model of joint standardisation.",
+      "hook": "The ALGOL 60 report was the first language specification whose syntax was set out entirely by a formal grammar: in BNF non-terminals are written in angle brackets and rules through «::=». The language introduced begin…end blocks, lexical scope and parameter passing by value and by name, and recursive calls required a stack.",
+      "why": "ALGOL 60 was never a commercial hit — implementations were rare and complex — yet its constructs spread to all languages: blocks, recursion and the call stack were taken up by Pascal (1970, Niklaus Wirth), C (1972, Dennis Ritchie) and BCPL (1967). The ideas of the report grew into Simula 67, the first object language, and later Modula; the 1960 report itself gave languages the conditional expression if then else, the for loop with a step and own variables.",
       "links": [
         "BNF",
         "block structure",
@@ -287,8 +325,16 @@
       ],
       "blocks": [
         {
-          "title": "Features and limitations",
-          "content": "ALGOL 60 introduced block structure, recursion and a formal BNF specification of syntax. The language did not achieve mass commercial success, but its constructs became a model for Pascal, C and later languages."
+          "title": "Syntax and constructs",
+          "content": "A program is a begin … end block with declarations integer, real, boolean, array and procedure; the scope of a name is limited to its block, and recursive procedures are allowed. The conditional expression if … then … else returns a value, the for statement sets a step and a loop bound, and switch chooses a jump label. A parameter can be passed by value or by name: the latter substitutes the evaluated name directly into the procedure body, giving rise to the famous «Jensen's device» for summing a series with one expression. Comments begin with the word comment, arrays are declared with bounds, and Boolean values are written as the literals true and false."
+        },
+        {
+          "title": "Semantics and implementation",
+          "content": "The language did not fix the order of evaluating actual parameters, and call by name required re-evaluation of the argument — both points drew criticism and clarification. The revised report of 1963 clarified grammar and semantics, after which the specification became a model for language standards for decades. The language won no mass commercial success: compilers (for example ALGOL W by Wirth and Hoare, 1966) proved complex, and Fortran and Cobol held the market. In the 1960s the language was applied in scientific computation and in courses: algorithms were taught from its report."
+        },
+        {
+          "title": "Influence",
+          "content": "The syntax of ALGOL 60 is recognisable in Pascal (1970), C (1972), Simula 67 (1967) and BCPL (1967): begin and end, if then else, for, procedures, recursion and block declarations. The language became the language of algorithm papers, where numerical methods were described in terms of blocks and arrays, and BNF became the standard way to write syntax for later reports and compilers. Even half a century after the report, ALGOL 60 constructs remain the basic grammar of imperative programming. Beyond syntax, the manner of description was inherited too: grammar and execution rules were set out in one document, which let compilers be written from the specification."
         }
       ],
       "artifacts": [
@@ -301,7 +347,7 @@
             },
             {
               "label": "Authors",
-              "value": "international committee (Backus, Naur and others)"
+              "value": "international committee of 13 authors (Backus, Naur and others)"
             },
             {
               "label": "Grammar",
@@ -316,11 +362,19 @@
               "value": "by value and by name"
             },
             {
+              "label": "Standards",
+              "value": "Report of 1960 and revised report of 1963"
+            },
+            {
+              "label": "Successors",
+              "value": "ALGOL 68 (1968), ALGOL W (1966)"
+            },
+            {
               "label": "Influence",
-              "value": "Pascal, C, Modula"
+              "value": "Pascal, C, Simula 67, BCPL, Modula"
             }
           ],
-          "source": "ALGOL 60 report (CACM, 1960) — https://dl.acm.org/doi/10.1145/367236.367262; Wikipedia: ALGOL 60 — https://en.wikipedia.org/wiki/ALGOL_60",
+          "source": "ALGOL 60 report (CACM, 1960), Wikipedia: ALGOL 60",
           "author": "Atlas team",
           "license": "Atlas original work"
         }
@@ -328,10 +382,10 @@
     },
     "pl-apl": {
       "title": "APL",
-      "what": "An array language with extremely dense notation.",
-      "who": "1962 (Iverson's book), APL\\360 — 1966, IBM.",
-      "hook": "A single symbol replaces a loop, and a program is often one line — impossible to read without a special keyboard.",
-      "why": "Maximum expressiveness with minimum means: one short line replaces a whole loop.",
+      "what": "APL (A Programming Language) is an array-processing language with extremely dense symbolic notation: one symbol stands for an operation on a whole array, and a program often fits on a single line. The name comes from Kenneth Iverson's 1962 book, and the first implementation with APL symbols — APL\\360 — appeared at IBM in November 1966.",
+      "who": "Iverson began developing a notation for arrays in 1957 at Harvard, moved to IBM in 1960 and published it with Adin Falkoff in the 1962 book. The APL\\360 system on the IBM System/360 was completed in November 1966; in 1968 IBM released APL\\1130, the first public version, for the IBM 1130, running in 8 thousand 16-bit words of memory with a 1 MB disk. In 1973 Larry Breed, Dick Lathwell and Roger Moore received the Grace Murray Hopper Award, and Iverson the Turing Award in 1979.",
+      "hook": "The sum of elements is written +/n, and all primes up to R are one line, (~R∊R∘.×R)/R←1↓⍳R. All primitives share one precedence level and expressions evaluate right to left, so the code is read from the end. To type the symbols, IBM sold Selectric printing elements 987 and 988: the APL alphabet did not fit into 88 positions, and some symbols were struck by overprinting two characters. Functions are monadic, with one argument, or dyadic, with two, and operators build new functions from existing ones.",
+      "why": "APL anticipated vector computing and influenced many languages — J, K, BQN, MATLAB, S and the Wolfram Language. The notation itself became a research tool: in it Falkoff and Iverson described the architecture of the IBM System/360 in 1963–1964. The studio Digital Effects produced graphics for the film «Tron» (1982) in APL, and today the language holds on in financial systems, insurance and DNA profiling. Iverson saw notation as a tool of thought, not merely a shorthand.",
       "links": [
         "J",
         "K",
@@ -344,13 +398,21 @@
       ],
       "blocks": [
         {
-          "title": "Features and limitations",
-          "content": "APL replaces loops with array operations and lets an algorithm be written in a few symbols. The notation requires a special keyboard or layout, and the density of the code makes it hard for an unprepared reader."
+          "title": "Notation and syntax",
+          "content": "All primitives — functions (monadic and dyadic) and operators — have the same precedence and associate right to left; the reduction +/n gives the sum, and the monadic iota generates the vector 1 2 … N, so for loops are unnecessary. The mean is written (+/X)÷⍴X, and Conway's Game of Life fits into one Dyalog APL function. The string 'Hello, world' prints by itself because display is the default action; exponentiation is written 2*3. Assignment is marked by the arrow ←, and the working area is called a workspace: it holds both programs and data."
+        },
+        {
+          "title": "Implementations and standards",
+          "content": "APL\\360 ran as a multi-user system on the System/360; APL\\1130 (1968) was distributed free of charge without support. In 1973 APL.SV appeared with shared variables, in 1975 the IBM 5100 microcomputer offered APL\\360, in 1983 came Dyalog APL, in 1984 APL2 with nested arrays. The free GNU APL and NARS2000 continue the tradition; standards ISO 8485:1989 and extended ISO/IEC 13751:2001 (1 February 2001) are in force, and in 2021 IBM sold APL2 to Log-On Software."
+        },
+        {
+          "title": "Uses and successors",
+          "content": "APL is used in finance, insurance, asset management, healthcare and DNA profiling; in 1982 the Visions graphics product of Digital Effects was used for «Tron». Critics call APL code «write-only»: it is hard to read without a keyboard bearing APL symbols, yet supporters see strength in the density, as one line replaces a screen of loops. Its successors are J, which moved the symbols to ASCII digraphs, Arthur Whitney's K and BQN; in 2022 the language got a common logo chosen by the British APL Association."
         }
       ],
       "artifacts": [
         {
-          "caption": "Language profile: author, notation and implementation.",
+          "caption": "Language profile: author, notation and implementations.",
           "rows": [
             {
               "label": "Author",
@@ -362,7 +424,11 @@
             },
             {
               "label": "APL\\360",
-              "value": "1966, IBM"
+              "value": "November 1966, IBM System/360"
+            },
+            {
+              "label": "APL\\1130",
+              "value": "1968, IBM 1130"
             },
             {
               "label": "Paradigm",
@@ -370,21 +436,18 @@
             },
             {
               "label": "Feature",
-              "value": "dense symbolic notation; one symbol is an array operation"
+              "value": "dense symbolic notation, right-to-left evaluation"
+            },
+            {
+              "label": "Standards",
+              "value": "ISO 8485:1989, ISO/IEC 13751:2001"
             },
             {
               "label": "Successors",
               "value": "J, K, BQN"
             }
           ],
-          "source": "SIGAPL, APL chronology — https://www.sigapl.org/; Wikipedia: APL — https://en.wikipedia.org/wiki/APL_(programming_language)",
-          "author": "Atlas team",
-          "license": "Atlas original work"
-        },
-        {
-          "caption": "Hello, world! in APL.",
-          "content": "⎕←'Hello, world!'",
-          "source": "SIGAPL, APL chronology — https://www.sigapl.org/; Wikipedia: APL — https://en.wikipedia.org/wiki/APL_(programming_language)",
+          "source": "SIGAPL, APL chronology, Wikipedia: APL",
           "author": "Atlas team",
           "license": "Atlas original work"
         }
@@ -392,14 +455,14 @@
     },
     "pl-simula-67": {
       "title": "Simula 67",
-      "what": "The first object-oriented language.",
-      "who": "1967, Norwegian Computing Center, Ole-Johan Dahl and Kristen Nygaard.",
-      "hook": "Classes were invented to simulate ships and queues — OOP was born as a modelling tool, not an 'architecture'.",
-      "why": "Classes bring modelling of the world into programming, making such models cheaper to build.",
+      "what": "Simula 67 is a programming language created in 1967 as an extension of ALGOL 60 that introduced classes, objects and inheritance for simulation modelling. Syntactically it is an approximate superset of ALGOL 60, and its design was influenced by the simulation language SIMSCRIPT. Together with Simula I, developed in the 1960s at the Norwegian Computing Center in Oslo, it forms a family of two simulation languages; historically Simula 67 is the first object-oriented language, whose constructs describe not abstract architecture but the behaviour of real systems: queues, ships and service facilities.",
+      "who": "The authors are Ole-Johan Dahl and Kristen Nygaard, who worked at the Norwegian Computing Center in Oslo. They first created Simula I and then Simula 67, and their ideas of classes and inheritance became the basis of Smalltalk, C++ and BETA. The work was carried out in the 1960s as a research project in simulation modelling; the language description appeared as a separate document, Simula Common Base Language, and the authors themselves remained associated with the further development of the object-oriented line of languages.",
+      "hook": "Classes were invented to simulate queues and ships — OOP was born as a modelling tool, not an architecture. In Simula 67 a program is assembled from process objects: a class holds its own data and procedures, an object is brought to life at launch and lives in model time, and inheritance lets you build special cases on top of a general class and override its behaviour without copying code.",
+      "why": "Classes bring modelling of the world into programming, making such models cheaper to build: instead of a set of procedures the programmer gets objects with state and behaviour. Through compatibility with ALGOL 60 and the ideas of objects, inheritance and simulation, Simula 67 became the starting point of object-oriented programming; its constructs were later taken up by Smalltalk, C++ and BETA, while the scheme object = state + behaviour became an industry standard and remains the basis of program design.",
       "links": [
         "ALGOL 60",
         "Smalltalk",
-        "C++."
+        "C++"
       ],
       "sources": [
         "Wikipedia: Simula",
@@ -407,17 +470,33 @@
       ],
       "blocks": [
         {
-          "title": "Features and limitations",
-          "content": "Simula 67 introduced classes and objects for simulating queues and ships, not for abstract architecture. The ideas of classes and inheritance later became the basis of Smalltalk and C++."
+          "title": "Object model",
+          "content": "A class combines data and procedures into one entity; an object is an instance of a class with its own state, and inheritance lets a class be extended by adding properties and overriding behaviour. The idea came from modelling: Simula I and Simula 67 were created to describe discrete-event systems, where ships, service channels and queues must be not numbers but active participants of the model with their own time and states. A class in Simula 67 defines a template from which objects are created at launch; nested procedures keep the model description compact."
+        },
+        {
+          "title": "Syntax and modelling",
+          "content": "The syntax of Simula 67 rests on ALGOL 60: begin–end blocks, declarations, procedures and expressions were inherited almost unchanged, while the extensions add classes and processes running in parallel in model time. A program describes the movement of requests through queues and service devices; that is why the first examples of the language are not computational algorithms but models of ships, port channels and intervals between events. Inheritance was expressed by a class prefix before a general class, and objects could spawn child processes synchronised by suspension and resumption."
+        },
+        {
+          "title": "Legacy",
+          "content": "The ideas of Simula 67 entered the foundation of Smalltalk, C++ and BETA, while the terms class, object and inheritance survived unchanged. The language influenced the design of object extensions and simulation packages; in the 1960s and 1970s it remained a research tool for simulation, yet the scheme of separating data, behaviour and inheritance proved universal. For today's reader Simula 67 is clear evidence that big language ideas often arise as an answer to a narrow applied task: modelling queues turned into an entire programming paradigm."
         }
       ],
       "artifacts": [
         {
           "caption": "Language profile: authors, paradigm and legacy.",
+          "source": "Wikipedia: Simula, Simula Common Base Language (CHM, PDF)",
+          "author": "Atlas team",
+          "license": "Atlas original work",
+          "allowed": true,
           "rows": [
             {
               "label": "Year",
               "value": "1967"
+            },
+            {
+              "label": "Predecessor",
+              "value": "Simula I (1960s)"
             },
             {
               "label": "Authors",
@@ -428,8 +507,12 @@
               "value": "Norwegian Computing Center, Oslo"
             },
             {
+              "label": "Syntactic basis",
+              "value": "ALGOL 60; influenced by SIMSCRIPT"
+            },
+            {
               "label": "Paradigm",
-              "value": "object-oriented, simulation"
+              "value": "object-oriented, simulation modelling"
             },
             {
               "label": "Key ideas",
@@ -439,38 +522,47 @@
               "label": "Influence",
               "value": "Smalltalk, C++, BETA"
             }
-          ],
-          "source": "Wikipedia: Simula — https://en.wikipedia.org/wiki/Simula; Simula Common Base Language (CHM, PDF) — https://softwarepreservation.computerhistory.org/ALGOL/manual/Simula-CommonBaseLanguage.pdf",
-          "author": "Atlas team",
-          "license": "Atlas original work"
+          ]
         }
       ]
     },
     "pl-c": {
       "title": "C",
-      "what": "The language Unix was written in, and the ancestor of most system code.",
-      "who": "1972, Bell Labs, Dennis Ritchie.",
-      "hook": "It grew out of B — an untyped language — and types were added so the compiler could complain about errors, not to protect memory.",
-      "why": "Direct memory access gives maximum speed at the cost of minimum safety — for years to come.",
+      "what": "C is a procedural systems programming language created at Bell Labs for the Unix operating system; OS kernels, compilers and much embedded code are written in it. C appeared in 1969–1973 in parallel with early Unix, and its most productive period fell in 1972. It grew out of the untyped language B (itself a compressed version of BCPL) and gained static typing, pointers and direct memory access; its syntax is close to the Algol family.",
+      "who": "The author is Dennis Ritchie of Bell Labs; the main period of work was 1971–1972, and the intermediate stage was called NB. Its predecessors were Martin Richards's BCPL (mid-1960s) and Ken Thompson's B, C without types, which fitted into 8K bytes; Thompson had invented the ++ and -- operators back in B. The first widely available description was the book The C Programming Language by Brian Kernighan and Ritchie in 1978; the ANSI X3J11 committee was set up in summer 1983, its standard appeared at the end of 1989 and was adopted by ISO as ISO/IEC 9899-1990.",
+      "hook": "C was not created as a teaching language but as a tool for rewriting the Unix kernel: types were added because the PDP-11 is byte-addressed while B was word-oriented. In 1973 the Unix kernel was rewritten in C; the language got a preprocessor with #include and #define, and its standards have changed regularly since — C99, C11, C17 and C23 (2024). The first ANSI C standard appeared only in 1989, more than ten years after the K&R book.",
+      "why": "Direct memory access gives maximum speed at the cost of minimum safety — for years to come. Manual memory management, pointer arithmetic and no bounds checking made C the basis of operating systems, compilers and embedded devices; its syntax and preprocessor-based build influenced C++ and dozens of languages. The downside is the high cost of memory errors, still felt today, which gave rise to a whole direction of safer systems languages.",
       "links": [
         "BCPL",
         "B",
         "Unix",
-        "C++."
+        "C++"
       ],
       "sources": [
         "Wikipedia: C (programming language)",
-        "Dennis Ritchie, 'The Development of the C Language'"
+        "Dennis Ritchie, The Development of the C Language"
       ],
       "blocks": [
         {
-          "title": "Features and limitations",
-          "content": "C gives direct access to memory and minimal abstraction over the machine, which is why Unix and OS kernels are written in it. The downside is manual memory management and the high cost of mistakes."
+          "title": "Syntax and typing",
+          "content": "A program is a set of global declarations and functions; a function body is a brace block, statements end with a semicolon, and the preprocessor handles file inclusion and macro substitution. The int and char types appeared in NB in 1971, then arrays, pointers, structures, unions and enumerations were added; declarations read inside out. An array in an expression becomes a pointer to its first element, and strings are char arrays ending in a null; the && and || operators short-circuit."
+        },
+        {
+          "title": "Memory model and compilation",
+          "content": "The compiler translates C into machine code with no runtime and no garbage collector: memory is allocated on the stack, statically, or by the malloc and free functions. A pointer holds a byte address, so pointer arithmetic works directly with addresses, and an array out-of-bounds access is not checked — correctness rests with the programmer. Separate compilation and linking allowed the Unix kernel to be built from many files; the ANSI C standard (1989) added function prototypes, const and volatile."
+        },
+        {
+          "title": "Use and standards",
+          "content": "Unix, the Linux kernel and other OS kernels, compilers, interpreters and embedded code are written in C; for a long time it served as an intermediate language for other compilers. After ANSI C (1989) and the adoption of ISO/IEC 9899-1990 came the revisions C99, C11, C17 and C23, adopted in 2024. The 1978 K&R book remained the de facto standard for more than ten years; its first edition did not even describe the void and enum types that appeared as the language evolved."
         }
       ],
       "artifacts": [
         {
           "caption": "Language profile: origins, standards and features.",
+          "source": "Wikipedia: C (programming language), Dennis Ritchie, The Development of the C Language",
+          "author": "Atlas team",
+          "license": "Atlas original work",
+          "allowed": true,
           "rows": [
             {
               "label": "Year",
@@ -485,42 +577,40 @@
               "value": "B, BCPL"
             },
             {
+              "label": "Created for",
+              "value": "rewriting the Unix kernel"
+            },
+            {
               "label": "Standards",
-              "value": "ANSI C (1989), C99, C11, C17, C23 (2024)"
+              "value": "ANSI C (1989), ISO/IEC 9899-1990, C99, C11, C17, C23 (2024)"
             },
             {
               "label": "Paradigm",
               "value": "procedural, static typing"
             },
             {
+              "label": "Memory model",
+              "value": "pointers, manual management (malloc/free)"
+            },
+            {
               "label": "Applications",
               "value": "operating systems, embedded systems, compilers"
             }
-          ],
-          "source": "Wikipedia: C (programming language) — https://en.wikipedia.org/wiki/C_(programming_language); Dennis Ritchie, 'The Development of the C Language' — https://www.nokia.com/bell-labs/about/dennis-m-ritchie/chist.html",
-          "author": "Atlas team",
-          "license": "Atlas original work"
-        },
-        {
-          "caption": "Hello, world! in C.",
-          "content": "#include <stdio.h>\nint main(void) {\n  puts(\"Hello, world!\");\n  return 0;\n}",
-          "source": "Wikipedia: C (programming language) — https://en.wikipedia.org/wiki/C_(programming_language); Dennis Ritchie, 'The Development of the C Language' — https://www.nokia.com/bell-labs/about/dennis-m-ritchie/chist.html",
-          "author": "Atlas team",
-          "license": "Atlas original work"
+          ]
         }
       ]
     },
     "pl-smalltalk": {
       "title": "Smalltalk",
-      "what": "A language and environment where 'everything is an object'.",
-      "who": "1972–1980, Xerox PARC, Alan Kay and team.",
-      "hook": "Smalltalk had no code files in the usual sense: the system lived as an image that you edited from the inside.",
-      "why": "A live environment changes the approach to saving and debugging: code is edited right inside the running system.",
+      "what": "Smalltalk is a programming language and development environment in which everything is an object: numbers, strings, collections, classes and control constructs are all objects that exchange messages. It was created in 1972–1980 at the Xerox PARC research centre by Alan Kay's team; the published version Smalltalk-80 and its image became the benchmark of an object-oriented environment. The work took place at Xerox PARC, founded in 1970, and the ideas of a live image and message passing later influenced Self, Objective-C and Morphic.",
+      "who": "The authors are Alan Kay and the Xerox PARC team: Dan Ingalls, who implemented the key versions of the system, and Adele Goldberg. The work began in 1972 and went through the versions Smalltalk-72, Smalltalk-76 and Smalltalk-80; the last was released in 1980 and described in a book about the language and its implementation. Later the tradition was continued by open and commercial implementations — Squeak, Pharo and VisualWorks.",
+      "hook": "Smalltalk had no code files in the usual sense: the system lived as an image that was edited from the inside. Classes, methods, windows and tools sit in the same image as the application, so code is edited right inside the running environment, and saving means writing out the whole image. The book on Smalltalk-80 described not only the syntax but the virtual machine implementation itself.",
+      "why": "A live environment changes the approach to saving and debugging: code is edited right inside the running system, and the message becomes the universal unit of interaction. Smalltalk influenced Self, Objective-C, Morphic and later dynamic languages; the idea that everything is an object and the image-as-environment are still studied as a benchmark of object-oriented design. The price of the approach is difficulty with versioning and integration with external tools: the usual build from files does not work here.",
       "links": [
         "Simula",
         "Self",
         "Objective-C",
-        "Morphic."
+        "Morphic"
       ],
       "sources": [
         "Xerox PARC — official site",
@@ -528,13 +618,25 @@
       ],
       "blocks": [
         {
-          "title": "Features and limitations",
-          "content": "In Smalltalk everything is an object and development happens inside a live system: code is changed in a running image. This speeds up prototyping but complicates versioning and integration with external tools."
+          "title": "Object model and messages",
+          "content": "Every value is an object, and a program is a sequence of messages sent to receivers. Messages come in three kinds — unary, binary and keyword — and printing a string fits on one line: Transcript show: 'Hello, world!'; cr. Classes are objects too, inheritance is single, and classes and methods stay open for editing inside the image itself. The system describes itself in Smalltalk: metaclasses, inspectors and class browsers are written in the same environment. Code is reused through subclasses and composition, and code blocks let fragments of behaviour be passed around as ordinary objects."
+        },
+        {
+          "title": "Live image and tools",
+          "content": "The Smalltalk environment is not a text editor with a compiler but a live image that keeps the state of all objects and all the code. Inspectors, class browsers, the debugger and the profiler work on that same image; this speeds up prototyping but complicates versioning and integration with external tools. The Smalltalk-80 release published not only the language but also the class library and the virtual machine implementation — a rare case in 1980 of a whole environment being published. An image is a binary file that can be moved between machines of the same platform and started as a self-contained world with its own change history."
+        },
+        {
+          "title": "Implementations and legacy",
+          "content": "Today the language is developed in Squeak, Pharo and VisualWorks; the Morphic graphics subsystem, the message mechanism and the notion of the image moved into Self, Objective-C and the next generation of dynamic languages. The idea of live programming returned in modern environments where code is updated without a restart. For the reader Smalltalk is valuable as a minimal and coherent model of the object world: almost everything now called OOP was first tested in it. Smalltalk also saw the first appearance of many familiar graphical interface elements — windows, pop-up menus and browsers — and the habit of keeping a system in a single image survives to this day."
         }
       ],
       "artifacts": [
         {
           "caption": "Language profile: environment, object model and implementations.",
+          "source": "Xerox PARC — official site, Wikipedia: Smalltalk",
+          "author": "Atlas team",
+          "license": "Atlas original work",
+          "allowed": true,
           "rows": [
             {
               "label": "Years",
@@ -542,11 +644,15 @@
             },
             {
               "label": "Author",
-              "value": "Alan Kay and team"
+              "value": "Alan Kay and team (Dan Ingalls, Adele Goldberg)"
+            },
+            {
+              "label": "Organization",
+              "value": "Xerox PARC, founded in 1970"
             },
             {
               "label": "Paradigm",
-              "value": "object-oriented"
+              "value": "object-oriented, message passing"
             },
             {
               "label": "Environment",
@@ -559,46 +665,52 @@
             {
               "label": "Modern implementations",
               "value": "Squeak, Pharo, VisualWorks"
+            },
+            {
+              "label": "Interface",
+              "value": "Morphic"
             }
-          ],
-          "source": "Xerox PARC — official site — https://www.parc.com/; Wikipedia: Smalltalk — https://en.wikipedia.org/wiki/Smalltalk",
-          "author": "Atlas team",
-          "license": "Atlas original work"
-        },
-        {
-          "caption": "Printing a string in Smalltalk.",
-          "content": "Transcript show: 'Hello, world!'; cr.",
-          "source": "Xerox PARC — official site — https://www.parc.com/; Wikipedia: Smalltalk — https://en.wikipedia.org/wiki/Smalltalk",
-          "author": "Atlas team",
-          "license": "Atlas original work"
+          ]
         }
       ]
     },
     "pl-rust": {
       "title": "Rust",
-      "what": "A systems language with ownership and borrowing instead of garbage collection.",
-      "who": "2010 (first release), 1.0 — 2015, Mozilla Research, Graydon Hoare.",
-      "hook": "The compiler refuses to build a program you consider correct — and that is the whole point: errors are caught before launch, at the cost of a learning curve.",
-      "why": "It combines safety and speed without a garbage collector, but takes a long time to master.",
+      "what": "Rust is a systems programming language with ownership and borrowing instead of a garbage collector. It was developed at Mozilla Research, its first release came out in 2010 and version 1.0 in 2015; the author of the language is Graydon Hoare. Rust inherits the low-level performance of C++ but moves memory and data-race control to compile time and needs no runtime.",
+      "who": "The author is Graydon Hoare; the language grew out of his personal project and from 2010 was developed at Mozilla Research. Version 1.0 was released in 2015, and in 2021 the independent Rust Foundation was created. Today Rust is an open-source community project: the official site rust-lang.org in December 2026 shows version 1.100.1, and the current language edition is Rust 2024, introduced in 2025.",
+      "hook": "The compiler refuses to build a program you consider correct — and that is the whole point: errors are caught before launch. The borrow checker ensures that data has a single owner and that references never outlive their data; in exchange the program needs no garbage collector and is safe from data races, at the cost of a steep learning curve and constraints when designing interrelated structures.",
+      "why": "It combines safety and speed without a garbage collector, but takes a long time to master. Rust is used in system utilities, web services, WebAssembly, embedded devices and the Linux kernel; the language sets the tone in the conversation about safe systems programming, and its answers — ownership, borrowing, crates and Cargo — are becoming a reference for new languages. The language wins where predictable latency, a small memory footprint with no collector pauses and portability across platforms are needed.",
       "links": [
         "C++",
         "ownership",
         "borrow checker",
-        "Linux."
+        "Linux"
       ],
       "sources": [
         "rust-lang.org",
-        "Wikipedia: Rust"
+        "Wikipedia: Rust (programming language)"
       ],
       "blocks": [
         {
-          "title": "Features and limitations",
-          "content": "The Rust compiler checks ownership and reference lifetimes before the program runs, so the program needs no garbage collector and crashes less often from races. The price is a steep learning curve and constraints when designing interrelated structures."
+          "title": "Ownership, borrowing and lifetimes",
+          "content": "Every value has a single owner; when the owner leaves scope, the memory is freed automatically. References are either shared (&T) or mutable (&mut T), and the borrowing rules allow either many shared references or one mutable one; lifetimes are checked at compile time. There is no garbage collector and no runtime, so Rust suits kernels and microcontrollers, and the compiler suggests how to fix a violation. The model extends to multithreading: the Send and Sync traits do not let data cross threads without a check, so data races are cut off before the build."
+        },
+        {
+          "title": "Syntax and tools",
+          "content": "A program starts with fn main() and prints a line with the println! macro; expressions return values, and types are checked statically and inferred by the compiler. Cargo handles builds, tests and dependencies from the crates.io registry, rustfmt handles formatting, rustup installs toolchains and targets. A compiler with detailed diagnostics and fix suggestions is part of the daily cycle, and the core language fits into a small set of constructs. Modules and packages organise the code, macros expand at compile time, and an enum with match patterns replaces the usual chains of conditionals."
+        },
+        {
+          "title": "Use and limitations",
+          "content": "Rust is used for network services, CLI tools, engines and WebAssembly modules; the language is supported in the Linux kernel, and the official site lists command line, WebAssembly, networking and embedded among its domains. The price is a long learning curve, strict rules when designing interrelated structures (trees, graphs) and the need at times to reach for Rc, RefCell or unsafe. Version 1.100.1 on rust-lang.org shows that the language develops steadily and often. The community ships new versions on a regular schedule and keeps editions backward compatible, while detailed documentation and tooling noticeably lower the entry barrier."
         }
       ],
       "artifacts": [
         {
-          "caption": "Language profile: versions, memory model and features.",
+          "caption": "Language profile: versions, memory model and tools.",
+          "source": "rust-lang.org, Wikipedia: Rust (programming language)",
+          "author": "Atlas team",
+          "license": "Atlas original work",
+          "allowed": true,
           "rows": [
             {
               "label": "First release",
@@ -610,7 +722,7 @@
             },
             {
               "label": "Organization",
-              "value": "Mozilla Research; Rust Foundation"
+              "value": "Mozilla Research; Rust Foundation (since 2021)"
             },
             {
               "label": "Author",
@@ -626,46 +738,52 @@
             },
             {
               "label": "Current version",
-              "value": "1.100.0 (November 2026)"
+              "value": "1.100.1 (December 2026, rust-lang.org)"
+            },
+            {
+              "label": "Tools",
+              "value": "Cargo, rustfmt, rustup, crates.io"
             }
-          ],
-          "source": "rust-lang.org — https://www.rust-lang.org/; Wikipedia: Rust — https://en.wikipedia.org/wiki/Rust_(programming_language)",
-          "author": "Atlas team",
-          "license": "Atlas original work"
-        },
-        {
-          "caption": "Hello, world! in Rust.",
-          "content": "fn main() {\n    println!(\"Hello, world!\");\n}",
-          "source": "rust-lang.org — https://www.rust-lang.org/; Wikipedia: Rust — https://en.wikipedia.org/wiki/Rust_(programming_language)",
-          "author": "Atlas team",
-          "license": "Atlas original work"
+          ]
         }
       ]
     },
     "pl-intercal": {
       "title": "INTERCAL",
-      "what": "The first deliberately esoteric language, a parody of all existing ones.",
-      "who": "1972, Princeton, Don Woods and James Lyon.",
-      "hook": "The COME FROM statement, the mirror of GOTO, appeared in C-INTERCAL in the 1990s, while the mandatory word PLEASE punishes the programmer for using it too often or too rarely.",
-      "why": "A deliberately resistant language: results come through persistence, not speed of writing.",
+      "what": "INTERCAL is the first deliberately esoteric programming language, created in 1972 by Don Woods and James Lyon at Princeton. The acronym stands for Compiler Language With No Pronounceable Acronym; the authors' goal was a language unlike any existing one. It is one-dimensional, with convoluted syntax, binary arithmetic in the original version and deliberately awkward input and output; yet INTERCAL-72 is Turing-complete, so anything can be computed in it if you have enough patience.",
+      "who": "The authors are Donald R. Woods and James M. Lyon; the language was created in 1972 at Princeton. The original INTERCAL-72 version is described in a 1973 manual; modern branches are C-INTERCAL (a 1996 revision by Louis Howell and Eric Raymond), CLC-INTERCAL and TriINTERCAL with ternary arithmetic. COME FROM and other extensions appeared in newer implementations, including in C-INTERCAL in the 1990s.",
+      "hook": "The COME FROM statement, the mirror of GOTO, appeared in C-INTERCAL in the 1990s, while the polite word PLEASE is mandatory: the share of polite statements must stay between 1/3 and 1/5, otherwise the compiler refuses to work with a message about rudeness. Numbers are entered as words and printed as Roman numerals, only 16-bit and 32-bit unsigned integers exist, and there are just five operators, with no precedence.",
+      "why": "A deliberately resistant language: results come through persistence, not speed of writing. INTERCAL showed that a language can be both Turing-complete and hostile to the programmer, and it opened the way to esoteric languages such as Brainfuck and Malbolge. Its devices — PLEASE, COME FROM, ABSTAIN and REINSTATE — became textbook jokes, and the very task of programming against the language grew into a separate genre of competition.",
       "links": [
         "Brainfuck",
         "Malbolge",
-        "esoterica."
+        "esoteric languages"
       ],
       "sources": [
-        "INTERCAL specification",
+        "INTERCAL specification (Revised Reference Manual)",
         "esolangs.org — INTERCAL"
       ],
       "blocks": [
         {
-          "title": "Features and limitations",
-          "content": "INTERCAL requires the polite word PLEASE and punishes its excessive or insufficient use. The COME FROM statement, the mirror of GOTO, appeared in C-INTERCAL in the 1990s, and the grammar itself deliberately resists the programmer."
+          "title": "Syntax and PLEASE",
+          "content": "Every statement begins with DO, PLEASE or PLEASE DO; the share of polite forms must stay between 1/3 and 1/5, otherwise the program is rejected. Variables come in four kinds: a 16-bit integer (.), a 32-bit integer (:), an array of 16-bit values (,) and an array of 32-bit values (;); constants are written with # and do not exceed 16 bits. A comment begins with PLEASE NOTE, and syntax errors are discovered only when the line is executed. The original version of the language is one-dimensional: both program and data live in a linear array, so memory access reduces to a position in that sequence."
+        },
+        {
+          "title": "Operators and control",
+          "content": "The language has five operators: binary select (~) and mingle ($), which interleaves the bits of two words, plus unary OR (V), XOR (?) and AND (&); there is no precedence and grouping is done with quotes. Control rests on an 80-address return stack and on the ABSTAIN and REINSTATE commands: any line can be turned off and on again. There is no conditional jump at all, and C-INTERCAL adds COME FROM — control passing to a line when another line is executed. NEXT saves a return address, RESUME returns control, and FORGET deletes saved addresses; all of this works without the usual procedure calls and loops."
+        },
+        {
+          "title": "Input, output and implementations",
+          "content": "Numbers are entered as English words (WRITE IN) and printed as Roman numerals (READ OUT); to allow ordinary decimal input, INTERCAL introduced the first wimpmode. The DO %50 operator sets the probability that a line will be executed. INTERCAL-72 is provably Turing-complete; today there are TriINTERCAL with a ternary system, C-INTERCAL with Latin keywords and 64-bit numbers, as well as CLC-INTERCAL and Threaded INTERCAL. Roman numerals are printed with an original sign system, and input numbers are written as words; this input and output still remain the most recognisable face of the language."
         }
       ],
       "artifacts": [
         {
-          "caption": "Language profile: authors, playful restrictions and implementation.",
+          "caption": "Language profile: authors, playful restrictions and implementations.",
+          "source": "INTERCAL specification (Revised Reference Manual), esolangs.org — INTERCAL",
+          "author": "Atlas team",
+          "license": "Atlas original work",
+          "allowed": true,
           "rows": [
             {
               "label": "Year",
@@ -676,25 +794,30 @@
               "value": "Don Woods and James Lyon, Princeton"
             },
             {
+              "label": "Full name",
+              "value": "Compiler Language With No Pronounceable Acronym"
+            },
+            {
               "label": "Purpose",
               "value": "a deliberately esoteric parody"
             },
             {
+              "label": "Data size",
+              "value": "16-bit and 32-bit integers, arrays"
+            },
+            {
               "label": "Key statements",
-              "value": "COME FROM, PLEASE"
+              "value": "PLEASE, COME FROM, ABSTAIN, REINSTATE"
             },
             {
-              "label": "Implementation",
-              "value": "C-INTERCAL"
+              "label": "Implementations",
+              "value": "C-INTERCAL, CLC-INTERCAL, TriINTERCAL"
             },
             {
-              "label": "Influence",
-              "value": "esoteric languages such as Brainfuck and Malbolge"
+              "label": "Feature",
+              "value": "Turing-complete; first wimpmode (1973)"
             }
-          ],
-          "source": "INTERCAL specification — https://www.muppetlabs.com/~breadbox/intercal-man/; esolangs.org — INTERCAL — https://esolangs.org/wiki/INTERCAL",
-          "author": "Atlas team",
-          "license": "Atlas original work"
+          ]
         }
       ]
     }
