@@ -86,10 +86,10 @@
   "articles": {
     "pc-altair-8800": {
       "title": "Altair 8800",
-      "what": "The first mass-market home computer, sold as a build-it-yourself kit.",
-      "who": "January 1975 (the Popular Electronics issue appeared on December 19, 1974), MITS, designed by Ed Roberts. Kit — $439, assembled — $621.",
-      "hook": "The base configuration had 256 bytes of memory, and programs had to be entered with toggle switches: there was no keyboard and no screen.",
-      "why": "Shows the lowest starting point: minimal memory, manual input, an interface of lamps. Sets the benchmark for “before convenience”.",
+      "what": "The Altair 8800 is the first mass-market home computer, sold as a build-it-yourself kit: a board, a power supply and a front panel with toggle switches and LEDs. The machine is built around an Intel 8080 processor at 2 MHz, has 256 bytes of RAM in the base configuration and an open S-100 bus with expansion slots; its description appeared in the January 1975 issue of Popular Electronics.",
+      "who": "Designer Ed Roberts, company MITS. The Popular Electronics issue with the machine came out on December 19, 1974, deliveries began in January 1975; the kit cost $439, the assembled computer — $621.",
+      "hook": "The base configuration had 256 bytes of memory, and programs were entered with toggle switches: there was neither keyboard nor screen. Every command was set with address and data switches, the result was read from the LEDs of the front panel, and the boot loader was entered again after every power-up — the machine had no permanent ROM.",
+      "why": "The Altair sets the lower reference point of the series: 256 bytes of RAM, manual input and an interface of lamps show the measure of “before convenience”. Bill Gates and Paul Allen wrote Altair BASIC (1975) for this machine, and its S-100 bus became the first mass expansion standard. The bus outlived the model itself: other firms made boards and clones for it, and the idea of an open expansion connector became the norm for personal computers.",
       "links": [
         "Shugart SA-400 (disk drive)",
         "S-100 bus",
@@ -97,17 +97,30 @@
       ],
       "sources": [
         "Computer History Museum, catalog",
-        "Wikipedia “Altair 8800”"
+        "Wikipedia “Altair 8800”",
+        "Apple II History Project, ch. 2 “The Apple-1”"
       ],
       "blocks": [
         {
           "title": "What it could do",
-          "content": "In its base version the machine ran programs entered with toggle switches and stored them in 256 bytes of RAM. S-100 expansion boards could add memory, a serial port, a video terminal and a drive; it was for the Altair that Bill Gates and Paul Allen wrote Altair BASIC in 1975. About 25,000 units were sold in total."
+          "content": "In the base version the Altair 8800 ran programs entered with toggle switches on the front panel and stored them in 256 bytes of RAM; there was no permanent ROM, so the boot loader had to be entered again after every power-up. The S-100 slots took expansion boards: memory up to 64 KB, a serial port, a video terminal and a drive. In 1975 Bill Gates and Paul Allen wrote Altair BASIC for the Altair — the interpreter from which Microsoft began. According to the Computer History Museum, about 25,000 machines were sold. The microprocessors of that era each had their own quirks, so a program or device made for one processor did not run on another; it was around the Intel 8080 and the S-100 bus that a critical mass of compatible software and peripherals formed."
+        },
+        {
+          "title": "The S-100 bus and boards",
+          "content": "The connector got the name S-100 from its 100 signal lines. The bus was criticised for poor design, yet the mass of compatible programs and peripherals kept it as a standard. By 1976 an industry of small firms had grown around the Altair, making memory boards, terminals and clones; the Intel 8080 itself cost about $179 against a kit price of $439. The buyer received a kit and soldered the components himself, so the entry threshold was set not only by the price but also by soldering skill. Expansion boards turned the lamp panel into a workplace: they added a keyboard, a screen and a disk drive. The S-100 bus was called poorly designed even by its supporters, but there was no alternative for 8080 machines at the time."
+        },
+        {
+          "title": "A reference point",
+          "content": "The Altair is the bottom reference point for the whole Backward Compatibility series. An intermediate step was the Apple-1 (1976) at $666.66 in a run of 200 boards: it already had keyboard input and a monitor in ROM, but still no case and no screen. The next step, the Apple II (1977), got a keyboard, video output, BASIC in ROM, 8 slots and color graphics for $1298. The Altair proved that a personal computer could be sold in thousands, but only a person with a soldering iron and patience could work on it: without expansion boards memory did not exceed 256 bytes, and entering even a short program with toggle switches took minutes. It was on the Altair that hobbyists first learned en masse to assemble a computer from boards."
         }
       ],
       "artifacts": [
         {
           "caption": "Machine passport: processor, memory, interface and price.",
+          "source": "Computer History Museum (catalog), Wikipedia “Altair 8800”, Apple II History Project, ch. 2 “The Apple-1”",
+          "author": "Atlas team",
+          "license": "Atlas original work",
+          "allowed": true,
           "rows": [
             {
               "label": "Processor",
@@ -123,7 +136,7 @@
             },
             {
               "label": "Interface",
-              "value": "S-100 bus, expansion slots"
+              "value": "S-100 bus (100 signal lines), expansion slots"
             },
             {
               "label": "Input/output",
@@ -136,20 +149,25 @@
             {
               "label": "Year",
               "value": "1975 (announced December 19, 1974), MITS"
+            },
+            {
+              "label": "Sales",
+              "value": "about 25,000 machines"
+            },
+            {
+              "label": "Software",
+              "value": "Altair BASIC (1975), B. Gates and P. Allen"
             }
-          ],
-          "source": "Computer History Museum, catalog — https://www.computerhistory.org/collections/catalog/; Wikipedia “Altair 8800” — https://en.wikipedia.org/wiki/Altair_8800",
-          "author": "Atlas team",
-          "license": "Atlas original work"
+          ]
         }
       ]
     },
     "pc-apple-ii": {
       "title": "Apple II",
-      "what": "The first mass-market personal computer with color graphics and open expansion slots.",
-      "who": "1977, Apple, Steve Wozniak.",
-      "hook": "It was not graphics that sold the machine but a spreadsheet: VisiCalc (1979) turned the home computer into an accounting tool, and people bought the Apple II for one program.",
-      "why": "VisiCalc shows that a single program can generate revenue without increasing the power of the machine: the ecosystem turns out to matter more than the clock speed.",
+      "what": "The Apple II is the first mass-market personal computer with color graphics and open expansion slots. Eight slots allowed disk drives, printers, modems and laboratory cards to be connected, while the MOS 6502 processor addressed 64 KB of memory; the machine was sold from 1977 to 1993 and became one of the first personal computers with ready-made application software. The open slots made it a platform: instead of replacing the computer, the owner bought a new card.",
+      "who": "1977, Apple, designed by Steve Wozniak. The machine grew out of the Apple-1 board (1976), which sold for $666.66. The base configuration of the Apple II with 4 KB of RAM cost $1298; BASIC (Integer BASIC) sat in ROM and was available immediately at power-on.",
+      "hook": "It was not graphics that sold the machine but a spreadsheet: VisiCalc (1979) turned the home computer into an accounting tool, and people bought the Apple II for one program. The expansion slots existed because Jobs proposed keeping two connectors — for a printer and a modem — while Wozniak insisted on eight. The first version got only 4 KB of RAM: 16-kilobyte chips cost about $500 each, and with them the machine would not have sold.",
+      "why": "VisiCalc shows that a single program can generate revenue without increasing the power of the machine: the ecosystem matters more than the clock speed. Open slots and documented input/output made the Apple II a platform for VisiCalc, games and laboratory cards — and the first computer bought for its ready-made software. The built-in disassembler in ROM let any owner read the machine code of other people's programs: the openness was not only in the hardware but also in the documentation.",
       "links": [
         "VisiCalc",
         "5.25″ floppy disk",
@@ -157,17 +175,31 @@
       ],
       "sources": [
         "Apple II History Project",
-        "Wikipedia “Apple II”"
+        "Wikipedia “Apple II”",
+        "Apple II History Project, ch. 2 “The Apple-1”",
+        "Apple II History Project, ch. 3 “The Apple II”"
       ],
       "blocks": [
         {
           "title": "What it could do",
-          "content": "Open slots and color graphics made the Apple II a platform for VisiCalc, games and laboratory cards. The machine was sold from 1977 to 1993 and became one of the first mass-market personal computers with ready-made software."
+          "content": "The Apple II appeared in 1977 with 4 KB of RAM and expanded to 48 KB; the ROM held a Monitor with a disassembler and Integer BASIC, which ran the moment power was applied. The ROM also contained cassette input/output routines and a 6502 disassembler; the Apple II Monitor occupied 2 KB — against 256 bytes on the Apple-1. An expansion slot gave a card 256 bytes of its own address space and a ROM window of 2 KB. Graphics were text 40×24 and color hi-res 280×192. Storage was an audio cassette, later a 5.25″ floppy disk and Apple DOS (from 1978)."
+        },
+        {
+          "title": "Hardware and slots",
+          "content": "The MOS 6502 processor ran at 1.023 MHz and addressed 64 KB of memory; the chip cost $25 against $175 for the Motorola 6800, which is what made the machine affordable. The eight slots were a deliberate decision by Wozniak: without them the Apple II would have remained a closed machine. Each slot received 256 bytes of input/output and a 2 KB ROM window. The board accepted memory configurations of 4, 8, 12, 16, 20, 24, 32, 36 or 48 KB: jumper blocks told the system where the chips were installed, and two empty sockets for user ROM remained on the board. 16 KB chips cost about $500 while 4-kilobyte ones were cheaper, so Wozniak provided jumper blocks for both options."
+        },
+        {
+          "title": "VisiCalc and the market",
+          "content": "VisiCalc (1979), the first mass spreadsheet, made the Apple II a working tool for an accountant: the calculation ran right in the memory of a 48-kilobyte machine. The audio cassette was joined by a 5.25″ floppy disk and Apple DOS (1978), while the 4 KB version cost $1298 in 1977. The machine was produced from 1977 to 1993; the line lived on through the Apple IIe and Apple IIGS. Games, laboratory cards and printers were made for the Apple II: eight slots allowed its uses to grow without replacing the computer. After the Apple II came the II Plus, IIe, IIc and IIGS models, which kept compatibility with the first programs."
         }
       ],
       "artifacts": [
         {
           "caption": "Machine passport: processor, memory, graphics, slots and price.",
+          "source": "Apple II History Project (ch. 2, ch. 3), Wikipedia “Apple II”",
+          "author": "Atlas team",
+          "license": "Atlas original work",
+          "allowed": true,
           "rows": [
             {
               "label": "Processor",
@@ -183,7 +215,7 @@
             },
             {
               "label": "Expansion",
-              "value": "8 expansion slots"
+              "value": "8 expansion slots, 256 bytes of input/output and a 2 KB ROM window each"
             },
             {
               "label": "Storage",
@@ -196,20 +228,25 @@
             {
               "label": "OS",
               "value": "Integer BASIC, Apple DOS (from 1978)"
+            },
+            {
+              "label": "Production period",
+              "value": "1977–1993"
+            },
+            {
+              "label": "Processor price",
+              "value": "$25 (MOS 6502) versus $175 (Motorola 6800)"
             }
-          ],
-          "source": "Apple II History Project — https://www.apple2history.org/; Wikipedia “Apple II” — https://en.wikipedia.org/wiki/Apple_II",
-          "author": "Atlas team",
-          "license": "Atlas original work"
+          ]
         }
       ]
     },
     "pc-ibm-pc-5150": {
       "title": "IBM PC 5150",
-      "what": "IBM's personal computer built on an open architecture.",
-      "who": "August 12, 1981, IBM. Base price — $1565.",
-      "hook": "IBM built the machine from off-the-shelf parts and published the documentation — and in doing so accidentally created the clone industry, which later overtook IBM itself.",
-      "why": "The moment when “compatibility matters more than design”: an open architecture brings growth but takes away control.",
+      "what": "The IBM PC 5150 is IBM's personal computer on an open architecture: an Intel 8088 processor, memory from 16 to 640 KB, an ISA bus with published documentation and off-the-shelf parts from outside suppliers. The machine was introduced on August 12, 1981 at $1565; it set the x86 and MS-DOS standard for decades.",
+      "who": "August 12, 1981, IBM; the project was led by Don Estridge, and the idea of a $1500 computer was pitched by William Lowe in 1980. IBM CEO Frank Cary gave one month for a prototype and a year for the product; the project ran under the code name Chess. Microsoft supplied the operating system, later known as MS-DOS. The base configuration cost $1565.",
+      "hook": "IBM built the machine from off-the-shelf parts and published the technical documentation — and in doing so accidentally created the clone industry, which later overtook IBM itself. About half of the system, including the expansion bus, display, floppy interface and keyboard, was taken from the IBM System/23 Datamaster.",
+      "why": "The moment when compatibility matters more than design: an open architecture brings growth but takes away control. A year after launch there were more than 750 software packages for the IBM PC, and IBM's share of the personal computer market shrank from roughly 80% in 1982–1983 to 20% a decade later. The open documentation helped outside firms: within a year dozens of makers of memory boards and clones had appeared. That is why clones turned out more profitable than the original and outlived IBM in this segment.",
       "links": [
         "MS-DOS",
         "ISA bus",
@@ -222,16 +259,28 @@
       "blocks": [
         {
           "title": "What it could do",
-          "content": "The IBM PC used off-the-shelf components and published specifications, so other companies could build compatible machines. Clones quickly overtook IBM in sales volume and entrenched the x86 and MS-DOS standard for decades."
+          "content": "The IBM PC 5150 in its base configuration had 16 KB of RAM, 40 KB of ROM with BASIC, cassette and disk interfaces and a price of $1565; a display, two disk drives and a printer added about $3000. The package included VisiCalc and EasyWriter. The Intel 8088 processor addressed 1 MB of memory; IBM states a frequency of “up to 5 MHz”, while the machine's passport gives 4.77 MHz. The 8-bit ISA bus was described in open documentation, so other companies could build compatible boards. Sales went through Sears, Roebuck & Company, ComputerLand and IBM Product Centers: by the end of 1982 a new retail dealer was signing up every week."
+        },
+        {
+          "title": "Project Chess",
+          "content": "Development ran outside IBM's normal procedures: Frank Cary gave one month for a prototype and a year for shipping, and Don Estridge's team was allowed to work as a skunkworks. The motherboard was designed in 40 days, a working prototype was built in four months, and in April 1981 manufacturing took over. Bill Sydnes headed hardware, Jack Sams software, Dave Bradley wrote the interface code, and Mark Dean and Dennis Moeller created the ISA bus. To meet the deadline the team used ready-made, pre-tested sub-assemblies: normally a new IBM product took four or five years to reach the market, and the personal computer market could not wait that long."
+        },
+        {
+          "title": "Market and clones",
+          "content": "Openness turned against IBM: in 1982–1983 its share of the personal computer market was about 80%, and a decade later it was 20%, and in 2005 IBM sold its PC division to Lenovo for $1.75 billion. Clones built to the published specifications overtook the original in sales volume and entrenched the x86 and MS-DOS standard. For the user this meant compatibility: one program and one board worked on dozens of machines from different manufacturers. Time magazine named the PC “Machine of the Year”, and over the next decade IBM raised model memory from 16 KB to 16 MB and increased the instruction execution rate by a factor of 100."
         }
       ],
       "artifacts": [
         {
           "caption": "Machine passport: processor, memory, bus and price.",
+          "source": "IBM History “The IBM PC”, Wikipedia “IBM Personal Computer”",
+          "author": "Atlas team",
+          "license": "Atlas original work",
+          "allowed": true,
           "rows": [
             {
               "label": "Processor",
-              "value": "Intel 8088, 4.77 MHz"
+              "value": "Intel 8088, 4.77 MHz (IBM states “up to 5 MHz”); 1 MB address space"
             },
             {
               "label": "RAM",
@@ -256,20 +305,25 @@
             {
               "label": "Date",
               "value": "August 12, 1981, IBM"
+            },
+            {
+              "label": "Development",
+              "value": "40 days for the motherboard, 4 months for the prototype (1981)"
+            },
+            {
+              "label": "IBM share",
+              "value": "about 80% in 1982–1983, 20% a decade later"
             }
-          ],
-          "source": "IBM History “The IBM PC” — https://www.ibm.com/history/personal-computer; Wikipedia “IBM Personal Computer” — https://en.wikipedia.org/wiki/IBM_Personal_Computer",
-          "author": "Atlas team",
-          "license": "Atlas original work"
+          ]
         }
       ]
     },
     "pc-commodore-64": {
       "title": "Commodore 64",
-      "what": "The best-selling single computer model in history.",
-      "who": "August 1982, Commodore, price $595.",
-      "hook": "Inside was the SID chip, which could synthesize three voices with filters — on a home machine cheaper than many competitors.",
-      "why": "An example of how cheap hardware and one brilliant part create cult status: sound here becomes a resource in its own right.",
+      "what": "The Commodore 64 is the best-selling single computer model in history: an 8-bit home machine with 64 KB of RAM (65,536 bytes), the VIC-II video chip, the SID sound chip and built-in Commodore BASIC 2.0. It was produced from August 1982 to April 1994; sales estimates range from 12.5 to 17 million units.",
+      "who": "August 1982, Commodore Business Machines, launch price $595; the machine succeeded the VIC-20 and the Commodore PET. It was designed by a team led by Robert Russell and Bob Yannes with support from Jack Tramiel; the VIC-II and SID chips were developed by the MOS Technology subsidiary, and the company's own fab kept the price down.",
+      "hook": "Inside was the SID 6581 chip, which synthesized three voices with four waveforms, filters and an ADSR envelope — on a home machine cheaper than many competitors. It was the sound that made the Commodore 64 a cult machine: musicians and the demoscene used the SID as an instrument in its own right.",
+      "why": "An example of how cheap hardware and one brilliant part create a cult status: sound becomes a resource in its own right. Vertical integration (the MOS Technology fab) gave a production cost of about $135 at a price of $595; by 1983 the price had fallen to $425 and by early 1985 to $149, and the machine outsold both the Apple II and IBM PC compatibles. Commodore published detailed hardware documentation and sold the machine not only in specialist shops but also in department stores.",
       "links": [
         "SID 6581",
         "MOS 6510",
@@ -282,12 +336,24 @@
       "blocks": [
         {
           "title": "What it could do",
-          "content": "The C64 offered graphics and a three-voice synthesizer at a price lower than many competitors. Its open architecture and huge library of games made it one of the most widespread home computers of the 1980s."
+          "content": "The Commodore 64 offered 320×200 graphics with 16 colors and hardware sprites and three-voice synthesis at a price below its competitors. The user got Commodore BASIC 2.0 and the KERNAL in 20 KB of ROM; after power-up 38,911 bytes of RAM remained free. The architecture was nearly closed: a single external cartridge connector, with built-in ports for a disk drive and a printer. The library held about 10,000 commercial titles — games, office packages, development tools. The machine went on sale in August 1982 after its showing at the Consumer Electronics Show in January 1982 and was produced for 12 years. Sound and graphics went out through a built-in RF modulator and an A/V connector, so the machine could be plugged into an ordinary television."
+        },
+        {
+          "title": "The VIC-II and SID chips",
+          "content": "The MOS 6510 processor ran at 1.023 MHz in the NTSC version and 0.985 MHz in PAL; the board carried 64 KB of RAM and 20 KB of ROM. The VIC-II video chip produced 320×200, 16 colors and 8 hardware sprites per line (up to 112 per PAL screen). The SID 6581 (8580 in later versions) had three generators with four waveforms, an ADSR envelope and ring modulation; input/output was handled by two CIA 6526 chips. The 6510 had three-state buses and 6 input/output lines for switching ROM banks and operating the tape recorder. The video chip supported raster interrupts that allowed colors to be changed line by line."
+        },
+        {
+          "title": "Price, sales and the end",
+          "content": "The launch price of $595 in August 1982 rested on in-house production: the machine's cost was estimated at $135, so already in January 1983 the company cut the price to $425, and in April offered a $100 rebate for trading in old hardware. By early 1985 the price reached $149. In 1983–1986 the C64 held 30–40% of the US market, sales reached 2 million machines a year, and the line produced 400,000 units a month. Production stopped in April 1994 after Commodore's bankruptcy; by various estimates 12.5 to 17 million units were sold — status estimate."
         }
       ],
       "artifacts": [
         {
           "caption": "Machine passport: processor, memory, video, sound and price.",
+          "source": "Wikipedia “Commodore 64”, Computer History Museum (catalog)",
+          "author": "Atlas team",
+          "license": "Atlas original work",
+          "allowed": true,
           "rows": [
             {
               "label": "Processor",
@@ -295,7 +361,7 @@
             },
             {
               "label": "RAM",
-              "value": "64 KB"
+              "value": "64 KB (+ 20 KB ROM)"
             },
             {
               "label": "Video",
@@ -311,7 +377,7 @@
             },
             {
               "label": "Price",
-              "value": "$595 at launch (1982)"
+              "value": "$595 at launch (1982), $425 from January 1983"
             },
             {
               "label": "Sales",
@@ -320,20 +386,21 @@
             {
               "label": "OS",
               "value": "Commodore BASIC 2.0 / KERNAL"
+            },
+            {
+              "label": "Discontinued",
+              "value": "April 1994"
             }
-          ],
-          "source": "Wikipedia “Commodore 64” — https://en.wikipedia.org/wiki/Commodore_64; Computer History Museum, catalog — https://www.computerhistory.org/collections/catalog/?q=Commodore+64",
-          "author": "Atlas team",
-          "license": "Atlas original work"
+          ]
         }
       ]
     },
     "pc-compaq-portable": {
       "title": "Compaq Portable",
-      "what": "The first portable computer fully compatible with the IBM PC.",
-      "who": "1983, Compaq, $3590.",
-      "hook": "The BIOS was rewritten from scratch by a team of engineers — and this showed that a compatible clone could be built without copying IBM's code.",
-      "why": "Shows that a compatible clone can be legal and create a new market: Compaq proved demand for portable IBM-compatible machines, though it cost noticeably more than a desktop IBM PC.",
+      "what": "The Compaq Portable is the first mass-produced portable computer fully compatible with the IBM PC: it ran the same programs and took the same expansion cards as IBM's desktop machine, yet fit into a carryable case with a handle and weighed about 12.5 kg. The model appeared in 1983 and became Compaq's first product.",
+      "who": "The creator is Compaq Computer Corporation, founded in 1982 in Houston by three former Texas Instruments engineers: Rod Canion, Jim Harris and Bill Murto. The premiere and start of sales fell in 1983, with a starting price of $3590. A team of engineers wrote the machine's BIOS anew, from scratch, without copying IBM's code: that is exactly what made the clone legally clean.",
+      "hook": "The main achievement of the Compaq Portable is not its case but its own BIOS: the engineers did not transfer IBM's code but re-implemented the required behaviour of the machine, including interrupts and video calls. This proved that a compatible clone could be built legally; the same MS-DOS, Lotus 1-2-3 and WordStar ran on it as on the IBM PC, and IBM could not contest the approach. On the road the machine offered a full working tool — screen, keyboard and disk drive in one case.",
+      "why": "The Compaq Portable opened the market of IBM-compatible portable machines: before it a portable computer did not run mass-market IBM PC software, and afterwards compatibility became the main requirement. Betting on someone else's platform paid off better than developing its own OS: Compaq grew into a major manufacturer, and the principle of “compatibility through an independent implementation” became the norm of the PC industry. In 1994 Compaq became the world's largest manufacturer of personal computers.",
       "links": [
         "IBM PC",
         "BIOS reverse engineering",
@@ -345,13 +412,25 @@
       ],
       "blocks": [
         {
-          "title": "What it could do",
-          "content": "The Compaq Portable brought the IBM PC into a portable case: it ran the same programs and boards as the desktop PC but weighed about 12.5 kg. Compaq's success proved that a compatible clone could be engineered legally without copying BIOS code."
+          "title": "Design and specifications",
+          "content": "The basis is an Intel 8088 processor at 4.77 MHz — the same as in the IBM PC. The base version had 128 KB of RAM expandable to 640 KB, a built-in monochrome 9-inch CRT display with a CGA-class adapter and a 5.25″ disk drive holding 360 KB. The case with its handle weighs about 12.5 kg, and the keyboard covers the screen in transit; the machine runs MS-DOS. IBM PC expansion cards plug into the system board slots without modification, so the owner could add memory, a modem or a hard drive."
+        },
+        {
+          "title": "BIOS and compatibility",
+          "content": "Compatibility was provided by the machine's own BIOS: Compaq's engineers reproduced its functions from the description of the IBM PC without copying the source code. The machine ran 100% of IBM PC programs that called BIOS interrupts and accepted expansion cards, from video cards to hard drives. This technique — rewriting the BIOS by its interface and behaviour — was then repeated by dozens of clone makers, and it is precisely what made the IBM PC platform open de facto. For the user this meant that an expensive program or card was bought once and worked on any compatible machine. Thanks to this the same MS-DOS distribution installed on the Compaq without modification."
+        },
+        {
+          "title": "Place in history",
+          "content": "The Compaq Portable founded the class of luggable machines and was Compaq's first product. The line continued with the Compaq Portable II (1986) and the Compaq Portable III (1987) with a gas-plasma screen, and then the company moved on to Compaq LTE notebooks. The success showed that the IBM PC was an open de facto platform: compatible machines filled the market, and IBM itself lost control of the standard. It was Compaq that set the model of the “legally clean clone” later followed by other manufacturers. Later IBM-compatible clones made up the bulk of the personal computer market, and Compaq itself entered the ranks of industry leaders."
         }
       ],
       "artifacts": [
         {
           "caption": "Machine passport: processor, memory, screen, weight and price.",
+          "source": "Wikipedia, Compaq Portable; Computer History Museum, catalog",
+          "author": "Atlas team",
+          "license": "Atlas original work",
+          "allowed": true,
           "rows": [
             {
               "label": "Processor",
@@ -359,7 +438,7 @@
             },
             {
               "label": "RAM",
-              "value": "128 KB (expandable)"
+              "value": "128 KB (expandable to 640 KB)"
             },
             {
               "label": "Screen",
@@ -368,6 +447,10 @@
             {
               "label": "Storage",
               "value": "5.25″ floppy drive, 360 KB"
+            },
+            {
+              "label": "Video",
+              "value": "CGA-class adapter"
             },
             {
               "label": "Compatibility",
@@ -385,19 +468,16 @@
               "label": "OS",
               "value": "MS-DOS"
             }
-          ],
-          "source": "Wikipedia “Compaq Portable” — https://en.wikipedia.org/wiki/Compaq_Portable; Computer History Museum, catalog — https://www.computerhistory.org/collections/catalog/?q=Compaq+Portable",
-          "author": "Atlas team",
-          "license": "Atlas original work"
+          ]
         }
       ]
     },
     "pc-amiga-1000": {
       "title": "Amiga 1000",
-      "what": "A home computer with preemptive multitasking and custom chips.",
-      "who": "July 23, 1985, Commodore, $1295.",
-      "hook": "The Exec kernel took about 13 kilobytes, and a machine with 256 KB of memory could switch tasks while the PC was still waiting for a keypress.",
-      "why": "The first “free” leap in performance: preemption provides a second queue of tasks without buying hardware.",
+      "what": "The Amiga 1000 is a Commodore home computer with preemptive multitasking and custom chips Agnus, Denise and Paula. The machine was released on July 23, 1985 at $1295 and became the first model of the Amiga line, which Commodore produced from 1985 to 1994; the base configuration has 256 KB of RAM, a Motorola 68000 processor at 7.16 MHz, and AmigaOS 1.0 with the Exec kernel, the Intuition interface and AmigaDOS.",
+      "who": "July 23, 1985, Commodore; development began at Amiga Corporation (project code name Lorraine), which Commodore bought in 1984 for $24 million. A prototype was shown in January 1984 at the Consumer Electronics Show, and in June 1984 the system was demonstrated as being prepared for production. The first machines went on sale in August, by October only 50 had been built; by the end of 1985 35,000 machines were sold, and from launch to the end of 1986 — 120,000.",
+      "hook": "The Exec kernel took about 13 kilobytes and provided preemptive multitasking on a machine with 256 KB of memory — while the PC was still waiting for a keypress. The scheduler used prioritised round-robin service of tasks, and Kickstart 1.1 loaded the system from a floppy disk.",
+      "why": "The first “free” leap in performance: preemption provides a second queue of tasks without buying hardware. The custom chipset took graphics and sound off the processor, so a 68000 with 256 KB coped with what PC compatibles needed extra boards and memory for.",
       "links": [
         "Exec",
         "Agnus/Denise/Paula",
@@ -405,17 +485,30 @@
       ],
       "sources": [
         "AmigaOS — official website",
-        "Wikipedia “Amiga 1000”"
+        "Wikipedia “Amiga 1000”",
+        "Wikipedia “Amiga”"
       ],
       "blocks": [
         {
           "title": "What it could do",
-          "content": "The Amiga 1000 ran several tasks at once with preemptive multitasking and accelerated graphics and sound in hardware. The Exec kernel took about 13 KB, which made it possible to run a multitasking system on 256 KB of memory."
+          "content": "The Amiga 1000 ran several tasks at once with preemptive multitasking and accelerated graphics and sound in hardware. The Exec kernel took about 13 KB, which made it possible to run a multitasking system on 256 KB of RAM (expandable to 512 KB inside the case). The OCS chipset displayed up to 4096 colors in HAM mode at 320×200, the Paula sound chip gave 4 channels of 8-bit stereo. The system included AmigaOS 1.0: the Exec kernel with prioritised round-robin scheduling, the Workbench desktop environment and the Intuition interface; on the Amiga 1000, Kickstart 1.1 was not in ROM and was loaded from a floppy disk. In the advertising of the first years the machine was presented as an all-purpose business computer."
+        },
+        {
+          "title": "The Agnus, Denise and Paula chips",
+          "content": "The OCS chipset consisted of three coprocessors: Agnus managed DMA channels and chip memory, Denise handled graphics (up to 4096 colors in HAM, 320×200), and Paula handled 4 channels of 8-bit PCM sound and read data from memory without the processor. The Motorola 68000 ran at 7.16 MHz, had a 16-bit external bus and 24-bit addressing — up to 16 MB of memory. The coprocessors accessed “chip” memory over a separate bus without taking cycles from the processor. OCS made its debut in the Amiga 1000 in 1985, and in later generations it was replaced by the ECS (1990) and AGA (1992) chipsets. The Exec scheduler allocated time by priority and served tasks in round-robin order, which kept the interface responsive."
+        },
+        {
+          "title": "Price and place in the line",
+          "content": "The launch price of $1295 made the machine dearer than the Apple II and the Commodore 64 but cheaper than business systems with graphics. In 1987 Commodore released the Amiga 500 and Amiga 2000: the junior model became the best seller. In total about 4.91 million Amigas were sold over 1985–1994; on April 26, 1994 Commodore closed the division and three days later filed for bankruptcy. The platform outlived the company: the rights to the Amiga name passed to Escom, Gateway and Amiga, Inc. For the Backward Compatibility series the Amiga 1000 is an example of a platform where compatibility with its own OCS chipset was preserved from model to model."
         }
       ],
       "artifacts": [
         {
           "caption": "Machine passport: processor, chipsets, memory and price.",
+          "source": "AmigaOS (official website), Wikipedia “Amiga 1000”, Wikipedia “Amiga”",
+          "author": "Atlas team",
+          "license": "Atlas original work",
+          "allowed": true,
           "rows": [
             {
               "label": "Processor",
@@ -448,20 +541,21 @@
             {
               "label": "Date",
               "value": "July 23, 1985, Commodore"
+            },
+            {
+              "label": "Sales",
+              "value": "35,000 by the end of 1985, 120,000 by the end of 1986"
             }
-          ],
-          "source": "AmigaOS — official website — https://www.amigaos.net/; Wikipedia “Amiga 1000” — https://en.wikipedia.org/wiki/Amiga_1000",
-          "author": "Atlas team",
-          "license": "Atlas original work"
+          ]
         }
       ]
     },
     "pc-next-cube": {
       "title": "NeXT Cube",
-      "what": "A workstation with an object-oriented development environment.",
-      "who": "1988, NeXT, Steve Jobs. Price — from $6500.",
-      "hook": "It was on a NeXT that Tim Berners-Lee wrote the first browser and the first web server in 1990 — the World Wide Web was born on a machine that failed commercially.",
-      "why": "Shows that a “tool for others” can cost more than a product: the winner is not the one who sold, but the one others moved to.",
+      "what": "The NeXT Cube (originally the NeXT Computer) is a workstation in a cube case with a side of 1 foot (30.48 cm), released by NeXT in 1988. The machine offered the graphical object-oriented environment NeXTSTEP, the object-oriented language Objective-C and built-in Ethernet — things the mass-market personal computer received only years later.",
+      "who": "The manufacturer is NeXT, Steve Jobs's company founded in 1985 after he left Apple. The premiere took place in October 1988; the price was from $6500. On a NeXT Computer in 1990, at CERN, Tim Berners-Lee wrote the first web browser WorldWideWeb and the first web server, having set out the idea of the World Wide Web in “Information Management: A Proposal” in 1989.",
+      "hook": "The World Wide Web was born on a machine that failed commercially: in 1990 Berners-Lee used a NeXT Computer as the workstation for the WorldWideWeb browser (later renamed Nexus) and the server, and the first web site was served from CERN by the same kind of machine. That very NeXT Cube on which the project ran is kept today as a museum exhibit.",
+      "why": "The NeXT Cube shows that a “tool for others” outlives its product: the hardware line did not win the market, but NeXTSTEP with the Mach kernel and BSD libraries became the basis of Mac OS X, while Objective-C and Interface Builder raised a generation of developers. In December 1996 Apple bought NeXT, and the cube's solutions came to every Mac; moreover, Doom and Quake were developed on NeXT machines. It was precisely out of that purchase that the platform grew on which macOS and iOS are built today.",
       "links": [
         "NeXTSTEP",
         "Objective-C",
@@ -473,13 +567,25 @@
       ],
       "blocks": [
         {
-          "title": "What it could do",
-          "content": "The NeXT Cube was a workstation with an object-oriented development environment and the NeXTSTEP operating system. On such a machine, in 1990, Tim Berners-Lee created the first browser, WorldWideWeb, and the first web server."
+          "title": "Specifications",
+          "content": "The processor is a Motorola 68030 at 25 MHz paired with a 68882 coprocessor; RAM is 8 MB, expandable to 64 MB; storage is a Canon 256 MB magneto-optical drive supplemented by a hard drive; the display is a 17-inch monochrome MegaPixel Display with a resolution of 1120×832. Ethernet and a Motorola 56001 digital signal processor came as standard. The case is a magnesium cube with a side of 30.48 cm; the monitor was connected by a separate cable; the price was from $6500 (1988)."
+        },
+        {
+          "title": "NeXTSTEP and development",
+          "content": "NeXTSTEP is built on the Mach kernel and BSD Unix code; it drew graphics through Display PostScript, and applications were written in Objective-C in the Interface Builder environment, where the interface was assembled with the mouse. Multi-window graphics with such tools worked on NeXT from 1988 — earlier than mass-market PCs received a similar set. The interface was drawn in a visual constructor: elements were dragged with the mouse, and the generated Objective-C classes were then finished by hand. The whole environment was programmed in Objective-C, which Apple later made the main language of macOS and iOS. It was NeXT that id Software chose for developing the shooters Doom (1993) and Quake (1996), and the games were created on these same workstations."
+        },
+        {
+          "title": "Legacy and market",
+          "content": "Commercially the NeXT Cube never became a mass product: the high price and the workstation niche limited demand, and in 1990 the company released the more affordable NeXTstation at $4,999 and in 1993 stopped making the cube. Initially NeXT sold the cubes directly to universities at a price of $6500 — the bet on the education market formed a developer community around NeXTSTEP. In December 1996 Apple acquired NeXT for about $429 million; NeXTSTEP turned into Rhapsody and then into Mac OS X 10.0 (2001). For the industry the cube remained proof that an object-oriented environment and standard Ethernet could be built in rather than optional."
         }
       ],
       "artifacts": [
         {
           "caption": "Machine passport: processor, memory, display and software.",
+          "source": "Tim Berners-Lee, Information Management: A Proposal (CERN, 1989); Wikipedia, NeXT Computer",
+          "author": "Atlas team",
+          "license": "Atlas original work",
+          "allowed": true,
           "rows": [
             {
               "label": "Processor",
@@ -487,7 +593,7 @@
             },
             {
               "label": "RAM",
-              "value": "8 MB (expandable)"
+              "value": "8 MB (expandable to 64 MB)"
             },
             {
               "label": "Storage",
@@ -513,19 +619,16 @@
               "label": "Date",
               "value": "October 1988, NeXT"
             }
-          ],
-          "source": "Tim Berners-Lee, “Information Management: A Proposal” (CERN, 1989) — https://www.w3.org/History/1989/proposal.html; Wikipedia “NeXT Computer” — https://en.wikipedia.org/wiki/NeXT_Computer",
-          "author": "Atlas team",
-          "license": "Atlas original work"
+          ]
         }
       ]
     },
     "pc-imac-g3": {
       "title": "iMac G3",
-      "what": "An all-in-one computer that brought Apple back to life.",
-      "who": "1998, Apple, $1299.",
-      "hook": "The iMac G3 had no floppy drive: Apple was among the first mass-market home computers to bet on USB and CD-ROM.",
-      "why": "Dropping a legacy interface simplified the design and pushed the peripherals market toward USB: Apple's decision became a benchmark for the industry.",
+      "what": "The iMac G3 is an all-in-one Apple computer introduced in 1998: the system board, a 15-inch CRT display and stereo speakers are assembled in a single translucent case. The model was conceived as a simple home Mac for going online and became a turning point in Apple's return to profit. The translucent case plastic made the iMac stand out on a desk and immediately distinguished it from the grey system units of competitors.",
+      "who": "Released by Apple; announced on May 6, 1998, sales started on August 15, 1998 at $1299. Industrial design by Jony Ive and the Apple team, while the drive back to profitability was set by Steve Jobs, who returned to the company in 1997. The line began with a single variant in Bondi Blue — a translucent blue-green plastic named after Bondi Beach in Australia.",
+      "hook": "The iMac G3 has no floppy disk drive: Apple deliberately dropped the 3.5-inch drive and replaced it with two USB ports and a CD-ROM. It was a bold decision — in 1998 most users still carried files on diskettes. Apple was among the first mass-market home computers to bet on USB, and the peripherals market soon moved to that interface. Instead of a diskette the machine offered a CD-ROM for installing software, while external drives connected via USB.",
+      "why": "Dropping legacy interfaces simplified the design and lowered the cost: the iMac G3 has neither floppy, nor ADB, nor SCSI — only USB and Ethernet. Apple's decision became a benchmark for the industry, while the machine itself returned the company to profit after the mid-1990s crisis and set the language of 2000s industrial design: translucent plastic, monolith, minimal ports. At the same time this gave Apple control over the price: the monoblock was assembled from a minimum of parts, and the keyboard and mouse came in the box.",
       "links": [
         "USB",
         "CD-ROM",
@@ -537,13 +640,25 @@
       ],
       "blocks": [
         {
-          "title": "What it could do",
-          "content": "The iMac G3 combined the system unit and monitor in a single case and was the first mass-market Mac to drop the floppy drive, betting on USB and CD-ROM. The model returned Apple to profitability after the mid-1990s crisis."
+          "title": "Specifications",
+          "content": "The processor is a PowerPC G3 at 233 MHz; RAM is 32 MB; the hard drive is 4 GB; the display is a built-in 15-inch CRT; the optical drive is a CD-ROM; the ports are 2×USB, Ethernet and 3.5 mm audio jacks. There is no floppy drive; the keyboard and mouse connect via USB. The operating system is Mac OS 8.1. The price is $1299 (1998). The case stood on a foot and could tilt, and the built-in stereo speakers made separate speakers unnecessary."
+        },
+        {
+          "title": "Design and USB",
+          "content": "The egg-shaped case of translucent Bondi Blue plastic showed the internals and was designed by Jony Ive; it is one of the first Apple products where design became the main selling point. The translucent case was not mere decoration: it symbolised Apple's renewal after the crisis, while the lack of a floppy drive caused debate even before sales started. The two USB ports replaced ADB, the serial port and SCSI, so adapters were made for older printers and scanners. In 1999 Apple added five colours — Blueberry, Strawberry, Lime, Grape, Tangerine — and versions at 266 and 333 MHz."
+        },
+        {
+          "title": "Place in history",
+          "content": "The iMac G3 returned Apple to profit after the losses of the mid-1990s and became the first mass-market Mac without a floppy. The line was updated: in 1999 models appeared with a slot-loading CD/DVD drive and an AirPort module for Wi-Fi, in 2001 G3 production ended, and in 2002 it was replaced by the flat-panel iMac G4 on a swivel arm. The all-in-one layout and the rejection of legacy ports became standard for later iMacs and MacBooks. For Apple it was the first product where the bet on the internet user delivered mass sales, and for the industry a signal that obsolete drives can be dropped without losing the market."
         }
       ],
       "artifacts": [
         {
           "caption": "Machine passport: processor, memory, screen and price.",
+          "source": "Apple Newsroom, archive; Wikipedia, iMac G3",
+          "author": "Atlas team",
+          "license": "Atlas original work",
+          "allowed": true,
           "rows": [
             {
               "label": "Processor",
@@ -577,19 +692,16 @@
               "label": "Date",
               "value": "August 15, 1998, Apple"
             }
-          ],
-          "source": "Apple Newsroom, archive — https://www.apple.com/newsroom/archive/; Wikipedia “iMac G3” — https://en.wikipedia.org/wiki/IMac_G3",
-          "author": "Atlas team",
-          "license": "Atlas original work"
+          ]
         }
       ]
     },
     "pc-thinkpad-701c": {
       "title": "ThinkPad 701C",
-      "what": "A subnotebook with a folding keyboard.",
-      "who": "1995, IBM.",
-      "hook": "The “butterfly” keyboard fitted inside the case when folded and grew wider than the case when opened; for its complex mechanism the 701C entered the MoMA collection.",
-      "why": "An example of an engineering solution that addresses a layout problem but loses to mass-market solutions on price and reliability.",
+      "what": "The ThinkPad 701C is an IBM subnotebook of 1995 with a folding Butterfly keyboard: when closed, the two halves of the keyboard fit inside a narrow case, and when the lid is raised they slide apart and provide full-size input. It is one of the most unusual production designs in the history of laptops.",
+      "who": "The machine was released by IBM in 1995; the keyboard was designed by IBM engineers led by John Karidis. The model belonged to the ThinkPad line launched in 1992. For its complex mechanism the 701C entered the permanent collection of the Museum of Modern Art (MoMA) in New York — a rare case of a computer valued as industrial design.",
+      "hook": "The Butterfly solved a geometric contradiction: in a subnotebook the case is narrower than a standard keyboard, so the two halves overlap when folded and slide apart when the lid opens, becoming wider than the case. The mechanism turned out expensive and finicky — and yet it was precisely for it that the 701C ended up in MoMA. The unfolded keyboard stuck out beyond the sides of the case, while rods linking the halves to the lid slid them apart in sync.",
+      "why": "The 701C shows that an engineering idea does not replace economics: the complex mechanism raised the price and reduced reliability, while the mass market chose simpler and cheaper solutions. Yet the model remained a symbol of the IBM ThinkPad and proved that ergonomics and layout are an engineering task in their own right. Today the Butterfly is an example of the trade-off between size, convenience and BOM cost.",
       "links": [
         "Laptops",
         "ergonomics",
@@ -601,13 +713,25 @@
       ],
       "blocks": [
         {
-          "title": "What it could do",
-          "content": "The main feature of the ThinkPad 701C is its folding keyboard: when stowed it fitted inside the case, and when opened it became wider than the case and provided a full-size layout. The complex mechanism made the model a niche product, but it entered the collection of the Museum of Modern Art."
+          "title": "Specifications",
+          "content": "The processor is an Intel 486DX4 at 75 MHz; RAM is 8 MB; the screen is a 10.4-inch TFT with a resolution of 640×480; the hard drive holds 340–540 MB; the weight is about 2 kg. The pointer is the proprietary TrackPoint, a red stick between the keys. When opened, the keyboard is wider than the case and has a full-size key pitch that most subnotebooks of the time lacked. The release date is 1995, the manufacturer is IBM. The keyboard is complemented by three TrackPoint buttons below the space bar, and the machine itself remained lighter than most competitors with a full-size keyboard."
+        },
+        {
+          "title": "The Butterfly mechanism",
+          "content": "The two halves of the keyboard sit on sliding rails: when the lid closes they slide together and partly overlap, when it opens they slide apart to the left and right. Each half carried its own group of keys, while the central part went under the lid. The scheme required many small parts and precise assembly, so the mechanism cost more than an ordinary keyboard and was more sensitive to wear; that is exactly why the Butterfly never became a mass product. The Butterfly opened automatically when the lid was raised, without a separate button or latch: the user immediately saw the familiar layout. For 1995 it was one of the most complex mechanisms in a production laptop — the number of parts ran into hundreds, and assembly demanded precise adjustment."
+        },
+        {
+          "title": "Place in the line",
+          "content": "The ThinkPad 701C appeared in 1995, soon after the launch of the ThinkPad line (1992) and amid the market's move to active TFT matrices and 486DX4 processors. The model did not last long: already in 1996 IBM focused on simpler subnotebooks, and the Butterfly remained a niche experiment. In the MoMA collection the machine stands beside examples of 20th-century industrial design; for engineers it is an example of the price of a non-standard layout. Buyers chose the 701C for its compactness and convenient keyboard, but mechanism repair and price made it noticeably more expensive than rivals with an ordinary keyboard; in the end the model did not influence mass subnotebooks. For collectors the 701C remains one of the most recognisable ThinkPads: its Butterfly is an example of industrial design becoming a museum exhibit."
         }
       ],
       "artifacts": [
         {
           "caption": "Machine passport: processor, screen, keyboard and weight.",
+          "source": "Wikipedia, IBM ThinkPad 701C; Computer History Museum, catalog",
+          "author": "Atlas team",
+          "license": "Atlas original work",
+          "allowed": true,
           "rows": [
             {
               "label": "Processor",
@@ -641,19 +765,16 @@
               "label": "Pointer",
               "value": "TrackPoint"
             }
-          ],
-          "source": "Wikipedia “IBM ThinkPad 701C” — https://en.wikipedia.org/wiki/IBM_ThinkPad_701C; Computer History Museum, catalog — https://www.computerhistory.org/collections/catalog/?q=ThinkPad+701C",
-          "author": "Atlas team",
-          "license": "Atlas original work"
+          ]
         }
       ]
     },
     "pc-macbook-air-m1": {
       "title": "MacBook Air M1",
-      "what": "The first mass-market fanless laptop based on an ARM system-on-a-chip.",
-      "who": "November 2020, Apple, $999.",
-      "hook": "A machine without a cooler outperformed most x86 laptops in performance per watt — meaning the silence was a feature, not a compromise.",
-      "why": "Shows Apple's move to its own silicon: performance per watt and the absence of a fan became more important than x86 compatibility, while Rosetta 2 ensured a smooth transition.",
+      "what": "The MacBook Air M1 is Apple's first mass-market laptop on its own Apple M1 system-on-a-chip, released in November 2020. It is built on the ARM architecture, has no fan and runs macOS Big Sur; according to Apple, its chip is faster than those in 98% of PC laptops sold in the past year.",
+      "who": "Released by Apple; announced on November 10, 2020, at a price from $999 ($899 for education). M1 became Apple's first Mac chip within the transition announced at WWDC on June 22, 2020; the 13-inch MacBook Pro and the Mac mini on M1 were introduced the same day. Shipments began in November 2020.",
+      "hook": "There is no fan in the case: the laptop is completely silent, and Apple claims up to 15 hours of wireless web browsing and up to 18 hours of video playback — the longest figure for a MacBook Air at the time. The M1 chip on a 5 nm process unites CPU, graphics, memory and the SSD controller on one die: 8 CPU cores (4 performance and 4 efficiency), graphics on 7–8 cores, a 16-core Neural Engine and 16 billion transistors. The case is wedge-shaped, with three finishes available: silver, gold and Space Gray.",
+      "why": "It shows Apple's move to its own silicon: performance per watt and the absence of a fan became more important than x86 compatibility, while Rosetta 2 ensured a smooth transition — Intel applications run by translation, iPhone and iPad applications run natively. Apple claimed gains of up to 3.5x in CPU, up to 5x in GPU and up to 9x in machine learning versus the previous generation; the transition took about two years and ended in 2023. The key trade-off is that memory is soldered and cannot be expanded, while one of the two Thunderbolt ports is taken by charging.",
       "links": [
         "Apple M1",
         "ARM",
@@ -665,13 +786,25 @@
       ],
       "blocks": [
         {
-          "title": "What it could do",
-          "content": "The MacBook Air M1 moved the Apple lineup to its own SoC with unified memory: the laptop remained completely silent and ran for up to 18 hours on battery, while x86 applications ran through Rosetta 2."
+          "title": "Specifications",
+          "content": "The display is a 13.3-inch Retina with a resolution of 2560×1600 and P3 coverage; memory is 8 or 16 GB of unified memory; storage is a 256 or 512 GB SSD; the ports are 2×Thunderbolt with USB4 support and a 3.5 mm audio jack; Wi-Fi 6; cooling is passive, with no fan. The weight is 1.29 kg. The price is $999 (November 2020), for education $899. The Touch ID fingerprint scanner is built into a key. The box includes a compact 30 W power adapter with a USB-C cable; there is no separate video output, and images are output through Thunderbolt."
+        },
+        {
+          "title": "Apple M1 and Rosetta 2",
+          "content": "M1 is the first chip of the Apple Silicon line: 8 CPU cores, 7 or 8 GPU cores, a 16-core Neural Engine, a 5 nm process, 16 billion transistors. Unified memory is available to both the CPU and the graphics, which speeds up work with video and machine learning. The binary translator Rosetta 2 runs Intel programs without recompilation, while Universal applications run natively; as a result the MacBook Air M1 became the first Mac on which iPhone and iPad applications are available."
+        },
+        {
+          "title": "Place in the transition",
+          "content": "Apple's move to its own processors was announced at WWDC on June 22, 2020 with a two-year estimate: the first wave included the MacBook Air, the 13-inch MacBook Pro and the Mac mini on M1. Apple promised an up to 2x faster SSD, up to 2x longer FaceTime sessions and record battery life; the MacBook Air M1 was discontinued in 2023, when the line had fully moved to Apple Silicon with the release of the Mac Pro on M2 Ultra. For the industry it is a signal: an ARM laptop without a fan can compete with x86 in the mass segment. For developers the transition meant building universal binaries for ARM and x86, while the Xcode and Metal tools supported M1 from day one."
         }
       ],
       "artifacts": [
         {
           "caption": "Machine passport: processor, memory, screen and battery life.",
+          "source": "Apple Newsroom, Introducing the next generation of Mac; AnandTech, Apple Announces The Apple Silicon M1",
+          "author": "Atlas team",
+          "license": "Atlas original work",
+          "allowed": true,
           "rows": [
             {
               "label": "Processor",
@@ -705,10 +838,7 @@
               "label": "OS",
               "value": "macOS Big Sur"
             }
-          ],
-          "source": "Apple Newsroom “Introducing the next generation of Mac” — https://www.apple.com/newsroom/2020/11/introducing-the-next-generation-of-mac/; AnandTech “Apple Announces The Apple Silicon M1” — https://www.anandtech.com/show/16226/apple-silicon-m1-a14-deep-dive",
-          "author": "Atlas team",
-          "license": "Atlas original work"
+          ]
         }
       ]
     }

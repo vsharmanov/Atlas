@@ -76,10 +76,10 @@
   "articles": {
     "os-gm-naa-i-o": {
       "title": "GM-NAA I/O",
-      "what": "The first operating system: a resident monitor for the IBM 704.",
-      "who": "1956, General Motors Research and North American Aviation.",
-      "hook": "It could do only one thing — move to the next job based on a control card — and that was enough to count as an OS.",
-      "why": "The beginning of the OS with a minimum of resources: the only service is “next job”. The OS appears not as a convenience but as a job queue.",
+      "what": "GM-NAA I/O (General Motors & North American Aviation Input/Output system) is the first operating system, a resident monitor for the IBM 704 created in 1956. It has only one standard service: to start the next program automatically once the previous one finishes and thereby turn manual control of the machine into batch processing.",
+      "who": "The authors are Robert L. Patrick of General Motors Research and Owen Mock of North American Aviation; the work was done in 1956. It is based on the GM OS system monitor written by General Motors programmers in 1955 for the IBM 701.",
+      "hook": "The system consisted of shared input/output device access routines and a job-switch control card: the operator prepared the program and data in advance on punched cards, and the computer moved to the next job by itself. There was no interactive access — a person did not interfere with the machine's work.",
+      "why": "GM-NAA I/O shows that an OS is born not out of convenience but out of a job queue: the single service “next job” was enough for a program to count as an operating system. In IBM's mainframe line it is followed by BESYS (1957), UMES (1958), SOS (1959), IBSYS (1960) and MIT CTSS (1961), while the job-switch control cards became the predecessor of JCL.",
       "links": [
         "IBM 704",
         "batch processing",
@@ -92,12 +92,20 @@
       "blocks": [
         {
           "title": "Capabilities and limitations",
-          "content": "GM-NAA I/O stayed resident in memory and selected the next job from the input stream based on a control card. The user had no interactive access: the program and data were prepared in advance and submitted as a batch."
+          "content": "GM-NAA I/O stayed resident in memory and selected the next job from the input stream by a control card. Jobs ran in one stream: the machine executed one, then loaded and started the next, and the programmer received the result only after the queue was passed. The user had no interactive access: the program and data were prepared in advance and submitted as a batch. The monitor took on only job loading and shared input/output routines; application code accessed devices through them and did not depend on which job came before it. A job could occupy the whole machine: the operator loaded the monitor at startup, and after that people needed to intervene in the batch only at its end."
+        },
+        {
+          "title": "Authors and origins",
+          "content": "Robert L. Patrick of General Motors Research and Owen Mock of North American Aviation wrote the system in 1956; hence the expanded name General Motors & North American Aviation Input/Output system. They based it on the system monitor that General Motors programmers had created in 1955 for the IBM 701. The new monitor worked already on the IBM 704 and handled batch computing jobs. Reference literature has fixed the phrase “the first OS for the IBM 704”, which is why the history of operating systems is usually counted from it. In 1956 there were as yet neither a file system nor terminals in the modern sense — all communication went through punched cards and magnetic tapes. The monitor served computing centre jobs: each job was described on punched cards and occupied the machine until it was fully finished."
+        },
+        {
+          "title": "Place in the mainframe line",
+          "content": "In the chronology of IBM mainframes GM-NAA I/O opens a chain of early monitors: it is followed by BESYS (1957), UMES (1958), SOS (1959), IBSYS (1960) and MIT CTSS (1961), and then by the batch systems OS/360 (1966) and the virtual machines of the VM family. The idea of the control card passed into job control languages: the job-switch cards became the prototype of JCL. The system's legacy is not a rich feature set but the principle of automatic job switching without an operator: the monitor is resident and the job queue moves by itself. The term “batch processing” was attached to a whole era, and the IBM 704 monitor became its first example. It had neither a dialogue nor a quantum scheduler — those mechanisms appeared later, in CTSS and Multics."
         }
       ],
       "artifacts": [
         {
-          "caption": "OS passport: platform, type and key functions.",
+          "caption": "OS passport: platform, authors, control and place in the OS line.",
           "rows": [
             {
               "label": "Platform",
@@ -109,7 +117,11 @@
             },
             {
               "label": "Authors",
-              "value": "General Motors Research and North American Aviation"
+              "value": "Robert L. Patrick (General Motors Research), Owen Mock (North American Aviation)"
+            },
+            {
+              "label": "Basis",
+              "value": "GM OS system monitor for the IBM 701 (1955)"
             },
             {
               "label": "Type",
@@ -124,22 +136,27 @@
               "value": "manual control of the machine"
             },
             {
+              "label": "OS line",
+              "value": "BESYS (1957), UMES (1958), SOS (1959), IBSYS (1960), MIT CTSS (1961)"
+            },
+            {
               "label": "Legacy",
-              "value": "the first OS with automatic job switching"
+              "value": "the first OS with automatic job switching, prototype of JCL"
             }
           ],
-          "source": "Wikipedia “GM-NAA I/O” — https://en.wikipedia.org/wiki/GM-NAA_I/O; Computer History Museum, 1956 timeline — https://www.computerhistory.org/timeline/1956/",
+          "source": "Wikipedia “GM-NAA I/O”; Computer History Museum, 1956 timeline",
           "author": "Atlas team",
-          "license": "Atlas original work"
+          "license": "Atlas original work",
+          "allowed": true
         }
       ]
     },
     "os-ctss": {
       "title": "CTSS",
-      "what": "The first general-purpose time-sharing OS.",
-      "who": "Demonstration — November 1961, MIT, on an IBM 709; service — from 1963.",
-      "hook": "“Compatible” in the name meant that batch and interactive jobs ran simultaneously — for the first time a person and a tape could use the machine together.",
-      "why": "Introduces preemption: a job can be interrupted and resumed. For the first time the machine sits idle waiting for a person.",
+      "what": "CTSS (Compatible Time-Sharing System) is the first general-purpose time-sharing OS, developed at MIT. Its demonstration took place in November 1961 on a modified IBM 709; “compatible” in the name means compatibility with batch processing, which ran on the same machine at the same time.",
+      "who": "The system was created at the MIT Computation Center and Project MAC under Fernando J. Corbató; a paper about it appeared on 3 May 1962 (Corbató, Daggett, Daley). In November 1961 the system was demonstrated on the IBM 709, in 1962 the machine was replaced by an IBM 7090 and then by an IBM 7094; routine service ran from summer 1963 to 1968.",
+      "hook": "The machine received two memory banks of 32,768 36-bit words: one for the supervisor, the other for jobs. The scheduler quantum was 200 ms, with a multilevel feedback queue and three Flexowriter consoles at the first demonstration. For the first time a person and a tape used one machine at once: the person worked interactively while batch jobs were computed on the same computer.",
+      "why": "CTSS introduces preemption: a job can be interrupted, swapped out to tape and resumed later, so the machine for the first time sits idle waiting for a person. It also gave the first password login, the TYPSET editor with the RUNOFF formatter, messaging between users, Louis Pouzin's RUNCOM command, and became the direct predecessor of Multics — and through it influenced Unix (1969).",
       "links": [
         "IBM 7090",
         "Multics",
@@ -152,16 +169,24 @@
       "blocks": [
         {
           "title": "Capabilities and limitations",
-          "content": "CTSS divided processor time into quanta and allowed several users to work on the machine at once, switching jobs. Its protection turned out to be incomplete: the password file was stored in plain text and in 1966 was accidentally printed in the welcome message."
+          "content": "CTSS divided processor time into quanta of 200 ms and kept a multilevel feedback queue, switching user jobs. The kernel ran in protected mode: the supervisor occupied bank A (32K 36-bit words) and jobs bank B, while supervisor calls went through software interrupts. Memory consisted of two banks of 32,768 words. Protection turned out to be incomplete: the password file was stored in plain text and in 1966 was accidentally printed in the welcome message. Console input went through supervisor buffers and interrupts: on a carriage return the system swapped the running code out to tape and decided what to run next."
+        },
+        {
+          "title": "Peripherals and applications",
+          "content": "Peripherals included an IBM 7750 supporting up to 112 teletypes, an IBM 7320 drum of 186K words (loading a 32K-word bank took 1 s, later 0.25 s) and IBM 1301 and IBM 1302 disks with up to 38 million words of capacity. On CTSS ran the Intrex system with a catalogue of about 15,000 articles, ELIZA, the QED editor, LISP 1.5 and FORTRAN II via the MADTRN translator; the first demonstration of the DOTSYS Braille system on CTSS took place on 18 August 1966. The library also included the first versions of its messaging system."
+        },
+        {
+          "title": "Features and legacy",
+          "content": "CTSS was the first to introduce password login, had one of the first text editors TYPSET with the RUNOFF formatter and QED, the predecessor of ed, vi and vim. Louis Pouzin's RUNCOM command executed a list of commands from a file with parameter substitution and suggested the idea of the Multics command shell. Languages: FAP assembler, MAD (later half of the system was written in it), FORTRAN II, LISP 1.5, COMIT II and a version of ALGOL. Two machines: the “blue machine” IBM 7094 served MIT from summer 1963 to 1968, while the “red machine” IBM 7094 worked from October 1963 at Project MAC until 1969 and then until 20 July 1973. CTSS gave rise to the term daemon and influenced Maurice Wilkes's Titan Supervisor."
         }
       ],
       "artifacts": [
         {
-          "caption": "OS passport: platform, dates and time-sharing mechanism.",
+          "caption": "OS passport: platform, dates, time-sharing mechanism and key facts.",
           "rows": [
             {
               "label": "Platform",
-              "value": "IBM 709, then IBM 7090"
+              "value": "IBM 709, then IBM 7090 and IBM 7094"
             },
             {
               "label": "Demonstration",
@@ -169,37 +194,42 @@
             },
             {
               "label": "Service",
-              "value": "from 1963"
+              "value": "summer 1963 — 1968 (MIT); second machine — until 20 July 1973"
             },
             {
               "label": "Type",
               "value": "general-purpose time-sharing"
             },
             {
-              "label": "Terminals",
-              "value": "teletypes with stream command processing"
+              "label": "Memory",
+              "value": "two banks of 32,768 36-bit words (32K words)"
             },
             {
-              "label": "Memory",
-              "value": "32K 36-bit words"
+              "label": "Quantum",
+              "value": "200 ms, multilevel feedback queue"
+            },
+            {
+              "label": "Terminals",
+              "value": "teletypes and Flexowriter, up to 112 via IBM 7750"
             },
             {
               "label": "Legacy",
-              "value": "the first multi-user interactive OS"
+              "value": "first password login, TYPSET/RUNOFF, RUNCOM, QED, ELIZA; predecessor of Multics"
             }
           ],
-          "source": "Wikipedia “Compatible Time-Sharing System” — https://en.wikipedia.org/wiki/Compatible_Time-Sharing_System; MIT, history of CTSS — https://people.csail.mit.edu/saltzer/CTSS/CTSS-Documents/CTSS_50th_anniversary_web_03.pdf",
+          "source": "Wikipedia “Compatible Time-Sharing System”; MIT, history of CTSS",
           "author": "Atlas team",
-          "license": "Atlas original work"
+          "license": "Atlas original work",
+          "allowed": true
         }
       ]
     },
     "os-its": {
       "title": "ITS",
-      "what": "The MIT Artificial Intelligence Lab's OS, deliberately incompatible with CTSS and Multics.",
-      "who": "1964–1967, MIT, PDP-6, then PDP-10.",
-      "hook": "It had **no memory protection**: any user could bring the whole machine down, and this was considered normal — protection seemed a luxury.",
-      "why": "A single address space in its purest form: maximum speed, zero guarantees.",
+      "what": "ITS (Incompatible Timesharing System) is an operating system for the PDP-10, created by MIT hackers in the 1960s for their own work and deliberately incompatible with CTSS and Multics. The name is a parody of CTSS: the group rejected the path first of CTSS and then of Multics and built its own system from scratch.",
+      "who": "It was developed at MIT (the Artificial Intelligence Lab and Project MAC) in 1964–1967; the first platform was the PDP-6, then the PDP-10. MIT operated it until 1990; enthusiasts still maintain the system today, building the PDP-10/its sources under the SIMH and KLH10 emulators.",
+      "hook": "There was no memory protection between users: any program could halt the whole machine, and this was considered normal — protection seemed a luxury that got in the way of debugging. Yet ITS did have virtual memory, user-space device drivers and a network file system.",
+      "why": "ITS is a single address space in its purest form: maximum speed and minimum guarantees. The first versions of Emacs, Zork, Macsyma, Maclisp, Scheme and multiplayer Maze War appeared on it; its networking supported TCP/IP, ARPAnet and Chaosnet, and the PDP-10/its repository lets anyone rebuild the system.",
       "links": [
         "PDP-10",
         "MDL",
@@ -212,12 +242,20 @@
       "blocks": [
         {
           "title": "Capabilities and limitations",
-          "content": "ITS deliberately omitted memory protection: this simplified debugging and made the system faster, but a bug in any program could halt the machine. The OS remained in use until 1990 and became the environment of early MIT culture."
+          "content": "ITS deliberately omitted memory protection: this simplified debugging and made the system faster, but a bug in any program could halt the machine. Virtual memory existed, and device drivers ran in user space. The file system repeated the CTSS scheme: a master file directory MFD and user directories UFD with no nested subdirectories, two-part file names up to 6 characters long and linked files. Networking — TCP/IP, ARPAnet, Chaosnet and a transparent network file system; terminal output was unified; graphics stations included the Type 340, GT40, Imlac and Knight TV. Output did not depend on the terminal: one program printed unchanged to a teletype, a VT52, a Datapoint 3300 or a display, while user-space drivers allowed devices to be added without changing the kernel. Login was performed by pressing Ctrl-Z at the terminal, and the system console constantly displayed daemon messages."
+        },
+        {
+          "title": "Development and environment",
+          "content": "Work began in 1964, the first versions appeared by 1967 on the PDP-6, and then the team moved to the PDP-10. The name Incompatible Timesharing System was a parody of Compatible Time-Sharing System: the founders wanted to repeat neither CTSS nor Multics and rejected their limitations. Applications included DDT, MIDAS, TECO, Emacs, Maclisp, Muddle (MDL), Macsyma, Scheme, the chess programs Mac Hack VI and Tech II, Spacewar!, Adventure and a PDP-11 emulator. The repository also has the C10 C compiler, CLU, Logo, the Muscom/musrun music player, the Stanford University Drawing System and emulators for TOPS-10 and WAITS. Documentation lived inside the system, in the INFO help subsystem, and was duplicated in the repository's doc directory. The build is reproduced by make with a choice of emulator — simh, pdp10-ka, pdp10-kl, pdp10-ks or klh10. The PDP-10/its repository holds the sources and build scripts for the SIMH and KLH10 emulators; DDT served as debugger and MIDAS as assembler."
+        },
+        {
+          "title": "Place in MIT culture",
+          "content": "MIT switched ITS off in 1990, but the system remained the environment of early hacker culture and AI laboratories: Emacs, Scheme, Macsyma and multiplayer Maze War lived in it. Its principles — minimal bureaucracy and maximum trust in the user — shaped the MIT style. Besides, ITS ran the TECO editor, the DDT debugger and the MIDAS assembler — tools used by every programmer in the laboratory. Its sources are published openly on GitHub and enthusiasts continue to run ITS on the SIMH and KLH10 emulators; at the time of checking, the PDP-10/its repository counted 1,979 commits, 965 stars and 102 forks."
         }
       ],
       "artifacts": [
         {
-          "caption": "OS passport: platform, dates and architectural features.",
+          "caption": "OS passport: platform, dates, architecture and applications.",
           "rows": [
             {
               "label": "Platform",
@@ -225,7 +263,7 @@
             },
             {
               "label": "Dates",
-              "value": "1964–1967, MIT"
+              "value": "1964–1967, MIT; shut down in 1990"
             },
             {
               "label": "Type",
@@ -233,7 +271,15 @@
             },
             {
               "label": "Memory protection",
-              "value": "none, single address space"
+              "value": "none between users; virtual memory present"
+            },
+            {
+              "label": "File system",
+              "value": "MFD and UFD, names up to 6 characters, linked files"
+            },
+            {
+              "label": "Networking",
+              "value": "TCP/IP, ARPAnet, Chaosnet, transparent network file system"
             },
             {
               "label": "Users",
@@ -241,21 +287,22 @@
             },
             {
               "label": "Legacy",
-              "value": "environment for TECO, Emacs, MacLisp"
+              "value": "Emacs, Zork, Macsyma, Maclisp, Scheme, Maze War, TECO, MIDAS"
             }
           ],
-          "source": "Wikipedia “Incompatible Timesharing System” — https://en.wikipedia.org/wiki/Incompatible_Time-Sharing_System; ITS source archive — https://github.com/PDP-10/its",
+          "source": "Wikipedia “Incompatible Timesharing System”; ITS source archive",
           "author": "Atlas team",
-          "license": "Atlas original work"
+          "license": "Atlas original work",
+          "allowed": true
         }
       ]
     },
     "os-vm-370": {
       "title": "VM/370",
-      "what": "A hypervisor that gives each user a full-fledged virtual machine.",
-      "who": "Announced — August 2, 1972, IBM, System/370.",
-      "hook": "A user ran their own CMS inside and could reboot “their computer” without touching anyone else's — an idea that only returned in the 2000s.",
-      "why": "One system can run others as guests, but guests share the processor, memory and I/O channels. On mainframes the idea never stopped, while on x86 it became mainstream only in the 1990s–2000s.",
+      "what": "VM/370 is an IBM hypervisor for the System/370 that gives each user a full-fledged virtual machine. It was announced on 2 August 1972 together with the first System/370 mainframes supporting virtual memory; its main components CP and CMS date back to the mid-1960s, to CP-40 and CP-67.",
+      "who": "Developed by IBM; announced on 2 August 1972, a date IBM considers the anniversary of VM virtualisation. Predecessors — CP-40 and CP-67/CMS (1967); the guest environment is CMS (Conversational Monitor System). Successors — VM/SP (1980), VM/ESA (1990) and z/VM (renamed on 3 October 2000).",
+      "hook": "A user ran their own CMS inside and could reboot “their computer” without touching anyone else's. IBM shipped the VM/370 source code to customers, and they shared their modifications — that is how the VM community took shape. In 2022 IBM marked 50 years of virtualisation, with z/VM 7.3 being prepared for release.",
+      "why": "One system runs others as guests, but guests share the processor, memory and I/O channels: virtualisation isolates machines without removing competition for resources. On mainframes the successors of VM/370 reached z/VM with 64-bit z/Architecture and Linux guests; on x86 the idea returned in the 1990s–2000s.",
       "links": [
         "CP-67",
         "CMS",
@@ -268,12 +315,20 @@
       "blocks": [
         {
           "title": "Capabilities and limitations",
-          "content": "VM/370 ran several virtual machines with their own CMS; a guest could reboot its environment without disturbing its neighbors. Virtualization remained mainstream on IBM mainframes and returned to x86 in the 1990s–2000s."
+          "content": "VM/370 ran several virtual machines, each with its own CMS; a guest could reboot its environment without disturbing its neighbours. The CP control program divided the processor, memory and I/O channels among guests. IBM shipped the sources, so customers tailored the system to themselves and exchanged patches. The limitation is performance: privileged guest operations are intercepted and emulated, and the resources remain shared. In 1976 the paper “Penetrating an operating system: a study of VM/370 integrity” appeared. In 1972 IBM showed its engineers an introductory film about VM/370, and in 1975 a demonstration of VM/370 and CMS for DOS/VS and OS/VS users: a guest received the illusion of its own System/370 with an independent reboot. In 1979 IBM Systems Journal published the survey “VM/370 — a study of multiplicity and usefulness”."
+        },
+        {
+          "title": "Line of development",
+          "content": "After VM/370 IBM released VM/SP (1980) as the system's replacement, then VM/SP HPO (High Performance Option) and VM/IS (1985), and VM/XA as a migration aid for MVS. In 1990 the lines converged on VM/ESA; VM/ESA 2.1 was announced on 13 September 1994 and became generally available on 27 October 1995. On 3 October 2000 IBM announced z/Architecture and renamed VM/ESA to z/VM. In the 1980s IBM added XEDIT, Rexx and CMS Pipelines to VM/SP, while VM/IS (1985) simplified the system for entry-level installations; VM/ESA 2.1 included OpenEdition and the CMS GUI interface. In February 2001 z/VM 3.1 gained 64-bit guest support, and z/VM 6.2 in 2011 gained Single System Image and Live Guest Relocation."
+        },
+        {
+          "title": "The idea today",
+          "content": "The successors of VM/370 remain a working tool: z/VM 7.1 in 2017 moved to continuous delivery of functions, and in the 2020s came MFA, 4 TB memory support, Dynamic Memory Downgrade and the IBM z16. On 2 August 2022 IBM marked 50 years of virtualisation; by then z/VM 7.3 was being prepared. Until the 2000s virtualisation remained a mainframe affair and only then returned to x86: a user got a system they could reboot and configure on their own. In June 2000 Linux scalability tests under VM took place, and Linux became a mass guest of IBM mainframes. In 2016 IBM formalised the Sponsor User programme, and in May 2018 the first monthly meeting of the z/VM Council was held."
         }
       ],
       "artifacts": [
         {
-          "caption": "OS passport: platform, hypervisor role and components.",
+          "caption": "OS passport: platform, hypervisor role, components and line of development.",
           "rows": [
             {
               "label": "Platform",
@@ -281,41 +336,46 @@
             },
             {
               "label": "Announcement",
-              "value": "August 2, 1972"
+              "value": "2 August 1972"
             },
             {
               "label": "Type",
               "value": "hypervisor"
             },
             {
-              "label": "Guest environment",
-              "value": "CMS (Conversational Monitor System)"
+              "label": "Components",
+              "value": "CP and CMS (Conversational Monitor System)"
             },
             {
               "label": "Predecessor",
-              "value": "CP-67 / CP/CMS"
+              "value": "CP-40, CP-67/CMS (1967)"
             },
             {
-              "label": "Successor",
-              "value": "IBM z/VM"
+              "label": "Successors",
+              "value": "VM/SP (1980), VM/ESA (1990), z/VM (3 October 2000)"
             },
             {
               "label": "Task",
               "value": "isolating many virtual machines on one server"
+            },
+            {
+              "label": "Distribution",
+              "value": "source code shipped to customers"
             }
           ],
-          "source": "IBM, history of VM/370 — https://www.ibm.com/support/pages/zvm/history/50th/vm370ori.pdf; Wikipedia “VM (operating system)” — https://en.wikipedia.org/wiki/VM_(operating_system)",
+          "source": "IBM, history of VM/370 and VM 50th anniversary; Wikipedia “VM (operating system)”",
           "author": "Atlas team",
-          "license": "Atlas original work"
+          "license": "Atlas original work",
+          "allowed": true
         }
       ]
     },
     "os-multics": {
       "title": "Multics",
-      "what": "A multi-user OS with segmented-paged memory and protection rings.",
-      "who": "Project from 1964, working version — 1969, GE-645, then Honeywell 6180.",
-      "hook": "Eight protection rings and a hierarchical file system appeared here — yet the system became famous as “the one that led to Unix being invented”.",
-      "why": "The main source of isolation: it gives protection against panic, but every memory access goes through the MMU and costs speed.",
+      "what": "Multics (Multiplexed Information and Computing Service) is a multi-user time-sharing OS for General Electric and Honeywell mainframes: segmented-paged virtual memory, protection rings and a single hierarchical file system. The MIT, Bell Labs and GE project began in 1964–1965 and was used until 2000.",
+      "who": "The project started in 1964 (multicians.org dates the beginning to 1965); the participants are MIT, Bell Labs and General Electric. The working version was 1969 on the GE-645 (the machine itself appeared in January 1967), then the Honeywell 6180 (November 1972). The 1965 goals: segmented and virtual memory, a high-level implementation language, multiprocessing and security.",
+      "hook": "Eight hardware protection rings, a hierarchical file system with ACLs on every entry, dynamic linking with no loader — all this appeared in Multics, yet the system became famous as “the one that led to Unix being invented”: the name Unix itself was a parody of Multics.",
+      "why": "Multics is the main source of isolation: rings and segmentation protect against panic and other people's bugs, but every memory access goes through the hardware MMU and the TLB associative memory, and flexibility is paid for with complexity and speed. Multics ideas entered Unix, DOS, Windows and Mac OS.",
       "links": [
         "Unix",
         "protection rings",
@@ -328,20 +388,28 @@
       "blocks": [
         {
           "title": "Capabilities and limitations",
-          "content": "Multics introduced protection rings, segmentation with paging and a single hierarchical directory. The system was complex and required powerful machines, but its ideas entered Unix and later OSes."
+          "content": "Multics introduced protection rings, segmentation with paging and a hierarchical file system; multicians.org calls it the first system with a hierarchical file system and the first with ACLs on every entry. It supported long and multiple names, symbolic links, storage quotas, removable devices and mandatory access control. The price was complexity: the system required powerful GE-645 and Honeywell 6180 machines, a large amount of memory and disks. Operation continued until 2000, about 35 years after the project began. The kernel was written in a high-level language rather than assembly, a rarity for the early 1960s that made its ideas easier to carry over."
+        },
+        {
+          "title": "Architecture and hardware",
+          "content": "The GE-645 (January 1967) added to the GE-635 an Appending Unit (APU) for segmentation and paging, a Descriptor Segment Base Register, 8 address base registers and an “associative memory” (TLB). Memory cycle time was about 1 microsecond, capacity was 256K words per box, basic speed about 435 KIPS; the Firehose drum of 4 million 36-bit words moved 1024 words (one page) in 4 ms with an average latency of 16 ms; MIT's initial disk was 136 MB. The Honeywell 6180 (November 1972) gave about 1 MIPS, 8 hardware rings, a 2K-word cache, segments up to 2^18 36-bit words and 91 extended EIS instructions. The GE-635 and GE-645 had a 36-bit word like the IBM 7094; the GE-635 had 8 index registers and the GE-645 had 8 address base registers."
+        },
+        {
+          "title": "Software and legacy",
+          "content": "Almost the entire OS and its commands were written in PL/I: the language was chosen in 1965, Bell Labs' Doug McIlroy and Bob Morris created the first Early PL/I compiler in 1967, and the full PL/I compiler took 18 months in 1968–1969 with a team of 6 people. The kernel supported dynamic linking with no loader, virtual memory with the “clock” algorithm and, from 1976, Bob Mullen's virtual deadline scheduler. The command language introduced the rule that a typed name is a program, hence search rules, working directories and redirectable I/O. The name Unix (1969) was a parody of Multics, and the ideas of a file system with ACLs and segmentation spread to DOS, Windows and Mac OS. The system's languages include PL/I, ALGOL 68, BASIC, APL, Pascal, C, BCPL, FORTRAN and COBOL."
         }
       ],
       "artifacts": [
         {
-          "caption": "OS passport: history, architecture and protection model.",
+          "caption": "OS passport: history, architecture, protection model and key components.",
           "rows": [
             {
               "label": "Platform",
-              "value": "GE-645, then Honeywell 6180"
+              "value": "GE-645 (January 1967), then Honeywell 6180 (November 1972)"
             },
             {
               "label": "Development",
-              "value": "from 1964, MIT / Bell Labs / GE"
+              "value": "from 1964–1965, MIT / Bell Labs / General Electric"
             },
             {
               "label": "Working version",
@@ -349,33 +417,42 @@
             },
             {
               "label": "Memory",
-              "value": "segmented-paged organization"
+              "value": "segmented-paged, Firehose drum of 4 million 36-bit words"
             },
             {
               "label": "Protection",
-              "value": "8 protection rings"
+              "value": "8 hardware protection rings, ACLs on every entry"
             },
             {
               "label": "File system",
-              "value": "hierarchical, a single address space for files"
+              "value": "hierarchical: long names, symlinks, quotas, mandatory access control"
+            },
+            {
+              "label": "Language",
+              "value": "PL/I (chosen in 1965), Early PL/I compiler (1967)"
+            },
+            {
+              "label": "Technologies",
+              "value": "dynamic linking, virtual deadline scheduler (1976)"
             },
             {
               "label": "Legacy",
-              "value": "inspired Unix"
+              "value": "inspired Unix (1969); operation until 2000"
             }
           ],
-          "source": "multicians.org, history of Multics — https://multicians.org/; Wikipedia “Multics” — https://en.wikipedia.org/wiki/Multics",
+          "source": "multicians.org, history of Multics; Wikipedia “Multics”",
           "author": "Atlas team",
-          "license": "Atlas original work"
+          "license": "Atlas original work",
+          "allowed": true
         }
       ]
     },
     "os-cp-m": {
       "title": "CP/M",
-      "what": "An OS for 8-bit microcomputers, split into CCP, BDOS and BIOS.",
-      "who": "1974, Digital Research, Gary Kildall.",
-      "hook": "It was BIOS — a thin layer beneath the OS — that let the same system run on dozens of incompatible machines.",
-      "why": "A thin abstraction layer makes a system portable: one written solution cheapens all future platforms.",
+      "what": "CP/M (Control Program for Microcomputers; originally Control Program/Monitor) is a disk operating system for 8-bit microcomputers on the Intel 8080 processor, created in 1974. Its kernel was split into three parts: CCP (the console command processor), BDOS (the file system and system calls) and BIOS (device drivers). The system used up to 64 KB of memory, required at least 16 KB of RAM and worked with 7-bit ASCII.",
+      "who": "The author is Gary Kildall, who created CP/M in 1974 for the Intel Intellec-8 development system with an 8-inch Shugart disk drive; the company was Digital Research. The code was written in PL/M and assembly, with DEC TOPS-10 and RT-11 as models. Version 2.0 was done in 1978 by John Pierce, while 2.2 and CP/M Plus were developed with Kathryn Strutynski. The last 8-bit edition was CP/M 3 (CP/M Plus) in 1983; CP/M-86 and CP/M-68K were issued for 16-bit machines.",
+      "hook": "The same set of programs ran on different machines because the portable CCP and BDOS stayed unchanged while only the thin BIOS was rewritten for particular hardware. By September 1981 Digital Research had sold over 250,000 licences, and in 1982 the system was licensed for more than 450 types of computers — from the Altair 8800 and Osborne 1 to the Amstrad PCW. By the early 1980s about 2000 applications existed for CP/M.",
+      "why": "CP/M was the first «software bus»: an application written once moved between incompatible computers almost without edits, which made the software market cheaper. In 1981 the IBM PC received PC DOS from Microsoft: CP/M-86 cost 240 dollars against 40 for the rival and lost, yet the CP/M model — command line, drive letters A:, transient .COM programs — passed into MS-DOS and shaped the look of personal computers for years to come.",
       "links": [
         "MS-DOS",
         "S-100",
@@ -387,8 +464,16 @@
       ],
       "blocks": [
         {
-          "title": "Capabilities and limitations",
-          "content": "The split into a machine-dependent BIOS and portable CCP/BDOS allowed CP/M to run on dozens of incompatible machines. The OS became the standard for 8-bit computers until the arrival of the IBM PC and MS-DOS."
+          "title": "Design and commands",
+          "content": "At boot the BIOS read the system track of drive A:, after which CCP accepted commands. Built-in DIR (directory), ERA (erase) and TYPE (display a file) ran at once; the utilities PIP (copy) and STAT (file information) were stored on disk as .COM files. The BIOS handled character I/O and sector reads, while BDOS managed the file system with 8.3 names and user areas. A minimal machine included 16 KB of RAM, an ASCII terminal and at least one disk drive; the address space of the 8080 and Z80 limited the system to 64 KB. By 1984 Columbia University had built Kermit from one source tree for more than a dozen CP/M systems."
+        },
+        {
+          "title": "Versions and branches",
+          "content": "CP/M 1.0 appeared in 1974, 2.2 became the mass version, and CP/M 3 (Plus) in 1983 gained bank switching that allowed addressing over 64 KB. The multi-user MP/M arrived in 1979. For 16-bit machines came CP/M-86 (November 1981, Intel 8086) and CP/M-68K (1982, Motorola 68000). The ZCPR extension, from 2 February 1982, added shells, aliases, I/O redirection and path search. A modified BIOS had to be written for every new computer."
+        },
+        {
+          "title": "Decline and legacy",
+          "content": "After the IBM PC appeared in 1981, CP/M lost the market quickly: by 1986 even Kaypro had moved to MS-DOS-compatible systems. Later CP/M-86 versions evolved into DOS Plus and then DR-DOS; the CP/M sources were later released under a BSD-like licence. MS-DOS inherited drive letters A:, transient .COM programs and file management structures, while FAT became the main novelty of its rival. The «software bus» model outlived the system: a user could change the computer without changing the software."
         }
       ],
       "artifacts": [
@@ -422,20 +507,29 @@
             {
               "label": "Legacy",
               "value": "conceptual model for MS-DOS"
+            },
+            {
+              "label": "Last 8-bit version",
+              "value": "CP/M 3 (CP/M Plus), 1983"
+            },
+            {
+              "label": "Licences",
+              "value": "over 250,000 by September 1981"
             }
           ],
-          "source": "Computer History Museum, CP/M source code — https://computerhistory.org/blog/early-digital-research-cpm-source-code/; Wikipedia “CP/M” — https://en.wikipedia.org/wiki/CP/M",
+          "source": "Computer History Museum, CP/M source code; Wikipedia “CP/M”",
           "author": "Atlas team",
-          "license": "Atlas original work"
+          "license": "Atlas original work",
+          "allowed": true
         }
       ]
     },
     "os-amigaos-1-x": {
       "title": "AmigaOS 1.x",
-      "what": "A home computer OS with preemptive multitasking.",
-      "who": "1985, Commodore, Amiga 1000.",
-      "hook": "The Exec kernel took about 13 KB — less than today's icon — and still switched tasks with priorities.",
-      "why": "Shows achievable compactness: 13 KB for full multitasking.",
+      "what": "AmigaOS 1.x is the operating system of the Commodore Amiga 1000 home computer on the Motorola 68000 processor, introduced in 1985. It rests on the Exec kernel with preemptive priority multitasking, the Intuition windowing subsystem, the AmigaDOS file system with its OFS format and the Workbench desktop. Three specialised OCS chips — Agnus, Denise and Paula — handle memory, graphics, sound and the disk drive.",
+      "who": "The developer is Commodore; versions 1.x appeared from 1985 to 1988: 1.0 (1985), 1.1 (1986), 1.2 (1986), 1.3 (1988). Carl Sassenrath wrote the Exec kernel; AmigaDOS derives from the TRIPOS operating system of MetaComCo, while Intuition and the graphics libraries were created at Amiga Corporation. Kickstart lived in ROM, and Workbench and applications came on floppy disk.",
+      "hook": "The Exec kernel took about 13 KB — smaller than a modern icon — and still switched tasks with priorities. The whole system fit on a 3.5″ floppy disk of 880 KB and booted on an Amiga 1000 with 256 KB of RAM. The Denise video chip offered a palette of 4096 colours, the Paula sound chip gave 4 channels, and Agnus managed memory and the blitter.",
+      "why": "AmigaOS 1.x shows achievable compactness: 13 KB of kernel for full priority multitasking and a graphical interface. The price was the lack of memory protection: a crashing program could bring the system down, and compatibility with UNIX and PC was limited to emulation and individual programs. For 1985 it was one of the most advanced home operating systems, and its architecture — tasks, messages, libraries — influenced later systems.",
       "links": [
         "Exec",
         "Intuition",
@@ -447,8 +541,16 @@
       ],
       "blocks": [
         {
-          "title": "Capabilities and limitations",
-          "content": "AmigaOS 1.x gave the home machine preemptive multitasking and a graphical interface. Its main purpose was working with graphics and sound; compatibility with UNIX and PC was limited to emulation and individual programs."
+          "title": "Components and architecture",
+          "content": "Exec is the scheduling microkernel: it keeps priority task lists, passes messages through ports, allocates memory and handles interrupts. It is written in C and Motorola 68000 assembly. Intuition manages windows, screens and menus, Graphics and Layers handle raster output, and AmigaDOS handles OFS files and the command line. Libraries are attached dynamically through function tables, so a program does not copy them into its file; drivers are arranged as devices exchanging messages. The Exec scheduler keeps lists of ready and waiting tasks and switches them on the timer interrupt, while libraries are loaded into memory once and shared by all programs."
+        },
+        {
+          "title": "Versions and platforms",
+          "content": "Version 1.0 (1985) shipped with the Amiga 1000, 1.1 (1986) added support for new models, 1.2 (1986) updated the file system and disk utilities, and 1.3 (1988) shipped with the Amiga 500 and Amiga 2000 (1987). Kickstart 1.x occupied 256 KB of ROM, the Workbench disk image — 880 KB on a 3.5″ format. The base Amiga 1000 had 256 KB of RAM, a palette of 4096 colours and 4-channel stereo sound; all of it ran at once thanks to the priority scheduler. Updates shipped as separate Kickstart and Workbench revisions, keeping compatibility with earlier programs."
+        },
+        {
+          "title": "Limitations and legacy",
+          "content": "The main limitation is the absence of memory protection and privileged mode separation: any task could write to any address. The system is tied to the OCS chipset and the 68000 processor, and porting it to other platforms required emulation. The requirements are modest — 256 KB of RAM and 880 KB on a floppy — yet priority multitasking was ahead of MS-DOS and Mac OS of its time. Modern emulators let 1.x programs run today, and Exec's ideas are studied in operating systems courses. Sources and developer documentation were distributed openly, which made the platform popular with the demoscene and independent authors."
         }
       ],
       "artifacts": [
@@ -482,20 +584,29 @@
             {
               "label": "Storage",
               "value": "3.5″ floppy disk, 880 KB"
+            },
+            {
+              "label": "RAM",
+              "value": "256 KB in the base Amiga 1000"
+            },
+            {
+              "label": "Graphics and sound",
+              "value": "4096-colour palette, 4 channels"
             }
           ],
-          "source": "AmigaOS — official website — https://www.amigaos.net/; Wikipedia “Exec (Amiga)” — https://en.wikipedia.org/wiki/Exec_(Amiga)",
+          "source": "AmigaOS — official website, Wikipedia “Exec (Amiga)”",
           "author": "Atlas team",
-          "license": "Atlas original work"
+          "license": "Atlas original work",
+          "allowed": true
         }
       ]
     },
     "os-sel4": {
       "title": "seL4",
-      "what": "A microkernel with a formal proof of functional correctness.",
-      "who": "Development from 2004, publication — 2009, NICTA (now Data61, Australia); proven kernel correctness on ARMv7, ports to x86 and RISC-V.",
-      "hook": "It was mathematically proven that the implementation matches the specification — so “panic excluded” here is not marketing but a theorem.",
-      "why": "Panic is excluded mathematically, but every new module requires a formal proof, and development timelines grow severalfold.",
+      "what": "seL4 is a microkernel of the L4 family whose implementation is formally proven to be functionally correct. The kernel gives tasks isolated address spaces, threads and a capability mechanism, while drivers and system services live in user space. The code is written in C and assembly, distributed under the BSD-2-Clause licence, and the kernel is about 10 thousand lines. The kernel is positioned as the most highly assured and one of the fastest operating system kernels: strong task isolation goes together with low IPC latency.",
+      "who": "Development started in 2004 at the Australian research centre NICTA (now Data61) by the Trustworthy Systems group; the first verification publication appeared in 2009. Gernot Heiser stood at its origins. Today the project is developed by the seL4 Foundation under LF Projects, with sources open on GitHub. Release seL4 17.0.0 came out on 30 October 2026 together with Microkit 2.4.0, CAmkES 3.13.1, capDL 0.6.1 and rust-sel4 6.0.0. The project grew out of L4 microkernel research and is developed as an open kernel for critical systems.",
+      "hook": "It is mathematically proven that the implementation matches the specification — so «panic excluded» here is not marketing but a theorem: under explicit assumptions about hardware and bootloader, every kernel execution conforms to the model. The proofs exceed 1 million lines of formal text in Isabelle/HOL; in December 2026 the team confirmed that an LLM-assisted audit found no errors in that body. On ARMv7 both functional correctness and kernel security are proven. The proof relies on assumptions listed in the documentation; if they are violated, the guarantees do not hold.",
+      "why": "Panic is excluded mathematically, yet every new module needs a formal proof, and development times grow severalfold. For systems where an error is unacceptable the price is justified: seL4 is used in automotive, aerospace, IoT, defence and intelligence projects. The kernel has received the MIT Technology Review Award and the ACM Software Systems Award; the project remains a benchmark for combining formal methods with an industrial OS.",
       "links": [
         "L4",
         "capability",
@@ -507,8 +618,16 @@
       ],
       "blocks": [
         {
-          "title": "Capabilities and limitations",
-          "content": "seL4 moves drivers and services into user space, and the correctness of the kernel on ARMv7 is formally proven against the specification. The price is development complexity and the need to re-prove properties whenever the kernel changes."
+          "title": "Architecture and capabilities",
+          "content": "The seL4 model is an L4 microkernel with capabilities: access to an object (a thread, a memory page, an IPC endpoint) is possible only through a passed capability descriptor. The kernel manages memory, task scheduling and synchronous IPC, while drivers, file systems and networking run in user mode. The kernel is about 10 thousand lines of C and assembly under the BSD-2-Clause licence. ARM, x86 and RISC-V architectures are supported; the main verification was done for ARMv7. Drivers interact with the kernel only through IPC and capabilities, so a driver crash is isolated in user space."
+        },
+        {
+          "title": "Verification",
+          "content": "The correctness proof is built in Isabelle/HOL and links an abstract specification, the executable C code and a low-level machine model. It relies on explicit assumptions about the processor, memory and bootloader published on sel4.systems. Security properties are proven separately: integrity and confidentiality, with no leaks. The proofs take over 1 million lines, while the kernel itself is about 10 thousand lines; in December 2026 an external audit using LLMs found no errors in them. The proofs are open on GitHub and are updated with the code; when the kernel changes they are checked again."
+        },
+        {
+          "title": "Use and ecosystem",
+          "content": "seL4 is used in the automotive, aerospace and defence sectors, in IoT and data distribution systems. Around the kernel an ecosystem has formed: Microkit for static systems, CAmkES for component architectures, capDL for capability layout and the rust-sel4 bindings. The seL4 Foundation holds annual summits: in 2027 the meeting will take place in Sydney on 21–23 September. In October 2026 kernel 17.0.0 was released; commercial companies provide support. Among the foundation's members are Apple, NIO, Proofcraft, Kry10 and universities."
         }
       ],
       "artifacts": [
@@ -536,26 +655,35 @@
               "value": "ARM, x86, RISC-V"
             },
             {
-              "label": "License",
+              "label": "Licence",
               "value": "BSD-2-Clause"
             },
             {
               "label": "Kernel size",
               "value": "about 10 thousand lines of code"
+            },
+            {
+              "label": "Release",
+              "value": "seL4 17.0.0 (October 2026)"
+            },
+            {
+              "label": "Proofs",
+              "value": "over 1 million lines in Isabelle/HOL"
             }
           ],
-          "source": "sel4.systems — https://sel4.systems/; Wikipedia “seL4” — https://en.wikipedia.org/wiki/SeL4",
+          "source": "sel4.systems, Wikipedia “seL4”",
           "author": "Atlas team",
-          "license": "Atlas original work"
+          "license": "Atlas original work",
+          "allowed": true
         }
       ]
     },
     "os-templeos": {
       "title": "TempleOS",
-      "what": "An OS written from scratch by one person, with its own language HolyC.",
-      "who": "From 2003 (as J Operating System), named TempleOS from 2013, Terry Davis, x86-64.",
-      "hook": "Everything ran in ring 0 and in a single address space, without paging: any application bug crashed the whole machine.",
-      "why": "Shows that absolute speed is inseparable from absolute fragility: without protection, any bug brings the machine down.",
+      "what": "TempleOS is an operating system for x86-64 written from scratch by one person: the kernel, the HolyC language compiler, the graphical shell and applications. The system runs in ring 0 in a single address space, without paging and without privilege separation. The screen is 640×480 with 16 colours, the sound is one voice; it is distributed free of charge as public domain.",
+      "who": "The author is the American programmer Terry Davis (1969–2018). The project began in 2003 as J Operating System, was later called LoseThos and SparrowOS, and received the name TempleOS in 2013. Davis wrote the system alone for more than ten years. After 2017 development is frozen; the code is continued by the community: there is a fork called ZealOS, and the archive is published on archive.org and templeos.org.",
+      "hook": "Everything ran in ring 0 and in a single address space, without paging: any application bug crashed the whole machine. On the other hand, a system call is almost indistinguishable from an ordinary function call, and the HolyC compiler is built into the system and compiles code on the fly. The 640×480 screen with 16 colours is drawn by the system itself, without graphics card drivers.",
+      "why": "TempleOS shows that absolute speed is inseparable from absolute fragility: without protection, any bug brings the machine down. For a programmer today it is a rare example of an OS where the whole stack — kernel, compiler, editor and games — was written by one author and is open to study. The project is valued as a textbook on minimalist architecture and as a reminder of the price of giving up task isolation. The built-in compiler is of particular interest: a program's source text serves as both documentation and executable.",
       "links": [
         "HolyC",
         "single address space",
@@ -567,8 +695,16 @@
       ],
       "blocks": [
         {
-          "title": "Capabilities and limitations",
-          "content": "TempleOS was written from scratch by a single author: the kernel, the HolyC compiler and the graphical shell. Dropping paging and memory protection gave low latency, but any application bug could bring the system down."
+          "title": "Architecture and HolyC",
+          "content": "TempleOS runs on x86-64 without paging or virtual memory: physical memory is mapped linearly from zero. All tasks and the kernel execute in ring 0, so a system call is an ordinary function call and task switching needs no privilege change. The HolyC language is a hybrid of C and C++ with its own compiler built into the kernel: a source file is compiled and run right from the shell. According to the author, the system contains about 100,000 lines of code written by one person. HolyC uses no header files or preprocessor: a program is simply text that the system stores and runs as a single instruction stream. Instead of the standard C library it uses its own function table."
+        },
+        {
+          "title": "Graphics, sound and tools",
+          "content": "Video is 640×480 with 16 colours, sound is one voice; instead of drivers the system itself draws sprites and windows, so the interface is the same on any hardware. The package includes a HolyC program editor, a debugger, a file viewer, games and utilities. There is no networking: the author believed it complicates the system. Tools are stored in its own file system and opened from a single command window, while windows and sprites are drawn in software. Windows can be moved and overlapped, and sprites drawn on top of the desktop; sound is synthesized by a simple generator without external libraries. The mouse and keyboard are polled directly, with no middlemen."
+        },
+        {
+          "title": "Legacy and community",
+          "content": "Davis died in 2018; after 2017 the project is frozen, but the code and ISO images are available on templeos.org and in the archive.org archive. The system is declared public domain, so forks appeared, including ZealOS, along with experiments in running it in virtual machines. Today TempleOS is analysed in articles about minimalist kernels and used as a teaching example of an OS without memory isolation. The code is distributed without restrictions, and running it in emulators keeps the legacy accessible to new readers."
         }
       ],
       "artifacts": [
@@ -577,7 +713,7 @@
           "rows": [
             {
               "label": "Author",
-              "value": "Terry Davis"
+              "value": "Terry Davis (1969–2018)"
             },
             {
               "label": "Dates",
@@ -596,29 +732,38 @@
               "value": "ring 0, single address space, no paging"
             },
             {
-              "label": "Graphics",
-              "value": "own interface and compiler"
+              "label": "Graphics and sound",
+              "value": "640×480, 16 colours, one voice"
             },
             {
-              "label": "Status",
-              "value": "frozen after 2017"
+              "label": "Licence",
+              "value": "public domain"
+            },
+            {
+              "label": "Code size",
+              "value": "about 100,000 lines"
+            },
+            {
+              "label": "Status and fork",
+              "value": "frozen after 2017; ZealOS fork"
             }
           ],
-          "source": "templeos.org archive — https://templeos.org/; Wikipedia “TempleOS” — https://en.wikipedia.org/wiki/TempleOS",
+          "source": "templeos.org archive, Wikipedia “TempleOS”",
           "author": "Atlas team",
-          "license": "Atlas original work"
+          "license": "Atlas original work",
+          "allowed": true
         }
       ]
     },
     "os-menuetos": {
       "title": "MenuetOS",
-      "what": "A GUI OS written entirely in assembly and fitting on a floppy disk.",
-      "who": "MenuetOS — 2000, Ville Turjanmaa; KolibriOS — 2004 fork, about 1.44 MB.",
-      "hook": "Assembly here is not an optimization but an ideology: a system with windows, files and networking is smaller than a single photograph.",
-      "why": "Confirms that choosing pure assembly saves resources but severely limits the set of available ready-made components.",
+      "what": "MenuetOS is a graphical operating system for x86 written entirely in assembly and able to run from a single 1.44 MB floppy disk. The project develops along two lines: the 32-bit Menuet32 (2000, GPL licence) and the 64-bit Menuet64 (2005). The kernel supports preemptive and real-time multitasking, SMP with up to 32 processors, a TCP/IP stack and windows at resolutions up to 1920×1080.",
+      "who": "The author and coordinator is the Finnish developer Ville Turjanmaa. Menuet32 appeared in 2000 and Menuet64 in 2005; version 1.00 was released on 15 May 2015, and by December 2026 the current build is 1.65.00. In 2004 the KolibriOS fork split off from the project. The sources are written in FASM, the flat assembler by Tomasz Grysztar; the system's own assembler editor is included.",
+      "hook": "Assembly here is not an optimisation but an ideology: a system with windows, files and networking is smaller than a single photograph. The scheduler runs at up to 100,000 Hz, audio latency is below a millisecond, and SMP support reaches 32 processors. Transparent windows are drawn by the central processor, so graphics do not depend on video card drivers. The system boots from a floppy disk, CD or USB.",
+      "why": "MenuetOS confirms that purely assembly code saves resources and gives speed, but limits portability and the supply of ready-made components. In the 2000s the project occupied the rare niche of a «system on a floppy», and the KolibriOS fork showed that the approach scales with a community: its own team, drivers and FAT compatibility. MenuetOS is used in teaching — real-time schedulers, IPC and GPU-free graphics are studied with it. For a developer it is a compact assembly textbook: the kernel code shows the scheduler, the drivers and the graphics subsystem.",
       "links": [
         "FASM",
-        "1.44 MB floppy disk",
+        "1440 KB floppy disk",
         "KolibriOS."
       ],
       "sources": [
@@ -628,8 +773,16 @@
       ],
       "blocks": [
         {
-          "title": "Capabilities and limitations",
-          "content": "MenuetOS is written entirely in assembly and runs a graphical interface with windows, files and networking on minimal resources. Assembly saves memory but limits portability and development speed."
+          "title": "Kernel and scheduler",
+          "content": "The kernel is written in assembly and inherits neither UNIX nor POSIX: the design removes extra layers between parts of the system. It claims preemptive multitasking with a scheduler of 1000 Hz and higher, a real-time mode at up to 100,000 Hz, SMP for up to 32 processors and ring 3 protection. Time-critical processes get a dedicated processor without preemption; in 2016 support for up to 32 GB of RAM was added, and Menuet64 runs 32-bit Menuet32 applications. The scheduler allows up to 32 processors and preemptive execution; drivers run in ring 3, so a driver crash need not bring the kernel down."
+        },
+        {
+          "title": "Interface and networking",
+          "content": "The GUI supports resolutions up to 1920×1080, 16 million colours, free-form windows, transparency, replaceable skins and drag and drop. The package includes an assembler editor, a text editor, an image viewer, mail, FTP and HTTP clients, FTP and MP3 servers and chess. Networking is built on a TCP/IP stack with Ethernet drivers and a loopback interface. USB 1.1 serves the keyboard and mouse, while USB 2.0 handles storage, printers, webcams and TV tuners. Windows are drawn by the central processor, so transparency and shadows work without shaders or video card drivers."
+        },
+        {
+          "title": "KolibriOS and legacy",
+          "content": "KolibriOS split from MenuetOS in 2004 and is developed by an independent team. It needs only an i586 processor and 12 MB of RAM, and the distribution takes a few megabytes; the kernel and drivers are written in FASM. The system boots from power-on to a working desktop in a few seconds, supports FAT12/16/32, and reads NTFS, exFAT, ISO9660 and Ext2/3/4 read-only. The package includes text and graphics editors, an image viewer, a browser and more than 30 games. Open code and a small footprint allow the system to be built with FASM and studied as a whole. Builds are updated regularly, and the forum and repository are open to contributors."
         }
       ],
       "artifacts": [
@@ -646,11 +799,11 @@
             },
             {
               "label": "Year",
-              "value": "2000"
+              "value": "2000 (Menuet32); 2005 (Menuet64)"
             },
             {
               "label": "Language",
-              "value": "assembly"
+              "value": "assembly (FASM)"
             },
             {
               "label": "Size",
@@ -661,13 +814,22 @@
               "value": "KolibriOS (2004)"
             },
             {
+              "label": "SMP",
+              "value": "up to 32 processors"
+            },
+            {
+              "label": "GUI",
+              "value": "up to 1920×1080, 16 million colours"
+            },
+            {
               "label": "Use",
               "value": "minimalist desktop OS"
             }
           ],
-          "source": "MenuetOS — official website — https://menuetos.net/; KolibriOS — official website — https://kolibrios.org/en/; Wikipedia “KolibriOS” — https://en.wikipedia.org/wiki/KolibriOS",
+          "source": "MenuetOS — official website, KolibriOS — official website, Wikipedia “KolibriOS”",
           "author": "Atlas team",
-          "license": "Atlas original work"
+          "license": "Atlas original work",
+          "allowed": true
         }
       ]
     }
